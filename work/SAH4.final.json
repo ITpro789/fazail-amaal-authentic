@@ -2692,7 +2692,8 @@
     "role": "narration",
     "needs": [
      "SAH-N439"
-    ]
+    ],
+    "note": "The speaker is the Prophet ﷺ."
    },
    {
     "s": "17-20",
@@ -2895,7 +2896,8 @@
     "needs": [
      "SAH-N443",
      "SAH-N444"
-    ]
+    ],
+    "note": "The speaker is 'Ali, the husband of Fatimah."
    },
    {
     "s": "5-13",
