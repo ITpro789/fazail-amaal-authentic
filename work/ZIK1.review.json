@@ -10,20 +10,21 @@
    "checked": "Read Sahih al-Bukhari 6308. The simile is Ibn Mas'ud's own saying; the book says only 'mentioned in one Hadith', and the note says whose words they are."
   },
   "ZIK-N103": {
-   "result": "confirmed",
-   "checked": "Read Sunan Ibn Majah 3792 with its gradings, and Zubair Ali Zai's own note. Nobody weakens the text."
+   "result": "corrected",
+   "checked": "Read Sunan Ibn Majah 3792 with its gradings, and Zubair Ali Zai's own note. Nobody weakens the text. al-Daraqutni's 'Ilal 1635 (9082/2841), Musnad Ahmad 10975 and 10976 (25794/8310 and 8311) and Ibn Hibban 815 (641/1765, 1729/1271) read afterwards.",
+   "change": "The source is now Musnad Ahmad 10975 instead of Ibn Majah 3792, because al-Daraqutni calls the chain through Karimah the correct one. Same text, still sahih."
   },
   "ZIK-N104": {
    "result": "confirmed",
-   "checked": "Read al-Tirmidhi 3375, al-Arna'ut on Sahih Ibn Hibban (1729/1271, strong chain) and al-Shathri (333/43195, hasan). No dissent found."
+   "checked": "Read al-Tirmidhi 3375, al-Arna'ut on Sahih Ibn Hibban (1729/1271, strong chain) and al-Shathri (333/43195, hasan). No dissent found. The books of the early critics were searched afterwards: no remark on this route."
   },
   "ZIK-N105": {
    "result": "confirmed",
-   "checked": "Read Sahih al-Targhib (171/832) and al-Haythami (61/3136, hasan chain). No dissent found."
+   "checked": "Read Sahih al-Targhib (171/832) and al-Haythami (61/3136, hasan chain). No dissent found. al-Daraqutni (9082/1760) and the chain of Ibn Hibban 818 (641/1771) read afterwards."
   },
   "ZIK-N106": {
    "result": "corrected",
-   "checked": "Read al-Tirmidhi 3377, Ibn Majah 3790 and all of al-Arna'ut's notes on it (25794/17883, 25794/18246, 98138/2616, 1363/3057), and Zubair Ali Zai's two notes.",
+   "checked": "Read al-Tirmidhi 3377, Ibn Majah 3790 and all of al-Arna'ut's notes on it (25794/17883, 25794/18246, 98138/2616, 1363/3057), and Zubair Ali Zai's two notes. Abu Hatim, Abu Zur'ah (16953/26971) and al-Daraqutni (9082/1956) read afterwards: they correct a name only.",
    "change": "Stays accepted. al-Arna'ut's verdict on the hadith as a whole added. The note wrongly gave Zubair Ali Zai a reason that is al-Arna'ut's, and left out that al-Arna'ut elsewhere prefers it as the Companion's words."
   },
   "ZIK-N107": {
@@ -50,7 +51,7 @@
   },
   "ZIK-N112": {
    "result": "confirmed",
-   "checked": "One grader only: al-Shathri graded it sahih in two places (333/42764 and 333/36081), and the book correctly gives it as Salman's words. No scholar weakens it, so one grader is enough."
+   "checked": "One grader only: al-Shathri graded it sahih in two places (333/42764 and 333/36081), and the book correctly gives it as Salman's words. No scholar weakens it, so one grader is enough. The books of the early critics were searched afterwards: no remark on this route."
   },
   "ZIK-N113": {
    "result": "confirmed",
@@ -105,24 +106,26 @@
   },
   "ZIK-N129": {
    "result": "corrected",
-   "checked": "Read Anas's report with al-'Iraqi, al-Arna'ut and al-Albani on it, and the separate report of Suhayl (Sahl) ibn al-Hanzaliyyah in Ibn Abi Shaybah and al-Tabarani with al-Shathri and al-Albani.",
+   "checked": "Read Anas's report with al-'Iraqi, al-Arna'ut and al-Albani on it, and the separate report of Suhayl (Sahl) ibn al-Hanzaliyyah in Ibn Abi Shaybah and al-Tabarani with al-Shathri and al-Albani. The books of the early critics were searched afterwards: no remark on this route.",
    "change": "Stays accepted, but the source is now the report of Suhayl ibn al-Hanzaliyyah, because al-'Iraqi called the chain from Anas weak. Fidelity changed to 'differs': the words about seeking only Allah's pleasure are in Anas's report alone."
   },
   "ZIK-N130": {
-   "result": "confirmed",
-   "checked": "Read al-Arna'ut (25794/5553) and al-Albani (9442/161). No dissent found."
+   "result": "corrected",
+   "checked": "Read al-Arna'ut (25794/5553) and al-Albani (9442/161). No dissent found. al-'Uqayli (13041/1525), Musnad Ahmad 9052, 10680 and 10825 (25794/7208, 8138, 8220) and Silsilah Sahihah 77 (9442/158 and 159) read afterwards.",
+   "change": "The source is now Musnad Ahmad 10825 (Abu Hurayrah) instead of 7093, because al-'Uqayli faults the chain of 7093: 'he is not corroborated in it ... and these words are transmitted by another route with a good chain'. Still sahih."
   },
   "ZIK-N131": {
    "result": "confirmed",
-   "checked": "Read Abu Dawud 4855 with its gradings; Zubair Ali Zai's own note calls the chain sahih."
+   "checked": "Read Abu Dawud 4855 with its gradings; Zubair Ali Zai's own note calls the chain sahih. Ibn Abi Hatim's 'Ilal 2053 and 2078 (1350/3039, 3073 to 3077) and the chains in 16953/34006 and 25794/7208 read afterwards."
   },
   "ZIK-N132": {
-   "result": "confirmed",
-   "checked": "Read 171/846, 9442/163 and 1733/1909; the supplication agrees with the one printed in the book. al-Shathri's remark at 333/35902 is about another, mursal, report of Abu al-'Aliyah."
+   "result": "corrected",
+   "checked": "Read 171/846, 9442/163 and 1733/1909; the supplication agrees with the one printed in the book. al-Shathri's remark at 333/35902 is about another, mursal, report of Abu al-'Aliyah. al-'Uqayli (13041/979), al-Musnad al-Mu'allal (16953/7153 and 7154), al-Hakim with the notes of the al-Risalah editors (1424/1660 to 1662), Ibn Abi Hatim's 'Ilal 2078 and al-Daraqutni's 'Ilal 1513 read afterwards.",
+   "change": "Source and verdict unchanged. al-Tirmidhi 3433 is no longer listed as a parallel, because the early critics reject that route; 'A'ishah's report (al-Nasa'i 1344) is listed in its place. al-'Uqayli's remark on another chain is recorded as supporting."
   },
   "ZIK-N133": {
    "result": "corrected",
-   "checked": "Read Musnad Ahmad 9965 and al-Arna'ut's note, al-Albani on Ibn Hibban 591 and Silsilah Sahihah 76.",
+   "checked": "Read Musnad Ahmad 9965 and al-Arna'ut's note, al-Albani on Ibn Hibban 591 and Silsilah Sahihah 76. The books of the early critics were searched afterwards: no remark on this route.",
    "change": "The Arabic and the translation were cut off before the end of the hadith ('even if they enter Paradise'). The full text is now given."
   },
   "ZIK-N134": {
@@ -137,7 +140,7 @@
   },
   "ZIK-N136": {
    "result": "confirmed",
-   "checked": "Read al-Tirmidhi 2308 and al-Arna'ut on Musnad 454 (25794/478, sahih chain). al-Dhahabi's remark about the narrator Ibn Bahir reports both views and is not a rejection of this hadith."
+   "checked": "Read al-Tirmidhi 2308 and al-Arna'ut on Musnad 454 (25794/478, sahih chain). al-Dhahabi's remark about the narrator Ibn Bahir reports both views and is not a rejection of this hadith. The books of the early critics were searched afterwards: only al-Tirmidhi's remark that one narrator alone transmits it."
   },
   "ZIK-N137": {
    "result": "confirmed",
@@ -158,7 +161,7 @@
   },
   "ZIK-N141": {
    "result": "corrected",
-   "checked": "Read Ibn Majah 349 and al-Shathri on it (333/1566), and Jabir's report in Musnad Abi Ya'la, al-Adab al-Mufrad, al-Matalib al-'Aliyah and al-'Iraqi.",
+   "checked": "Read Ibn Majah 349 and al-Shathri on it (333/1566), and Jabir's report in Musnad Abi Ya'la, al-Adab al-Mufrad, al-Matalib al-'Aliyah and al-'Iraqi. The books of the early critics were searched afterwards: their remarks are on the reports of Ibn 'Abbas and Abu Bakrah and not on Jabir's.",
    "change": "Stays accepted, but the source is now Jabir's report in Musnad Abi Ya'la, because al-Shathri called the chain of Abu Bakrah's report broken. Four graders accept Jabir's."
   },
   "ZIK-N142": {
@@ -168,17 +171,17 @@
   },
   "ZIK-N143": {
    "result": "corrected",
-   "checked": "Read the text in al-Nasa'i's al-Kubra, both chains, and the gradings of al-Albani and al-Arna'ut (171/882, 1729/1242, 25794/6445).",
-   "change": "Stays accepted. A second grading by al-Arna'ut and a note on the version given to the Prophet himself added."
+   "checked": "Read the text in al-Nasa'i's al-Kubra, both chains, and the gradings of al-Albani and al-Arna'ut (171/882, 1729/1242, 25794/6445). al-Daraqutni's 'Ilal 700 (9082/1355 and 1356), al-Mustadrak 3839 (2266/4020, 1424/3047 and 3048) and Sahih al-Targhib 1475 (171/821) read afterwards.",
+   "change": "The source is now al-Mustadrak 3839 instead of al-Nasa'i 10479, because al-Daraqutni says that the preserved version is the one in Ibn Mas'ud's own words, without 'in the time of the Messenger of Allah'. Verdict hasan -> sahih, because al-Dhahabi calls the new source sahih. The reason given in block ZIK-0084 sentence 3 no longer says 'nightly' of this report."
   },
   "ZIK-N144": {
    "result": "corrected",
-   "checked": "Read al-Hakim 3838, al-Tirmidhi 2891, Ibn Hibban 787 and Anas's report (21659/5957), and looked for any report that promises safety from Hell for reciting it every night; none was found.",
-   "change": "Stays accepted. Two gradings and two parallel reports added, and the fidelity note now says plainly that 'guarantees' is the book's own word."
+   "checked": "Read al-Hakim 3838, al-Tirmidhi 2891, Ibn Hibban 787 and Anas's report (21659/5957), and looked for any report that promises safety from Hell for reciting it every night; none was found. Ibn Hajar (21601/408) and Ibn al-Mulaqqin (5922/1708) on al-Bukhari's remark read afterwards.",
+   "change": "Stays accepted. Two gradings and two parallel reports added, and the fidelity note now says plainly that 'guarantees' is the book's own word. al-Bukhari's remark on the chain added as supporting."
   },
   "ZIK-N145": {
    "result": "confirmed",
-   "checked": "The Arabic is taken from works that quote al-Tabarani, because the original is not in the library; the record says so. Read al-Haythami (61/3139) and al-Albani (171/841 sahih, 171/1502 hasan). No dissent found."
+   "checked": "The Arabic is taken from works that quote al-Tabarani, because the original is not in the library; the record says so. Read al-Haythami (61/3139) and al-Albani (171/841 sahih, 171/1502 hasan). No dissent found. The books of the early critics were searched afterwards: no remark on this route."
   },
   "ZIK-N146": {
    "result": "confirmed",
@@ -208,7 +211,7 @@
   },
   "ZIK-N152": {
    "result": "confirmed",
-   "checked": "Read 2266/3712 and Ibn Hajar (9767/1572, sahih chain). The objection in the scan is about the next hadith on the page."
+   "checked": "Read 2266/3712 and Ibn Hajar (9767/1572, sahih chain). The objection in the scan is about the next hadith on the page. The books of the early critics were searched afterwards: no remark on this route."
   },
   "ZIK-N153": {
    "result": "confirmed",
@@ -220,7 +223,7 @@
   },
   "ZIK-N155": {
    "result": "confirmed",
-   "checked": "Read al-Albani (21659/10443, 10757/901, sahih) and al-Diya' al-Maqdisi as quoted at 18124/150. No dissent found."
+   "checked": "Read al-Albani (21659/10443, 10757/901, sahih) and al-Diya' al-Maqdisi as quoted at 18124/150. No dissent found. The books of the early critics were searched afterwards: no remark on this route."
   }
  },
  "blocks": [

@@ -3,12 +3,12 @@
  "narrations": {
   "DUR-N201": {
    "result": "corrected",
-   "checked": "Al-Mustadrak 7256 (2266/8081) read against all 12 sentences of DUR-0083; al-Dhahabi's 'sahih' on the same page; al-Albani 1677 (171/927); al-Haythami; al-Shathri's Ibn Abi Shaybah searched, no dissent found.",
+   "checked": "Al-Mustadrak 7256 (2266/8081) read against all 12 sentences of DUR-0083; al-Dhahabi's 'sahih' on the same page; al-Albani 1677 (171/927); al-Haythami; al-Shathri's Ibn Abi Shaybah searched, no dissent found. The books of the early critics were searched afterwards: their remarks are on the report of Malik ibn al-Huwayrith and not on Ka'b's.",
    "change": "The grading in book 1424 is now given to the al-Risalah editors of al-Mustadrak, as supporting only. The verdict still rests on al-Albani and al-Dhahabi."
   },
   "DUR-N202": {
    "result": "corrected",
-   "checked": "Al-Adab al-Mufrad 646 read; al-Albani 501/644 (1341/208); al-Sakhawi p.148 and p.151 on shamela.ws; al-Da'ifa 5223, Da'if al-Jami' 5585, al-Adhkar 337 with 'Abd al-Qadir al-Arna'ut's note (1956/114).",
+   "checked": "Al-Adab al-Mufrad 646 read; al-Albani 501/644 (1341/208); al-Sakhawi p.148 and p.151 on shamela.ws; al-Da'ifa 5223, Da'if al-Jami' 5585, al-Adhkar 337 with 'Abd al-Qadir al-Arna'ut's note (1956/114). al-Daraqutni's remark (16953/5675) read afterwards.",
    "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. The note now explains why the weak verdicts on Ibn al-Sunni's chain do not touch the wording cited. Verdict unchanged."
   },
   "DUR-N203": {
@@ -18,7 +18,7 @@
   },
   "DUR-N204": {
    "result": "confirmed",
-   "checked": "Ibn Hibban 907 with al-Arna'ut's note 'its chain is hasan' (1729/1362); al-Albani 1679 (171/928); al-Haythami's remarks are on other Companions' routes, one of which he calls hasan (61/2468). Not printed now, because its only sentence falls with DUR-N203."
+   "checked": "Ibn Hibban 907 with al-Arna'ut's note 'its chain is hasan' (1729/1362); al-Albani 1679 (171/928); al-Haythami's remarks are on other Companions' routes, one of which he calls hasan (61/2468). Not printed now, because its only sentence falls with DUR-N203. The books of the early critics were searched afterwards: Ibn 'Adi's remark is on the route of Malik ibn al-Hasan and not on Abu Hurayra's."
   },
   "DUR-N205": {
    "result": "corrected",
@@ -37,11 +37,11 @@
   },
   "DUR-N208": {
    "result": "confirmed",
-   "checked": "Tirmidhi 3546 read; Zubair Ali Zai's own words 'its chain is hasan' (en.tohed.com); al-Arna'ut 1363/3196 (sahih hadith) and 1729/1364 (strong chain); al-Sakhawi p.153 quotes 'not below hasan'. Al-Albani's da'if at 684 no. 34 is about one chain only."
+   "checked": "Tirmidhi 3546 read; Zubair Ali Zai's own words 'its chain is hasan' (en.tohed.com); al-Arna'ut 1363/3196 (sahih hadith) and 1729/1364 (strong chain); al-Sakhawi p.153 quotes 'not below hasan'. Al-Albani's da'if at 684 no. 34 is about one chain only. al-Daraqutni (9082/651) and al-Nasa'i's remark (16953/7849) read afterwards: they support this route."
   },
   "DUR-N209": {
    "result": "corrected",
-   "checked": "Fadl al-Salat 38 (1462/36) with al-Albani's labels on nos. 28, 29, 38 and 39 in book 684; al-Arna'ut's note at 1729/1364; al-'Iraqi 21550/1045; al-Sakhawi p.152 and p.154.",
+   "checked": "Fadl al-Salat 38 (1462/36) with al-Albani's labels on nos. 28, 29, 38 and 39 in book 684; al-Arna'ut's note at 1729/1364; al-'Iraqi 21550/1045; al-Sakhawi p.152 and p.154. The books of the early critics were searched afterwards: no remark on this route.",
    "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. The note now shows that al-Albani's grade is on the text and not only on the mursal chain. Verdict unchanged."
   },
   "DUR-N210": {
@@ -51,7 +51,7 @@
   },
   "DUR-N211": {
    "result": "corrected",
-   "checked": "Musnad Ahmad 9965 with al-Arna'ut's note (25794/7781); al-Sahiha 76 (9442/157-158); Zubair Ali Zai's own words under Tirmidhi 3380 (en.tohed.com). No dissent found.",
+   "checked": "Musnad Ahmad 9965 with al-Arna'ut's note (25794/7781); al-Sahiha 76 (9442/157-158); Zubair Ali Zai's own words under Tirmidhi 3380 (en.tohed.com). No dissent found. The books of the early critics were searched afterwards: no remark on this route.",
    "change": "Zubair Ali Zai is now cited from a page where his own words were read. Verdict unchanged."
   },
   "DUR-N212": {
@@ -61,22 +61,22 @@
   },
   "DUR-N213": {
    "result": "corrected",
-   "checked": "Shu'ab al-Iman 1470 (10660/1291); al-Albani 7624 (21659/13582); al-Sakhawi p.156; Ibn al-Jawzi's two pages (7351/836-837) compared chain by chain with the one cited.",
+   "checked": "Shu'ab al-Iman 1470 (10660/1291); al-Albani 7624 (21659/13582); al-Sakhawi p.156; Ibn al-Jawzi's two pages (7351/836-837) compared chain by chain with the one cited. al-Nasa'i's version in Abu Sa'id's own words (16953/28573) read afterwards: he gives no ruling on it.",
    "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. The note now says why Ibn al-Jawzi's rejection does not reach this chain. Verdict unchanged."
   },
   "DUR-N214": {
    "result": "corrected",
-   "checked": "Shu'ab al-Iman 1469 (10660/1290); al-Albani 5506 (21659/10443) and al-Sahiha 80 (9442/161-162); al-Sakhawi p.156. No dissent found.",
+   "checked": "Shu'ab al-Iman 1469 (10660/1290); al-Albani 5506 (21659/10443) and al-Sahiha 80 (9442/161-162); al-Sakhawi p.156. No dissent found. The books of the early critics were searched afterwards: no remark on this route.",
    "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. Fidelity note completed with the source's own wording. Verdict unchanged."
   },
   "DUR-N215": {
    "result": "corrected",
-   "checked": "Tirmidhi 3476 and 3477, Nasa'i 1284 and al-Arna'ut's notes on both (1363/3137); Zubair Ali Zai's own words 'hasan' (en.tohed.com); Ibn al-Qayyim's discussion of Rishdin's wording (6829/320-323) read in full.",
+   "checked": "Tirmidhi 3476 and 3477, Nasa'i 1284 and al-Arna'ut's notes on both (1363/3137); Zubair Ali Zai's own words 'hasan' (en.tohed.com); Ibn al-Qayyim's discussion of Rishdin's wording (6829/320-323) read in full. The books of the early critics were searched afterwards: no remark on this route.",
    "change": "Added al-Arna'ut's grading, a fuller fidelity note and a note on Ibn al-Qayyim's remark about Rishdin. Verdict unchanged."
   },
   "DUR-N216": {
    "result": "confirmed",
-   "checked": "Al-Tabarani 8780 (1733/10817); al-Sahiha 3204 (9442/5428-5429) read in full; al-Haythami 'a jayyid hadith' (61/3222); Tirmidhi 593 with Zubair Ali Zai's words. Both critics of the chain accept the text, and the book gives it as Ibn Mas'ud's words."
+   "checked": "Al-Tabarani 8780 (1733/10817); al-Sahiha 3204 (9442/5428-5429) read in full; al-Haythami 'a jayyid hadith' (61/3222); Tirmidhi 593 with Zubair Ali Zai's words. Both critics of the chain accept the text, and the book gives it as Ibn Mas'ud's words. The books of the early critics were searched afterwards: no remark on this route."
   },
   "DUR-N217": {
    "result": "corrected",

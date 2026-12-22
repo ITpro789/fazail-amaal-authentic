@@ -30,23 +30,41 @@
   "ZIK-N103": {
    "title": "I am with My servant while his lips move with My remembrance (qudsi)",
    "source": {
-    "coll": "ibnmajah",
-    "num": "3792"
+    "book": 25794,
+    "pid": 8310,
+    "ar": "قَالَ اللهُ ﷿: أَنَا مَعَ عَبْدِي إِذَا هُوَ ذَكَرَنِي، وَتَحَرَّكَتْ بِي شَفَتَاهُ",
+    "en": "Allah, the Mighty and Majestic, said: I am with My servant when he remembers Me and his lips move with My remembrance.",
+    "cite": "Musnad Ahmad 10975"
    },
-   "also": [],
+   "also": [
+    "Musnad Ahmad 10976",
+    "Sahih Ibn Hibban 815",
+    "Sunan Ibn Majah 3792 (its chain names Umm al-Darda' in place of Karimah)"
+   ],
    "gradings": [
     {
-     "who": "al-Albani",
-     "grade": "Sahih",
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain",
      "norm": "sahih",
      "ref": {
-      "coll": "ibnmajah",
-      "num": "3792"
-     }
+      "book": 25794,
+      "pid": 8310
+     },
+     "quote": "إسناده صحيح، رجاله ثقات رجال الشيخين غير يزيد بن عبد ربه"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi, on Ibn Hibban 815 (the same narrator Karimah)",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 1765
+     },
+     "quote": "صحيح لغيره ـ ((التعليق الرغيب))"
     },
     {
      "who": "Zubair Ali Zai",
-     "grade": "Sahih",
+     "grade": "Sahih, on Ibn Majah 3792",
      "norm": "sahih",
      "ref": {
       "coll": "ibnmajah",
@@ -54,18 +72,19 @@
      }
     },
     {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih hadith",
-     "norm": "sahih",
+     "who": "al-Daraqutni",
+     "grade": "Names the chain cited here (Karimah from Abu Hurayrah) as the correct one",
+     "norm": "supporting",
      "ref": {
-      "book": 98138,
-      "pid": 2617
+      "book": 9082,
+      "pid": 2841
      },
-     "quote": "حديث صحيح، محمَّد بن مصعب"
+     "quote": "حَدَّثَتْنِي كَرِيمَةُ بِنْتُ الْحَسْحَاسِ، قَالَتْ: حَدَّثَنَا أَبُو هُرَيْرَةَ فِي بَيْتِ أُمِّ الدَّرْدَاءِ وَهُوَ الصَّوَابُ"
     }
    ],
    "verdict": "sahih",
-   "fidelity": "matches"
+   "fidelity": "matches",
+   "note": "al-Daraqutni (al-'Ilal 1635) says that Isma'il ibn 'Ubaydillah heard this from Karimah bint al-Hashas, who heard it from Abu Hurayrah in the house of Umm al-Darda', and that the chain of Ibn Majah 3792, which names Umm al-Darda' herself, is a slip. The chain he calls correct is cited here. al-Albani also graded Ibn Majah 3792 sahih."
   },
   "ZIK-N104": {
    "title": "Keep your tongue moist with the remembrance of Allah ('Abdullah ibn Busr)",
@@ -154,7 +173,8 @@
     }
    ],
    "verdict": "sahih",
-   "fidelity": "matches"
+   "fidelity": "matches",
+   "note": "al-Daraqutni (al-'Ilal 968, book 9082 pid 1760) compares the chains of Ibn Thawban and prefers the connected one through Makhul, which is the chain of Ibn Hibban 818; he finds no fault with the hadith."
   },
   "ZIK-N106": {
    "title": "Remembrance of Allah is the best of deeds (Abu al-Darda')",
@@ -219,7 +239,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source says: better than spending gold and silver, and better than meeting your enemy, striking their necks and having them strike yours.",
-   "note": "(1) Zubair Ali Zai graded the chain in al-Tirmidhi 3377, cited here, hasan. His weak mark on Ibn Majah 3790 is about that other chain, and there he refers to the saying of Mu'adh that follows it. (2) al-Arna'ut calls the hadith sahih on Musnad 21702 and 21704 and on Ibn Majah 3790. On Musnad 22079 (25794/18246) and in his edition of al-Tirmidhi (1363/3057) he says that it is more correct as Abu al-Darda's own words. He is taken here at his verdict on the hadith as a whole. al-Mundhiri also called the chain hasan (171/833). (3) Salim al-Hilali called the version in the Muwatta (493) weak; that is another chain, broken, which gives the words to Abu al-Darda' himself."
+   "note": "(1) Zubair Ali Zai graded the chain in al-Tirmidhi 3377, cited here, hasan. His weak mark on Ibn Majah 3790 is about that other chain, and there he refers to the saying of Mu'adh that follows it. (2) al-Arna'ut calls the hadith sahih on Musnad 21702 and 21704 and on Ibn Majah 3790. On Musnad 22079 (25794/18246) and in his edition of al-Tirmidhi (1363/3057) he says that it is more correct as Abu al-Darda's own words. He is taken here at his verdict on the hadith as a whole. al-Mundhiri also called the chain hasan (171/833). (3) Salim al-Hilali called the version in the Muwatta (493) weak; that is another chain, broken, which gives the words to Abu al-Darda' himself. (4) Abu Hatim, Abu Zur'ah (al-'Ilal 2039) and al-Daraqutni (al-'Ilal 1082, book 9082 pid 1956) discuss this hadith and only correct the name of one narrator, Ziyad ibn Abi Ziyad."
   },
   "ZIK-N107": {
    "title": "Everything has a polish, and the polish of hearts is remembrance",
@@ -704,36 +724,59 @@
    "title": "A gathering without remembrance is a regret on the Day of Resurrection",
    "source": {
     "book": 25794,
-    "pid": 5553,
-    "ar": "مَا مِنْ قَوْمٍ جَلَسُوا مَجْلِسًا لَمْ يَذْكُرُوا اللهَ فِيهِ، إِلَّا رَأَوْهُ حَسْرَةً يَوْمَ الْقِيَامَةِ",
-    "en": "No people sit in a gathering in which they do not remember Allah except that they will see it as a regret on the Day of Resurrection.",
-    "cite": "Musnad Ahmad 7093"
+    "pid": 8220,
+    "ar": "مَا جَلَسَ قَوْمٌ مَجْلِسًا، فَتَفَرَّقُوا عَنْ غَيْرِ ذِكْرِ اللهِ، إِلَّا تَفَرَّقُوا عَنْ مِثْلِ جِيفَةِ حِمَارٍ، وَكَانَ ذَلِكَ الْمَجْلِسُ حَسْرَةً عَلَيْهِمْ يَوْمَ الْقِيَامَةِ",
+    "en": "No people sit in a gathering and then part without remembrance of Allah except that they part as if from the carcass of a donkey, and that gathering will be a regret for them on the Day of Resurrection.",
+    "cite": "Musnad Ahmad 10825"
    },
-   "also": [],
+   "also": [
+    "Musnad Ahmad 9052 and 10680"
+   ],
    "gradings": [
     {
      "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih hadith",
+     "grade": "Sahih chain by the standard of Muslim",
      "norm": "sahih",
      "ref": {
       "book": 25794,
-      "pid": 5553
+      "pid": 8220
      },
-     "quote": "حديث صحيح، وهذا إسناد حسن على خطأ في تسمية صحابيِّه"
+     "quote": "(٣) إسناده صحيح على شرط مسلم. وانظر (٩٠٥٢)"
     },
     {
      "who": "al-Albani",
-     "grade": "Hasan chain",
-     "norm": "hasan",
+     "grade": "Sahih by the standard of Muslim (Silsilah Sahihah 77)",
+     "norm": "sahih",
      "ref": {
       "book": 9442,
-      "pid": 161
+      "pid": 159
      },
-     "quote": "أخرجه أحمد (٢ / ١٢٤) بإسناد حسن"
+     "quote": "صحيح على شرط مسلم \". ووافقه الذهبي، وهو كما قالا"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Agreed with al-Hakim: sahih by the standard of Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 159
+     },
+     "quote": "صحيح على شرط مسلم \". ووافقه الذهبي"
+    },
+    {
+     "who": "al-'Uqayli",
+     "grade": "Finds fault with the chain of Shaddad ibn Sa'id (Musnad Ahmad 7093) and says that the words are transmitted by another route with a good chain",
+     "norm": "supporting",
+     "ref": {
+      "book": 13041,
+      "pid": 1525
+     },
+     "quote": "وَهَذَا الْكَلَامُ يُرْوَى مِنْ غَيْرِ هَذَا الطَّرِيقِ بِإِسْنَادٍ صَالِحٍ"
     }
    ],
    "verdict": "sahih",
-   "fidelity": "matches"
+   "fidelity": "matches",
+   "note": "The book gives only the second half. Musnad Ahmad 7093 has that half alone, and al-Arna'ut and al-Albani accept its chain, but al-'Uqayli (book 13041 pid 1525) says of its narrator Shaddad ibn Sa'id that he is not corroborated in it. al-'Uqayli accepts the words by another route, so the sound route of Abu Hurayrah is cited."
   },
   "ZIK-N131": {
    "title": "Leaving a gathering without remembrance is like leaving the corpse of a donkey",
@@ -764,7 +807,8 @@
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "This report has the donkey but does not mention durood. Durood is in the report of Jabir, given next to it."
+   "fidelity_note": "This report has the donkey but does not mention durood. Durood is in the report of Jabir, given next to it.",
+   "note": "Abu Hatim and Abu Zur'ah say 'this is a mistake' of a hadith with the same chain (Suhayl from his father from Abu Hurayrah), because Wuhayb gave it from Suhayl as the words of 'Awn (al-'Ilal 2078, book 1350 pid 3073). That is the supplication that atones for a gathering. al-'Ilal 2053 names words close to the present hadith with the same two chains, but no answer is recorded there. Wuhayb himself transmits the present hadith in full from the Prophet (Musnad Ahmad 9052), with four others."
   },
   "ZIK-N132": {
    "title": "The supplication that atones for a gathering (Jubayr ibn Mut'im)",
@@ -776,8 +820,9 @@
     "cite": "al-Tabarani, al-Mu'jam al-Kabir 1586"
    },
    "also": [
-    "Jami' al-Tirmidhi 3433 (shorter wording, from Abu Hurayrah)",
-    "al-Hakim, al-Mustadrak"
+    "al-Nasa'i, al-Sunan al-Kubra 10185",
+    "al-Hakim, al-Mustadrak",
+    "Sunan al-Nasa'i 1344 (shorter wording, from 'A'ishah)"
    ],
    "gradings": [
     {
@@ -799,11 +844,32 @@
       "pid": 163
      },
      "quote": "صحيح على شرط مسلم \". ووافقه الذهبي وهو كما قالا"
+    },
+    {
+     "who": "al-'Uqayli",
+     "grade": "Prefers the version without the Companion, against one narrator (Khalid ibn Yazid al-'Umari) who is not in the chain cited",
+     "norm": "supporting",
+     "ref": {
+      "book": 13041,
+      "pid": 979
+     },
+     "quote": "وَهَذَا أَوْلَى، وَخَالِدٌ هَذَا يُحَدِّثُ بِالْخَطَأِ"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Sahih through its supports; they think this chain more likely mursal",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 1661
+     },
+     "quote": "صحيح لغيره، وهذا إسناد رجاله ثقات، لكنه اختُلف في وصله وإرساله"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The source calls it an expiation for a gathering of idle talk; it does not name particular sins."
+   "fidelity_note": "The source calls it an expiation for a gathering of idle talk; it does not name particular sins.",
+   "note": "Some transmit this from Nafi' ibn Jubayr without his father. al-'Uqayli (book 13041 pid 979) prefers that version to the one of Khalid ibn Yazid al-'Umari; the chain cited here does not pass through Khalid. The same supplication is sound from 'A'ishah (Sunan al-Nasa'i 1344), and no critic was found who faults hers. Jami' al-Tirmidhi 3433, from Abu Hurayrah, is not relied on: Ahmad, al-Bukhari, Abu Hatim, Abu Zur'ah and al-Daraqutni hold that it is the saying of 'Awn ibn 'Abdullah (book 1350 pid 3073 to 3077)."
   },
   "ZIK-N133": {
    "title": "A gathering without remembrance and durood is a regret on the Day of Resurrection",
@@ -1193,51 +1259,64 @@
    "note": "Many accept this hadith: besides the three above, al-Daraqutni, al-Dhahabi and al-Busiri (as quoted in Irwa' al-Ghalil 280, library book 22592 page 304). Two reject it. Abu Hatim al-Razi said that giving it to the Prophet is false; Ibn Hajar reports this without answering it. Zubair Ali Zai calls it weak and says that its supporting narrations are weak too (https://en.tohed.com/hadith/ibn-majah/348), so he rejects the text. He says that a report from 'A'ishah in al-Nasa'i (1345 on sunnah.com) makes it unnecessary, but al-Albani weakened that one, and al-Arna'ut called its chain weak in this wording, so it cannot be cited instead. The similar report of Ibn 'Abbas was called hasan by Ibn Hajar (21601/177), but its chain was called weak by al-Arna'ut (25794/6711). This is the strongest candidate for restoring in this part. The two graves (ZIK-N141) show the same warning from a sound route."
   },
   "ZIK-N143": {
-   "title": "Surah al-Mulk every night protects from the punishment of the grave (Ibn Mas'ud)",
+   "title": "Surah al-Mulk protects from the punishment of the grave (Ibn Mas'ud)",
    "source": {
-    "book": 8361,
-    "pid": 14318,
-    "ar": "مَنْ قَرَأَ ﴿تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ﴾ [الملك: ١] كُلَّ لَيْلَةٍ مَنَعَهُ اللهُ بِهَا مِنْ عَذَابِ الْقَبْرِ، وَكُنَّا فِي عَهْدِ رَسُولِ اللهِ ﷺ نُسَمِّيهَا الْمَانِعَةَ",
-    "en": "Whoever recites 'Blessed is He in whose Hand is the dominion' every night, Allah protects him by it from the punishment of the grave. In the time of the Messenger of Allah we used to call it the Protector.",
-    "cite": "al-Nasa'i, al-Sunan al-Kubra 10479"
+    "book": 1424,
+    "pid": 3047,
+    "ar": "يُؤتَى الرجلُ في قبره، فتُؤتى رِجلاه، فتقول رجلاهُ: ليس لكم على ما قِبَلي سبيلٌ، كان يقرأُ بي سورةَ المُلْكَ، ثم يُؤتَى من قِبَل صدره - أو قال: بطنه - فيقول: ليس لكم على ما قِبَلي سبيلٌ، كان يقرأُ بي سورةَ المُلْك، ثم يُؤتَى رأسُه فيقول: ليس لكم على ما قِبَلي سبيلٌ، كان يقرأُ بي سورةَ المُلْك، قال: فهي المانعةُ، تَمنَعُ من عذاب القبر، وهي في التوراة: سورةُ المُلْكَ، مَن قرأها في ليلةٍ فقد أكثَرَ وأطيَبَ",
+    "en": "A man is approached in his grave. His feet are approached, and his feet say: You have no way through me; he used to recite Surah al-Mulk with me. Then he is approached from his chest (or he said: his belly), and it says: You have no way through me; he used to recite Surah al-Mulk with me. Then his head is approached, and it says: You have no way through me; he used to recite Surah al-Mulk with me. He said: So it is the Protector; it protects from the punishment of the grave. It is in the Torah as Surah al-Mulk. Whoever recites it in a night has done much and done well.",
+    "cite": "al-Hakim, al-Mustadrak 3839 (3881 in the al-Risalah edition)"
    },
-   "also": [],
+   "also": [
+    "Musannaf 'Abd al-Razzaq 6025",
+    "al-Nasa'i, al-Sunan al-Kubra 10479 (shorter, with the words 'every night')"
+   ],
    "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 4020
+     },
+     "quote": "٣٨٣٩ - صحيح"
+    },
     {
      "who": "al-Albani",
      "grade": "Hasan",
      "norm": "hasan",
      "ref": {
       "book": 171,
-      "pid": 882
+      "pid": 821
      },
-     "quote": "١٥٨٩ - (٤) [حسن] وعن عبد الله بن مسعودٍ"
+     "quote": "١٤٧٥ - (٢) [حسن] وعن عبد الله بن مسعودٍ"
     },
     {
      "who": "Shu'ayb al-Arna'ut",
-     "grade": "Hasan chain (longer wording of the same report: it is the Protector, it prevents the punishment of the grave)",
-     "norm": "hasan",
-     "ref": {
-      "book": 1729,
-      "pid": 1242
-     },
-     "quote": "من قرأها في ليلة، فقد أكثر وأطيب \". وهذا سنده حسن، وصححه الحاكم ٢/٤٦٨، ووافقه الذهبي"
-    },
-    {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Hasan chain (it is the Protector, it prevents the punishment of the grave)",
+     "grade": "Hasan chain, on 'Abd al-Razzaq's version, the same chain from Sufyan al-Thawri",
      "norm": "hasan",
      "ref": {
       "book": 25794,
       "pid": 6445
      },
      "quote": "هي المانعة، تمنع عذاب القبر. وسنده حسن"
+    },
+    {
+     "who": "al-Daraqutni",
+     "grade": "Says that the preserved version is the one in Ibn Mas'ud's own words",
+     "norm": "supporting",
+     "ref": {
+      "book": 9082,
+      "pid": 1356
+     },
+     "quote": "عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ عَبْدِ اللَّهِ، مَوْقُوفًا. وَهُوَ المحفوظ"
     }
    ],
-   "verdict": "hasan",
+   "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The words are Ibn Mas'ud's, reporting what they said in the time of the Prophet.",
-   "note": "al-Albani also accepted a version that gives the words to the Prophet himself (Silsilah Sahihah 1140). al-Arna'ut says that it is more correct as Ibn Mas'ud's words (25794/6445), so it is given here as his."
+   "fidelity_note": "The words are Ibn Mas'ud's. This version does not say 'every night'; it says that whoever recites the surah in a night has done much and done well.",
+   "note": "The shorter version in al-Nasa'i 10479 ('Whoever recites it every night, Allah protects him by it from the punishment of the grave. In the time of the Messenger of Allah we used to call it the Protector') comes through 'Arfajah ibn 'Abd al-Wahid. al-Albani graded it hasan (book 171 pid 882), but al-Daraqutni (al-'Ilal 700) holds that the preserved version is that of Shu'bah and others from 'Asim, in Ibn Mas'ud's own words, so that one is cited. al-Albani also accepted a version that gives the words to the Prophet himself (Silsilah Sahihah 1140); al-Arna'ut says that it is more correct as Ibn Mas'ud's (25794/6445)."
   },
   "ZIK-N144": {
    "title": "Surah al-Mulk took a man out of the Fire and into Paradise (Abu Hurayrah)",
@@ -1291,11 +1370,22 @@
       "pid": 1241
      },
      "quote": "إسناده حسن، عباس الجشمي"
+    },
+    {
+     "who": "al-Bukhari",
+     "grade": "Remarked that 'Abbas al-Jushami is not known to have heard from Abu Hurayrah; reported by Ibn Hajar, who answers with a sound supporting report from Anas",
+     "norm": "supporting",
+     "ref": {
+      "book": 21601,
+      "pid": 408
+     },
+     "quote": "وَأَعَلَّهُ الْبُخَارِيُّ فِي التَّارِيخِ الْكَبِيرِ بِأَنَّ عَبَّاسًا الْجُشَمِيَّ لَا يُعْرَفُ سَمَاعُهُ مِنْ أَبِي هُرَيْرَةَ"
     }
    ],
    "verdict": "sahih",
    "fidelity": "differs",
-   "fidelity_note": "The source says that the surah interceded for a man, brought him out of the Fire and brought him into Paradise. 'Guarantees' is the book's word: no report found promises safety from Hell to everyone who recites it nightly. Reciting it every night comes from Ibn Mas'ud's report about the grave (ZIK-N143)."
+   "fidelity_note": "The source says that the surah interceded for a man, brought him out of the Fire and brought him into Paradise. 'Guarantees' is the book's word: no report found promises safety from Hell to everyone who recites it nightly. Reciting it every night comes from Ibn Mas'ud's report about the grave (ZIK-N143).",
+   "note": "al-Bukhari's remark is known here only through Ibn Hajar (book 21601 pid 408) and Ibn al-Mulaqqin (book 5922 pid 1708). Ibn Hajar reports it in order to answer it, and Ibn al-Mulaqqin calls the hadith sahih, so it is not counted as a dissent."
   },
   "ZIK-N145": {
    "title": "People with faces of light on pulpits of pearl (Abu al-Darda')",
@@ -2439,7 +2529,7 @@
    {
     "s": "3",
     "drop": "factual_error",
-    "why": "Safety from the grave for nightly recitation is authentic (ZIK-N143), but the sentence also promises safety from Hell. The report behind that (ZIK-N144) tells of one man for whom the surah interceded; no report promises it to everyone who recites nightly. A reward that the sources do not give is removed, and the sentence cannot be cut."
+    "why": "That the surah protects from the punishment of the grave is authentic (ZIK-N143), but the sentence also promises safety from Hell. The report behind that (ZIK-N144) tells of one man for whom the surah interceded; no report promises it to everyone who recites nightly. A reward that the sources do not give is removed, and the sentence cannot be cut."
    },
    {
     "s": "4",

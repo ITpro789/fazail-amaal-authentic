@@ -14,19 +14,20 @@
   "DUR-N102": {
    "title": "Whoever hears me mentioned should send blessings on me (Anas)",
    "source": {
-    "book": 8361,
-    "pid": 13516,
-    "ar": "مَنْ ذُكِرْتُ عِنْدَهُ فَلْيُصَلِّ عَلَيَّ، وَمَنْ صَلَّى عَلَيَّ مَرَّةً صَلَّى الله عَلَيْهِ عَشْرًا",
-    "en": "Whoever hears me mentioned in his presence, let him send blessings upon me; and whoever sends blessings upon me once, Allah sends blessings upon him ten times.",
-    "cite": "al-Nasa'i, al-Sunan al-Kubra 9806"
+    "book": 12520,
+    "pid": 3706,
+    "ar": "مَنْ ذَكَرَنِي فَلْيُصَلِّ عَلَيَّ، وَمَنْ صَلَّى عَلَيَّ صَلَاةً وَاحِدَةً صَلَّى اللَّهُ عَلَيْهِ عَشْرًا",
+    "en": "Whoever mentions me, let him send blessings upon me; and whoever sends one blessing upon me, Allah sends ten blessings upon him.",
+    "cite": "Musnad Abi Ya'la 3681"
    },
    "also": [
-    "al-Nasa'i, 'Amal al-Yawm wa al-Layla 61"
+    "al-Nasa'i, al-Sunan al-Kubra 9806 ('Whoever hears me mentioned in his presence, let him send blessings upon me')",
+    "al-Diya', al-Mukhtarah 1567"
    ],
    "gradings": [
     {
      "who": "al-Albani",
-     "grade": "Sahih li-ghayrihi",
+     "grade": "Sahih li-ghayrihi, on al-Nasa'i's wording",
      "norm": "sahih",
      "ref": {
       "book": 171,
@@ -36,7 +37,7 @@
     },
     {
      "who": "al-Nawawi",
-     "grade": "Its chain is good (jayyid)",
+     "grade": "Its chain is good (jayyid), on the wording 'in whose presence I am mentioned'",
      "norm": "hasan",
      "ref": {
       "book": 1956,
@@ -46,7 +47,7 @@
     },
     {
      "who": "Ibn al-Qayyim",
-     "grade": "Its chain is sahih (Jala' al-Afham)",
+     "grade": "Its chain is sahih, on al-Nasa'i's version (Jala' al-Afham)",
      "norm": "sahih",
      "ref": {
       "book": 18124,
@@ -56,18 +57,39 @@
     },
     {
      "who": "Ibn Hajar",
-     "grade": "Notes a break in the chain (Abu Ishaq from Anas); quoted by 'Abd al-Qadir al-Arna'ut, who answers that supports of the same meaning strengthen it",
+     "grade": "Notes a break in al-Nasa'i's chain (Abu Ishaq from Anas); quoted by 'Abd al-Qadir al-Arna'ut, who answers that supports of the same meaning strengthen it",
      "norm": "supporting",
      "ref": {
       "book": 1956,
       "pid": 114
      },
      "quote": "لكن في السند انقطاع"
+    },
+    {
+     "who": "al-Daraqutni",
+     "grade": "Names the chain cited here (Abu Ishaq from Burayd ibn Abi Maryam from Anas) as the correct one",
+     "norm": "supporting",
+     "ref": {
+      "book": 9082,
+      "pid": 4274
+     },
+     "quote": "عَنْ بُرَيْدِ بْنِ أَبِي مريم، عن أنس، وهو الصواب"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its narrators are trustworthy",
+     "norm": "supporting",
+     "ref": {
+      "book": 12520,
+      "pid": 3706
+     },
+     "quote": "رجاله ثقات"
     }
    ],
    "verdict": "sahih",
-   "fidelity": "matches",
-   "note": "al-Albani also notes the break and says it is sahih through its supports. al-Sakhawi (p.111) reports that al-Daraqutni preferred another route. Both halves are sound from other routes: the first in DUR-N152, the second in Sahih Muslim (DUR-N101)."
+   "fidelity": "minor",
+   "note": "al-Daraqutni (al-'Ilal 2497) says that the correct chain has Burayd between Abu Ishaq and Anas. That is the chain of Abu Ya'la, cited here; it closes the break that Ibn Hajar and al-Albani note in al-Nasa'i's. al-Albani calls the hadith sahih through its supports. Both halves are sound from other routes: the first in DUR-N152, the second in Sahih Muslim (DUR-N101).",
+   "fidelity_note": "This version has 'whoever mentions me'. The book's 'in whose presence I am mentioned' is the wording of al-Nasa'i 9806, the same hadith with one narrator left out of its chain."
   },
   "DUR-N103": {
    "title": "Ten blessings, ten sins removed, ten degrees raised (Anas)",
@@ -166,7 +188,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source has his charitable land (a palm grove) where the book has 'a garden', and only the prostration where the book has 'salaah'. In this version the good news is 'whoever sends blessings upon you, I send blessings upon him'; the ten good deeds are in DUR-N153 and the ten sins in DUR-N103.",
-   "note": "al-Sakhawi (al-Qawl al-Badi' p.113, shamela.ws/book/1391/105) calls the version in al-Diya' a hasan hadith. The first agent quoted this event from Abu Ya'la 858, whose chain Husayn Salim Asad, al-Shathri and al-Sakhawi call weak; that version is now DUR-N105."
+   "note": "al-Sakhawi (al-Qawl al-Badi' p.113, shamela.ws/book/1391/105) calls the version in al-Diya' a hasan hadith. The first agent quoted this event from Abu Ya'la 858, whose chain Husayn Salim Asad, al-Shathri and al-Sakhawi call weak; that version is now DUR-N105. al-Daraqutni (al-'Ilal, book 9082 pid 1146) and Abu Hatim (al-'Ilal 562) discuss the different chains of this event and both hold that it is truly from 'Abd al-Rahman ibn 'Awf; the chain al-Daraqutni prefers is the one cited here."
   },
   "DUR-N105": {
    "title": "The long prostration: the four or five Companions, the crying ('Abd al-Rahman ibn 'Awf, chain of Musa ibn 'Ubayda)",
@@ -403,7 +425,8 @@
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The source says 'the best day on which the sun has risen' and that Adam was created on it; the book says 'the best amongst your days' and that he 'was born'."
+   "fidelity_note": "The source says 'the best day on which the sun has risen' and that Adam was created on it; the book says 'the best amongst your days' and that he 'was born'.",
+   "note": "Ibn Khuzaymah (on his no. 1729, book 1446 pid 2834) said that he inclined to the view that the words about Adam and the Hour are Ka'b's. He did not decide it, al-Albani answers on the same page that the whole hadith is sound from the Prophet, and Adam's creation on Friday is also in Sahih Muslim (DUR-N114). al-Daraqutni (al-'Ilal, book 9082 pid 2536) names the chain cited here as the correct one."
   },
   "DUR-N110": {
    "title": "Send many blessings on me on Friday (Anas)",
@@ -439,7 +462,7 @@
    "verdict": "hasan",
    "fidelity": "minor",
    "fidelity_note": "Covers only the command to send blessings abundantly on Friday.",
-   "note": "Abu Hatim's 'munkar with this chain' (quoted by al-Albani, book 9442 pid 2086) is about Sa'id ibn Bashir's chain, a different route from the one cited."
+   "note": "Abu Hatim's 'munkar with this chain' (quoted by al-Albani, book 9442 pid 2086) is about Sa'id ibn Bashir's chain, a different route from the one cited. al-Daraqutni's correction of a similar hadith (al-'Ilal 2497) puts Burayd between Abu Ishaq and Anas; that is a connected chain and not a rejection."
   },
   "DUR-N111": {
    "title": "Your blessings reach me wherever you are (Abu Hurayra)",
@@ -645,7 +668,8 @@
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The source says 'let him send salaam upon the Prophet'; the book says 'durood'."
+   "fidelity_note": "The source says 'let him send salaam upon the Prophet'; the book says 'durood'.",
+   "note": "Abu Zur'ah (al-'Ilal 509, book 1350 pid 1077) only prefers 'Abu Humayd and Abu Usayd' to 'Abu Humayd or Abu Usayd'; both are Companions, so the hadith stands."
   },
   "DUR-N118": {
    "title": "Salaam upon the Prophet on leaving the masjid, then 'I ask You of Your bounty' (Abu Humayd and Abu Usayd)",
@@ -686,7 +710,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source says 'let him send salaam upon the Prophet'; the book says 'durood'.",
-   "note": "The first agent cited Abu Hurayra (Ibn Majah 773), whose closing du'a is different. al-Albani and Zubair Ali Zai call that report sahih and Ibn Hajar and al-Arna'ut hasan for its supports, but al-Nasa'i (book 8361 pid 13554) holds that it is Ka'b's own words, and al-Shathri (book 333 pid 3956) calls it defective. The route cited here is not touched by that objection and has the book's own words."
+   "note": "The first agent cited Abu Hurayra (Ibn Majah 773), whose closing du'a is different. al-Albani and Zubair Ali Zai call that report sahih and Ibn Hajar and al-Arna'ut hasan for its supports, but al-Nasa'i (book 8361 pid 13554) holds that it is Ka'b's own words, and al-Shathri (book 333 pid 3956) calls it defective. The route cited here is not touched by that objection and has the book's own words. Abu Zur'ah (al-'Ilal 509) prefers the version that names both Companions, as the text here does."
   },
   "DUR-N121": {
    "title": "How much of my du'a should I give to durood? (Ubayy ibn Ka'b)",
@@ -1259,7 +1283,7 @@
     },
     {
      "who": "al-Dhahabi",
-     "grade": "A rejected report (munkar), in Mizan al-I'tidal; known here only through Ibn Hajar and al-Albani, who answer that he took a trustworthy narrator for an unknown one",
+     "grade": "A rejected report (munkar), in Mizan al-I'tidal; read here only in books that quote it together with Ibn Hajar's answer, that he took a trustworthy narrator for an unknown one (al-Albani, and al-Musnad al-Mu'allal 16953/3155)",
      "norm": "supporting",
      "ref": {
       "book": 9442,
@@ -1279,7 +1303,7 @@
     }
    ],
    "verdict": "sahih",
-   "note": "al-Dhahabi's objection is known only through scholars who report it in order to answer it, so by METHODOLOGY it is not a dissent. Nothing returns to the book: sentence 1 of DUR-0028 uses this for a claim that rests on DUR-N132, and sentence 2 adds the claim that rests on DUR-N134.",
+   "note": "al-Dhahabi's objection is known only from books that report it together with its answer, so by METHODOLOGY it is not a dissent. It rests on his not knowing the narrator Hajjaj; in his Siyar (book 10906 pid 4740) he himself calls Hajjaj al-Aswad truthful. al-Daraqutni says only that one narrator alone transmits it (16953/3155). Nothing returns to the book: sentence 1 of DUR-0028 uses this for a claim that rests on DUR-N132, and sentence 2 adds the claim that rests on DUR-N134.",
    "fidelity": "minor",
    "fidelity_note": "The source says they are alive in their graves, praying. It does not say that he hears durood himself or that the earth cannot decompose his body."
   },
@@ -2083,7 +2107,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "Carries the same meaning as the book's first sentence (blessings are due from whoever hears him mentioned) in other words. The book's own wording is DUR-N102.",
-   "note": "al-Arna'ut (book 1363 pid 3195 and 3196) calls the hadith sahih and explains that most sources give it from al-Husayn himself, not from his father 'Ali. al-Albani's weak verdicts in Da'if al-Jami' 1355, 1422 and 5585 are on other wordings from other Companions."
+   "note": "al-Arna'ut (book 1363 pid 3195 and 3196) calls the hadith sahih and explains that most sources give it from al-Husayn himself, not from his father 'Ali. al-Albani's weak verdicts in Da'if al-Jami' 1355, 1422 and 5585 are on other wordings from other Companions. al-Daraqutni (al-'Ilal 304, book 9082 pid 651) names the chain cited here, that of Sulayman ibn Bilal, as the more correct; al-Nasa'i's remark 'mursal' is about the version of al-Darawardi."
   },
   "DUR-N153": {
    "title": "Ten good deeds are written for one blessing (Abu Hurayra)",

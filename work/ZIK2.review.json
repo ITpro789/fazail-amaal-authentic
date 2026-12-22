@@ -1,0 +1,346 @@
+{
+ "batch": "ZIK2",
+ "narrations": {
+  "ZIK-N201": {
+   "result": "confirmed",
+   "checked": "al-Targhib 1496 (171/834), al-Sahihah 2714 (9442/4010-4012), al-Bazzar 4904, al-Haythami 61/3136, Ibn al-Jawzi's al-'Ilal (7351/835) and al-Shathri (333/36393) read. Nobody rejects the text of Ibn 'Abbas. The note now names the supporting reports and al-Daraqutni's remark on one of them."
+  },
+  "ZIK-N202": {
+   "result": "confirmed",
+   "checked": "Own Arabic searches of the library for 'sign of faith, freedom from hypocrisy, fortress against Shaytan'; no source found."
+  },
+  "ZIK-N203": {
+   "result": "overturned",
+   "checked": "Ibn Abi Shaybah 37501 with al-Shathri's footnote (333/42887), al-Mukhtarah 10/367 (10480/6104), al-Mustadrak 3991 (2266/4219), Jami' al-Usul (25800/1107), al-Da'ifah 1367 (12762/2015), Abu Ya'la (12520/4335) and Mishkat 2281 read.",
+   "change": "Weak -> sahih, marked 'differs'. The first agent counted a remark about al-Tabari's differently read chain, and gave al-Shathri's 'sahih' only as supporting because the words are Ibn 'Abbas's. The book says only 'one Hadith', so by the rule on Companions' words it stays, and the note says whose words they are."
+  },
+  "ZIK-N204": {
+   "result": "corrected",
+   "checked": "Musnad 11653 (25794/9001), al-Da'ifah 517 and 7042 (12762/833-834, 11125), Abu Ya'la (12520/1388) and al-Albani on Ibn Hibban (641/1769) read.",
+   "change": "Weak -> disputed. Ibn Hajar graded it hasan, as al-Albani himself quotes; the first note said that nobody accepts it. It is still removed."
+  },
+  "ZIK-N205": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah 515 (12762/831) and Da'if al-Jami' (21659/1751) read; very weak in both. No one accepts it."
+  },
+  "ZIK-N206": {
+   "result": "confirmed",
+   "checked": "Ibn Kathir on 33:41 (8473/3338) read; quoted without a grade. Own searches found no grading."
+  },
+  "ZIK-N207": {
+   "result": "confirmed",
+   "checked": "Own Arabic searches of the library for Jibril and remembrance in these words; no source found."
+  },
+  "ZIK-N208": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1423 read; the seven kinds agree with the book."
+  },
+  "ZIK-N209": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 1633 read with al-Albani, Zubair Ali Zai and al-Shathri (333/23454); all accept it."
+  },
+  "ZIK-N210": {
+   "result": "confirmed",
+   "checked": "al-Mustadrak 7668 (2266/8516), Da'if al-Targhib (179/923) and Da'if al-Jami' (21659/12358) read; al-Dhahabi sahih against al-Albani weak. The note now says why the neighbouring sound hadiths cannot carry this sentence."
+  },
+  "ZIK-N211": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 1639 and al-Arna'ut (1363/1729) read; hasan or sahih for all."
+  },
+  "ZIK-N212": {
+   "result": "confirmed",
+   "checked": "Da'if al-Jami' (21659/6780) read; weak, and no other grading found."
+  },
+  "ZIK-N213": {
+   "result": "confirmed",
+   "checked": "Own Arabic searches of the library (caller, people of understanding, banner); no source found."
+  },
+  "ZIK-N214": {
+   "result": "corrected",
+   "checked": "Sahih Ibn Hibban 620 (1729/992), al-Sahihah 68 (9442/147) and al-Targhib compared with the book sentence by sentence.",
+   "change": "Fidelity note rewritten: it was Bilal who asked him why he wept, the tears wet his lap, beard and the ground and not his chest, and 'he' in her answer is the Prophet ﷺ."
+  },
+  "ZIK-N215": {
+   "result": "confirmed",
+   "checked": "al-'Iraqi (21550/3832) and al-Sahihah 68 (9442/147) read; the details that only this version has are weak."
+  },
+  "ZIK-N216": {
+   "result": "confirmed",
+   "checked": "al-Haythami (61/2000), Ibn Hajar (9767/2413) and Ibn Kathir on 18:28 (8473/2563) read; only a remark about narrators, no grading. Other versions looked at: Da'if al-Targhib 917 weak."
+  },
+  "ZIK-N217": {
+   "result": "confirmed",
+   "checked": "Hilyat al-Awliya' (10495/343) and Shu'ab al-Iman (10660/6648) read; no recognised scholar's grading found."
+  },
+  "ZIK-N218": {
+   "result": "confirmed",
+   "checked": "al-Mustadrak 419 with al-Dhahabi (2266/401) and the al-Risalah editors (1424/499) read. It rests on al-Dhahabi alone; the editors' 'weak' is supporting only. No recognised scholar found against it."
+  },
+  "ZIK-N219": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah 4031 (12762/5372), Da'if al-Jami' (21659/8471) and al-'Iraqi (21550/1205) read; weak or mursal."
+  },
+  "ZIK-N220": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah 7140 (12762/11250) and Da'if al-Jami' (21659/1749) read; very weak."
+  },
+  "ZIK-N221": {
+   "result": "corrected",
+   "checked": "al-Targhib 467 (171/316), al-Sahihah 3403 (9442/6005), Majma' 10/104-106 (61/3166-3168), al-Tirmidhi 586 with al-Arna'ut (1363/809) and Zubair Ali Zai's notes on al-Tirmidhi 586, Mishkat 971, Abu Dawud 558 and 1288 read.",
+   "change": "Still accepted, as a judgement. al-Mundhiri's 'good chain' added. The note now reports that Zubair Ali Zai calls Anas's version weak and says that it has weak supports, and why this is not counted against the report from Abu Umamah."
+  },
+  "ZIK-N222": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/3159) and al-Arna'ut on Abu Dawud (117359/3089) read; weak in both."
+  },
+  "ZIK-N223": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 3474, Sahih al-Targhib (171/318), al-Arna'ut (1363/3135) and Zubair Ali Zai's note read; all accept it. His reason was added to the note."
+  },
+  "ZIK-N224": {
+   "result": "confirmed",
+   "checked": "Musannaf 'Abd al-Razzaq (84/1066) read; Qatadah names no Companion. No scholar found who accepts it."
+  },
+  "ZIK-N225": {
+   "result": "confirmed",
+   "checked": "Ibn Kathir on 14:27 (8473/2301) read; quoted without a grade, and al-Bara's sound report does not have it."
+  },
+  "ZIK-N226": {
+   "result": "confirmed",
+   "checked": "al-Tabarani, al-Du'a 1543 (13016/1663) read; no grading found."
+  },
+  "ZIK-N227": {
+   "result": "confirmed",
+   "checked": "Musnad 21487 (25794/17716), al-Sahihah 1373 (9442/2049-2050) and al-Daraqutni's al-'Ilal (9082/2016) read. al-Daraqutni prefers exactly this chain; this was added to the note."
+  },
+  "ZIK-N228": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 927 (179/460), al-Da'ifah 5124 (12762/7047) and Abu Ya'la (12520/3628) read; fabricated or weak."
+  },
+  "ZIK-N229": {
+   "result": "confirmed",
+   "checked": "al-Tabarani, al-Du'a 1624 (13016/1778) read; only from 'Ikrimah and without a grading."
+  },
+  "ZIK-N230": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah 1665 (12762/2389), Da'if al-Jami' (21659/1849) and al-Shathri (333/42422) read; weak or mursal."
+  },
+  "ZIK-N231": {
+   "result": "confirmed",
+   "checked": "Own Arabic searches of the library for this saying of Ibn 'Umar; not found."
+  },
+  "ZIK-N232": {
+   "result": "confirmed",
+   "checked": "Ibn Kathir on 39:17 (8473/3588) read; he says that the verse is general. No grading of the report."
+  },
+  "ZIK-N233": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 3383 and al-Arna'ut (1363/3062) read; hasan for all four scholars."
+  },
+  "ZIK-N234": {
+   "result": "confirmed",
+   "checked": "Ibn Hibban 6848 with al-Arna'ut (1729/9986) and al-Albani (641/13790) read; sahih."
+  },
+  "ZIK-N235": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 148a (dataset no. 375) read; same words as the book."
+  },
+  "ZIK-N236": {
+   "result": "confirmed",
+   "checked": "Ibn Hibban 6218 (1729/9132), Da'if al-Targhib (179/458), Abu Ya'la (12520/1406) and Mishkat 2309 read. Three scholars call it weak, so it stays disputed; Zubair Ali Zai's hasan was added to the note."
+  },
+  "ZIK-N237": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 99 read; same words as the book."
+  },
+  "ZIK-N238": {
+   "result": "corrected",
+   "checked": "Ibn Hibban 200 (1729/381, 641/532) and al-Sahihah 1314 and 2355 (9442/1987, 3330) read.",
+   "change": "Fidelity 'minor' -> 'differs', because the book names another Companion (Zayd ibn Arqam) as the narrator."
+  },
+  "ZIK-N239": {
+   "result": "confirmed",
+   "checked": "al-'Iraqi (21550/1657), Da'if al-Targhib (179/458), al-Haythami (61/13) and al-Da'ifah 5148 (12762/7087) read; hasan against fabricated."
+  },
+  "ZIK-N240": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 3590 and al-Arna'ut (1363/3233) read; hasan for all four scholars."
+  },
+  "ZIK-N241": {
+   "result": "confirmed",
+   "checked": "Musnad 17121 (25794/13647) and Da'if al-Targhib (179/459) read; al-Mundhiri accepts, al-Arna'ut and al-Albani reject."
+  },
+  "ZIK-N242": {
+   "result": "confirmed",
+   "checked": "Musnad 8710 (25794/6962), Da'if al-Targhib (179/460) and al-Da'ifah 896 (12762/1260) read; al-Dhahabi, al-Albani and al-Arna'ut reject it."
+  },
+  "ZIK-N243": {
+   "result": "confirmed",
+   "checked": "al-Mustadrak 5 (2266/7), al-Haythami (61/47) and Sahih al-Jami' (21659/2470) read; accepted, nobody found against it."
+  },
+  "ZIK-N244": {
+   "result": "corrected",
+   "checked": "al-Tirmidhi 3334, Sahih al-Targhib 3141 (171/1556), Musnad (25794/6425) and Zubair Ali Zai on al-Tirmidhi 3334, Ibn Majah 4244 and Mishkat 2342 read.",
+   "change": "Still disputed. The note now says that Zubair Ali Zai calls it weak in all three places, and that only the sentence about repentance depends on it, because the black spots are sound from Ibn Mas'ud (ZIK-N267)."
+  },
+  "ZIK-N245": {
+   "result": "corrected",
+   "checked": "Sahih al-Bukhari 128, Musnad 447 (25794/474), Sahih al-Targhib 1528 (171/850) and al-'Iraqi (21550/3954) read.",
+   "change": "Now cited from Sahih al-Bukhari 128 (Mu'adh), marked 'differs'. al-'Iraqi calls 'Umar's version irregular although its chain is sahih, so that version should not carry the text alone."
+  },
+  "ZIK-N246": {
+   "result": "overturned",
+   "checked": "Musnad 23552 (25794/19580-19581), Ibn Hibban 821 (1729/1278), Sahih al-Targhib 1583 (171/879) and Zubair Ali Zai on al-Tirmidhi 3462 and 3464 read; al-Shathri 333/36013 and 36036.",
+   "change": "Disputed -> sahih, marked 'differs'. The first agent cited only the palm-tree hadith of Jabir. Ibrahim's message on the night journey carries the same point, and al-Albani, al-Arna'ut, Ibn Hajar, al-Mundhiri and Zubair Ali Zai all accept it."
+  },
+  "ZIK-N247": {
+   "result": "corrected",
+   "checked": "Musnad 7101 and 6583 (25794/5561, 5042), Sahih al-Targhib 1532 (171/852), al-Tabarani (1733/15195) with al-Haythami (61/653), al-Shathri (333/36023) and al-'Iraqi (21550/3571) read.",
+   "change": "Source changed from Musnad 6583 to 7101, which has 'and all that is in them' as the book does. The fidelity note says what comes from the version with the broken chain."
+  },
+  "ZIK-N248": {
+   "result": "confirmed",
+   "checked": "Musnad 18534 (25794/15073-15077), al-Shathri (333/14138), Abu Dawud 4753 and Mishkat 131 and 1630 read; all accept it. The words are the Prophet's ﷺ and not only Ibn 'Abbas's, as the note says."
+  },
+  "ZIK-N249": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3293 read; it says that the words protect from Shaytan that day."
+  },
+  "ZIK-N250": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 8 read; both testimonies are in it."
+  },
+  "ZIK-N251": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 2700a (dataset no. 6855) read; it supports both items of the list."
+  },
+  "ZIK-N252": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 44 read; it supports the author's sentence."
+  },
+  "ZIK-N253": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 121 (dataset no. 321) read; it supports the author's sentence."
+  },
+  "ZIK-N254": {
+   "result": "confirmed",
+   "checked": "Musnad 22102 (25794/18267), Da'if al-Jami' (21659/12043) and al-Haythami (61/11) read; weak for all."
+  },
+  "ZIK-N255": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 928 (179/460) and al-Haythami (61/3144) read; fabricated or very weak."
+  },
+  "ZIK-N256": {
+   "result": "confirmed",
+   "checked": "Own Arabic searches of the library for this qudsi saying; no source found."
+  },
+  "ZIK-N257": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 929 (179/460), al-'Iraqi (21550/966) and al-Haythami (61/3145) read; weak for all."
+  },
+  "ZIK-N258": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/5140), Da'if al-Jami' (21659/10366) and al-Haythami (61/3145) read; fabricated or weak."
+  },
+  "ZIK-N259": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 981 (179/485) and al-Haythami (61/3148) read; very weak."
+  },
+  "ZIK-N260": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 2639 and Musnad (25794/5461) read; accepted by all four scholars."
+  },
+  "ZIK-N261": {
+   "result": "confirmed",
+   "checked": "Ibn Hisham (23833/591) read; Ibn Ishaq gives no chain, and no grading was found."
+  },
+  "ZIK-N262": {
+   "result": "confirmed",
+   "checked": "Musnad 6583 (25794/5041-5042), al-Sahihah 134 (9442/259), al-'Iraqi (21550/980) and al-Shathri on Jabir's chain (333/36023) read. Added al-'Iraqi's 'sahih chain'."
+  },
+  "ZIK-N263": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1369 and 4699 read; the note rightly says that the words are the Prophet's ﷺ."
+  },
+  "ZIK-N264": {
+   "result": "overturned",
+   "checked": "al-Tirmidhi 1987, Musnad 21354 and 21988 (25794/17614, 18162), al-Shathri (333/30865), al-Daraqutni's al-'Ilal (9082/1790), al-Bayhaqi (10660/5283) and Sahih al-Targhib 2655 and 3160 read.",
+   "change": "Hasan/sahih -> disputed. al-Shathri says that it is mursal and that Maymun did not meet Abu Dharr, and al-Daraqutni prefers the mursal version. The first agent missed both. No sentence is lost: ZIK-N227 and ZIK-N269 carry the text."
+  },
+  "ZIK-N265": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 398 (179/199), Ibn Kathir (8473/3610) and al-Haythami (61/3177) read; fabricated or weak."
+  },
+  "ZIK-N266": {
+   "result": "confirmed",
+   "checked": "Hilyat al-Awliya' (10495/340-341) and Abu Dawud 3666 (117359/3088) read; mursal or weak."
+  },
+  "ZIK-N267": {
+   "result": "added",
+   "checked": "Ibn Abi Shaybah 32334 with al-Shathri's footnote (333/37171) read; the same from Hudhayfah in 10495/271 and 10660/4723. The dissent scan gives nothing against it.",
+   "change": "New. Ibn Mas'ud's own words carry the sentences about the black spots, which the book gives as 'one hadith'."
+  },
+  "ZIK-N268": {
+   "result": "added",
+   "checked": "Sahih Muslim 144a (dataset no. 369) read in full.",
+   "change": "New. Supports the author's remark that a blackened heart no longer turns to repentance."
+  },
+  "ZIK-N269": {
+   "result": "added",
+   "checked": "al-Tirmidhi 3445, Ibn Majah 2771 (98138/1979), al-Shathri (333/36245), al-Sahihah 1730 (9442/2502) and Ibn Hibban 2692 (1729/3906) read; hasan for all.",
+   "change": "New. Carries 'Always fear Allah' in place of ZIK-N264, which is disputed."
+  },
+  "ZIK-N270": {
+   "result": "added",
+   "checked": "Sahih Muslim 15c (dataset no. 110) read in full.",
+   "change": "New. Supports the author's sentence that one who believes and avoids the forbidden enters Paradise."
+  }
+ },
+ "blocks": [
+  {
+   "id": "ZIK-0099",
+   "change": "Returns (needs ZIK-N203, now accepted).",
+   "why": "The saying is sound as the words of Ibn 'Abbas, and the book says only 'one Hadith'."
+  },
+  {
+   "id": "ZIK-0131",
+   "change": "Now dropped (factual_error).",
+   "why": "The book gives this as one of Ibn al-Qayyim's points, but he did not write it. His tenth point is that remembrance makes a person aware that Allah watches him, until he worships Allah as though he sees Him (al-Wabil al-Sayyib). 'Always being present everywhere' says something about Allah Himself that is not in his book, and no verse or hadith is given for it."
+  },
+  {
+   "id": "ZIK-0132",
+   "change": "Now dropped with ZIK-0131; it is the same sentence.",
+   "why": "The book gives this as one of Ibn al-Qayyim's points, but he did not write it. His tenth point is that remembrance makes a person aware that Allah watches him, until he worships Allah as though he sees Him (al-Wabil al-Sayyib). 'Always being present everywhere' says something about Allah Himself that is not in his book, and no verse or hadith is given for it."
+  },
+  {
+   "id": "ZIK-0133",
+   "change": "Now dropped with ZIK-0131; it is the same sentence.",
+   "why": "The book gives this as one of Ibn al-Qayyim's points, but he did not write it. His tenth point is that remembrance makes a person aware that Allah watches him, until he worships Allah as though he sees Him (al-Wabil al-Sayyib). 'Always being present everywhere' says something about Allah Himself that is not in his book, and no verse or hadith is given for it."
+  },
+  {
+   "id": "ZIK-0140",
+   "change": "Returns (needs ZIK-N246, now accepted).",
+   "why": "Ibrahim's message on the night journey names a phrase of remembrance as the planting of Paradise."
+  },
+  {
+   "id": "ZIK-0157",
+   "change": "Sentence 3 needs ZIK-N269 instead of ZIK-N264.",
+   "why": "ZIK-N264 is disputed; the same advice is hasan from Abu Hurayrah."
+  },
+  {
+   "id": "ZIK-0172",
+   "change": "Sentence 1 also needs ZIK-N270.",
+   "why": "ZIK-N238 promises Paradise for the testimony only; keeping away from the forbidden is in ZIK-N270."
+  },
+  {
+   "id": "ZIK-0182",
+   "change": "Sentences 2, 4, 5 and 6 return, on ZIK-N267 and ZIK-N268. Sentence 3 (repentance washes the spot away) still goes with ZIK-N244.",
+   "why": "The black spots are sound as the words of Ibn Mas'ud; the washing away by repentance is only in the disputed report."
+  },
+  {
+   "id": "ZIK-0202",
+   "change": "Split: sentence 1 also needs ZIK-N260; sentences 2-3 need ZIK-N247.",
+   "why": "'Nothing can be equal to the name of Allah' is the closing sentence of ZIK-N260."
+  }
+ ]
+}

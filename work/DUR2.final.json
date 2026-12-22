@@ -80,7 +80,7 @@
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "In the source these are the words of Jibril, 'Wretched is a slave in whose presence you are mentioned and who does not send blessings upon you', to which the Prophet ﷺ said Aameen. The book gives them as the Prophet's own sentence and says 'most wretched'.",
-   "note": "The shorter wording that the book follows ('Whoever hears me mentioned and does not send blessings upon me is wretched', Ibn al-Sunni) has a weak chain, through al-Fadl ibn Mubashshir: al-Nawawi, al-Adhkar 337 (book 1956 pid 114), al-Sakhawi p.151, and al-Albani, Da'if al-Jami' 5585 and al-Da'ifa 5223. These remarks are about that chain, not about the text: in al-Da'ifa al-Albani himself says that the hadith is sound in another wording, and al-Sakhawi and Ibn Hajar both point to a second route in al-Tabarani, 'Wretched is a slave in whose presence I am mentioned and who does not send blessings upon me.' The wording cited here comes by a different chain."
+   "note": "The shorter wording that the book follows ('Whoever hears me mentioned and does not send blessings upon me is wretched', Ibn al-Sunni) has a weak chain, through al-Fadl ibn Mubashshir: al-Nawawi, al-Adhkar 337 (book 1956 pid 114), al-Sakhawi p.151, and al-Albani, Da'if al-Jami' 5585 and al-Da'ifa 5223. These remarks are about that chain, not about the text: in al-Da'ifa al-Albani himself says that the hadith is sound in another wording, and al-Sakhawi and Ibn Hajar both point to a second route in al-Tabarani, 'Wretched is a slave in whose presence I am mentioned and who does not send blessings upon me.' The wording cited here comes by a different chain. al-Daraqutni (quoted in book 16953 pid 5675) says only that 'Abdullah ibn Nafi' alone transmits it by this chain; that is not a rejection."
   },
   "DUR-N203": {
    "title": "He has missed the path to Jannah (Abu Hurayra; also al-Husayn ibn 'Ali and Ibn 'Abbas)",
@@ -311,7 +311,8 @@
     }
    ],
    "verdict": "sahih",
-   "fidelity": "matches"
+   "fidelity": "matches",
+   "note": "al-Daraqutni (al-'Ilal 304, book 9082 pid 651) names the chain cited here, that of Sulayman ibn Bilal, as the more correct; al-Nasa'i's remark 'mursal' is about the version of al-Darawardi."
   },
   "DUR-N209": {
    "title": "It is enough miserliness that he does not send durood when I am mentioned",

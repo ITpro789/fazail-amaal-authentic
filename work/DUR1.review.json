@@ -7,16 +7,16 @@
   },
   "DUR-N102": {
    "result": "corrected",
-   "checked": "al-Nasa'i, al-Kubra 9806 (8361/13516), Sahih al-Targhib 1657 (171/917), Jala' al-Afham (18124/505), al-Adhkar with its footnotes (1956/114), al-Sakhawi p.111 read.",
-   "change": "Still accepted. Added Ibn al-Qayyim's sahih and, as supporting, Ibn Hajar's remark on a break in the chain, which the first agent did not mention. The same meaning is now also cited from a sound route (DUR-N152)."
+   "checked": "al-Nasa'i, al-Kubra 9806 (8361/13516), Sahih al-Targhib 1657 (171/917), Jala' al-Afham (18124/505), al-Adhkar with its footnotes (1956/114), al-Sakhawi p.111 read. al-Daraqutni's 'Ilal 2497 (9082/4274), al-Musnad al-Mu'allal (16953/2689 and 2690), Abu Ya'la 3681 (12520/3706) and al-Mukhtarah 1567 (10480/2308) read afterwards.",
+   "change": "Still accepted. The source is now Abu Ya'la 3681 instead of al-Nasa'i 9806, because al-Daraqutni names that chain as the correct one. Ibn al-Qayyim's sahih and, as supporting, Ibn Hajar's remark on the break in al-Nasa'i's chain were added earlier. Fidelity matches -> minor ('whoever mentions me')."
   },
   "DUR-N103": {
    "result": "confirmed",
-   "checked": "Nasa'i 1297 and Ibn Hibban 904 (1729/1360) read; ten blessings, ten sins, ten degrees as in the book. al-Shathri and the al-Da'ifah books searched for an objection: none. Added al-Arna'ut's grading."
+   "checked": "Nasa'i 1297 and Ibn Hibban 904 (1729/1360) read; ten blessings, ten sins, ten degrees as in the book. al-Shathri and the al-Da'ifah books searched for an objection: none. Added al-Arna'ut's grading. al-Nasa'i's remark that one narrator adds al-Hasan between Burayd and Anas (16953/2691) read afterwards: the chain is connected either way."
   },
   "DUR-N104": {
    "result": "corrected",
-   "checked": "Musnad Ahmad 1662 to 1664 (25794/1204 to 1206), Abu Ya'la 847, 858 and 869 (12520/831 and 842), Sahih al-Targhib 1658 and 1659 (171/918), Irwa' (22592/551), al-Mustadrak with al-Dhahabi (2266/809), al-Shathri (333/10138), al-Sakhawi p.113 read.",
+   "checked": "Musnad Ahmad 1662 to 1664 (25794/1204 to 1206), Abu Ya'la 847, 858 and 869 (12520/831 and 842), Sahih al-Targhib 1658 and 1659 (171/918), Irwa' (22592/551), al-Mustadrak with al-Dhahabi (2266/809), al-Shathri (333/10138), al-Sakhawi p.113 read. al-Daraqutni (9082/1146) and Abu Hatim (quoted in 16953/19772) read afterwards: they support this route.",
    "change": "The source was a chain that Husayn Salim Asad, al-Shathri and al-Sakhawi call weak. It is now Musnad Ahmad 1664, the sound route of the same event, with four scholars accepting it and none found against it. Verdict hasan -> sahih, because al-Dhahabi calls it sahih."
   },
   "DUR-N105": {
@@ -26,31 +26,31 @@
   },
   "DUR-N106": {
    "result": "corrected",
-   "checked": "al-Tabarani 3574 (1733/4297), Sahih al-Targhib 1671 (171/925), al-Haythami (61/3222), al-Arna'ut (25794/17497), al-Shathri (333/10137 and 39006), al-Sakhawi p.125 (1391/117) read.",
+   "checked": "al-Tabarani 3574 (1733/4297), Sahih al-Targhib 1671 (171/925), al-Haythami (61/3222), al-Arna'ut (25794/17497), al-Shathri (333/10137 and 39006), al-Sakhawi p.125 (1391/117) read. The books of the early critics were searched afterwards: no remark on this route.",
    "change": "Verdict unchanged. The note now says exactly which remarks are on this chain and which on Ubayy's, because al-Shathri's rejection had been missed."
   },
   "DUR-N107": {
    "result": "corrected",
-   "checked": "Abu Dawud 2041, al-Sarim al-Munki chapter 2, al-Adhkar 334 with Ibn Hajar's hasan (1956/113) and al-Sakhawi p.161 (1391/153) read; no scholar found rejecting it.",
+   "checked": "Abu Dawud 2041, al-Sarim al-Munki chapter 2, al-Adhkar 334 with Ibn Hajar's hasan (1956/113) and al-Sakhawi p.161 (1391/153) read; no scholar found rejecting it. The books of the early critics were searched afterwards: no remark on this route.",
    "change": "Still accepted. Fidelity set to minor, because the book does not quote it, and Ibn 'Abd al-Hadi's criticism is explained in the note."
   },
   "DUR-N108": {
    "result": "confirmed",
-   "checked": "Tirmidhi 2639 and Ibn Majah 4300 read; the card, the ninety-nine scrolls and the outcome agree. Searched for a dissent: none."
+   "checked": "Tirmidhi 2639 and Ibn Majah 4300 read; the card, the ninety-nine scrolls and the outcome agree. Searched for a dissent: none. The books of the early critics were searched afterwards: no remark on this route."
   },
   "DUR-N109": {
    "result": "corrected",
-   "checked": "Abu Dawud 1046 and Muslim (dataset no. 1976) read; the creation of Adam and his death on Friday are in the text.",
+   "checked": "Abu Dawud 1046 and Muslim (dataset no. 1976) read; the creation of Adam and his death on Friday are in the text. al-Daraqutni (9082/2536) and Ibn Khuzaymah with al-Albani's answer (1446/2834) read afterwards.",
    "change": "Fidelity note completed: the source says 'created', the book says 'born'."
   },
   "DUR-N110": {
    "result": "corrected",
-   "checked": "al-Bayhaqi 5994 (7861/6843) and al-Albani's study in al-Sahihah 1407 (9442/2084 to 2087) read in full.",
+   "checked": "al-Bayhaqi 5994 (7861/6843) and al-Albani's study in al-Sahihah 1407 (9442/2084 to 2087) read in full. al-Daraqutni (9082/4274) and Ibn 'Adi's remarks on other routes read afterwards: nothing against this one.",
    "change": "Verdict unchanged. Added a note on Abu Hatim's objection, which is about another chain."
   },
   "DUR-N111": {
    "result": "corrected",
-   "checked": "Abu Dawud 2042 read with its gradings; al-Nawawi and Ibn Hajar on it (1956/113) read.",
+   "checked": "Abu Dawud 2042 read with its gradings; al-Nawawi and Ibn Hajar on it (1956/113) read. The books of the early critics were searched afterwards: no remark on this route.",
    "change": "Fidelity note corrected, because the report it pointed to is now disputed."
   },
   "DUR-N112": {
@@ -76,11 +76,11 @@
   },
   "DUR-N117": {
    "result": "confirmed",
-   "checked": "Abu Dawud 465, Ibn Majah 772 and Muslim 713 read; al-Bayhaqi (7861/4909) says the words of salaam in it are well preserved."
+   "checked": "Abu Dawud 465, Ibn Majah 772 and Muslim 713 read; al-Bayhaqi (7861/4909) says the words of salaam in it are well preserved. Abu Zur'ah (1350/1077) read afterwards: he corrects the name only."
   },
   "DUR-N118": {
    "result": "corrected",
-   "checked": "al-Arna'ut on Musnad Ahmad 16057 (25794/12504 and 12505), Ibn Majah 772 and 773 (98138/551 and 552), Ibn Hibban 2047 (1729/3160 and 3161), al-Nasa'i, al-Kubra (8361/13554), al-Albani (21659/515 to 517, 10757/88), al-Bayhaqi (7861/4909 to 4911), al-Tabarani, al-Du'a (13016/438), al-Shathri (333/3956 and 36447) read.",
+   "checked": "al-Arna'ut on Musnad Ahmad 16057 (25794/12504 and 12505), Ibn Majah 772 and 773 (98138/551 and 552), Ibn Hibban 2047 (1729/3160 and 3161), al-Nasa'i, al-Kubra (8361/13554), al-Albani (21659/515 to 517, 10757/88), al-Bayhaqi (7861/4909 to 4911), al-Tabarani, al-Du'a (13016/438), al-Shathri (333/3956 and 36447) read. Abu Zur'ah (1350/1077) read afterwards: he corrects the name only.",
    "change": "Re-sourced from Abu Hurayra to Abu Humayd and Abu Usayd in Sahih Abi 'Awana. The new source has exactly the book's words on leaving, and it avoids the objections of al-Nasa'i and al-Shathri to Abu Hurayra's report. Still sahih."
   },
   "DUR-N121": {
@@ -90,7 +90,7 @@
   },
   "DUR-N122": {
    "result": "overturned",
-   "checked": "al-Awsat 1654 (28171/1678), al-'Iraqi (21550/1043), Ibn Majah 907 with al-Arna'ut (98138/643 and 644), his later note on Ahmad 15680 (25794/11995), Sahih al-Targhib 1669 (171/923), al-Shathri (333/10127), Husayn Salim Asad (12520/7280), al-Sakhawi p.121 (1391/113) and Zubair Ali Zai's own words (en.tohed.com) read.",
+   "checked": "al-Awsat 1654 (28171/1678), al-'Iraqi (21550/1043), Ibn Majah 907 with al-Arna'ut (98138/643 and 644), his later note on Ahmad 15680 (25794/11995), Sahih al-Targhib 1669 (171/923), al-Shathri (333/10127), Husayn Salim Asad (12520/7280), al-Sakhawi p.121 (1391/113) and Zubair Ali Zai's own words (en.tohed.com) read. The critics' remarks on 'Asim ibn 'Ubaydillah (16953/10556, 12579/3061) read afterwards: he is not in the chain cited.",
    "change": "disputed -> hasan. Every rejection is of 'Asim's chain in Ibn Majah. al-Tabarani has another chain, which al-'Iraqi calls hasan, and al-Albani, al-Mundhiri, Ibn Hajar and al-Arna'ut (later verdict) accept the text. DUR-0007 sentence 5 returns."
   },
   "DUR-N123": {
@@ -144,7 +144,7 @@
   },
   "DUR-N133": {
    "result": "overturned",
-   "checked": "Abu Ya'la 3425 (12520/3444), al-Sahihah 621 (9442/1129 to 1132), al-Da'ifah (12762/397), al-Haythami (61/2540), al-Arna'ut (98138/757) read; al-Sarim al-Munki searched for a verdict by Ibn 'Abd al-Hadi: none.",
+   "checked": "Abu Ya'la 3425 (12520/3444), al-Sahihah 621 (9442/1129 to 1132), al-Da'ifah (12762/397), al-Haythami (61/2540), al-Arna'ut (98138/757) read; al-Sarim al-Munki searched for a verdict by Ibn 'Abd al-Hadi: none. al-Daraqutni, al-Dhahabi and Ibn Hajar in 16953/3155 and al-Dhahabi's Siyar (10906/4740) read afterwards.",
    "change": "disputed -> accepted, because al-Dhahabi's remark is known only through its answers. No text returns, since both sentences also rest on removed narrations."
   },
   "DUR-N134": {
@@ -233,12 +233,12 @@
   },
   "DUR-N152": {
    "result": "added",
-   "checked": "Tirmidhi 3545 and 3546, Ibn Hibban 909 (1729/1364), al-Arna'ut on Tirmidhi (1363/3195 and 3196), Musnad Ahmad 1736 (25794/1262), Abu Ya'la 6776 (12520/6793), Sahih al-Targhib 1683 (171/930), Fadl al-Salat 32 to 35 (684/32 to 35) read.",
+   "checked": "Tirmidhi 3545 and 3546, Ibn Hibban 909 (1729/1364), al-Arna'ut on Tirmidhi (1363/3195 and 3196), Musnad Ahmad 1736 (25794/1262), Abu Ya'la 6776 (12520/6793), Sahih al-Targhib 1683 (171/930), Fadl al-Salat 32 to 35 (684/32 to 35) read. al-Daraqutni (9082/651) and al-Nasa'i's remark (16953/7849) read afterwards: they support this route.",
    "change": "A sound route for the meaning of DUR-0009 sentence 1, because Ibn Hajar found a break in the chain of DUR-N102."
   },
   "DUR-N153": {
    "result": "added",
-   "checked": "Ibn Hibban 905 (1729/1361), Musnad Ahmad 7561 (25794/6096), al-Albani (641/1942), al-Sakhawi p.111 (1391/103) read.",
+   "checked": "Ibn Hibban 905 (1729/1361), Musnad Ahmad 7561 (25794/6096), al-Albani (641/1942), al-Sakhawi p.111 (1391/103) read. Ibn 'Adi (12579/3045) read afterwards: he lists it under al-'Ala' and sees no harm in his hadith.",
    "change": "The ten good deeds in DUR-0011 sentence 9 rested only on the chain that is now disputed (DUR-N105). This is a sound source for them."
   }
  },

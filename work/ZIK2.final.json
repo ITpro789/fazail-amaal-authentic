@@ -1571,7 +1571,7 @@
    ],
    "verdict": "sahih",
    "fidelity": "differs",
-   "fidelity_note": "In the sound report the Prophet ﷺ tells what the prophet Nuh said to his sons when he was dying. The heavens, the earth 'and all that is in them' are in one pan of the scale. The oath at the beginning is from another version, whose chain is broken.",
+   "fidelity_note": "In the sound report the Prophet ﷺ tells what the prophet Nuh said to his sons when he was dying. The heavens, the earth 'and all that is in them' are in one pan of the scale. The oath at the beginning and the words 'the things between them' are from another version, whose chain is broken.",
    "note": "The wording in the book is al-Tabarani's, from Ibn 'Abbas (al-Mu'jam al-Kabir, book 1733 page 15195). al-Haythami says 'Ali ibn Abi Talhah did not hear from Ibn 'Abbas (book 61 page 653). Musnad Ahmad 7101 is cited because it has 'and all that is in them', which the shorter version (6583) leaves out. al-Shathri calls a different chain of Nuh's advice, from Jabir, weak (book 333 page 36023).",
    "also": [
     "Musnad Ahmad 6583",
@@ -2092,7 +2092,7 @@
     }
    ],
    "verdict": "disputed",
-   "note": "al-Tirmidhi, al-Albani, Zubair Ali Zai and al-Arna'ut accept it. All its routes that were found go through Maymun ibn Abi Shabib, who did not meet Abu Dharr or Mu'adh, and two scholars rest on that break. Another report of advice to Abu Dharr with the same opening (Musnad Ahmad 21573) is hasan li-ghayrihi according to al-Albani, but al-Arna'ut and Zubair Ali Zai (Mishkat 3713) call its chain weak. The part about following a bad deed with a good one is sound from Abu Dharr by another route (ZIK-N227), and the advice to fear Allah is sound from Abu Hurayrah (ZIK-N269), so no sentence of the book is lost."
+   "note": "al-Tirmidhi, al-Albani, Zubair Ali Zai and al-Arna'ut accept it. The graded versions with 'Fear Allah wherever you are' that were found all go through Maymun ibn Abi Shabib, who did not meet Abu Dharr or Mu'adh. al-Shathri and al-Daraqutni rest on that break. al-Bayhaqi also calls both chains broken, though he mentions supporting reports (Shu'ab al-Iman, book 10660 page 5283). al-Arna'ut mentions a version from Anas that has narrators he could not identify, which Ibn 'Abd al-Barr accepted (book 25794 page 18162). Another report of advice to Abu Dharr with a similar opening (Musnad Ahmad 21573) is hasan li-ghayrihi according to al-Albani, but al-Arna'ut and Zubair Ali Zai (Mishkat 3713) call its chain weak. The part about following a bad deed with a good one is sound from Abu Dharr by another route (ZIK-N227), and the advice to fear Allah is sound from Abu Hurayrah (ZIK-N269), so no sentence of the book is lost."
   },
   "ZIK-N265": {
    "title": "'The keys of the heavens and the earth' (39:63) explained as the Kalimah ('Uthman)",
@@ -2247,6 +2247,16 @@
       "pid": 36245
      },
      "quote": "حسن؛ أسامة بن زيد صدوق"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan chain (on Ibn Majah 2771)",
+     "norm": "hasan",
+     "ref": {
+      "book": 98138,
+      "pid": 1979
+     },
+     "quote": "إسناده حسن من أجل أسامة بن زيد"
     }
    ],
    "verdict": "hasan",
