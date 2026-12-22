@@ -64,26 +64,6 @@
      "quote": "أخرجه الطبري ٣٠ / ٢٢٨ من حديث جرير عن منصور عن سفيان عن ابن عباس، وهو منقطع"
     },
     {
-     "who": "al-Albani",
-     "grade": "Weak, on the version in which the Prophet ﷺ says it (Anas)",
-     "norm": "weak",
-     "ref": {
-      "book": 12762,
-      "pid": 2015
-     },
-     "quote": "ضعيف"
-    },
-    {
-     "who": "Husayn Salim Asad",
-     "grade": "Weak chain (Anas)",
-     "norm": "weak",
-     "ref": {
-      "book": 12520,
-      "pid": 4335
-     },
-     "quote": "فَذَلِكَ الْوَسْوَاسُ الْخَنَّاسُ»\n[حكم حسين سليم أسد] : إسناده ضعيف"
-    },
-    {
      "who": "Sa'd al-Shathri",
      "grade": "Sahih as the words of Ibn 'Abbas",
      "norm": "supporting",
@@ -95,7 +75,7 @@
     }
    ],
    "verdict": "weak",
-   "note": "The rulebook does not fit this one neatly. The words are sound as Ibn 'Abbas's own explanation of Surah al-Nas (al-Shathri, book 333 page 42887). The book says 'It is stated in one Hadith', which a reader takes to mean the Prophet ﷺ. Every version in which the Prophet ﷺ says it was graded weak, so it is removed. If the owner is content to show it as a saying of Ibn 'Abbas, it can be restored with that correction."
+   "note": "The rulebook does not fit this one neatly. The words are sound as Ibn 'Abbas's own explanation of Surah al-Nas (al-Shathri, book 333 page 42887). The book says 'It is stated in one Hadith', which a reader takes to mean the Prophet ﷺ. The only version found in which the Prophet ﷺ says something like it is a different report, from Anas ('Shaytan puts his snout on the heart of the son of Adam'), and al-Albani (al-Da'ifah 1367, book 12762 page 2015) and Husayn Salim Asad (book 12520 page 4335) both grade that one weak. So it is removed. If the owner is content to show it as a saying of Ibn 'Abbas, it can be restored with that correction."
   },
   "ZIK-N204": {
    "title": "Remember Allah until people say 'mad'",
@@ -515,7 +495,7 @@
     "book": 2266,
     "pid": 401,
     "ar": "كَانَ سَلْمَانُ فِي عِصَابَةٍ يَذْكُرُونَ اللَّهَ فَمَرَّ بِهِمْ رَسُولُ اللَّهِ ﷺ فَجَاءَهُمْ قَاصِدًا حَتَّى دَنَا مِنْهُمْ فَكَفُّوا عَنِ الْحَدِيثِ إِعْظَامًا لِرَسُولِ اللَّهِ ﷺ، فَقَالَ: «مَا كُنْتُمْ تَقُولُونَ؟ فَإِنِّي رَأَيْتُ الرَّحْمَةَ تَنْزِلُ عَلَيْكُمْ، فَأَحْبَبْتُ أَنْ أُشَارِكَكُمْ فِيهَا",
-    "en": "Salman was in a group remembering Allah. The Messenger of Allah passed by them and came towards them until he was near, and they fell silent out of respect for him. He said: What were you saying? I saw mercy descending on you and wished to share in it with you.",
+    "en": "Salman was in a group remembering Allah. The Messenger of Allah ﷺ passed by them and came towards them until he was near, and they stopped talking out of respect for the Messenger of Allah ﷺ. He said: What were you saying? For I saw mercy descending on you and wished to share in it with you.",
     "cite": "al-Hakim, al-Mustadrak 419"
    },
    "gradings": [
@@ -530,9 +510,9 @@
      "quote": "٤١٩ - صحيح"
     },
     {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Weak chain (edition prepared under his direction)",
-     "norm": "weak",
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Weak chain, because of the narrator al-Khadir ibn Aban",
+     "norm": "supporting",
      "ref": {
       "book": 1424,
       "pid": 499
@@ -540,8 +520,10 @@
      "quote": "إسناده ضعيف، الخضر بن أبان ضعفه الدارقطني والحاكم"
     }
    ],
-   "verdict": "disputed",
-   "note": "The closing words of praise in the book are not in this report. They are only in a separate version with a broken chain in Hilyat al-Awliya'. A sound hadith on the same subject: people who sit remembering Allah are covered by mercy (Sahih Muslim 2700a)."
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book says 'I wanted to join your company'. The source says 'I wished to share in it with you', that is, in the mercy.",
+   "note": "This rests on one scholar, al-Dhahabi, who agreed with al-Hakim. The editors of a later edition call the chain weak because of one narrator. The Companions' answer and the closing words of praise in the book are not in this report; they are in a version with a broken chain (ZIK-N266). A hadith in Sahih Muslim (2700a) has the same teaching: people who sit remembering Allah are covered by mercy."
   },
   "ZIK-N219": {
    "title": "Remember Me after Fajr and after 'Asr and I will suffice you in between (qudsi)",
@@ -576,7 +558,7 @@
     {
      "who": "al-'Iraqi",
      "grade": "Recorded by Ibn al-Mubarak as mursal (from al-Hasan, with no Companion)",
-     "norm": "supporting",
+     "norm": "weak",
      "ref": {
       "book": 21550,
       "pid": 1205
@@ -651,22 +633,12 @@
       "pid": 3166
      },
      "quote": "انْقَلَبَ بِأَجْرِ حَجَّةٍ وَعُمْرَةٍ» \".\nرَوَاهُ الطَّبَرَانِيُّ، وَإِسْنَادُهُ جَيِّدٌ"
-    },
-    {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih li-ghayrihi (on Anas's report of the same meaning, al-Tirmidhi 586)",
-     "norm": "sahih",
-     "ref": {
-      "book": 1363,
-      "pid": 809
-     },
-     "quote": "صحيح لغيره، وهذا إسناد حسن في الشواهد"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "'Perfect' (complete) is in Anas's report, al-Tirmidhi 586, not in this one.",
-   "note": "Zubair Ali Zai calls the chain of Anas's report weak because of the narrator Abu Zilal (al-Tirmidhi 586). That is a different route from the one cited here."
+   "note": "The same promise comes from Anas in al-Tirmidhi 586. al-Arna'ut calls that report sahih li-ghayrihi (book 1363 page 809), and Zubair Ali Zai calls its chain weak because of the narrator Abu Zilal. That is a different route from the one cited here."
   },
   "ZIK-N222": {
    "title": "Remembrance after Fajr and after 'Asr is dearer to me than the world and all it holds (Anas)",
@@ -752,7 +724,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source says 'ten degrees are raised for him'; 'in Jannah' is added. It also says that no sin can reach him that day except associating partners with Allah. 'This world and the Hereafter belong to Him' is the book's wording for 'His is the dominion', and 'He controls the faith [taqdeer] of everything' for 'He has power over all things'.",
-   "note": "The English dataset still shows al-Albani's older grade, Da'if, for al-Tirmidhi 3474. In Sahih al-Targhib he grades this hadith hasan li-ghayrihi, and his book is followed here."
+   "note": "The English dataset still shows al-Albani's older grade, Da'if, for al-Tirmidhi 3474. In Sahih al-Targhib he grades this hadith hasan li-ghayrihi, and his book is followed here. al-Daraqutni held that the correct form of this chain is the one from Ibn Ghanm with no Companion; al-Arna'ut reports this and still grades the hadith hasan li-ghayrihi (book 25794 page 14466)."
   },
   "ZIK-N224": {
    "title": "Its root is in the earth and its branch in heaven: a phrase after every prayer (Qatadah)",
@@ -760,7 +732,7 @@
     "book": 84,
     "pid": 1066,
     "ar": "أُخْبِرُكُمْ بِشَيْءٍ أَصْلُهُ فِي الْأَرْضِ وَفَرْعُهُ فِي السَّمَاءِ",
-    "en": "... tell you of something whose root is in the earth and whose branch is in heaven?",
+    "en": "[Shall I not] tell you of something whose root is in the earth and whose branch is in heaven?",
     "cite": "Musannaf 'Abd al-Razzaq 3296, from Qatadah"
    },
    "gradings": [],
@@ -787,7 +759,7 @@
     "pid": 1663,
     "ar": "يَأْمُرُونَهُمْ أَنْ يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَالْإِقْرَارِ بِهَا، وَيُقَاتِلُونَهُمْ عَلَيْهَا، وَلَا إِلَهَ إِلَّا اللَّهُ هُوَ أَعْظَمُ الْمَعْرُوفِ",
     "en": "They command them to bear witness that there is no god but Allah and to accept it, and they fight them for it; and 'there is no god but Allah' is the greatest good.",
-    "cite": "al-Tabarani, al-Du'a, on 3:110"
+    "cite": "al-Tabarani, al-Du'a 1543"
    },
    "gradings": [],
    "verdict": "not_found",
@@ -917,7 +889,7 @@
     {
      "who": "Sa'd al-Shathri",
      "grade": "Mursal: Abu Ja'far was a Tabi'i",
-     "norm": "supporting",
+     "norm": "weak",
      "ref": {
       "book": 333,
       "pid": 42422
@@ -1392,9 +1364,9 @@
      "quote": "رَوَاهُ الطَّبَرَانِيُّ فِي الْكَبِيرِ، وَإِسْنَادُهُ حَسَنٌ"
     },
     {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Hasan chain (edition prepared under his direction)",
-     "norm": "hasan",
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Hasan chain",
+     "norm": "supporting",
      "ref": {
       "book": 1424,
       "pid": 206
@@ -1512,13 +1484,13 @@
    "gradings": [
     {
      "who": "al-Tirmidhi",
-     "grade": "Hasan gharib sahih",
+     "grade": "Hasan sahih gharib",
      "norm": "sahih",
      "ref": {
       "coll": "tirmidhi",
       "num": "3464"
      },
-     "quote": "حَسَنٌ"
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ"
     },
     {
      "who": "al-Albani",
@@ -1756,8 +1728,8 @@
    "source": {
     "book": 12981,
     "pid": 7932,
-    "ar": "عمودا من نور بين يدي العرش فإذا قال العبد لا إله إلَاّ الله أهتز ذلك العمود. فيقول الله ﵎: اسكن. فيقول: كيف أسكن ولم تغفر لقائلها؟ فيقول: إني قد غفرت له فيسكن عند ذَلِكَ",
-    "en": "... a pillar of light before the Throne. When the servant says la ilaha illallah, that pillar shakes. Allah, blessed and exalted, says: Be still. It says: How can I be still when You have not forgiven the one who said it? He says: I have forgiven him. Then it becomes still.",
+    "ar": "إِنَّ للَّهِ ﵎ عمودا من نور بين يدي العرش فإذا قال العبد لا إله إلَاّ الله أهتز ذلك العمود. فيقول الله ﵎: اسكن. فيقول: كيف أسكن ولم تغفر لقائلها؟ فيقول: إني قد غفرت له فيسكن عند ذَلِكَ",
+    "en": "Allah, blessed and exalted, has a pillar of light before the Throne. When the servant says la ilaha illallah, that pillar shakes. Allah, blessed and exalted, says: Be still. It says: How can I be still when You have not forgiven the one who said it? He says: I have forgiven him. Then it becomes still.",
     "cite": "Musnad al-Bazzar 8065"
    },
    "gradings": [
@@ -2125,7 +2097,31 @@
     }
    ],
    "verdict": "fabricated",
-   "note": "The book's sentence lists names that the Qur'an is said to give the Kalimah. The only narration found for 'key of the heavens and the earth' is this one, so the whole sentence goes. The sound part: 'the word of piety' in 48:26 is la ilaha illallah (al-Tirmidhi 3265, sahih according to al-Albani; Ibn Hibban 218, sahih according to al-Arna'ut), and 'a good word' is in 14:24."
+   "note": "The book's sentence lists names that the Qur'an is said to give the Kalimah. The only narration found for 'key of the heavens and the earth' is this one, so the whole sentence goes. The sound part: 'the word of piety' in 48:26 is la ilaha illallah (al-Tirmidhi 3265, sahih according to al-Albani; Ibn Hibban 218, whose chain al-Arna'ut calls sahih), and 'a good word' is in 14:24."
+  },
+  "ZIK-N266": {
+   "title": "'We are remembering Allah', and the praise for those he was ordered to sit with (Salman, second version)",
+   "source": {
+    "book": 10495,
+    "pid": 341,
+    "ar": "الحمد لله جعل في أمتي من أمرت أن أصبر نفسي معهم",
+    "en": "Praise be to Allah, who has put in my nation those with whom I was commanded to keep patient.",
+    "cite": "Abu Nu'aym, Hilyat al-Awliya', vol. 1 (Salman, from Thabit al-Bunani)"
+   },
+   "gradings": [
+    {
+     "who": "Abu Nu'aym al-Asbahani",
+     "grade": "Thabit reported it from Salman with a broken chain",
+     "norm": "weak",
+     "ref": {
+      "book": 10495,
+      "pid": 340
+     },
+     "quote": "ورواه جعفر أيضا عن ثابت البنانى عن سلمان مرسلا"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The answer 'We are remembering Allah' is on the page before (page 340). The same words of praise come from Abu Sa'id al-Khudri in Abu Dawud 3666, which al-Albani, Zubair Ali Zai and al-Arna'ut (book 117359 page 3088) all grade weak."
   }
  },
  "blocks": {
@@ -2403,10 +2399,31 @@
   ],
   "ZIK-0118": [
    {
-    "s": "all",
+    "s": "1-2",
     "role": "narration",
     "needs": [
      "ZIK-N218"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N266"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "ZIK-N218"
+    ]
+   },
+   {
+    "s": "5-6",
+    "role": "narration",
+    "needs": [
+     "ZIK-N266"
     ]
    }
   ],

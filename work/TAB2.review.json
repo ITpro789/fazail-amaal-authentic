@@ -1,0 +1,184 @@
+{
+ "batch": "TAB2",
+ "narrations": {
+  "TAB-N201": {
+   "result": "corrected",
+   "checked": "Ibn Hibban 53 with al-Arna'ut (1729:168-169), Ahmad 12211 (25794:9468), Abu Ya'la 4013, 4017 and 4193 with Husayn Salim Asad (book 12520), al-Shathri on Ibn Abi Shaybah 39336 (333:44904), al-Albani (171:1213, 641:243) and Zubair Ali Zai on al-Mishkat 4801 and 5149 read. The dissenting remark is about 'Ali ibn Zayd's chain, not Malik ibn Dinar's, which is cited.",
+   "change": "Added Zubair Ali Zai's grading (hasan). Verdict unchanged."
+  },
+  "TAB-N202": {
+   "result": "confirmed",
+   "checked": "Every version searched: al-Walid's (1733:22478, 28171:100, 61:180 and 2255, 179:66 and 689, 12762:1880), Jabir's, quoted by al-Zabidi (38171:189) as 'gharib' without a grade, and al-Sha'bi's own words (8361:16283, 13028:66). Nobody accepts any of them as the Prophet's words."
+  },
+  "TAB-N203": {
+   "result": "overturned",
+   "checked": "al-Tabarani's chain (1733:20662), al-Silsilah al-Sahihah 946 in full (9442:1571-1572), Sahih al-Targhib (171:1762), al-Arna'ut on al-Tirmidhi (1363:2305), al-Haythami (61:3408), al-Shathri (333:42798), Husayn Salim Asad (21795:606) and Zubair Ali Zai's notes on al-Tirmidhi 2416 and 2417, al-Mishkat 5197 and Riyad al-Salihin 407 read. The report he names in al-Khatib 11/441 has the same chain (Samit ibn Mu'adh from 'Abd al-Majid from al-Thawri) as the one cited.",
+   "change": "sahih -> disputed. The first agent took Zubair Ali Zai's 'weak' as a remark about Abu Barzah's report only. In his own notes he says that all the supporting reports are weak and names Mu'adh's. Added his grading and al-Arna'ut's (hasan). TAB-0071 and TAB-0072 are therefore removed."
+  },
+  "TAB-N204": {
+   "result": "corrected",
+   "checked": "The Marwazi text (13087:947), Sahih al-Targhib (171:160), al-Shathri on Ibn Abi Shaybah 37321 and 38790 (333:42689 and 44224), al-Dhahabi (10906:2327) and al-Silsilah al-Da'ifah 4157 read. Each critical remark is about another route, and none rejects the saying.",
+   "change": "Verdict unchanged. The note now covers al-Dhahabi's remark, and it points to Sahih Muslim 1905 instead of TAB-N203, which is no longer accepted."
+  },
+  "TAB-N205": {
+   "result": "confirmed",
+   "checked": "All versions read: Jabir's (7351:71-72, 21550:146, 179:49), Anas's (179:50), al-Hasan's from the Prophet (333:42443, which al-Shathri calls mursal) and his own words (21795:419), al-Da'ifah 3945 (12762:5268), Zubair Ali Zai on al-Mishkat 270. It is sound only as the words of al-Hasan al-Basri."
+  },
+  "TAB-N206": {
+   "result": "confirmed",
+   "checked": "The Muslim text (dataset no. 6853) read in full in Arabic and English and compared with the book's sentence. Both parts are in it."
+  },
+  "TAB-N207": {
+   "result": "corrected",
+   "checked": "Ibn Majah 2546 with al-Arna'ut (98138:1799), Sahih al-Targhib 2338 (171:1217) and Zubair Ali Zai's notes on Ibn Majah 2544 and 2546 read. Searched for another report that speaks of exposing faults: none, only the hadith about searching for them (Abu Dawud 4880, al-Tirmidhi 2032).",
+   "change": "Added al-Mundhiri's grading (hasan chain) and explained Zubair Ali Zai's note. Verdict (disputed) unchanged."
+  },
+  "TAB-N208": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 4884, al-Da'ifah 6871 (12762:10826), Da'if al-Targhib (179:668 and 819) and Zubair Ali Zai's notes on Abu Dawud 4884 and al-Mishkat 4983 read. All versions found come through the same two unknown narrators."
+  },
+  "TAB-N209": {
+   "result": "confirmed",
+   "checked": "The Muslim text (dataset no. 6541) read in full in Arabic and English and compared with the book. It says what the book claims."
+  },
+  "TAB-N210": {
+   "result": "confirmed",
+   "checked": "The Muslim text (dataset no. 6543) read in full in Arabic and English and compared with TAB-0087. It says what the book claims."
+  },
+  "TAB-N211": {
+   "result": "confirmed",
+   "checked": "Sahih al-Targhib with al-Mundhiri's 'mursal' and al-Albani's reply (171:101) read. Searched for another report in which sincerity is the answer to 'What is Iman?': none."
+  },
+  "TAB-N212": {
+   "result": "confirmed",
+   "checked": "al-Hakim with al-Dhahabi's correction (2266:8699), its newer edition (1424:6012), al-'Iraqi (21550:4388), Da'if al-Targhib (179:17), Da'if al-Jami' 240 (1663:241) and Ibn Kathir (8473:1224) read. Every version found has the same broken chain."
+  },
+  "TAB-N213": {
+   "result": "corrected",
+   "checked": "al-Mukhtarah (10480:4163), Sahih al-Targhib with its footnote (171:102-103), al-Sahihah 2764 (9442:4152), al-Shathri (333:42906), al-Haythami (61:3283), al-Bayhaqi (10660:4508), al-Tabarani's two versions of Abu Umamah's report (1733:9412, 28171:1122) and Zubair Ali Zai's note on Abu Umamah's report read.",
+   "change": "Verdict unchanged. Shaykh al-Shathri's number corrected from 37528, which is a report of Hudhayfah, to 37519. The statement that Zubair Ali Zai's grades conflict is replaced: his own book calls Abu Umamah's report weak, and the note explains why that does not touch al-Dahhak's."
+  },
+  "TAB-N214": {
+   "result": "confirmed",
+   "checked": "The Muslim text (dataset no. 7475) read in full in Arabic and English and compared with TAB-0091. The book's bracketed explanation is marked as such."
+  },
+  "TAB-N215": {
+   "result": "corrected",
+   "checked": "al-Tirmidhi 3154, al-Arna'ut on Ibn Hibban, al-Tirmidhi and Ibn Majah (1729:722, 1363:2876, 98138:2925), al-Albani (171:117) and Zubair Ali Zai on al-Mishkat 5318 read.",
+   "change": "al-Arna'ut's later grade (sahih li-ghayrihi) replaces his earlier one (hasan chain). Added a note that copies of al-Tirmidhi differ between 'hasan gharib' and 'gharib'. By the mechanical rule the verdict is now sahih; it stays accepted."
+  },
+  "TAB-N216": {
+   "result": "corrected",
+   "checked": "Ahmad 17140 with al-Arna'ut (25794:13663-13664), al-Bazzar's remark that this is its only route (12981:3839), al-Haythami (61:3283), Da'if al-Targhib (179:24 and 26) and Zubair Ali Zai on al-Mishkat 5331, 5333 and 5334 read. Searched every wording: only Shahr ibn Hawshab.",
+   "change": "weak -> disputed. Zubair Ali Zai calls this chain hasan, which the first agent had not found. Still rejected, but it now belongs in the list of disputed narrations. The note names two sound hadiths on the same meaning."
+  },
+  "TAB-N217": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 1905 read in full in Arabic and English and compared sentence by sentence with TAB-0097."
+  },
+  "TAB-N218": {
+   "result": "confirmed",
+   "checked": "al-Bukhari 4485 read in full in Arabic and English and compared with the book. It says what the book claims."
+  },
+  "TAB-N219": {
+   "result": "corrected",
+   "checked": "Abu Dawud 4843 with al-Arna'ut (117359:4101-4102), al-'Iraqi (21550:1932), Ibn Hajar (21601:742), al-Shathri (333:26558 and 39886) and Zubair Ali Zai on Abu Dawud 4843 and al-Mishkat 4972 read. The reports of other Companions are all called weak by al-Arna'ut.",
+   "change": "Added the gradings of al-'Iraqi and Ibn Hajar (both hasan). Verdict (disputed) unchanged: two graders reject it because Abu Kinanah is unknown."
+  },
+  "TAB-N220": {
+   "result": "confirmed",
+   "checked": "al-Arna'ut in both volumes (25794:1680 and 18921) and on al-Tirmidhi (1363:1938), al-Haythami (61:2343) and Sahih al-Targhib (171:149) read. His later verdict excludes the words about the scholar, which are the point of the sentence."
+  },
+  "TAB-N221": {
+   "result": "confirmed",
+   "checked": "Abu Umamah's version (61:122, 179:56), Jabir's (21659:6346), the munkar one (12762:4383) and 'Ammar's with al-Shathri's footnote read. Nobody accepts any version."
+  },
+  "TAB-N222": {
+   "result": "confirmed",
+   "checked": "al-Haythami (61:123), Da'if al-Targhib (179:57), al-Da'ifah (12762:7980) and Ibn Kathir (8473:793) read. One chain only, and it is broken."
+  },
+  "TAB-N223": {
+   "result": "corrected",
+   "checked": "Shu'ab al-Iman with its editor's note (10660:5814), al-Da'ifah (12762:4904-4905) and Zubair Ali Zai on al-Mishkat 5025 read.",
+   "change": "Added Zubair Ali Zai's grading (weak), which is about this very wording. The only grading before was al-Albani's, about another part of the report. Verdict unchanged."
+  },
+  "TAB-N224": {
+   "result": "confirmed",
+   "checked": "al-Bukhari 7280 read in full in Arabic and English and compared with the book. It says what the book claims."
+  },
+  "TAB-N225": {
+   "result": "confirmed",
+   "checked": "Compared with TAB-N121 in work/TAB1.final.json: same source, same three gradings, same verdict (disputed). Zubair Ali Zai's note on al-Mishkat 167 also calls the chain weak, which points the same way."
+  },
+  "TAB-N226": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 3510 and Zubair Ali Zai's note on it read ('its supporting reports are all weak'). ZIK-N149 rejects a version of the same hadith on the same ground."
+  },
+  "TAB-N227": {
+   "result": "confirmed",
+   "checked": "al-Haythami (61:120), Da'if al-Targhib (179:55) and Malik's mention without a chain read. No version with an accepted chain found."
+  },
+  "TAB-N228": {
+   "result": "confirmed",
+   "checked": "All seven places where the wording occurs read (61:3288, 12520:2490, 21659:6652, 9576:397, 179:55, 23177:253, 1663:2900). One chain, through Mubarak ibn Hassan; nobody accepts it."
+  },
+  "TAB-N229": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 2700 read in full in Arabic and English and compared with the book. It says what the book claims."
+  },
+  "TAB-N230": {
+   "result": "confirmed",
+   "checked": "Ibn Abi Shaybah's version with al-Shathri (333:36078 and 43888), al-Albani (21659:10547 and Sahih al-Targhib 1504), al-'Iraqi (21550:958), al-Haythami (61:3139) and al-Arna'ut on Ahmad 12453 (25794:9661-9662) read. al-'Iraqi's 'weak chain' is about Anas's report; the report cited is Suhayl's. ZIK-N129 agrees."
+  },
+  "TAB-N231": {
+   "result": "corrected",
+   "checked": "Ahmad 9965 with al-Arna'ut (25794:7781-7782), al-Sahihah 76 (9442:158), Sahih al-Targhib (171:844), al-'Iraqi (21550:959) and Zubair Ali Zai's note on al-Tirmidhi 3380 read.",
+   "change": "Added Zubair Ali Zai's grading (sahih). The note said his grades conflict; they do not: he calls al-Tirmidhi's chain weak and this one sahih."
+  },
+  "TAB-N232": {
+   "result": "confirmed",
+   "checked": "al-Awsat (28171:1447), Sahih al-Targhib (171:141), al-Haythami (61:119) and al-'Iraqi (21550:961) read; searched al-Mu'jam al-Saghir (13068): the story is not there. al-Tabarani says it has one chain only, so al-'Iraqi's remark can only be about this one. One sentence saying so was added to the note."
+  },
+  "TAB-N233": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 3666 with al-Arna'ut (117359:3088) and Zubair Ali Zai, and the versions of 'Abd al-Rahman ibn Sahl (61:2000, 8473:2563), Salman (10660:6648), Ibn 'Abbas, and al-Agharr (61:2143, 'abandoned narrator') read. None has a grader who accepts it."
+  }
+ },
+ "blocks": [
+  {
+   "id": "TAB-0071",
+   "change": "Now removed, because TAB-N203 is disputed.",
+   "why": "'Rasulullah says:' only introduces the hadith in TAB-0072."
+  },
+  {
+   "id": "TAB-0072",
+   "change": "Now removed, because TAB-N203 is disputed.",
+   "why": "See TAB-N203."
+  },
+  {
+   "id": "TAB-0075",
+   "change": "Sentence 1 now needs TAB-N204 instead of TAB-N203. It stays in the app.",
+   "why": "It says that we will be asked how far we acted on our knowledge. That is what Abu al-Darda says in TAB-0073, just before it."
+  },
+  {
+   "id": "TAB-0135",
+   "change": "Sentence 1 now needs TAB-N229. It stays in the app.",
+   "why": "'Many similar Ahaadith' refers back to the virtue of gatherings of remembrance, so it should not remain if those hadiths ever go. Sentence 2 introduces the verse in TAB-0136 and stands on its own."
+  },
+  {
+   "id": "TAB-0086",
+   "change": "None. Sentence 2 stays removed.",
+   "why": "'No reward in this world' conflicts with Qur'an 11:15, which says that those who want this world are repaid for their deeds in it."
+  },
+  {
+   "id": "TAB-0126",
+   "change": "None. Stays removed.",
+   "why": "It promises certain salvation from the Fire. No verse or accepted hadith was found for that."
+  },
+  {
+   "id": "TAB-0131",
+   "change": "None. Stays, as the advice of a scholar.",
+   "why": "It reports no event and promises nothing unseen, so no rule removes it. It does tell the reader to follow a guide as though he had no ideas of his own, so the owner should decide whether he wants it in the app."
+  }
+ ]
+}

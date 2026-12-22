@@ -49,6 +49,12 @@ A narration in al-Bukhari or Muslim is shown as Sahih. Any other accepted narrat
 
 An objection that is known only because another scholar reports it in order to answer it does not count as a dissent. (Example: Ibn Hajar mentions that Ibn Hazm weakened a narration and replies in the same line that the narrator is truthful.) Record it as `supporting` and say so in `note`.
 
+If a scholar calls one route weak and adds that its supporting routes are weak as well, he has rejected the text, and that is a dissent. It is not one if the route cited here is sound by his own standards or is not among the routes he weighed; say which in `note`.
+
+Where the book says only "it is stated in one Hadith", without naming the Prophet ﷺ, and the text is authentic as the words of a Companion, it stays, marked `differs`, and the note must open by saying whose words they are. (Hadith scholars also use the word for reports of the Companions.) Where the book says that the Prophet ﷺ said it, it goes.
+
+Inclusion in Sahih Ibn Hibban or Sahih Ibn Khuzaymah without a stated grade is `supporting` only.
+
 The gradings in al-Risalah's edition of al-Mustadrak (book 1424) are the work of Shu'ayb al-Arna'ut's students, as he says himself in its foreword. They must not be given under his name. Write "The al-Risalah editors of al-Mustadrak", as `supporting`.
 
 A scholar's later verdict replaces his earlier one. (Zubair Ali Zai's grades in the English Darussalam editions are replaced by his own published notes where the two conflict.) List only the later one and mention the earlier one in `note`. When the English dataset and his own later book disagree, the book wins.

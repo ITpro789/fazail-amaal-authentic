@@ -336,11 +336,14 @@
   "SAL-N114": {
    "title": "Intending the night prayer but sleeping through it",
    "source": {
-    "coll": "nasai",
-    "num": "1787"
+    "coll": "abudawud",
+    "num": "1314"
    },
    "also": [
-    "Sunan Ibn Majah 1344"
+    "Sunan al-Nasa'i 1784",
+    "Muwatta Malik, on the night prayer",
+    "Sunan al-Nasa'i 1787 (Abu al-Darda')",
+    "Sunan Ibn Majah 1344 (Abu al-Darda')"
    ],
    "gradings": [
     {
@@ -348,8 +351,8 @@
      "grade": "Sahih",
      "norm": "sahih",
      "ref": {
-      "coll": "nasai",
-      "num": "1787"
+      "coll": "abudawud",
+      "num": "1314"
      }
     },
     {
@@ -357,14 +360,25 @@
      "grade": "Sahih",
      "norm": "sahih",
      "ref": {
-      "coll": "nasai",
-      "num": "1787"
+      "coll": "abudawud",
+      "num": "1314"
      }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 117359,
+      "pid": 1103
+     },
+     "quote": "حديث حسن لغيره، وهذا سند فيه رجل مُبهم"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The source says \"what he intended is written for him, and his sleep is a charity to him from his Lord\"; the book says he \"receives the full reward for Tahajjud\"."
+   "fidelity_note": "This source, from 'A'ishah, speaks of a person who has a habit of praying at night and is overcome by sleep: the reward of his prayer is written for him, and his sleep is a charity to him. The words about going to bed with the intention are in Abu al-Darda's report (Sunan al-Nasa'i 1787, Sunan Ibn Majah 1344): what he intended is written for him.",
+   "note": "Abu al-Darda's report is sahih according to al-Albani and Zubair Ali Zai and hasan according to al-Arna'ut (98138/938). al-Daraqutni, quoted by Ibn al-Jawzi (7351/462), held that it is preserved only as Abu al-Darda's own words; al-Arna'ut answers that such a thing is not said from opinion and so has the force of a hadith (117359/1103). 'A'ishah's report has the same meaning without that objection and is cited instead."
   },
   "SAL-N115": {
    "title": "Whenever a matter distressed him he prayed (Hudhayfah)",
@@ -400,6 +414,15 @@
       "pid": 1106
      },
      "quote": "إسناده ضعيف، لجهالة محمد بن عبد الله"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "url": "https://shamela.ws/book/1673/1839"
+     },
+     "quote": "أخرجه أبو داود بإسناد حسن أيضا"
     }
    ],
    "verdict": "disputed",
@@ -439,7 +462,7 @@
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "In the sound report the Prophet, peace be upon him, himself prayed at the eclipse of the sun, and he told people to hasten to prayer whenever they see the sun or the moon eclipsed. The book makes both his own practice; al-Albani graded the report that he prayed at a lunar eclipse as irregular (shadh) or munkar.",
-   "note": "al-Albani on the lunar wording: al-Ta'liqat al-Hisan (641/5751), شاذ أو منكر بذكر القمر."
+   "note": "al-Albani on the lunar wording: al-Ta'liqat al-Hisan (641/5751), شاذ أو منكر بذكر القمر. al-Dhahabi calls the isnad of the lunar report hasan (quoted by al-Arna'ut, 1729/4083), and Ibn Hajar finds the mention of the moon strange (21601/687)."
   },
   "SAL-N118": {
    "title": "Earlier prophets turned to prayer in distress (Suhayb)",
@@ -504,16 +527,6 @@
    ],
    "gradings": [
     {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih report; the other chain is sahih",
-     "norm": "sahih",
-     "ref": {
-      "book": 1424,
-      "pid": 2539
-     },
-     "quote": "خبر صحيح، وهذا إسناد فيه لين من أجل خالد بن صفوان"
-    },
-    {
      "who": "al-Dhahabi",
      "grade": "Sahih (agreeing with al-Hakim)",
      "norm": "sahih",
@@ -522,12 +535,22 @@
       "pid": 3180
      },
      "quote": "٣٠٦٧ - صحيح"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "A sound report, though this chain has some softness",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 2539
+     },
+     "quote": "خبر صحيح، وهذا إسناد فيه لين من أجل خالد بن صفوان"
     }
    ],
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "The sound reports agree on the journey, the news of a death, the two rak'ahs, \"Inna lillah\" and the verse. In this route the one who died is his son and he says \"Inna lillah\" before praying, not after. The camel and the long sitting come from the other sound route, which names his brother Qutham.",
-   "note": "Second route (his brother Qutham, he made the camel kneel and sat long in the two rak'ahs): quoted from al-Tabari in Tafsir Ibn Kathir 8473/302. al-Arna'ut's edition of al-Mustadrak calls its chain sahih on the same page as the grading quoted here (1424/2539). That route now has its own entry, SAL-N198."
+   "note": "al-Hakim's text, which al-Dhahabi graded, has the same chain and says \"one of his family\"; the word \"son\" is in Ibn Nasr's version cited here. The second route, with his brother Qutham, the camel and the long sitting, has its own entry, SAL-N198."
   },
   "SAL-N120": {
    "title": "They hurried to the mosque when the wind blew hard (Anas)",
@@ -996,18 +1019,18 @@
     },
     {
      "who": "Zubair Ali Zai",
-     "grade": "Isnad hasan",
-     "norm": "hasan",
+     "grade": "Sahih ('Ali's report)",
+     "norm": "sahih",
      "ref": {
-      "url": "https://islamicurdubooks.com/hadith/ad.php?bsc_id=7289"
-     },
-     "quote": "قال الشيخ زبير على زئي: إسناده حسن"
+      "coll": "ibnmajah",
+      "num": "2698"
+     }
     }
    ],
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "This source is the report of 'Ali. The book names Umm Salamah: her report (Sunan Ibn Majah 1625) says the same and adds that he kept saying it until his tongue could hardly utter it. al-Albani and al-Arna'ut accept her report as well; Zubair Ali Zai graded her chain weak.",
-   "note": "Zubair Ali Zai graded the chains of Umm Salamah (Ibn Majah 1625) and Anas (Ibn Majah 2697) weak. For 'Ali's report he gives isnad hasan at Abu Dawud 5156 and sahih at Ibn Majah 2698 (the older Darussalam printing has Da'if there). He therefore accepts the text by another chain and is not a dissent."
+   "note": "Zubair Ali Zai graded the chains of Umm Salamah (Ibn Majah 1625) and Anas (Ibn Majah 2697) weak. For 'Ali's report he gives sahih at Ibn Majah 2698 (this replaces the Da'if of the older Darussalam printing) and isnad hasan at Abu Dawud 5156 (read at islamicurdubooks.com/hadith/ad.php?bsc_id=7289). He therefore accepts the text by another chain and is not a dissent."
   },
   "SAL-N135": {
    "title": "The expedition to Najd and those who sit until sunrise ('Umar)",
@@ -1715,8 +1738,11 @@
   "SAL-N169": {
    "title": "The best deed is prayer at the start of its time",
    "source": {
-    "coll": "tirmidhi",
-    "num": "170"
+    "book": 1729,
+    "pid": 2196,
+    "ar": "قُلْتُ: يَا رَسُولَ اللَّهِ أَيُّ الْأَعْمَالِ أَفْضَلُ؟ قَالَ: \" الصَّلَاةُ فِي أَوَّلِ وَقْتِهَا\"",
+    "en": "I said, \"Messenger of Allah, which deed is best?\" He said, \"Prayer at the start of its time.\"",
+    "cite": "Sahih Ibn Hibban 1479"
    },
    "gradings": [
     {
@@ -1724,22 +1750,24 @@
      "grade": "Sahih",
      "norm": "sahih",
      "ref": {
-      "coll": "tirmidhi",
-      "num": "170"
-     }
+      "book": 641,
+      "pid": 3091
+     },
+     "quote": "صحيح ـ انظر (١٤٧٣)"
     },
     {
-     "who": "Zubair Ali Zai",
-     "grade": "Sahih",
+     "who": "al-Dhahabi",
+     "grade": "Meets the conditions of al-Bukhari and Muslim (agreeing with al-Hakim)",
      "norm": "sahih",
      "ref": {
-      "coll": "tirmidhi",
-      "num": "170"
-     }
+      "book": 2266,
+      "pid": 668
+     },
+     "quote": "٦٧٤ - على شرطهما"
     },
     {
      "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih li-ghayrihi",
+     "grade": "Sahih li-ghayrihi (the same words from Umm Farwah)",
      "norm": "sahih",
      "ref": {
       "book": 1363,
@@ -1748,19 +1776,9 @@
      "quote": "صحيح لغيره، وفي هذا الإسناد ثلاث علل"
     },
     {
-     "who": "al-Tirmidhi",
-     "grade": "Weak (as reported by Ibn Hajar)",
-     "norm": "weak",
-     "ref": {
-      "book": 21601,
-      "pid": 247
-     },
-     "quote": "وَحَدِيثُ أُمِّ فَرْوَةَ صَحَّحَهُ ابْنُ السَّكَنِ وَضَعَّفَهُ التِّرْمِذِيُّ"
-    },
-    {
-     "who": "al-Nawawi",
-     "grade": "The words \"at the start of its time\" are a weak addition (as reported by Ibn Hajar)",
-     "norm": "weak",
+     "who": "al-Nawawi, as reported and answered by Ibn Hajar",
+     "grade": "Called the added words \"at the start of\" weak",
+     "norm": "supporting",
      "ref": {
       "book": 21601,
       "pid": 247
@@ -1768,19 +1786,25 @@
      "quote": "وَأَغْرَبَ النَّوَوِيُّ فَقَالَ: إنَّ الزِّيَادَةَ ضَعِيفَةٌ"
     },
     {
-     "who": "Sa'd al-Shathri",
-     "grade": "Da'if, because of al-'Umari",
-     "norm": "weak",
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Call this wording irregular",
+     "norm": "supporting",
      "ref": {
-      "book": 333,
-      "pid": 3738
+      "book": 1424,
+      "pid": 651
      },
-     "quote": "ضعيف؛ لحال العمري، أخرجه أحمد (٢٧١٠٣) وأبو داود (٤٢٦)، والترمذي (١٧٥)"
+     "quote": "وهو لفظ شاذ"
     }
    ],
-   "verdict": "disputed",
+   "verdict": "sahih",
    "fidelity": "matches",
-   "note": "Umm Farwah's chain is called weak by al-Tirmidhi and al-Shathri. The same wording also comes through Ibn Mas'ud (Ibn Khuzaymah 327, Ibn Hibban 1479, al-Hakim), but al-Nawawi called the added words weak and al-Arna'ut calls that wording irregular (1424/651: وهو لفظ شاذ). Ibn Hajar disagrees with al-Nawawi and defends it (21601/247). What everyone accepts is \"prayer at its time\", Sahih al-Bukhari 527 (SAL-N102), which the list already has as no. 14."
+   "note": "Ibn Mas'ud's report, with the words \"at the start of its time\", which one narrator ('Uthman b. 'Umar) alone gives; most narrators have \"at its time\" (Sahih al-Bukhari 527, SAL-N102, no. 14 of the same list). Ibn Khuzaymah and Ibn Hibban put it in their Sahih works. al-Nawawi's objection is known here only from Ibn Hajar, who reports it to answer it, so it is not counted; in al-Majmu' 3/51 (shamela.ws/book/2186/1181) al-Nawawi himself calls only Umm Farwah's report weak. al-Tirmidhi and al-Shathri (333/3738) also weaken only Umm Farwah's chain, which is why the source was moved away from it.",
+   "also": [
+    "Sahih Ibn Khuzaymah 327",
+    "al-Hakim, al-Mustadrak 674, 675",
+    "Jami' al-Tirmidhi 170 (Umm Farwah)",
+    "Sunan Abi Dawud 426 (Umm Farwah)"
+   ]
   },
   "SAL-N170": {
    "title": "Forty, no. 30: prayer is the offering of the pious",
@@ -1838,7 +1862,7 @@
     }
    ],
    "verdict": "disputed",
-   "note": "The undisputed wording is \"prayer at its time\" (SAL-N102, no. 14 of the same list). No. 29, SAL-N169, is now disputed as well."
+   "note": "The meaning survives in nos. 14 and 29 of the same list (SAL-N102 and SAL-N169)."
   },
   "SAL-N172": {
    "title": "Forty, no. 32: the banner of faith and the banner of the devil in the morning",
@@ -2115,7 +2139,7 @@
     }
    ],
    "verdict": "disputed",
-   "note": "al-Arna'ut's edition of al-Mustadrak repeats the verdict on the best chain, that of Abu Umamah (1424/967: وإلا فهو ضعيف كما سلف). The words about the health of the body are weak even according to al-Albani."
+   "note": "The al-Risalah editors of al-Mustadrak call the best chain, that of Abu Umamah, weak as well (1424/967). The words about the health of the body are weak even according to al-Albani."
   },
   "SAL-N180": {
    "title": "Four rak'ahs at the start of the day",
@@ -2476,12 +2500,22 @@
       "pid": 4034
      },
      "quote": "ضعيف؛ لحال عبد الملك بن الربيع، أخرجه أحمد (١٥٣٣٩)، وأبو داود (٤٩٤)"
+    },
+    {
+     "who": "al-'Uqayli (quoted by Ibn Hajar)",
+     "grade": "Abu Hurayrah's report is more properly mursal, and the reports on this subject have weakness in them",
+     "norm": "weak",
+     "ref": {
+      "book": 21601,
+      "pid": 317
+     },
+     "quote": "وَالرِّوَايَةُ فِي هَذَا الْبَابِ فِيهَا لِينٌ"
     }
    ],
    "verdict": "disputed",
    "fidelity": "minor",
    "fidelity_note": "The source says \"beat them for it when they are ten\"; the book says \"punish him\". The source does not say that he repeated it \"very often\", and it adds \"and separate them in their beds\".",
-   "note": "REMOVED ONLY BECAUSE OF THE ONE-DISSENT RULE. al-Tirmidhi, al-Albani, al-Arna'ut and Zubair Ali Zai all accept this hadith; al-Shathri alone weakens both of its main routes. A third route, from Abu Hurayrah (al-Bazzar 9823), is sahih according to al-Albani (21659/7473), but al-Haythami says of its narrator Muhammad b. al-Hasan al-'Awfi that he is called soft and that he found no one who declared him reliable (61/289), and Ibn Hajar quotes al-'Uqayli that the reports on this subject have weakness in them (21601/317). No route free of criticism was found."
+   "note": "REMOVED ONLY BECAUSE OF THE ONE-DISSENT RULE. al-Tirmidhi, al-Albani, al-Arna'ut and Zubair Ali Zai all accept this hadith. al-Shathri weakens both of its main routes, each in the very collections cited (Abu Dawud 494 and 495). A third route, from Abu Hurayrah (al-Bazzar 9823), is sahih according to al-Albani (21659/7473), but al-'Uqayli called it more properly mursal and said that the reports on the whole subject have weakness in them, and al-Haythami says its narrator Muhammad b. al-Hasan al-'Awfi is called soft and that he found no one who declared him reliable (61/289). No route free of criticism was found."
   },
   "SAL-N192": {
    "title": "Guard your children's prayer (saying of Ibn Mas'ud)",
@@ -2729,9 +2763,18 @@
    ],
    "gradings": [
     {
-     "who": "Shu'ayb al-Arna'ut",
+     "who": "Ibn Hajar",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "url": "https://shamela.ws/book/1673/1839"
+     },
+     "quote": "أخرجه الطبري في تفسيره بإسناد حسن"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
      "grade": "Isnad sahih",
-     "norm": "sahih",
+     "norm": "supporting",
      "ref": {
       "book": 1424,
       "pid": 2539
@@ -2739,9 +2782,10 @@
      "quote": "من طريق عيينة بن عبد الرحمن، عن أبيه، عن ابن عبَّاس. وإسناده صحيح"
     }
    ],
-   "verdict": "sahih",
+   "verdict": "hasan",
    "fidelity": "differs",
-   "fidelity_note": "This is where the camel and the long sitting in the book come from. Here the one who died is his brother Qutham, not his son, and he says \"Inna lillah\" before the prayer, not after it."
+   "fidelity_note": "This is where the camel and the long sitting in the book come from. Here the one who died is his brother Qutham, not his son, and he says \"Inna lillah\" before the prayer, not after it.",
+   "note": "Ibn Hajar's grading is in Fath al-Bari 3/172, before hadith 1303, read on the web because that book is not in the library."
   }
  },
  "blocks": {
@@ -3347,14 +3391,16 @@
     "s": "1",
     "role": "narration",
     "needs": [
-     "SAL-N132"
+     "SAL-N132",
+     "SAL-N167"
     ]
    },
    {
     "s": "2-3",
     "role": "commentary",
     "needs": [
-     "SAL-N132"
+     "SAL-N132",
+     "SAL-N167"
     ]
    }
   ],

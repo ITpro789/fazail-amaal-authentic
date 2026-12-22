@@ -1071,11 +1071,22 @@
       "pid": 35900
      },
      "quote": "صحيح؛ والرفع زيادة ثقة مقبولة"
+    },
+    {
+     "who": "Abu Hatim al-Razi, Abu Zur'ah al-Razi and al-Daraqutni (reported and answered by al-Shathri)",
+     "grade": "They prefer the version without the Companion's name; al-Shathri answers that a trustworthy narrator's connected chain is accepted",
+     "norm": "supporting",
+     "ref": {
+      "book": 333,
+      "pid": 35902
+     },
+     "quote": "والاتصال زيادة ثقة فتقبل"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The Arabic printed in the book begins with the extra words subhanallahi wabihamdihi. They are not in this hadith, but they are in Jubayr ibn Mut'im's report of the same supplication (al-Tabarani, al-Mu'jam al-Kabir 1586, graded sahih by al-Albani)."
+   "fidelity_note": "The Arabic printed in the book begins with the extra words subhanallahi wabihamdihi. They are not in this hadith, but they are in Jubayr ibn Mut'im's report of the same supplication (al-Tabarani, al-Mu'jam al-Kabir 1586, graded sahih by al-Albani).",
+   "note": "For the reviewer: al-Shathri reports that Abu Hatim, Abu Zur'ah and al-Daraqutni preferred the version in which Abu al-'Aliyah does not name a Companion, and he answers them (book 333, page id 35902). The al-Risalah editors of al-Mustadrak answer the same objection (book 1424, page id 1663). The original remarks are not in the library, so under the rulebook this is recorded as supporting and not as a dissent. al-Arna'ut also mentions the preference (book 25794, page id 16319) and still calls the hadith sahih. The same supplication as an expiation for a gathering is sound by separate routes: Jubayr ibn Mut'im (al-Albani: sahih, book 9442, page id 163) and 'Aishah (Sunan al-Nasa'i 1344, al-Albani: sahih)."
   },
   "ZIK-N335": {
    "title": "The words for leaving a gathering were taught by Jibril (a Companion who is not named)",

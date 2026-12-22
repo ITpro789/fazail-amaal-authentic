@@ -100,7 +100,7 @@
     "cite": "al-Tabarani, al-Mu'jam al-Kabir (Majma' al-Zawa'id 2813)"
    },
    "also": [
-    "Jami' al-Tirmidhi 2653, the words of 'Ubadah b. al-Samit"
+    "Sahih Ibn Hibban 6720, the words of Shaddad b. Aws (SAL-N316)"
    ],
    "gradings": [
     {
@@ -136,7 +136,7 @@
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The source speaks of humility (khushu') leaving this ummah. The book says concentration in salaah, and adds the congregation, which is in the report of 'Ubadah (SAL-N316).",
+   "fidelity_note": "The source speaks of humility (khushu') leaving this ummah. The book says concentration in salaah, and adds the congregation, which is mentioned only in the words of 'Ubadah in Jami' al-Tirmidhi 2653.",
    "note": "The part of al-Mu'jam al-Kabir that holds this hadith is not in the library, so the text is taken from Majma' al-Zawa'id."
   },
   "SAL-N304": {
@@ -528,113 +528,116 @@
    "note": "Searched the library for the devil being afraid of the believer while he keeps the five prayers and growing bold when he neglects them. No source with a chain and no grading was found. The same saying was looked for in batch SAL1 (SAL-N168) with the same result."
   },
   "SAL-N315": {
-   "title": "The worst thief is the one who steals from his prayer (Abu Hurayrah, Abu Qatadah)",
+   "title": "The worst thief is the one who steals from his prayer ('Abdullah b. Mughaffal)",
    "source": {
-    "book": 25794,
-    "pid": 18824,
-    "ar": "أَسْوَأُ النَّاسِ سَرِقَةً الَّذِي يَسْرِقُ مِنْ صَلَاتِهِ \" قَالُوا: يَا رَسُولَ اللهِ، وَكَيْفَ يَسْرِقُ مِنْ صَلَاتِهِ؟ قَالَ: \" لَا يُتِمُّ رُكُوعَهَا وَلَا سُجُودَهَا",
-    "en": "The worst of people in theft is the one who steals from his prayer. They said: O Messenger of Allah, how does he steal from his prayer? He said: He does not complete its bowing or its prostration.",
-    "cite": "Musnad Ahmad 22642"
+    "book": 13068,
+    "pid": 366,
+    "ar": "أَسْرَقُ النَّاسِ مَنْ يَسْرِقُ صَلَاتَهُ» , قِيلَ: يَا رَسُولَ اللَّهِ , وَكَيْفَ يَسْرِقُ صَلَاتَهُ؟ قَالَ: «لَا يُتِمُّ رُكُوعَهَا , وَلَا سُجُودَهَا",
+    "en": "The worst thief among people is the one who steals his prayer. It was said: O Messenger of Allah, how does he steal his prayer? He said: He does not complete its bowing or its prostration.",
+    "cite": "al-Tabarani, al-Mu'jam al-Saghir 335"
    },
    "also": [
+    "al-Mu'jam al-Awsat, also from 'Abdullah b. Mughaffal (library book 28171 page 3550)",
+    "Musnad Ahmad 22642, from Abu Qatadah",
     "Sahih Ibn Hibban 1888, from Abu Hurayrah"
    ],
    "gradings": [
     {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Hadith sahih",
-     "norm": "sahih",
-     "ref": {
-      "book": 25794,
-      "pid": 18824
-     },
-     "quote": "حديث صحيح، محمد بن النُّوشَجان"
-    },
-    {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Isnad hasan, from Abu Hurayrah",
-     "norm": "hasan",
-     "ref": {
-      "book": 1729,
-      "pid": 2905
-     },
-     "quote": "إسناده حسن. عبد الحميد بن أبي العشرين"
-    },
-    {
-     "who": "al-Albani",
-     "grade": "Hasan, from Abu Hurayrah",
+     "who": "al-Mundhiri",
+     "grade": "Isnad good (jayyid)",
      "norm": "hasan",
      "ref": {
       "book": 171,
-      "pid": 346
+      "pid": 1369
      },
-     "quote": "[حسن] عن أبي هريرة"
+     "quote": "رواه الطبراني بإسناد جيد. [مضى"
     },
     {
      "who": "al-Albani",
-     "grade": "Sahih li-ghayrihi, from Abu Hurayrah",
+     "grade": "Sahih li-ghayrihi",
      "norm": "sahih",
      "ref": {
-      "book": 641,
-      "pid": 3888
+      "book": 171,
+      "pid": 1369
      },
-     "quote": "صحيح لغيره"
+     "quote": "[صحيح لغيره] وعن عبد الله بن مغفل"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih (Sahih al-Jami')",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 968
+     },
+     "quote": "(صحيح) انظر حديث رقم: ٩٦٦"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its narrators are trustworthy",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 450
+     },
+     "quote": "رواه الطبراني في الثلاثة ورجاله ثقات"
     }
    ],
    "verdict": "sahih",
-   "fidelity": "minor",
-   "fidelity_note": "The book names 'Abdullah b. Abi Qatadah. He reports it from his father, the Companion Abu Qatadah.",
-   "note": "Husayn Salim Asad calls the chain of Abu Qatadah's report in al-Darimi weak because al-Walid b. Muslim did not state that he heard it (library book 21795 page 1608), and he and al-Shathri call the chain of a third report, from Abu Sa'id, weak (book 12520 page 1320, book 333 page 3451). Those remarks are about single chains. The same words come from Abu Hurayrah through a different chain that al-Arna'ut and al-Albani accept."
+   "fidelity": "differs",
+   "fidelity_note": "The book names 'Abdullah b. Abi Qatadah, a Tabi'i. He reports it from his father, the Companion Abu Qatadah (Musnad Ahmad 22642). The report cited here, with the same words, is from the Companion 'Abdullah b. Mughaffal, and ends: and the most miserly of people is the one who is miserly with the greeting of peace.",
+   "note": "The reports of Abu Qatadah and Abu Hurayrah are not used as the source because Abu Hatim al-Razi called both of them munkar (rejected) (Ibn Abi Hatim, al-'Ilal 487, seen in the OpenITI text of the Shamela edition), and Husayn Salim Asad calls the chain of Abu Qatadah's report in al-Darimi weak (library book 21795 page 1608). Others accept them: al-Arna'ut grades Abu Qatadah's report 'hadith sahih' (Musnad Ahmad 22642, book 25794 page 18824) and the isnad of Abu Hurayrah's report hasan (Ibn Hibban 1888, book 1729 page 2905), and al-Albani grades Abu Hurayrah's report hasan (Sahih al-Targhib 533). None of the objections found touches the report of 'Abdullah b. Mughaffal, which has a separate chain."
   },
   "SAL-N316": {
-   "title": "Knowledge will be taken away, and humility in prayer first of all (Abu al-Darda', Ziyad, 'Ubadah)",
+   "title": "Knowledge will be taken away, and humility first of all ('Awf b. Malik, Ziyad, Shaddad b. Aws)",
    "source": {
-    "coll": "tirmidhi",
-    "num": "2653"
+    "book": 1729,
+    "pid": 9777,
+    "ar": "أَنَّ رَسُولَ اللَّهِ ﷺ نَظَرَ إِلَى السَّمَاءِ يَوْمًا فَقَالَ: \"هَذَا أَوَانٌ يُرْفَعُ الْعِلْمُ\" فَقَالَ لَهُ رَجُلٌ مِنَ الْأَنْصَارِ، يُقَالُ لَهُ: لَبِيدُ بْنُ زِيَادٍ: يَا رَسُولَ اللَّهِ يُرْفَعُ الْعِلْمُ وَقَدْ أُثْبِتَ، وَوَعَتْهُ الْقُلُوبُ؟ فَقَالَ لَهُ رَسُولُ اللَّهِ ﷺ: \"إِنْ كُنْتُ لَأَحْسَبُكَ مِنْ أَفْقَهِ أَهْلِ الْمَدِينَةِ\" ثُمَّ ذَكَرَ الْيَهُودِ وَالنَّصَارَى عَلَى مَا فِي أَيْدِيهِمْ مِنْ كِتَابِ اللَّهِ. قَالَ: فَلَقِيتُ شَدَّادَ بْنَ أَوْسٍ، فَحَدَّثْتُهُ بِحَدِيثِ عَوْفِ بْنِ مَالِكٍ فَقَالَ: صَدَقَ عَوْفٌ، أَلَا أَدُلُّكَ بِأَوَّلِ ذَلِكَ؟ يُرْفَعُ الْخُشُوعُ، حَتَّى لا ترى خاشعا",
+    "en": "One day the Messenger of Allah ﷺ looked up at the sky and said: This is the time when knowledge will be taken away. A man of the Ansar called Labid b. Ziyad said to him: O Messenger of Allah, will knowledge be taken away when it has been set down firmly and hearts have taken it in? The Messenger of Allah ﷺ said to him: I used to count you among the people of Madinah with the best understanding. Then he mentioned the Jews and the Christians, in spite of the Book of Allah that they have in their hands. [Jubayr b. Nufayr] said: I met Shaddad b. Aws and told him the hadith of 'Awf b. Malik. He said: 'Awf has spoken the truth. Shall I not tell you the first of that? Humility will be taken away, until you see no one who is humble.",
+    "cite": "Sahih Ibn Hibban 6720"
    },
+   "also": [
+    "Musnad Ahmad 23990",
+    "Jami' al-Tirmidhi 2653, from Abu al-Darda'",
+    "Musnad Ahmad 17473, from Ziyad b. Labid"
+   ],
    "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 9777
+     },
+     "quote": "إسناده صحيح، رجال ثقات رجال الصحيح"
+    },
     {
      "who": "al-Albani",
      "grade": "Sahih",
      "norm": "sahih",
      "ref": {
-      "coll": "tirmidhi",
-      "num": "2653"
-     }
-    },
-    {
-     "who": "al-Tirmidhi",
-     "grade": "Hasan gharib",
-     "norm": "hasan",
-     "ref": {
-      "coll": "tirmidhi",
-      "num": "2653"
+      "book": 641,
+      "pid": 13535
      },
-     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+     "quote": "صحيح ـ مضى (٧/ ٤٥٥٣)"
     },
     {
-     "who": "Zubair Ali Zai",
-     "grade": "Isnaad Hasan",
-     "norm": "hasan",
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
      "ref": {
-      "coll": "tirmidhi",
-      "num": "2653"
-     }
-    },
-    {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Hasan li-ghayrihi; this isnad is weak",
-     "norm": "hasan",
-     "ref": {
-      "book": 1363,
-      "pid": 2478
+      "book": 2266,
+      "pid": 327
      },
-     "quote": "حسن لغيره، وهذا إسناد ضعيف، عبد الله بن صالح"
+     "quote": "صحيح احتجا برواته"
     }
    ],
    "verdict": "sahih",
-   "fidelity": "minor",
-   "fidelity_note": "The pupil of Abu al-Darda' is Jubayr b. Nufayr. The source has Ziyad say that they will teach the Qur'an to their women and children, and the Prophet ﷺ answers that the Torah and the Gospel are with the Jews and Christians, 'and what do they avail them?'"
+   "fidelity": "differs",
+   "fidelity_note": "The book names Abu al-Darda' and 'Ubadah, as in Jami' al-Tirmidhi 2653. In the soundest report the same conversation is told by 'Awf b. Malik, and the pupil, Jubayr b. Nufayr, then speaks to Shaddad b. Aws. The Companion who asks is Ziyad b. Labid in Musnad Ahmad; Ibn Hibban's text turns his name round. That they have taught the Qur'an to their sons and women is in Musnad Ahmad 23990. The source speaks of humility (khushu'); the congregation is mentioned only in al-Tirmidhi's report.",
+   "note": "al-Tirmidhi graded the report of Abu al-Darda' hasan gharib, al-Albani sahih, Zubair Ali Zai hasan and al-Arna'ut hasan li-ghayrihi. It is not used as the source because Husayn Salim Asad calls the same chain weak in Sunan al-Darimi (library book 21795 page 334), on account of 'Abdullah b. Salih. The chain cited here does not pass through him."
   },
   "SAL-N317": {
    "title": "The first thing you will lose of your religion is humility (saying of Hudhayfah)",
@@ -668,7 +671,7 @@
     }
    ],
    "verdict": "disputed",
-   "note": "Only the words of Hudhayfah are disputed. The same thing is sound from the Prophet ﷺ (SAL-N303) and from 'Ubadah (SAL-N316), and both stay in the book."
+   "note": "Only the words of Hudhayfah are disputed. The same thing is sound from the Prophet ﷺ (SAL-N303) and from Shaddad b. Aws (SAL-N316), and both stay in the book."
   },
   "SAL-N318": {
    "title": "Allah does not look at the prayer of one who does not straighten his back (Abu Hurayrah)",
@@ -1333,47 +1336,53 @@
    "verdict": "weak"
   },
   "SAL-N346": {
-   "title": "There is no space in the heavens without an angel prostrating (Abu Dharr)",
+   "title": "There is no space in the heavens without an angel prostrating or standing (Hakim b. Hizam)",
    "source": {
-    "coll": "tirmidhi",
-    "num": "2312"
+    "book": 1733,
+    "pid": 3717,
+    "ar": "تَسْمَعُونَ مَا أَسْمَعُ؟» قَالُوا: مَا نَسْمَعُ مِنْ شَيْءٍ. قَالَ: «إِنِّي لَأَسْمَعُ أَطِيطَ السَّمَاءِ، وَمَا تُلَامُ أَنْ تَئِطَّ، وَمَا فِيهَا مَوْضِعُ شِبْرٍ إِلَّا وَعَلَيْهِ مَلَكٌ سَاجِدٌ أَوْ قَائِمٌ",
+    "en": "Do you hear what I hear? They said: We do not hear anything. He said: I hear the creaking of the heaven, and it is not to be blamed for creaking. There is not a hand-span of space in it without an angel on it, prostrating or standing.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 3122"
    },
    "also": [
-    "Sunan Ibn Majah 4190",
-    "al-Silsilah al-Sahihah 1060, from Hakim b. Hizam"
+    "Jami' al-Tirmidhi 2312, from Abu Dharr"
    ],
    "gradings": [
     {
      "who": "al-Albani",
-     "grade": "Hasan",
-     "norm": "hasan",
+     "grade": "Isnad sahih, all its narrators are trustworthy",
+     "norm": "sahih",
      "ref": {
-      "coll": "tirmidhi",
-      "num": "2312"
-     }
+      "book": 9442,
+      "pid": 1737
+     },
+     "quote": "وهذا إسناد صحيح، رجاله كلهم ثقات"
     },
     {
-     "who": "Zubair Ali Zai",
-     "grade": "Hasan",
-     "norm": "hasan",
+     "who": "al-Albani",
+     "grade": "Sahih (Sahih al-Jami')",
+     "norm": "sahih",
      "ref": {
-      "coll": "tirmidhi",
-      "num": "2312"
-     }
+      "book": 21659,
+      "pid": 95
+     },
+     "quote": "(صحيح) انظر حديث رقم: ٩٥"
     },
     {
      "who": "Shu'ayb al-Arna'ut",
-     "grade": "Hasan li-ghayrihi",
+     "grade": "Its isnad is strong",
      "norm": "hasan",
      "ref": {
-      "coll": "ibnmajah",
-      "num": "4190"
-     }
+      "book": 25794,
+      "pid": 17736
+     },
+     "quote": "والطبراني (٣١٢٢)، وإسناده قوي"
     }
    ],
-   "verdict": "hasan",
+   "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The Qur'an says of the angels that they glorify Him night and day and do not slacken (21:20), and that they do not tire (41:38)."
+   "fidelity_note": "The Qur'an says of the angels that they glorify Him night and day and do not slacken (21:20), and that they do not tire (41:38).",
+   "note": "The report of Abu Dharr with the same meaning (al-Tirmidhi 2312) was graded hasan by al-Tirmidhi and Zubair Ali Zai, but al-Albani, who calls it hasan elsewhere, calls it weak in his full study and says that most of it is sound from other routes, among them this one (al-Silsilah al-Da'ifah 1780, library book 12762 page 2514)."
   },
   "SAL-N347": {
    "title": "Angels who stay bowing or prostrating until the Day of Resurrection",
@@ -1517,8 +1526,8 @@
    "gradings": [
     {
      "who": "al-'Iraqi",
-     "grade": "Found only as a report of Suwayd b. Ghafalah without a Companion, in al-Azdi's book on weak narrators",
-     "norm": "supporting",
+     "grade": "Found only as a mursal report of Suwayd b. Ghafalah, in al-Azdi's book on weak narrators",
+     "norm": "weak",
      "ref": {
       "book": 21550,
       "pid": 415
@@ -1526,7 +1535,7 @@
      "quote": "أخرجه الْأَزْدِيّ فِي الضُّعَفَاء من حَدِيث سُوَيْد بن غَفلَة مُرْسلا"
     }
    ],
-   "verdict": "not_found",
+   "verdict": "weak",
    "note": "Ibn al-Subki says he found no chain for it (library book 38171 page 335). What is sound from 'A'ishah is that he used to serve his family, and when the time of prayer came he went out to the prayer (Sahih al-Bukhari 676)."
   },
   "SAL-N357": {

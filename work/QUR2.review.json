@@ -1,0 +1,211 @@
+{
+ "batch": "QUR2",
+ "narrations": {
+  "QUR-N201": {
+   "result": "confirmed",
+   "checked": "al-Albani's Da'if and the source page (Shu'ab al-Iman 2049) read; searched for the same comparison (prayer > outside prayer > tasbih > charity > fasting) in sound collections, nothing found."
+  },
+  "QUR-N202": {
+   "result": "confirmed",
+   "checked": "Searched again for a report from 'Ali giving 100, 50, 25 and 10 rewards per letter, in the hadith collections and the books on weak hadith. Nothing found."
+  },
+  "QUR-N203": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 802 read (Arabic and English): three verses in prayer, three large fat pregnant she-camels. Same text as the book."
+  },
+  "QUR-N204": {
+   "result": "confirmed",
+   "checked": "Source page, al-Albani's Da'if and al-Haythami's remark read. al-Zabidi repeats the hadith with the same narrator, whose reliability is disputed. No scholar accepting it found."
+  },
+  "QUR-N205": {
+   "result": "confirmed",
+   "checked": "Shu'ab al-Iman 2031 with the editor's footnote, and Ibn Kathir's al-Bidayah: words of al-Hasan al-Basri, one mushaf, no grading. al-Shathri's Ibn Abi Shaybah searched as well."
+  },
+  "QUR-N206": {
+   "result": "confirmed",
+   "checked": "Searched again for 'Amr ibn Maymun, opening the mushaf after Fajr and one hundred verses. Nothing found."
+  },
+  "QUR-N207": {
+   "result": "corrected",
+   "checked": "Shu'ab al-Iman 2047 (book 10660 pid 1673), Tanzih al-Shari'ah 1/308 (book 1432 pid 306), al-Fawa'id al-Majmu'ah 1/310 and al-Zabidi's Takhrij al-Ihya read.",
+   "change": "not_found -> fabricated. The first agent had not found the story. It is in al-Bayhaqi's Shu'ab al-Iman 2047; al-Bayhaqi called it munkar and Ibn 'Arraq says it shows plain signs of fabrication. It stays removed."
+  },
+  "QUR-N208": {
+   "result": "corrected",
+   "checked": "Shu'ab al-Iman 1859 (book 10660 pid 1549), al-Albani in al-Da'ifah and al-'Iraqi read; both gradings are of this text.",
+   "change": "Added a note saying why the text is quoted from Mishkat: the Shu'ab print in the library is misprinted here. Verdict unchanged."
+  },
+  "QUR-N209": {
+   "result": "corrected",
+   "checked": "Zubair Ali Zai's own note at tohed.com on Tirmidhi 3334 and Ibn Majah 4244; al-Tirmidhi, al-Albani, both al-Arna'uts; Muslim 144 read as a possible sound alternative.",
+   "change": "Verdict stays disputed, but the reason is now the right one: his own published note rejects the chain and names no other route. The old note treated him as merely inconsistent. 'Abd al-Qadir al-Arna'ut's grading added."
+  },
+  "QUR-N210": {
+   "result": "confirmed",
+   "checked": "Searched again for al-Hasan's saying that those before you saw the Qur'an as messages from their Lord. Nothing found in a source with a chain or a grading."
+  },
+  "QUR-N211": {
+   "result": "corrected",
+   "checked": "Hilyat al-Awliya' 2/175 and al-Albani's remarks on al-Hakam al-Ayli in al-Da'ifah (book 12762 pid 4856, 4878) read.",
+   "change": "Note now says why the chain is worthless: the narrator is accused of fabrication. Verdict unchanged."
+  },
+  "QUR-N212": {
+   "result": "corrected",
+   "checked": "Sahih Ibn Hibban 361 with footnote; Sahih al-Targhib 1422; the parallel from Abu Sa'id in Musnad Ahmad 11774, Abu Ya'la 1000, al-Sahihah 555, Sahih al-Targhib 2869, Da'if al-Jami' 3746.",
+   "change": "Note completed with what the parallel report is worth. Disputed stands: both al-Arna'ut and Asad reject the only support."
+  },
+  "QUR-N213": {
+   "result": "confirmed",
+   "checked": "Siyar 8/29 (al-Dhahabi: clean isnad, hasan text) and al-Sahihah 3112 (jayyid) read; al-Albani's earlier weak grading of al-Bayhaqi's chain (Da'if al-Jami' 2382, al-Da'ifah vol. 7) concerns a narrator who is not in this chain, and the later verdict counts. al-Shathri leaves Ibn Sabit's own saying (Ibn Abi Shaybah 32020) ungraded."
+  },
+  "QUR-N214": {
+   "result": "confirmed",
+   "checked": "Ibn Hibban 361 footnote, Sahih al-Targhib 2233, Da'if al-Jami' (al-Tabarani's version, very weak) and Ibn Majah 4193 read. Only the first half is sound elsewhere, and the book joins the two in one sentence. Disputed stands."
+  },
+  "QUR-N215": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 21415 with al-Arna'ut's footnote, al-Albani in Sahih al-Targhib and al-Ta'liqat al-Hisan, and al-Shathri's remark in Ibn Abi Shaybah, which is about a different, broken chain."
+  },
+  "QUR-N216": {
+   "result": "corrected",
+   "checked": "Sahih Muslim 2963c (dataset 7430) and Musnad Ahmad 21415 read.",
+   "change": "Fidelity minor -> differs, because the companion who narrates this wording is a different one. Accepted unchanged."
+  },
+  "QUR-N217": {
+   "result": "confirmed",
+   "checked": "Ibn Hibban 361 footnote and Da'if al-Jami' read (both very weak); searched for a sound report with the same meaning, none found."
+  },
+  "QUR-N218": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 4218 gradings read; all three weak. The chest-patting is only in the very weak long version."
+  },
+  "QUR-N219": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 2699 read; the sentence in the book is part of it, word for word in meaning."
+  },
+  "QUR-N220": {
+   "result": "corrected",
+   "checked": "Sahih Muslim 796 and Bukhari 5018 (Arabic) read; 5018 opens with \"al-Layth said\", so it is a hanging report.",
+   "change": "`also` now says that Bukhari 5018 has no full chain, and adds the report of al-Bara'. The note marks \"due to their large number\" as the book's explanation."
+  },
+  "QUR-N221": {
+   "result": "corrected",
+   "checked": "Musnad Ahmad vol. 36 p. 644-645 (al-Arna'ut's own footnote), Tirmidhi 2912, al-Da'ifah 1957, Da'if al-Targhib 866 and Zubair Ali Zai's note read.",
+   "change": "al-Arna'ut's grading was quoted from al-Risalah's al-Mustadrak, which his students graded. Replaced by his own words in Musnad Ahmad. Disputed stands."
+  },
+  "QUR-N222": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 215 with al-Arna'ut's footnote, Sahih al-Jami' 2165, al-Mundhiri in Sahih al-Targhib 1432, Zubair Ali Zai's own note (hasan). al-Da'ifah 1582 rejects a different wording only."
+  },
+  "QUR-N223": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 792c (dataset 1847) and Bukhari 7544 (connected chain) read."
+  },
+  "QUR-N224": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 1340 with al-Arna'ut's footnote, al-Da'ifah 2951 with al-Dhahabi's reply to al-Hakim, Zubair Ali Zai's note. Also read in al-Hakim, Ibn Hibban, al-Tabarani and Abu 'Ubayd: the same chain, with or without the unknown freed slave."
+  },
+  "QUR-N225": {
+   "result": "overturned",
+   "checked": "al-'Ilal al-Mutanahiyah 1482 (book 7351 pid 887-888), Musnad Ahmad 16040 with the whole footnote (25794 pid 12477-12479), al-Sahihah 979 (9442 pid 1614-1616), al-Haythami and al-Shathri read in full.",
+   "change": "accepted -> disputed. The first agent missed Ibn al-Jawzi, a recognised grader, who says \"this is a hadith that is not sound\" and also objects to its content. His point about the narrator does not touch the chain cited here, but he rejects the text itself, so under the rule it is a dissent. QUR-0159 goes."
+  },
+  "QUR-N226": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 1468, Zubair Ali Zai's own note (sahih) and al-Shathri's footnote in Ibn Abi Shaybah (sahih), which is now listed too."
+  },
+  "QUR-N227": {
+   "result": "corrected",
+   "checked": "al-Darimi 3544 with Asad's note, Sahih al-Jami' 3145, al-Sahihah 771 and Sahih Abi Dawud (\"its isnad is sahih by Muslim's standard\"), al-Mustadrak in both prints.",
+   "change": "The grading given under al-Arna'ut's name is by his students: renamed and made supporting. Fidelity minor -> differs. Still sahih by Asad and al-Albani."
+  },
+  "QUR-N228": {
+   "result": "confirmed",
+   "checked": "Siyar 4/281 read: told without a chain verdict, and with different events. No grading found elsewhere."
+  },
+  "QUR-N229": {
+   "result": "confirmed",
+   "checked": "al-Mu'jam al-Awsat 7223, al-Albani and Ibn al-Jawzi read; both reject it. No sound route found."
+  },
+  "QUR-N230": {
+   "result": "corrected",
+   "checked": "Zubair Ali Zai's own note at tohed.com on Ibn Majah 1339, al-Arna'ut's and al-'Iraqi's words, al-Shathri (Ibn Abi Shaybah) and Asad (al-Darimi 3532) on the mursal of Tawus.",
+   "change": "Note now gives Zubair Ali Zai's reasons: he also rejects the supporting report. Disputed stands."
+  },
+  "QUR-N231": {
+   "result": "corrected",
+   "checked": "Shu'ab al-Iman 1852 (book 10660 pid 1545), al-Haythami and Ibn Hajar's al-Isabah read.",
+   "change": "Source changed from Mishkat to al-Bayhaqi's own book, which is in the library. Still weak."
+  },
+  "QUR-N232": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 16982 with al-Arna'ut's footnote (hasan), Sahih al-Targhib 1457 (hasan), al-Sahihah 1480. al-Da'ifah 7081 is a different wording, from Anas. No dissent found."
+  },
+  "QUR-N233": {
+   "result": "corrected",
+   "checked": "Abu Dawud 3666 in al-Arna'ut's edition (117359 pid 3088), Musnad Ahmad 11604 (25794 pid 8953), Zubair Ali Zai's own note, al-Albani's exception for the Paradise sentence, Tirmidhi 2354 and Ibn Majah 4122.",
+   "change": "disputed -> weak. al-Arna'ut's \"hasan hadith\" belongs to a shorter wording; on the text the book quotes he says the isnad is weak and supports only its last part. Stays removed."
+  },
+  "QUR-N234": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 8494 footnote, al-Albani and al-'Iraqi read; all weak."
+  },
+  "QUR-N235": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 800a (dataset 1867) read, with Bukhari 4582, 5050 and 5055 for the tears and the request."
+  },
+  "QUR-N236": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 800b (dataset 1868) read: \"while he was on the pulpit\"."
+  },
+  "QUR-N237": {
+   "result": "corrected",
+   "checked": "Zubair Ali Zai's own note at tohed.com on Ibn Majah 1338; al-Arna'ut's footnote (98138 pid 933), Ibn Kathir, al-Dhahabi's Siyar 2/168, Ibn Hajar's al-Isabah, al-Sahihah 3342.",
+   "change": "Note rewritten: his own words show that he rejects the text and also its supports, so this is a real dissent and not merely two conflicting labels. al-Dhahabi's grading added. Disputed stands."
+  },
+  "QUR-N238": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 793 (dataset 1852) and Bukhari 5048 read."
+  },
+  "QUR-N239": {
+   "result": "corrected",
+   "checked": "al-Arna'ut's footnotes in Tirmidhi (1363 pid 2681) and Abu Dawud (117359 pid 1115), al-Albani in Sahih Abi Dawud, Zubair Ali Zai's note.",
+   "change": "al-Arna'ut's grading corrected from Hasan to Sahih: in both editions he calls the hadith sahih, and only one chain hasan. Accepted as before."
+  },
+  "QUR-N240": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 1332 with al-Arna'ut's footnote, Zubair Ali Zai's note, the supporting report in the Muwatta'. No report from Jabir with \"mixed up\" found. al-Shathri's weak grading is on Ibn 'Umar's report, another route."
+  },
+  "QUR-N241": {
+   "result": "corrected",
+   "checked": "Ibn Hibban 124 in al-Arna'ut's edition (1729 pid 261), Sahih al-Targhib 1423, al-Sahihah 2019, al-Shathri on Ibn Abi Shaybah 32049.",
+   "change": "Note now explains the choice of source and mentions al-Shathri's remark, which is about another route. Accepted unchanged."
+  },
+  "QUR-N242": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1386 read in full: the man taught the Qur'an who slept at night and did not act on it by day, punished until the Day of Resurrection."
+  }
+ },
+ "blocks": [
+  {
+   "id": "QUR-0118",
+   "change": "The heading \"Hadith No -18\" is kept and no longer needs QUR-N204.",
+   "why": "The build now labels such a section \"Commentary only (its hadith was removed)\", so the heading does not mislead, and al-Nawawi's opinion keeps its place."
+  },
+  {
+   "id": "QUR-0159",
+   "change": "No longer shown, because QUR-N225 is now disputed.",
+   "why": "The sentence bases its ruling on \"many ahaadith\", and the one that was found is disputed."
+  },
+  {
+   "id": "QUR-0183",
+   "change": "Sentence 1 recoded from a drop to commentary that needs QUR-N234.",
+   "why": "It draws on the removed hadith about listening, so it goes with it by the ordinary rule. The result on the page is the same."
+  },
+  {
+   "id": "QUR-0189",
+   "change": "Sentence 2 carries a note pointing to Qur'an 7:204.",
+   "why": "It speaks of reward for those who listen; the verse is the evidence for that."
+  }
+ ]
+}

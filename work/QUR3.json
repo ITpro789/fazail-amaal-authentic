@@ -1,0 +1,2908 @@
+{
+ "batch": "QUR3",
+ "narrations": {
+  "QUR-N301": {
+   "title": "Fasting and the Qur'an intercede for a person ('Abdullah ibn 'Amr)",
+   "source": {
+    "book": 25794,
+    "pid": 5089,
+    "ar": "الصِّيَامُ وَالْقُرْآنُ يَشْفَعَانِ لِلْعَبْدِ يَوْمَ الْقِيَامَةِ، يَقُولُ الصِّيَامُ: أَيْ رَبِّ، مَنَعْتُهُ الطَّعَامَ وَالشَّهَوَاتِ بِالنَّهَارِ، فَشَفِّعْنِي (١) فِيهِ، وَيَقُولُ الْقُرْآنُ: مَنَعْتُهُ النَّوْمَ بِاللَّيْلِ، فَشَفِّعْنِي فِيهِ، قَالَ: فَيُشَفَّعَانِ",
+    "en": "Fasting and the Qur'an will intercede for the servant on the Day of Resurrection. Fasting will say: My Lord, I kept him from food and desires by day, so accept my intercession for him. And the Qur'an will say: I kept him from sleep at night, so accept my intercession for him. He said: So their intercession will be accepted.",
+    "cite": "Musnad Ahmad 6626"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 576
+     },
+     "quote": "[حسن صحيح] وعن عبدِ الله بن عمروٍ"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Agreed with al-Hakim that it is sahih by Muslim's conditions, as reported by al-Arna'ut, who disagrees",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 5089
+     },
+     "quote": "وصححه الحاكم على شرط مسلم، ووافقه الذهبي"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 5089
+     },
+     "quote": "إسناده ضعيف، ابن لهيعة -واسمه عبد الله-، وحُيي بن عبد الله، كلاهما ضعيف"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Al-Arna'ut says only that the chain is weak and accepts the text nowhere that was found, so this is a dissent. Sound part: the Qur'an comes on the Day of Resurrection as an intercessor for its people (Sahih Muslim 804), and the Qur'an is an intercessor whose intercession is accepted (QUR-N309)."
+  },
+  "QUR-N302": {
+   "title": "The Prophet stood the whole night repeating one verse (Abu Dharr)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "1350"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1350"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1350"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1350"
+     }
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Sound isnad",
+     "norm": "sahih",
+     "ref": {
+      "book": 21550,
+      "pid": 923
+     },
+     "quote": "أخرجه النَّسَائِيّ وَابْن مَاجَه بِسَنَد صَحِيح"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 888
+     },
+     "quote": "٨٧٩ - صحيح"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 333,
+      "pid": 9748
+     },
+     "quote": "حسن؛ قدامة وجسرة صدوقان"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Sunan al-Nasa'i 1010",
+    "al-Hakim, al-Mustadrak 879"
+   ],
+   "fidelity": "differs",
+   "fidelity_note": "The source tells of one night, on which the Prophet repeated a single verse (al-Ma'idah 5:118) in prayer until morning. 'A'ishah said that she did not know him to recite the whole Qur'an in one night or to pray a whole night until morning (Sahih Muslim 746), so \"sometimes\" should be read as something rare.",
+   "note": "Same hadith as QUR-N102 in batch QUR1. Al-Albani calls a longer version munkar because of details that the book does not quote (al-Da'ifah 6037)."
+  },
+  "QUR-N303": {
+   "title": "'Uthman recites the whole Qur'an in the single rak'ah of his Witr",
+   "source": {
+    "book": 7861,
+    "pid": 5418,
+    "ar": "أُصَلِّي إِذَا رَجُلٌ وَضَعَ يَدَهُ عَلَى ظَهْرِي قَالَ: فَنَظَرْتُ فَإِذَا عُثْمَانُ بْنُ عَفَّانَ ﵁ وَهُوَ يَوْمَئِذٍ أَمِيرٌ، فَتَنَحَّيْتُ عَنْهُ، فَقَامَ فَافْتَتَحَ الْقُرْآنَ حَتَّى فَرَغَ مِنْهُ، ثُمَّ رَكَعَ وَجَلَسَ وَتَشَهَّدَ وَسَلَّمَ فِي رَكْعَةٍ وَاحِدَةٍ لَمْ يَزِدْ عَلَيْهَا، فَلَمَّا انْصَرَفَ قُلْتُ: يَا أَمِيرَ الْمُؤْمِنِينَ إِنَّمَا صَلَّيْتَ رَكْعَةً، قَالَ: \" هِيَ وِتْرِي",
+    "en": "... praying, when a man put his hand on my back. I looked, and it was 'Uthman ibn 'Affan, who was the ruler at that time. I moved aside for him. He stood and began the Qur'an and went on until he had finished it. Then he bowed, sat, said the tashahhud and gave the salam, in one rak'ah to which he added nothing. When he left I said: Commander of the Believers, you prayed only one rak'ah. He said: It is my Witr.",
+    "cite": "al-Bayhaqi, al-Sunan al-Kubra 4783"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih by several chains",
+     "norm": "sahih",
+     "ref": {
+      "book": 10906,
+      "pid": 1299
+     },
+     "quote": "وصح من وجوه، أن عثمان قرأ القرآن كله في ركعة"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Hasan isnad (the report through Muhammad ibn Ibrahim)",
+     "norm": "hasan",
+     "ref": {
+      "book": 22804,
+      "pid": 809
+     },
+     "quote": "بِقَرَاءِ الْقُرْآنِ فِي رَكْعَةٍ ثُمَّ انْصَرَفَ\nإِسْنَاده حَسَنٌ"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Hasan (the report through Muhammad ibn Ibrahim)",
+     "norm": "hasan",
+     "ref": {
+      "book": 333,
+      "pid": 10001
+     },
+     "quote": "حسن؛ محمد بن عمرو صدوق"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Ibn Abi Shaybah, al-Musannaf 8589"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "'Abd al-Rahman ibn 'Uthman tells of one night at the Maqam in Makkah. He says that he had taken the place first and was standing in prayer when 'Uthman came.",
+   "note": "Same event as SAH-N242 in batch SAH2. This wording is cited because it is the one that names the Witr. Al-Shathri calls the separate report through Ibn Sirin broken (book 333, pid 10003). Ibn Kathir says of 'Abd al-Rahman ibn 'Uthman's report in Abu 'Ubayd that its isnad is sahih (book 8473, pid 133)."
+  },
+  "QUR-N304": {
+   "title": "'Abdullah ibn al-Zubayr reads the whole Qur'an in one night",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched the Arabic wording in the library. Ibn al-Zubayr is only named, without a chain, in al-Maqrizi's abridgement of Qiyam al-Layl (book 12872, pid 241). No grading found."
+  },
+  "QUR-N305": {
+   "title": "Sa'id ibn Jubayr recites the Qur'an in the Ka'bah",
+   "source": {
+    "book": 9944,
+    "pid": 9545,
+    "ar": "سَمِعْتُ سَعِيدَ بْنَ جُبَيْرٍ، يَقُولُ: «قَرَأْتُ الْقُرْآنَ فِي الْكَعْبَةِ فِي رَكْعَةٍ",
+    "en": "I heard Sa'id ibn Jubayr say: I recited the Qur'an in the Ka'bah in one rak'ah.",
+    "cite": "Ibn Abi Shaybah, al-Musannaf 8590"
+   },
+   "gradings": [
+    {
+     "who": "Ibn Kathir",
+     "grade": "Sahih isnads (said of a group of reports that includes this one, from Abu 'Ubayd through the same narrator, Hammad)",
+     "norm": "sahih",
+     "ref": {
+      "book": 8473,
+      "pid": 134
+     },
+     "quote": "وهذه كلها أسانيد صحيحة"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "'Abd al-Razzaq, al-Musannaf (the report before no. 6129)"
+   ],
+   "fidelity": "differs",
+   "fidelity_note": "The graded report says one rak'ah. The \"two rak'ahs\" of the book are in a second report in Ibn Abi Shaybah (8594), from an unnamed narrator and without a grading. Sa'id ibn Jubayr is a Successor (Tabi'i), not a Companion.",
+   "note": "In 'Abd al-Razzaq's version, through the same narrator, he then recited Surah al-Ikhlas in the other rak'ah (book 84, pid 1732)."
+  },
+  "QUR-N306": {
+   "title": "Thabit al-Bunani, and \"Abu Hurayrah\", read the whole Qur'an in a day and a night",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Thabit's practice is reported without a grading (books 10906 pid 3996, 10660 pid 1646, 10495 pid 703). The older source names Abu Hurrah, a later man, and not the Companion Abu Hurayrah (book 12872, pid 241), so the book's name appears to be a misreading."
+  },
+  "QUR-N307": {
+   "title": "The Companions divided the Qur'an over a week (Aws ibn Hudhayfah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "1393"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1393"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1393"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1393"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 9994
+     },
+     "quote": "ضعيف؛ عبد اللَّه بن عبد الرحمن بن يعلى ضعيف"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Hasan isnad (al-Tabarani's wording of this report)",
+     "norm": "hasan",
+     "ref": {
+      "book": 21550,
+      "pid": 900
+     },
+     "quote": "فَذكره مَرْفُوعا وَإِسْنَاده حسن"
+    }
+   ],
+   "verdict": "disputed",
+   "also": [
+    "Sunan Ibn Majah 1345"
+   ],
+   "note": "Sound part: the Prophet told 'Abdullah ibn 'Amr to complete the Qur'an in a month, and then allowed him to do so in seven days (Sahih al-Bukhari 5054). What fails is the claim that most of the Companions did so."
+  },
+  "QUR-N308": {
+   "title": "No intercessor better than the Qur'an (Sa'id ibn Sulaym)",
+   "source": null,
+   "gradings": [
+    {
+     "who": "al-'Iraqi",
+     "grade": "Mursal",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 882
+     },
+     "quote": "رَوَاهُ عبد الْملك بن حبيب من رِوَايَة سعيد بن سليم مُرْسلا"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Sa'id ibn Sulaym is not a Companion, so the chain is broken. 'Abd al-Malik ibn Habib's book is not in the library. No scholar was found who accepts the text."
+  },
+  "QUR-N309": {
+   "title": "The Qur'an is an intercessor whose intercession is accepted (Jabir)",
+   "source": {
+    "book": 10660,
+    "pid": 1547,
+    "ar": "القرآنُ شافعُ مُشَفًعٌ، ومَاحِلٌ مُصَدّق. فَمن جَعَله إمامًا قادَه إلى الجنّة، ومَن جَعله خَلفه ساقَه إلى النّار",
+    "en": "The Qur'an is an intercessor whose intercession is accepted, and an advocate who is believed. Whoever puts it in front of him, it leads him to Paradise. Whoever puts it behind him, it drives him to the Fire.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 1855"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 793
+     },
+     "quote": "[صحيح] وعن جابر"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Good isnad (jayyid)",
+     "norm": "hasan",
+     "ref": {
+      "book": 1729,
+      "pid": 261
+     },
+     "quote": "إسناده جيد، رجاله رجال الشيخين غير عبد الله بن الأجلح"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Ibn Hibban 124",
+    "Sahih Muslim 804"
+   ],
+   "fidelity": "matches",
+   "note": "Muslim 804 has: \"Recite the Qur'an, for it will come on the Day of Resurrection as an intercessor for its companions.\" Both graders judged the same chain in Ibn Hibban. Critical remarks in al-Haythami (book 61, pid 2143) and al-Shathri (book 333, pid 36830) are about Ibn Mas'ud's report, which is a different route. Al-Albani also calls Jabir's chain jayyid (al-Sahihah 2019, book 9442, pid 2891)."
+  },
+  "QUR-N310": {
+   "title": "The Qur'an as a handsome man at the grave (Mu'adh)",
+   "source": {
+    "book": 12981,
+    "pid": 3128,
+    "ar": "يَجِيءُ الْقُرْآنُ فِي صُورَةٍ حَسَنَةٍ جَمِيلَةٍ وَاقِفًا عِنْدَ رَأْسِهِ حَتَّى يُدْرَجَ فِي أَكْفَانِهِ فَيَكُونَ الْقُرْآنُ عَلَى صَدْرِهِ دُونَ الْكَفَنِ",
+    "en": "The Qur'an comes in a beautiful, handsome form and stands at his head until he is wrapped in his shroud, and then the Qur'an is upon his chest, inside the shroud.",
+    "cite": "Musnad al-Bazzar 2655"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 183
+     },
+     "quote": "[موضوع] ورُوي عن معاذ بنِ جبلٍ"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not authentic from the Prophet (said of the same story from 'Ubadah ibn al-Samit)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 882,
+      "pid": 249
+     },
+     "quote": "هَذَا حَدِيث لَا يَصِحُّ عَنْ رَسُولِ اللَّهِ"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "The book gives no source. The story is from the end of a long report in al-Bazzar."
+  },
+  "QUR-N311": {
+   "title": "Prophethood between his two sides, though no revelation is sent to him ('Abdullah ibn 'Amr)",
+   "source": {
+    "book": 2266,
+    "pid": 2079,
+    "ar": "مَنْ قَرَأَ الْقُرْآنَ فَقَدِ اسْتَدَرَجَ النُّبُوَّةَ بَيْنَ جَنْبَيْهِ غَيْرَ أَنَّهُ لَا يُوحَى إِلَيْهِ، لَا يَنْبَغِي لِصَاحِبِ الْقُرْآنِ أَنْ يَحِدَّ مَعَ مَنْ حَدَّ، وَلَا يَجْهَلَ مَعَ مَنْ جَهِلَ وَفِي جَوْفِهِ كَلَامُ اللَّهِ تَعَالَى",
+    "en": "Whoever recites the Qur'an has gathered prophethood between his two sides, except that no revelation is sent to him. It is not fitting for the companion of the Qur'an to be angry with those who are angry, or to act ignorantly with those who act ignorantly, while the word of Allah is inside him.",
+    "cite": "al-Hakim, al-Mustadrak 2028"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 428
+     },
+     "quote": "[ضعيف] وعن عبد الله بن عمروٍ ﵄؛ أن رسول الله ﷺ قال:\n\"من قرأ القرآن فقد استدرج النبوة"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Agreed with al-Hakim that its isnad is sound, as reported by al-Albani, who disagrees",
+     "norm": "sahih",
+     "ref": {
+      "book": 12762,
+      "pid": 7036
+     },
+     "quote": "صحيح الإسناد\"! ووافقه الذهبي"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Hasan as the words of 'Abdullah ibn 'Amr",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 1718
+     },
+     "quote": "حسن موقوفًا"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Same hadith as QUR-N105 in batch QUR1, with the second sentence added. The editors of the al-Risalah Mustadrak say that it is good only as the Companion's own words; the book gives it as the Prophet's."
+  },
+  "QUR-N312": {
+   "title": "Three persons on hills of musk (Ibn 'Umar)",
+   "source": {
+    "book": 13068,
+    "pid": 1278,
+    "ar": "ثَلَاثَةٌ لَا يَهُولُهُمُ الْفَزَعُ الْأَكْبَرُ وَلَا يَنَالُهُمُ الْحِسَابُ هُمْ عَلَى كَثِيبٍ مِنْ مِسْكٍ حَتَّى يَفْرُغَ مِنْ حِسَابِ الْخَلَائِقِ: رَجُلٌ قَرَأَ الْقُرْآنَ ابْتِغَاءَ وَجْهِ اللَّهِ وَأَمَّ بِهِ قَوْمًا وَهُمْ يَرْضَوْنَ بِهِ , وَدَاعٍ يَدْعُو إِلَى الصَّلَوَاتِ الْخَمْسِ ابْتِغَاءَ وَجْهِ اللَّهِ , وَعَبْدٌ أَحْسَنَ فِيمَا بَيْنَهُ وَبَيْنَ رَبِّهِ وَفِيمَا بَيْنَهُ وَبَيْنَ مَوَالِيهِ",
+    "en": "Three persons will not be frightened by the greatest terror, and the reckoning will not touch them. They are on a hill of musk until the reckoning of creation is finished: a man who recited the Qur'an seeking the face of Allah and led people in prayer with it while they were pleased with him; a caller who calls to the five prayers seeking the face of Allah; and a slave who did well in what is between him and his Lord and in what is between him and his masters.",
+    "cite": "al-Tabarani, al-Mu'jam al-Saghir 1116"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 427
+     },
+     "quote": "[ضعيف] وعن ابن عمر ﵄ قال: قال رسول الله ﷺ:\n\"ثلاثة لا يهولُهم الفزع الأكبرُ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak isnad (Abu al-Yaqzan, through whom al-Tabarani's version also comes)",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 3773
+     },
+     "quote": "إسناده ضعيف. أبو اليقظان"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif (the short version)",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1986"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib (the short version)",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1986"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "No harm in its isnad",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 427
+     },
+     "quote": "رواه الطبراني في \"الأوسط\" و\"الصغير\" بإسناد لا بأس به"
+    }
+   ],
+   "verdict": "disputed",
+   "also": [
+    "Jami' al-Tirmidhi 1986 (short version)"
+   ]
+  },
+  "QUR-N313": {
+   "title": "Learning one verse is better than a hundred rak'ahs (Abu Dharr)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "219"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "219"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "219"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "219"
+     }
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan isnad",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 45
+     },
+     "quote": "رواه ابن ماجه بإسناد حسن"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "QUR-N314": {
+   "title": "The scholar over the worshipper (Abu Umamah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2685"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih gharib",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2685"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 141
+     },
+     "quote": "[حسن لغيره] وعن أبي أمامة الباهلي"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad that may be counted as hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 2504
+     },
+     "quote": "إسناده محتمل للتحسين"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2685"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Al-Albani also marks it sahih in Sahih al-Jami' 4213 (book 21659, pid 7662). Al-Arna'ut adds that the hadith of Abu al-Darda' (al-Tirmidhi 2682) supports it."
+  },
+  "QUR-N315": {
+   "title": "One jurist is harder on Satan than a thousand worshippers (Ibn 'Abbas)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "222"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "222"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Very Daif",
+     "norm": "very_weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "222"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "222"
+     }
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not authentic from the Prophet",
+     "norm": "fabricated",
+     "ref": {
+      "book": 7351,
+      "pid": 127
+     },
+     "quote": "هَذَا حَدِيثٌ لا يَصِحُّ عَنْ رَسُولِ اللَّهِ"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Weak isnad (Abu Hurayrah's version)",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 30
+     },
+     "quote": "من حَدِيث أبي هُرَيْرَة بِإِسْنَاد ضَعِيف"
+    }
+   ],
+   "verdict": "fabricated",
+   "also": [
+    "Jami' al-Tirmidhi 2681"
+   ],
+   "note": "Al-Albani calls the same hadith very weak in Da'if al-Targhib (book 179, pid 49) and fabricated in Da'if al-Jami' 3987."
+  },
+  "QUR-N316": {
+   "title": "Ten verses at night, and not among the neglectful (Abu Hurayrah)",
+   "source": {
+    "book": 2266,
+    "pid": 2092,
+    "ar": "مَنْ قَرَأَ عَشْرَ آيَاتٍ فِي لَيْلَةٍ لَمْ يُكْتَبْ مِنَ الْغَافِلِينَ",
+    "en": "Whoever recites ten verses in a night is not written among the neglectful.",
+    "cite": "al-Hakim, al-Mustadrak 2041"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 404
+     },
+     "quote": "صحيح لغيره] وفي رواية له [يعني الحاكم"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Agreed with al-Hakim that it is sahih by Muslim's conditions, as reported by al-Albani",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 1184
+     },
+     "quote": "صحيح على شرط مسلم \". ووافقه الذهبي"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Weak isnad",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 1731
+     },
+     "quote": "إسناده ضعيف لضعف مؤمل بن إسماعيل"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Sunan Abi Dawud 1398 (same meaning, from 'Abdullah ibn 'Amr)"
+   ],
+   "fidelity": "matches",
+   "note": "Al-Albani finds this chain weak (al-Sahihah 642) and accepts the text because of other reports. The same meaning comes from 'Abdullah ibn 'Amr in Abu Dawud 1398: \"Whoever stands [in prayer] with ten verses is not written among the neglectful.\" Al-Albani grades that sahih, al-Arna'ut hasan, and Zubair Ali Zai calls its isnad hasan. Al-Shathri's remark in book 333, pid 36870 is about Ibn 'Umar's own saying, a different route."
+  },
+  "QUR-N317": {
+   "title": "The five prayers and a hundred verses at night (Abu Hurayrah)",
+   "source": {
+    "book": 2266,
+    "pid": 1166,
+    "ar": "مَنْ حَافَظَ عَلَى هَؤُلَاءِ الصَّلَوَاتِ الْمَكْتُوبَاتِ لَمْ يُكْتَبْ مِنَ الْغَافِلِينَ، وَمَنْ قَرَأَ فِي لَيْلَةٍ مِائَةَ آيَةٍ كُتِبَ مِنَ الْقَانِتِينَ",
+    "en": "Whoever keeps to these prescribed prayers is not written among the neglectful, and whoever recites a hundred verses in a night is written among the devoutly obedient.",
+    "cite": "al-Hakim, al-Mustadrak 1160"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih isnad by the conditions of al-Bukhari and Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 1446,
+      "pid": 1827
+     },
+     "quote": "قال الألباني: إسناده صحيح على شرط الشيخين"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Agreed with al-Hakim that it is sahih by the conditions of al-Bukhari and Muslim, as reported by al-Albani",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 1201
+     },
+     "quote": "صحيح على شرط الشيخين \". ووافقه الذهبي"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Hasan through its routes and supporting reports; this isnad is weak",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 968
+     },
+     "quote": "حسن بطرقه وشواهده، وهذا إسناد ضعيف لاضطرابه"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Ibn Khuzaymah 1142"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"keeps to these prescribed prayers\".",
+   "note": "Uncertain point. Al-Daraqutni was asked about Abu Hurayrah's hadith on a hundred verses (al-'Ilal 1940, https://shamela.ws/book/9082/3420). He said that al-A'mash's students differ, one giving it as the Prophet's words and another as Ka'b's, and that the second \"is more correct\". He prefers one route and does not reject the meaning, and the part on the five prayers was not in the question. The part on a hundred verses is sound from 'Abdullah ibn 'Amr (Sunan Abi Dawud 1398, al-Albani sahih, al-Arna'ut hasan). It is not counted as a dissent. Al-Albani answers for this wording himself: \"it is as they said\", that is, sahih (al-Sahihah 657). What he grades weak is a different wording, in which a hundred verses only keep a person from being written among the neglectful (Da'if al-Jami' 5774; Da'if al-Targhib 375). Al-Shathri grades Abu Hurayrah's own saying on a hundred verses sahih (book 333, pid 36867)."
+  },
+  "QUR-N318": {
+   "title": "Jibril: the way out of the trials is the Book of Allah",
+   "source": {
+    "book": 12520,
+    "pid": 354,
+    "ar": "أَتَانِي جِبْرِيلُ فَقَالَ: يَا مُحَمَّدُ، إِنَّ أُمَّتَكَ مُخْتَلِفَةٌ بَعْدَكَ، فَقُلْتُ: فَأَيْنَ الْمَخْرَجُ يَا جِبْرِيلُ؟ قَالَ: كِتَابُ اللَّهِ، يَقْصِمُ اللَّهُ كُلَّ جَبَّارٍ، وَمَنِ اعْتَصَمَ بِهِ نَجَا، وَمَنْ تَرَكَهُ هَلَكَ، قَوْلٌ فَصْلٌ وَلَيْسَ بِالْهَزْلِ، لَا تَخْتَلِقُهُ الْأَلْسُنُ، وَلَا يَنْفَذُ عَنْ طُولِ الرَّدِّ، وَلَا تَفْنَى عَجَائِبُهُ، فِيهِ نَبَأُ مَنْ كَانَ قَبْلَكُمْ، وَخَبَرُ مَا هُوَ كَائِنٌ بَعْدَكُمْ",
+    "en": "Jibril came to me and said: Muhammad, your nation will fall into differences after you. I said: Then where is the way out, Jibril? He said: The Book of Allah. By it Allah breaks every tyrant; whoever holds fast to it is saved, and whoever leaves it is ruined. It is a decisive word and no jest. Tongues do not make up its like, it does not run out through much repetition, and its wonders do not end. In it is the account of those before you and the news of what will be after you.",
+    "cite": "Musnad Abi Ya'la 367 ('Ali)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very weak (Musnad Ahmad)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 12762,
+      "pid": 2510
+     },
+     "quote": "ضعيف جدا.\nأخرجه أحمد"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 75
+     },
+     "quote": "حم) عن علي.\n_________\n(ضعيف"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 354
+     },
+     "quote": "إسناده ضعيف"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "The book says that Ibn 'Abbas reported it. No report from him was found. Jami' al-Usul gives it from 'Umar or his son 'Abdullah without a chain (book 25800, pid 6456). The version with a chain is 'Ali's, cited here. Jami' al-Tirmidhi 2906, a similar hadith from 'Ali, is weak as well."
+  },
+  "QUR-N319": {
+   "title": "The house in which the Qur'an is recited (saying of Abu Hurayrah)",
+   "source": {
+    "book": 21795,
+    "pid": 4614,
+    "ar": "إِنَّ الْبَيْتَ لَيَتَّسِعُ عَلَى أَهْلِهِ وَتَحْضُرُهُ الْمَلَائِكَةُ وَتَهْجُرُهُ الشَّيَاطِينُ، وَيَكْثُرُ خَيْرُهُ أَنْ يُقْرَأَ فِيهِ الْقُرْآنُ، وَإِنَّ الْبَيْتَ لَيَضِيقُ عَلَى أَهْلِهِ وَتَهْجُرُهُ الْمَلَائِكَةُ، وَتَحْضُرُهُ الشَّيَاطِينُ، وَيَقِلُّ خَيْرُهُ أَنْ لَا يُقْرَأَ فِيهِ الْقُرْآنُ",
+    "en": "A house becomes spacious for its people, the angels attend it, the devils abandon it and its good increases, when the Qur'an is recited in it. And a house becomes cramped for its people, the angels abandon it, the devils attend it and its good grows less, when the Qur'an is not recited in it.",
+    "cite": "Sunan al-Darimi 3352"
+   },
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Sahih isnad, as the words of Abu Hurayrah",
+     "norm": "sahih",
+     "ref": {
+      "book": 21795,
+      "pid": 4614
+     },
+     "quote": "إسناده صحيح وهو موقوف على أبي هريرة"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 780"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "These are Abu Hurayrah's own words. Muslim 780 has from the Prophet that Satan runs away from the house in which Surah al-Baqarah is recited.",
+   "note": "Same report as QUR-N131 in batch QUR1. Al-Albani grades a version attributed to the Prophet weak (book 12762, pid 6233), and al-Shathri calls a second chain of the saying broken (book 333, pid 36798). Neither is the chain cited here."
+  },
+  "QUR-N320": {
+   "title": "Tranquillity and mercy come down on those who recite together (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "6853"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih al-Bukhari 3614"
+   ],
+   "fidelity": "differs",
+   "fidelity_note": "In this hadith the gathering is in one of the houses of Allah, that is, a mosque. In al-Bukhari 3614 a man recites Surah al-Kahf at home, and the Prophet says that tranquillity came down for the Qur'an."
+  },
+  "QUR-N321": {
+   "title": "Yahya's advice: reciting the Book is like a fort ('Ali)",
+   "source": {
+    "book": 12981,
+    "pid": 862,
+    "ar": "وَمَثَلُ ذَلِكَ كَمَثَلِ قَوْمٍ فِي حِصْنِهِمْ صَارَ إِلَيْهِمْ عَدُوُّهُمْ، وَقَدْ أَعَدُّوا فِي كُلِّ نَاحِيَةٍ مِنْ نَوَاحِي الْحِصْنِ قَوْمًا، فَلَيْسَ يَأْتِيهِمْ عَدُوُّهُمْ مِنْ نَاحِيَةٍ، إِلَّا وَبَيْنَ أَيْدِيهِمْ مَنْ يَدْرَءُوهُمْ عَنِ الْحِصْنِ، فَذَلِكَ مَثَلُ مَنْ يَقْرَأُ الْقُرْآنَ لَا يَزَالُ فِي أَحْصَنِ حِصْنٍ أَوْ فِي حِصْنٍ حَصِينٍ",
+    "en": "The likeness of that is people in their fort whose enemy comes to them, when they have placed men on every side of the fort. Whichever side their enemy comes from, there are men in front of them who drive them off from the fort. That is the likeness of one who recites the Qur'an: he remains in the best-guarded fort.",
+    "cite": "Musnad al-Bazzar 695"
+   },
+   "gradings": [
+    {
+     "who": "al-Haythami",
+     "grade": "Its narrators were declared reliable, except one whom he does not know",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 39
+     },
+     "quote": "وَرِجَالُهُ مُوَثَّقُونَ، إِلَّا شَيْخَ الْبَزَّارِ"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "Sound part: in the hadith of al-Harith al-Ash'ari (Jami' al-Tirmidhi 2863, al-Tirmidhi hasan sahih gharib, al-Albani sahih) Yahya tells the Children of Israel that the remembrance of Allah is like a fortress. That hadith does not speak of reading the Book, so it does not cover the book's sentence."
+  },
+  "QUR-N322": {
+   "title": "Al-Fatihah is a cure for every sickness ('Abd al-Malik ibn 'Umayr)",
+   "source": {
+    "book": 21795,
+    "pid": 4686,
+    "ar": "فِي فَاتِحَةِ الْكِتَابِ شِفَاءٌ مِنْ كُلِّ دَاءٍ",
+    "en": "In the Opening of the Book there is a cure for every sickness.",
+    "cite": "Sunan al-Darimi 3413"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 3933
+     },
+     "quote": "مرسلا.\n_________\n(ضعيف)"
+    },
+    {
+     "who": "al-Bayhaqi",
+     "grade": "Broken chain",
+     "norm": "weak",
+     "ref": {
+      "book": 10660,
+      "pid": 1752
+     },
+     "quote": "وهذا منقطع"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "The isnad is sound up to the Successor, but it is mursal",
+     "norm": "weak",
+     "ref": {
+      "book": 21795,
+      "pid": 4686
+     },
+     "quote": "إسناده صحيح غير أنه مرسل"
+    }
+   ],
+   "verdict": "weak",
+   "note": "'Abd al-Malik ibn 'Umayr is a Successor, not a Companion. Al-Bayhaqi adds that it supports what he quoted before it. Sound part: al-Fatihah was recited over a man who had been stung (QUR-N325)."
+  },
+  "QUR-N323": {
+   "title": "The greatest surah in the Qur'an (Abu Sa'id ibn al-Mu'alla)",
+   "source": {
+    "coll": "bukhari",
+    "num": "4474"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih al-Bukhari 4647",
+    "Sahih al-Bukhari 4703",
+    "Sahih al-Bukhari 5006"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source says that al-Fatihah is the seven often-repeated verses and the glorious Qur'an that the Prophet was given."
+  },
+  "QUR-N324": {
+   "title": "Nothing like it in the Torah, the Injil, the Zabur or the Qur'an (Ubayy ibn Ka'b, Abu Hurayrah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2875"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2875"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 13035
+     },
+     "quote": "عن أبي هريرة.\n[حكم الألباني]\n(صحيح)"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2875"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih hadith, hasan isnad",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 7388
+     },
+     "quote": "حديث صحيح، وهذا إسناد حسن كسابقه"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Musnad Ahmad 9345"
+   ],
+   "fidelity": "matches"
+  },
+  "QUR-N325": {
+   "title": "A Companion recites al-Fatihah over a man who was stung (Abu Sa'id al-Khudri)",
+   "source": {
+    "coll": "bukhari",
+    "num": "2276"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih al-Bukhari 5736",
+    "Sahih al-Bukhari 5737",
+    "Jami' al-Tirmidhi 2063"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source tells of one event. The man had been stung (al-Tirmidhi 2063 says by a scorpion). The Prophet approved of what they had done."
+  },
+  "QUR-N326": {
+   "title": "Al-Fatihah recited over a man who had lost his mind (the uncle of Kharijah ibn al-Salt)",
+   "source": {
+    "coll": "abudawud",
+    "num": "3896"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3896"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3896"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 333,
+      "pid": 28793
+     },
+     "quote": "حسن؛ خارجة بن الصلت صدوق"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan isnad",
+     "norm": "hasan",
+     "ref": {
+      "book": 1729,
+      "pid": 8984
+     },
+     "quote": "إسناده حسن، خارجة بن الصلت"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Sunan Abi Dawud 3901"
+   ],
+   "fidelity": "differs",
+   "fidelity_note": "The source is about one man who had lost his mind and was kept in chains. No report was found that speaks separately of a person \"suffering from fits\". The Prophet approved of this recitation."
+  },
+  "QUR-N327": {
+   "title": "Satan cried on four occasions",
+   "source": null,
+   "gradings": [
+    {
+     "who": "Ibn Rajab",
+     "grade": "Known as Mujahid's own words",
+     "norm": "supporting",
+     "ref": {
+      "book": 1151,
+      "pid": 415
+     },
+     "quote": "والمعروفُ هذا عن مجاهدٍ مِن قولِهِ؛ قالَ: رَنَّ إبليسُ أربعَ رنَّاتٍ"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "It is a saying of the Successor Mujahid (also book 10495, pid 1067), not a hadith. From the Companion Abu Hurayrah there is only that Satan cried when al-Fatihah was revealed (al-Tabarani, book 28171, pid 5055); al-Haythami says that its narrators are those of the Sahih (book 61, pid 1962), which is only supporting. That he \"threw dust on his head\" was not found."
+  },
+  "QUR-N328": {
+   "title": "Al-Sha'bi and Asas al-Qur'an",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched for the story in the library. Ibn Kathir only mentions, without a chain, that al-Sha'bi reported the name \"Asas al-Qur'an\" from Ibn 'Abbas (book 8473, pid 151)."
+  },
+  "QUR-N329": {
+   "title": "Good news of two lights (Ibn 'Abbas)",
+   "source": {
+    "coll": "muslim",
+    "num": "1877"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 806"
+   ],
+   "fidelity": "differs",
+   "fidelity_note": "In the source Jibril was sitting with the Prophet. It was Jibril who said that a gate of heaven had been opened that day for the first time, and that an angel had come down who had never come down before. The source says a gate of the sky, not of Jannah, and \"not given to any prophet before you\". The angel gave the greeting of peace and brought the news."
+  },
+  "QUR-N330": {
+   "title": "Yasin at the start of the day ('Ata' ibn Abi Rabah)",
+   "source": {
+    "book": 21795,
+    "pid": 4743,
+    "ar": "مَنْ قَرَأَ يس فِي صَدْرِ النَّهَارِ، قُضِيَتْ حَوَائِجُهُ",
+    "en": "Whoever recites Yasin at the beginning of the day, his needs are fulfilled.",
+    "cite": "Sunan al-Darimi 3461"
+   },
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Weak and mursal isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 21795,
+      "pid": 4743
+     },
+     "quote": "إسناده ضعيف مرسل"
+    }
+   ],
+   "verdict": "weak",
+   "note": "'Ata' is a Successor, not a Companion. A different saying of Ibn 'Abbas himself, that whoever recites Yasin in the morning is given ease for that day, is graded hasan by Husayn Salim Asad (Sunan al-Darimi 3462, book 21795, pid 4744). The book does not quote it."
+  },
+  "QUR-N331": {
+   "title": "Yasin is the heart of the Qur'an (Anas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2887"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2887"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 1663,
+      "pid": 1935
+     },
+     "quote": "الدارمي ت) عن أنس.\n_________\n(موضوع"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2887"
+     }
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "QUR-N332": {
+   "title": "Taha and Yasin recited before creation (Abu Hurayrah)",
+   "source": {
+    "book": 21795,
+    "pid": 4738,
+    "ar": "إِنَّ اللَّهَ ﵎ قَرَأَ طه وْ يس قَبْلَ أَنْ يَخْلُقَ السَّمَاوَاتِ وَالْأَرْضَ بِأَلْفِ عَامٍ، فَلَمَّا سَمِعَتِ الْمَلَائِكَةُ الْقُرْآنَ، قَالَتْ: طُوبَى لِأُمَّةٍ يَنْزِلُ هَذَا عَلَيْهَا، وَطُوبَى لِأَجْوَافٍ تَحْمِلُ هَذَا، وَطُوبَى لِأَلْسِنَةٍ تَتَكَلَّمُ بِهَذَا",
+    "en": "Allah recited Taha and Yasin a thousand years before He created the heavens and the earth. When the angels heard the Qur'an they said: Blessed is a nation to whom this will come down, blessed are the bodies that will carry it, and blessed are the tongues that will speak it.",
+    "cite": "Sunan al-Darimi 3457"
+   },
+   "gradings": [
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 882,
+      "pid": 107
+     },
+     "quote": "هَذَا حَدِيثٌ مَوْضُوعٌ"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Munkar",
+     "norm": "very_weak",
+     "ref": {
+      "book": 10906,
+      "pid": 6940
+     },
+     "quote": "هَذَا حَدِيْثٌ مُنْكَرٌ"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Very weak isnad",
+     "norm": "very_weak",
+     "ref": {
+      "book": 21795,
+      "pid": 4738
+     },
+     "quote": "إسناده ضعيف جدا"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 885
+     },
+     "quote": "من حَدِيث أبي هُرَيْرَة بِسَنَد ضَعِيف"
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "QUR-N333": {
+   "title": "Yasin for the face of Allah brings forgiveness, so recite it over your dead (Ma'qil ibn Yasar)",
+   "source": {
+    "book": 10660,
+    "pid": 1803,
+    "ar": "مَن قرأ يَس ابتغاء وجه الله ﷿ غُفر له ما تقدَّم مِن ذنبه فاقرءوها عند موتاكم",
+    "en": "Whoever recites Yasin seeking the face of Allah, his earlier sins are forgiven. So recite it over your dead.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 2231"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 5729
+     },
+     "quote": "هب) عن معقل بن يسار.\n_________\n(ضعيف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif (the wording \"Recite Yasin over your dead\")",
+     "norm": "weak",
+     "ref": {
+      "book": 22592,
+      "pid": 818
+     },
+     "quote": "ضعيف.\nأخرجه أبو داود"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak isnad (the wording \"Recite Yasin over your dead\")",
+     "norm": "weak",
+     "ref": {
+      "book": 1729,
+      "pid": 4369
+     },
+     "quote": "إسناده ضعيف لجهالة أبي عثمان"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Unknown narrators (the wording \"Recite Yasin over your dead\")",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 12688
+     },
+     "quote": "مجهول؛ لجهالة أبي عثمان وأبيه"
+    }
+   ],
+   "verdict": "weak",
+   "also": [
+    "Sunan Abi Dawud 3121 (second sentence)"
+   ],
+   "note": "Ibn Hibban included short versions of each half in his Sahih (2574 and 3002), and Ibn Kathir calls the isnad of a related hadith of Abu Hurayrah on Yasin and al-Dukhan at night jayyid (book 8473, pid 3466). Al-Albani and Husayn Salim Asad grade those versions weak too (book 641, pid 5233; book 21795, pid 4742), so the first sentence would at best be disputed."
+  },
+  "QUR-N334": {
+   "title": "\"I wish that it were in the heart of every person of my nation\" (Yasin, Ibn 'Abbas)",
+   "source": null,
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 10118
+     },
+     "quote": "ضعيف.\nأخرجه البزار"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Weak: it has Ibrahim ibn al-Hakam ibn Aban",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 2106
+     },
+     "quote": "وَفِيهِ إِبْرَاهِيمُ بْنُ الْحَكَمِ بْنِ أَبَانٍ وَهُوَ ضَعِيفٌ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Al-Haythami's words are about the same chain with \"Tabarak\" in place of Yasin."
+  },
+  "QUR-N335": {
+   "title": "Whoever keeps reciting Yasin every night dies a martyr (Anas)",
+   "source": {
+    "book": 28171,
+    "pid": 7338,
+    "ar": "مِنْ دَاوَمَ عَلَى قِرَاءَةِ يس كُلَّ لَيْلَةٍ، ثُمَّ مَاتَ، مَاتَ شَهِيدًا",
+    "en": "Whoever keeps reciting Yasin every night and then dies, dies a martyr.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 7018"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 10754
+     },
+     "quote": "موضوع.\nرواه أبو الشيخ"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "It has Sa'id ibn Musa al-Azdi, who is a liar",
+     "norm": "fabricated",
+     "ref": {
+      "book": 61,
+      "pid": 2076
+     },
+     "quote": "وَفِيهِ سَعِيدُ بْنُ مُوسَى الْأَزْدِيُّ وَهُوَ كَذَّابٌ"
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "QUR-N336": {
+   "title": "Yasin in hunger, when lost, at childbirth and at death",
+   "source": {
+    "book": 10660,
+    "pid": 1807,
+    "ar": "ومن قرأ يس غفر له ومن قرأها وهو جائع شبع ومن قرأها وهو ضال هدي، ومن قرأها وله ضالة وجدها، ومن قرأها عند طعام خاف قلته كفاه، ومن قرأها عند ميت هون عليه، ومن قرأها عند امرأة عسر عليها ولدها يسر عليها",
+    "en": "Whoever recites Yasin is forgiven. Whoever recites it when hungry is satisfied. Whoever recites it when lost is guided. Whoever recites it when he has lost an animal finds it. Whoever recites it over food that he fears is too little, it is enough for him. Whoever recites it beside a dying person, it is made easy for him. Whoever recites it beside a woman whose childbirth is hard, it is made easy for her.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 2239 (saying of Abu Qilabah)"
+   },
+   "gradings": [
+    {
+     "who": "al-Bayhaqi",
+     "grade": "Reached us as the words of Abu Qilabah, a senior Successor, \"if it is authentic from him\"",
+     "norm": "supporting",
+     "ref": {
+      "book": 10660,
+      "pid": 1808
+     },
+     "quote": "هذا نقل إلينا بهذا الإسناد من قول أبي قلابة وكان من كبار التابعين ولا يقوله إن صح ذلك عنه إلا بلاغًا"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "The book calls it a hadith. It is a saying of the Successor Abu Qilabah. A similar text given as the Prophet's words to 'Ali has a liar in its chain (al-Shawkani, book 2671, pid 313)."
+  },
+  "QUR-N337": {
+   "title": "Al-Waqi'ah every night keeps want away (Ibn Mas'ud and his daughters)",
+   "source": {
+    "book": 13136,
+    "pid": 1220,
+    "ar": "أَمَرْتُ بَنَاتِي أَنْ يَقْرَأْنَ كُلَّ لَيْلَةٍ سُورَةَ الْوَاقِعَةِ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ: «مَنْ قَرَأَ كُلَّ لَيْلَةٍ - أَوْ قَالَ فِي كُلِّ لَيْلَةٍ - سُورَةَ الْوَاقِعَةِ لَمْ تُصِبْهُ فَاقَةٌ أَبَدًا",
+    "en": "I have told my daughters to recite Surah al-Waqi'ah every night, for I heard the Messenger of Allah say: Whoever recites Surah al-Waqi'ah every night - or he said, in every night - want will never touch him.",
+    "cite": "Ahmad ibn Hanbal, Fada'il al-Sahabah 1247"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 509
+     },
+     "quote": "ضعيف.\nأخرجه الحارث بن أبي أسامة"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak hadith",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 2490
+     },
+     "quote": "قلنا: هو حديث ضعيف"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 1236
+     },
+     "quote": "بِسَنَد ضَعِيف"
+    },
+    {
+     "who": "Ahmad ibn Hanbal",
+     "grade": "Munkar, as quoted by Ibn al-Jawzi",
+     "norm": "weak",
+     "ref": {
+      "book": 7351,
+      "pid": 104
+     },
+     "quote": "هَذَا حَدِيثٌ مُنْكَرٌ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The command to his daughters is part of the same report."
+  },
+  "QUR-N338": {
+   "title": "Al-Waqi'ah is the surah of wealth; teach it to your children (Anas)",
+   "source": null,
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 8135
+     },
+     "quote": "ضعيف. أخرجه الديلمي"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The wording \"teach it to your children\" is quoted from Ibn Marduyah by al-'Ajluni (book 9576, pid 542), without a grade. Al-Albani grades the version \"teach your women\". It is weak in Da'if al-Jami' too (book 1663, pid 3717)."
+  },
+  "QUR-N339": {
+   "title": "A surah of thirty verses intercedes for its reader (Abu Hurayrah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "1400"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1400"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan Lighairihi",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1400"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1400"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2891"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ"
+    }
+   ],
+   "verdict": "hasan",
+   "also": [
+    "Jami' al-Tirmidhi 2891",
+    "Sunan Ibn Majah 3786"
+   ],
+   "fidelity": "matches",
+   "note": "ZIK-N144 in batch ZIK1 is the same hadith in al-Hakim's wording."
+  },
+  "QUR-N340": {
+   "title": "\"I wish that it were in the heart of every believer\" (Tabarak, Ibn 'Abbas)",
+   "source": {
+    "book": 2266,
+    "pid": 2127,
+    "ar": "وَدِدْتُ أَنَّهَا فِي قَلْبِ كُلِّ مُؤْمِنٍ» - يَعْنِي تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ",
+    "en": "I wish that it were in the heart of every believer - meaning \"Blessed is He in whose Hand is the dominion\".",
+    "cite": "al-Hakim, al-Mustadrak 2076"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 12762,
+      "pid": 6309
+     },
+     "quote": "ضعيف جداً\nأخرجه السراج"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Its narrator Hafs is feeble, as quoted by al-Albani",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 6309
+     },
+     "quote": "وأما الذهبي فره بقوله:\n\"قلت: حفص واه"
+    },
+    {
+     "who": "al-Hakim",
+     "grade": "Sahih isnad according to the Yemenis",
+     "norm": "supporting",
+     "ref": {
+      "book": 2266,
+      "pid": 2127
+     },
+     "quote": "هَذَا إِسْنَادٌ عِنْدَ الْيَمَانِيَيْنِ صَحِيحٌ"
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "QUR-N341": {
+   "title": "Tabarak and al-Sajdah between Maghrib and 'Isha are like Laylat al-Qadr",
+   "source": {
+    "book": 333,
+    "pid": 36514,
+    "ar": "من قرأ: ﴿الم تَنْزِيلُ﴾ السجدة و ﴿تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ﴾ كان (له) (^١) مثل أجر ليلة القدر",
+    "en": "Whoever recites \"Alif Lam Mim. The sending down\" (al-Sajdah) and \"Blessed is He in whose Hand is the dominion\" has the like of the reward of Laylat al-Qadr.",
+    "cite": "Ibn Abi Shaybah, al-Musannaf (ed. al-Shathri) 31805 (saying of Tawus)"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "The nearest report is this saying of the Successor Tawus, without a grading and without \"between Maghrib and 'Isha\". The book calls it a hadith."
+  },
+  "QUR-N342": {
+   "title": "Tabarak and al-Sajdah bring seventy rewards",
+   "source": {
+    "book": 21795,
+    "pid": 4732,
+    "ar": "مَنْ قَرَأَ تَنْزِيلُ السَّجْدَةَ، وََ تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، كُتِبَ لَهُ سَبْعُونَ حَسَنَةً، وَحُطَّ عَنْهُ بِهَا سَبْعُونَ سَيِّئَةً، وَرُفِعَ لَهُ بِهَا سَبْعُونَ دَرَجَةً",
+    "en": "Whoever recites \"The sending down\" (al-Sajdah) and \"Blessed is He in whose Hand is the dominion, and He has power over all things\", seventy good deeds are written for him, seventy bad deeds are removed from him by it, and he is raised by it seventy degrees.",
+    "cite": "Sunan al-Darimi 3452 (saying of Ka'b)"
+   },
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Sahih isnad, as the words of Ka'b",
+     "norm": "supporting",
+     "ref": {
+      "book": 21795,
+      "pid": 4732
+     },
+     "quote": "إسناده صحيح وهو موقوف على كعب"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Authentic only as the words of the Successor Abu al-Zubayr",
+     "norm": "supporting",
+     "ref": {
+      "book": 1341,
+      "pid": 435
+     },
+     "quote": "صحيح من قول أبي الزبير، فهو مقطوع موقوف"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "An unseen reward that is known only from Successors. The book does not say whose words they are and places them right after \"According to a hadith\". They do not go back to the Prophet or to a Companion, so nothing authenticates the promise itself."
+  },
+  "QUR-N343": {
+   "title": "Surah al-Mulk heard from a grave (Ibn 'Abbas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2890"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2890"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 441
+     },
+     "quote": "[ضعيف] وروي عن ابن عباس"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2890"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 1363,
+      "pid": 2659
+     },
+     "quote": "إسناده ضعيف لضعف عمرو بن مالك النكري"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The online copy of al-Tirmidhi reads \"hasan gharib\" here. Al-Arna'ut's edition, al-Mundhiri (book 179, pid 441) and Ibn Kathir (book 8473, pid 4220) all quote only \"gharib\", so it is not counted as an acceptance. Sound part: Surah al-Mulk protects from the punishment of the grave (Ibn Mas'ud, ZIK-N143 in batch ZIK1)."
+  },
+  "QUR-N344": {
+   "title": "The Prophet did not sleep until he had recited al-Sajdah and al-Mulk (Jabir)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2892"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 1074
+     },
+     "quote": "(تبارك الذي بيده\nالملك) * \".\nصحيح. أخرجه الترمذي"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih hadith, weak isnad",
+     "norm": "sahih",
+     "ref": {
+      "book": 1363,
+      "pid": 2660
+     },
+     "quote": "حديث صحيح، وهذا إسناد ضعيف، لضعف ليث بن أبي سليم"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2892"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 36512
+     },
+     "quote": "ضعيف؛ لضعف ليث"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 21795,
+      "pid": 4734
+     },
+     "quote": "إسناده ضعيف لضعف ليث"
+    }
+   ],
+   "verdict": "disputed",
+   "also": [
+    "al-Adab al-Mufrad 1207"
+   ],
+   "note": "Al-Albani and al-Arna'ut accept the text through a second route. Al-Shathri and Husayn Salim Asad speak only of Layth's chain. Zubair Ali Zai rejects the hadith and says that Abu al-Zubayr did not state that he heard it, which touches the second route as well (https://en.tohed.com/hadith/tirmidhi/2892/). No sound report with the same meaning was found. The dataset's \"Daif Maqtu\" from al-Albani belongs to the saying of Tawus at the end of al-Tirmidhi's entry, not to Jabir's hadith."
+  },
+  "QUR-N345": {
+   "title": "The best act: finishing and starting again (al-hall al-murtahil, Ibn 'Abbas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2948"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Its isnad is not strong",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2948"
+     },
+     "quote": "وَإِسْنَادُهُ لَيْسَ بِالْقَوِيِّ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif Isnaad",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2948"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 2581
+     },
+     "quote": "ضعيف.\nأخرجه الترمذي"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2948"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 1363,
+      "pid": 2708
+     },
+     "quote": "إسناده ضعيف، صالح المري"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "QUR-N346": {
+   "title": "Keep refreshing the Qur'an, for it escapes faster than camels (Abu Musa)",
+   "source": {
+    "coll": "bukhari",
+    "num": "5033"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 791"
+   ],
+   "fidelity": "matches"
+  },
+  "QUR-N347": {
+   "title": "No sin greater than forgetting a surah or verse of the Qur'an (Anas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2916"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2916"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 1446,
+      "pid": 2083
+     },
+     "quote": "قال الألباني: إسناده ضعيف"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2916"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 117359,
+      "pid": 475
+     },
+     "quote": "إسناده ضعيف، ابن جريج"
+    }
+   ],
+   "verdict": "weak",
+   "also": [
+    "Sunan Abi Dawud 461"
+   ],
+   "note": "Husayn Salim Asad calls its isnad in Abu Ya'la very weak (book 12520, pid 4299)."
+  },
+  "QUR-N348": {
+   "title": "Whoever forgets the Qur'an meets Allah as a leper (Sa'd ibn 'Ubadah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "1474"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1474"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1474"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1474"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Unknown narrators",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 36762
+     },
+     "quote": "مجهول؛ لإبهام أحد رواته"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "QUR-N349": {
+   "title": "Whoever recites the Qur'an to eat from people has a face of bone (Buraydah)",
+   "source": {
+    "book": 10660,
+    "pid": 1905,
+    "ar": "من قرأ القُرآن يتأكّل به النَّاس جاء يوم القيامة ووجهُه عظم ليس عليه لحمٌ",
+    "en": "Whoever recites the Qur'an in order to eat from people by it will come on the Day of Resurrection with a face of bone that has no flesh on it.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 2384"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 1663,
+      "pid": 5707
+     },
+     "quote": "هب) عن بريدة.\n_________\n(موضوع"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "Known as a saying of the Successor Zadhan (book 333, pid 9040). Ibn al-Jawzi includes it in his book of defective hadiths (book 7351, pid 109)."
+  },
+  "QUR-N350": {
+   "title": "\"Recite, all of it is good\": people who will straighten the Qur'an like an arrow (Jabir)",
+   "source": {
+    "coll": "abudawud",
+    "num": "830"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "830"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih isnad by the conditions of Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 25881,
+      "pid": 1305
+     },
+     "quote": "إسناده صحيح على شرط مسلم"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "830"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih isnad",
+     "norm": "sahih",
+     "ref": {
+      "book": 117359,
+      "pid": 743
+     },
+     "quote": "إسناده صحيح. خالد: هو ابن عبد الله الطحان"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The words \"We read the Qur'an\" and \"There are amongst us Arabs as well as non-Arabs\" are Jabir's description of the scene, not words of the Prophet. The Prophet came to them and said: \"Recite, for all of it is good.\" The source ends: they will hasten it and not delay it, meaning that they want its reward now and not in the Hereafter. The words in brackets are the author's.",
+   "note": "Husayn Salim Asad's \"weak isnad\" (book 12520, pid 2250) is about the chain of Usamah ibn Zayd in Abu Ya'la, and al-Shathri's \"mursal\" (book 333, pid 36772) about Ibn al-Munkadir's report without Jabir. Both are different routes."
+  },
+  "QUR-N351": {
+   "title": "Ubayy ibn Ka'b and the bow",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "2158"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 22592,
+      "pid": 1811
+     },
+     "quote": "صحيح.\nأخرجه ابن ماجه (٢١٥٨)"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "2158"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "2158"
+     }
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not authentic",
+     "norm": "weak",
+     "ref": {
+      "book": 7351,
+      "pid": 73
+     },
+     "quote": "هَذَا حَدِيثٌ لا يَصِحُّ وَأَبُو عُبَيْدَةَ"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The similar hadith of 'Ubadah ibn al-Samit is graded sound (QUR-N352)."
+  },
+  "QUR-N352": {
+   "title": "'Ubadah ibn al-Samit: a live coal between your shoulders",
+   "source": {
+    "coll": "abudawud",
+    "num": "3417"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3417"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3417"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3417"
+     }
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 5958
+     },
+     "quote": "٥٥٢٧ - صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says: \"A live coal between your shoulders which you have put on\", or \"hung on\". The gift was a bow, from a man whom 'Ubadah had taught the Qur'an.",
+   "note": "Accepted, but the book's sentence begins \"A similar incident\" and cannot be understood without the removed story of Ubayy. Al-Shathri's and Ibn al-Jawzi's criticism is of the other route, through al-Aswad ibn Tha'labah (QUR-N353). Al-Bayhaqi says that the hadith is reported from 'Ubadah ibn Nusayy in differing ways and that the hadiths of Ibn 'Abbas and Abu Sa'id have sounder chains (book 7861, pid 13465); that is a preference, not a rejection."
+  },
+  "QUR-N353": {
+   "title": "'Ubadah ibn al-Samit: a necklace of fire",
+   "source": {
+    "coll": "abudawud",
+    "num": "3416"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3416"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3416"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan hadith, weak isnad",
+     "norm": "hasan",
+     "ref": {
+      "book": 98138,
+      "pid": 1510
+     },
+     "quote": "حديث حسن، وهذا إسناد ضعيف"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not authentic from the Prophet",
+     "norm": "weak",
+     "ref": {
+      "book": 7351,
+      "pid": 73
+     },
+     "quote": "هَذَا حَدِيثٌ لا يَصِحُّ عَنْ رَسُولِ اللَّهِ"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Unknown narrator",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 25205
+     },
+     "quote": "مجهول؛ لجهالة الأسود بن ثعلبة"
+    }
+   ],
+   "verdict": "disputed",
+   "also": [
+    "Sunan Ibn Majah 2157"
+   ]
+  }
+ },
+ "blocks": {
+  "QUR-0197": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0198": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N301"
+    ]
+   }
+  ],
+  "QUR-0199": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "QUR-N301"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0200": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "17:79",
+    "note": "The words \"in Tahajjud salaah\" explain the Arabic. The verse calls it an extra prayer for the Prophet."
+   }
+  ],
+  "QUR-0201": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "76:26"
+   }
+  ],
+  "QUR-0202": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "3:113",
+    "note": "This is the end of the verse. It speaks of an upright group among the People of the Book."
+   }
+  ],
+  "QUR-0203": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "QUR-N302",
+     "QUR-N303"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "QUR-N303"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "QUR-N304"
+    ]
+   }
+  ],
+  "QUR-0204": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N305"
+    ]
+   }
+  ],
+  "QUR-0205": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N306"
+    ]
+   }
+  ],
+  "QUR-0206": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N307"
+    ]
+   }
+  ],
+  "QUR-0207": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0208": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N308"
+    ]
+   }
+  ],
+  "QUR-0209": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N309"
+    ]
+   }
+  ],
+  "QUR-0210": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0211": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N310"
+    ]
+   }
+  ],
+  "QUR-0212": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N310"
+    ]
+   }
+  ],
+  "QUR-0213": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "QUR-N311"
+    ],
+    "note": "The hadith under this heading is removed. Only a scholar's advice remains, so a \"Hadith\" heading would mislead."
+   }
+  ],
+  "QUR-0214": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N311"
+    ]
+   }
+  ],
+  "QUR-0215": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N311"
+    ]
+   }
+  ],
+  "QUR-0216": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0217": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0218": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N312"
+    ]
+   }
+  ],
+  "QUR-0219": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N312"
+    ]
+   }
+  ],
+  "QUR-0220": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0221": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N313"
+    ]
+   }
+  ],
+  "QUR-0222": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "QUR-N314"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "QUR-N314"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "QUR-N315"
+    ]
+   }
+  ],
+  "QUR-0223": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0224": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N316"
+    ]
+   }
+  ],
+  "QUR-0225": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N316"
+    ]
+   }
+  ],
+  "QUR-0226": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0227": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N317"
+    ]
+   }
+  ],
+  "QUR-0228": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0229": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N318"
+    ]
+   }
+  ],
+  "QUR-0230": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "QUR-N318"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "QUR-N319",
+     "QUR-N320"
+    ]
+   }
+  ],
+  "QUR-0231": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N321"
+    ]
+   }
+  ],
+  "QUR-0232": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0233": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0234": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0235": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0236": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "QUR-N322"
+    ]
+   }
+  ],
+  "QUR-0237": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N322"
+    ]
+   }
+  ],
+  "QUR-0238": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2-6",
+    "role": "narration",
+    "needs": [
+     "QUR-N323"
+    ]
+   }
+  ],
+  "QUR-0239": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "8:24",
+    "needs": [
+     "QUR-N323"
+    ],
+    "note": "The book quotes the first part of the verse."
+   }
+  ],
+  "QUR-0240": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N323"
+    ]
+   }
+  ],
+  "QUR-0241": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0242": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N324"
+    ]
+   }
+  ],
+  "QUR-0243": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "QUR-N322"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "QUR-N322"
+    ],
+    "note": "Goes with sentence 1: it continues the claim that al-Fatihah cures all sicknesses, and \"its\" refers back to it."
+   },
+   {
+    "s": "3-4",
+    "role": "narration",
+    "needs": [
+     "QUR-N325",
+     "QUR-N326"
+    ]
+   }
+  ],
+  "QUR-0244": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N327"
+    ]
+   }
+  ],
+  "QUR-0245": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N328"
+    ]
+   }
+  ],
+  "QUR-0246": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "No report was found that al-Fatihah is recited seven times for toothache, headache and stomach pain. In Jami' al-Tirmidhi 2063 it is recited seven times over a man stung by a scorpion, which is a different case. The book gives no source."
+   }
+  ],
+  "QUR-0247": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N329"
+    ]
+   }
+  ],
+  "QUR-0248": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "That these two passages will travel in front of their readers on the Day of Resurrection is an unseen matter, and no narration was found for it."
+   }
+  ],
+  "QUR-0249": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0250": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0251": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N330"
+    ]
+   }
+  ],
+  "QUR-0252": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N331"
+    ]
+   }
+  ],
+  "QUR-0253": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N332"
+    ]
+   }
+  ],
+  "QUR-0254": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N333"
+    ]
+   }
+  ],
+  "QUR-0255": [
+   {
+    "s": "1",
+    "drop": "unsourced",
+    "why": "No source was found for the names Rafi'ah and Khafidah. The nearest report gives Yasin other names, and al-Albani calls it very weak (al-Da'ifah, book 12762, page id 4397)."
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "QUR-N334"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "QUR-N335"
+    ]
+   }
+  ],
+  "QUR-0256": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N336"
+    ]
+   }
+  ],
+  "QUR-0257": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0258": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0259": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N337"
+    ]
+   }
+  ],
+  "QUR-0260": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N337"
+    ]
+   }
+  ],
+  "QUR-0261": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "QUR-N338"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "QUR-N338"
+    ]
+   }
+  ],
+  "QUR-0262": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N337"
+    ]
+   }
+  ],
+  "QUR-0263": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0264": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0265": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N339"
+    ]
+   }
+  ],
+  "QUR-0266": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N340"
+    ]
+   }
+  ],
+  "QUR-0267": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "QUR-N341"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "QUR-N342"
+    ]
+   }
+  ],
+  "QUR-0268": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N343"
+    ]
+   }
+  ],
+  "QUR-0269": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N344"
+    ]
+   }
+  ],
+  "QUR-0270": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0271": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N345"
+    ]
+   }
+  ],
+  "QUR-0272": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N345"
+    ]
+   }
+  ],
+  "QUR-0273": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N345"
+    ]
+   }
+  ],
+  "QUR-0274": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0275": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N346"
+    ]
+   }
+  ],
+  "QUR-0276": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N346"
+    ]
+   }
+  ],
+  "QUR-0277": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "QUR-N347",
+     "QUR-N348"
+    ]
+   },
+   {
+    "s": "4-5",
+    "role": "narration",
+    "needs": [
+     "QUR-N347"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "narration",
+    "needs": [
+     "QUR-N348"
+    ]
+   }
+  ],
+  "QUR-0278": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0279": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0280": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N349"
+    ]
+   }
+  ],
+  "QUR-0281": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "QUR-N349"
+    ]
+   },
+   {
+    "s": "2-6",
+    "role": "narration",
+    "needs": [
+     "QUR-N350"
+    ]
+   }
+  ],
+  "QUR-0282": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N349"
+    ]
+   }
+  ],
+  "QUR-0283": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0284": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N351"
+    ]
+   }
+  ],
+  "QUR-0285": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "QUR-N351",
+     "QUR-N352"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "QUR-N351",
+     "QUR-N353"
+    ]
+   }
+  ],
+  "QUR-0286": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ]
+ }
+}

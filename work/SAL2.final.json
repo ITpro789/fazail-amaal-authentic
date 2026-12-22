@@ -243,20 +243,10 @@
       "pid": 113
      },
      "quote": "إسناده حسن\".\nوهو كما قال رحمه الله تعالى"
-    },
-    {
-     "who": "Sa'd al-Shathri",
-     "grade": "Unknown narrator (Ibn Abi Shaybah's own chain, not the one cited here)",
-     "norm": "supporting",
-     "ref": {
-      "book": 333,
-      "pid": 42702
-     },
-     "quote": "مجهول؛ أخرجه هناد في الزهد (٩٥١"
     }
    ],
    "verdict": "hasan",
-   "note": "Every route has a break or a weak narrator. Al-Albani accepts this one sentence because the routes support each other, and al-Mundhiri agreed that the chain is hasan. Al-Shathri's remark is about Ibn Abi Shaybah's chain, in which an unnamed man reports from Muhammad b. Wasi' that Abu al-Darda' said this to his son. He says nothing against the text. What al-Daraqutni and Ibn al-Jawzi criticised is the promise that follows it (SAL-N209, book 7351 page id 414), which stays removed.",
+   "note": "Every route has a break or a weak narrator. Al-Daraqutni said that in Muhammad b. Wasi's report of this letter the broken form is the correct one (quoted by al-Albani, book 12762 page id 10450). Al-Albani agreed and therefore rejected the promise that follows in the letter (SAL-N209), but he accepted this one sentence, because a second chain, from Abu 'Uthman, also has it. Al-Mundhiri agreed that the chain is hasan. Al-Shathri's remark, an unknown narrator (book 333 page id 42702), is about Ibn Abi Shaybah's chain, in which Abu al-Darda' says this to his son.",
    "fidelity": "minor",
    "fidelity_note": "The source says \"let the mosque be your home\" and \"the mosque is the home of every God-fearing person\". The book says \"spend most of your time in the masjid\" and \"the masjid is the place of the pious\". In some versions it is Salman who writes to Abu al-Darda'."
   },
@@ -644,7 +634,7 @@
     "book": 10660,
     "pid": 2002,
     "ar": "جاء علي إلى النبي ﷺ فقال: يا نبى الله، ادفع إلينا خادمًا. قال: \"اذهب فإن في البيت ثلاثة، فخذ أحد الثلاثة\" فقال: يا نبي الله، اختر لي. قال: \"اختر لنفسك\" قال يا نبي الله اختر لي. قال: \"اختر لنفسك\" قال: يا رسول الله، اختر لي. قال: \"اذهب، فإن في البيت ثلاثة، منهم غلام قد صلى فخذه، ولا تضربه فإنا قد نهينا عن ضرب أهل الصلاة",
-    "en": "'Ali came to the Prophet (peace be upon him) and said, \"Prophet of Allah, give us a servant.\" He said, \"Go, there are three in the house. Take one of the three.\" He said, \"Prophet of Allah, choose for me.\" He said, \"Choose for yourself.\" ... He said, \"Go. There are three in the house, and among them is a boy who has prayed. Take him, and do not strike him, for we have been forbidden to strike those who pray.\"",
+    "en": "'Ali came to the Prophet (peace be upon him) and said, \"Prophet of Allah, give us a servant.\" He said, \"Go, there are three in the house. Take one of the three.\" He said, \"Prophet of Allah, choose for me.\" He said, \"Choose for yourself.\" He said, \"Prophet of Allah, choose for me.\" He said, \"Choose for yourself.\" He said, \"Messenger of Allah, choose for me.\" He said, \"Go. There are three in the house, and among them is a boy who has prayed. Take him, and do not strike him, for we have been forbidden to strike those who pray.\"",
     "cite": "al-Bayhaqi, Shu'ab al-Iman 4/293 (Abu Umamah)"
    },
    "also": [
@@ -715,7 +705,7 @@
    "source": {
     "book": 9442,
     "pid": 5998,
-    "ar": "إنّ للمساجدِ أوتاداً، الملائكةُ جلساؤُهم، إن غابُوا يفتقدُونهم، وإن مرضُوا عادُوهم، وإن كانُوا في حاجة أعانُوهم. وقال: جليسُ المسجدِ على ثلاثِ خصالٍ: أخٍ مستفادٍ، أو كلمةِ حكمةٍ، أو رحمةٍ مُنتَظرةٍ",
+    "ar": "إنّ للمساجدِ أوتاداً، الملائكةُ جلساؤُهم، إن غابُوا يفتقدُونهم، وإن مرضُوا عادُوهم، وإن كانُوا في حاجة أعانُوهم",
     "en": "The mosques have pegs. The angels are their companions. If they are absent the angels miss them, if they are ill the angels visit them, and if they are in need the angels help them.",
     "cite": "Musnad Ahmad 9424 (Abu Hurayrah), quoted in al-Albani, al-Sahihah 3401"
    },
@@ -742,20 +732,10 @@
       "pid": 7436
      },
      "quote": "إسناده ضعيف، ابن لهيعة -وهو عبد الله- سيئ الحفظ"
-    },
-    {
-     "who": "al-Dhahabi",
-     "grade": "On the conditions of al-Bukhari and Muslim, as the words of 'Abdullah b. Salam",
-     "norm": "supporting",
-     "ref": {
-      "book": 2266,
-      "pid": 3645
-     },
-     "quote": "٣٥٠٧ - على شرط البخاري ومسلم"
     }
    ],
    "verdict": "disputed",
-   "note": "The book calls this a hadith. As words of the Prophet it is found only in Musnad Ahmad 9424, through Ibn Lahi'ah. Al-Albani accepts it, and al-Arna'ut calls the chain weak and cites only a mursal report beside it. As the words of the Companion 'Abdullah b. Salam it is sound, but the book does not name him."
+   "note": "The book calls this a hadith. As words of the Prophet it is found only in Musnad Ahmad 9424, through Ibn Lahi'ah. Al-Albani accepts it, and al-Arna'ut calls the chain weak and cites only a mursal report beside it. As the words of the Companion 'Abdullah b. Salam it is sound (al-Mustadrak 3507; al-Dhahabi: on the conditions of al-Bukhari and Muslim, book 2266 page id 3645), but the book does not name him."
   },
   "SAL-N228": {
    "title": "Prayer in congregation is twenty-five times better, with a reward for every step",
@@ -1218,21 +1198,11 @@
       "coll": "ibnmajah",
       "num": "780"
      }
-    },
-    {
-     "who": "Ibn al-Jawzi",
-     "grade": "Unknown narrators, about the chain from Buraydah",
-     "norm": "supporting",
-     "ref": {
-      "book": 7351,
-      "pid": 411
-     },
-     "quote": "قلت فِيهِ مجاهيل"
     }
    ],
    "verdict": "sahih",
    "fidelity": "matches",
-   "note": "Ibn al-Jawzi (book 7351 page ids 410-413) collected the versions from several Companions and criticised each chain. For Sahl b. Sa'd's he mentioned only the narrator Zuhayr b. Muhammad. In the chain cited here Abu Ghassan al-Madani reports it together with Zuhayr, and Ibn al-Jawzi did not discuss that. Al-Dhahabi and al-A'zami call the chain sahih, and al-Albani and Zubair Ali Zai also graded Buraydah's version sahih (Abu Dawud 561)."
+   "note": "Ibn al-Jawzi (book 7351 page ids 410-413) collected the versions from several Companions and criticised each chain. In Buraydah's he found unknown narrators. For Sahl b. Sa'd's he mentioned only the narrator Zuhayr b. Muhammad. In the chain cited here Abu Ghassan al-Madani reports it together with Zuhayr, and Ibn al-Jawzi did not discuss that. Al-Dhahabi and al-A'zami call the chain sahih, and al-Albani and Zubair Ali Zai also graded Buraydah's version sahih (Abu Dawud 561)."
   },
   "SAL-N244": {
    "title": "Thrones of light for those who go to the mosque in darkness",
@@ -1276,22 +1246,12 @@
       "pid": 4040
      },
      "quote": "قلت: وهذا إسناد جيد،\nرجاله ثقات"
-    },
-    {
-     "who": "al-'Iraqi",
-     "grade": "Weak chain from Abu Sa'id; sound chain as a saying of the Companions",
-     "norm": "supporting",
-     "ref": {
-      "book": 21550,
-      "pid": 424
-     },
-     "quote": "مَوْقُوفا عَلَى أَصْحَاب رَسُول الله ﷺ بِإِسْنَاد صَحِيح"
     }
    ],
    "verdict": "hasan",
    "fidelity": "minor",
    "fidelity_note": "The source says \"those who keep the mosques alive\" ('ummar al-masajid). The book says \"those who used to go often to the masjid\".",
-   "note": "Al-'Iraqi's remark about weakness is about a different chain, from Abu Sa'id. The chain cited here is from Anas."
+   "note": "Al-'Iraqi called the chain from Abu Sa'id weak, and said that the saying has a sound chain as the words of Companions (book 21550 page id 424). The chain cited here is a different one, from Anas."
   },
   "SAL-N246": {
    "title": "The mosques are the dearest places to Allah and the markets the most hateful",
@@ -1524,7 +1484,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source says \"there is no prayer for him, except with an excuse\". \"And he prefers to say his salaah at home\" is the book's explanation.",
-   "note": "Many of Shu'bah's students give this as the words of Ibn 'Abbas, and 'Abd al-Haqq al-Ishbili called that form the sounder one for this chain (noted by al-Arna'ut, book 98138 page id 564). Al-Arna'ut gives another chain to the Prophet, from Qasim b. Asbagh, which he calls sahih, and concludes that the hadith is sound (book 1729 page id 3185). Al-Shathri graded Ibn 'Abbas's own words sahih (book 333 page id 4014)."
+   "note": "Many of Shu'bah's students give this as the words of Ibn 'Abbas, and 'Abd al-Haqq al-Ishbili called that form the sounder one for this chain (known here only through al-Arna'ut, book 98138 page id 564). Al-Arna'ut gives another chain to the Prophet, from Qasim b. Asbagh, which he calls sahih, and concludes that the hadith is sound (book 1729 page id 3185). Al-Albani also calls the chain sound and says that al-Nawawi, Ibn Hajar and al-Dhahabi authenticated the hadith (book 12762 page id 364). Al-Shathri graded Ibn 'Abbas's own words sahih (book 333 page id 4014)."
   },
   "SAL-N256": {
    "title": "The question about the excuse: \"Illness or fear\"",
@@ -1725,22 +1685,12 @@
       "pid": 7302
      },
      "quote": "وإسناده صحيح"
-    },
-    {
-     "who": "Sa'd al-Shathri",
-     "grade": "Broken chain (Ibn Abi Shaybah's, from another narrator)",
-     "norm": "supporting",
-     "ref": {
-      "book": 333,
-      "pid": 3891
-     },
-     "quote": "منقطع؛ يحيي لا يروي عن عمر"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "In the source 'Umar passed Sulayman's mother, al-Shifa', on his way to the market, because the house lay between the market and the mosque. The book says he went to the house.",
-   "note": "Al-Shathri's remark is about a different chain, in which Yahya b. 'Abd al-Rahman reports from 'Umar. The one cited is Malik's."
+   "note": "Al-Shathri calls Ibn Abi Shaybah's chain broken (book 333 page id 3891). That is a different chain, in which Yahya b. 'Abd al-Rahman reports from 'Umar. The one cited is Malik's."
   },
   "SAL-N263": {
    "title": "The Prophet thought of burning the houses of those who stay away from prayer",
@@ -1841,10 +1791,21 @@
       "pid": 904
      },
      "quote": "٩٠٠ - صحيح"
+    },
+    {
+     "who": "al-A'zami",
+     "grade": "Chain da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 1446,
+      "pid": 2406
+     },
+     "quote": "١٤٨٦ - قال الأعظمي: إسناده ضعيف"
     }
    ],
-   "verdict": "sahih",
-   "fidelity": "matches"
+   "verdict": "disputed",
+   "fidelity": "matches",
+   "note": "Most scholars accept this hadith; al-Nawawi also called its chain sahih (quoted by al-Albani, book 25881 page id 946). Al-A'zami, in his edition of Sahih Ibn Khuzaymah, calls this same chain weak and gives no reason. The chain depends on al-Sa'ib b. Hubaysh. The only other route found, Musnad Ahmad 27513, has a weak chain according to al-Arna'ut, who still calls the hadith hasan (book 25794 page id 23231). Jami' al-Tirmidhi 2165 (keep to the community, for Satan is with the one who is alone) is general and does not mention prayer. One dissent makes a narration disputed under the project's rule, so this is a candidate for restoring if the owner prefers the majority."
   },
   "SAL-N265": {
    "title": "\"The devil is the wolf of mankind\"",
@@ -3127,6 +3088,7 @@
     "s": "2",
     "role": "commentary",
     "needs": [
+     "SAL-N264",
      "SAL-N240"
     ]
    },

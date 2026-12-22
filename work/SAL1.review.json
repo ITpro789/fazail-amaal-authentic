@@ -56,20 +56,23 @@
    "checked": "al-Tabarani's text (28171/201), Sahih al-Targhib 355 (171/261, 'sahih li-ghayrihi'), al-Haythami (61/293). Searched al-Shathri: no entry. English compared with the Arabic."
   },
   "SAL-N114": {
-   "result": "confirmed",
-   "checked": "al-Nasa'i 1787, Ibn Majah 1344 with al-Arna'ut's footnote (98138/938: 'hadith hasan', the Companion's-words version is stronger but has the same force), 171/384, 22592/526, al-'Iraqi (21550/1256). No listed grader rejects it."
+   "result": "corrected",
+   "checked": "al-Nasa'i 1784 and 1787, Abu Dawud 1314 with al-Arna'ut (117359/1103), Ibn Majah 1344 with al-Arna'ut (98138/938), Musnad Ahmad (25794/20641), 171/383-384, 22592/526-527, al-'Iraqi (21550/1256, 21550/1310), Ibn al-Jawzi's al-'Ilal (7351/462).",
+   "change": "Verdict kept, source changed from Abu al-Darda's report to 'A'ishah's, because al-Daraqutni rejected the first as a hadith of the Prophet (quoted in Ibn al-Jawzi's book of weak hadiths)."
   },
   "SAL-N115": {
-   "result": "confirmed",
-   "checked": "Abu Dawud 1319 with its gradings and al-Arna'ut (117359/1106). Two dissents, no other route found."
+   "result": "corrected",
+   "checked": "Abu Dawud 1319 with its gradings, al-Arna'ut (117359/1106) and Ibn Hajar's Fath al-Bari 3/172 (web page opened).",
+   "change": "Verdict (disputed) kept; Ibn Hajar's acceptance added. The two dissents stand and no other route was found."
   },
   "SAL-N116": {
    "result": "confirmed",
    "checked": "Searched the wording across the library: only al-Haythami (61/541) has it, and he could not identify a narrator. No grading."
   },
   "SAL-N117": {
-   "result": "confirmed",
-   "checked": "Looked at on its merits as asked. Bukhari 1047 read in full in the library (Arabic and published English) against the book's sentence; he prayed at the solar eclipse and ordered prayer for both. The lunar part is a wrong detail inside a sound sentence, and the note says so."
+   "result": "corrected",
+   "checked": "Looked at on its merits as asked. Bukhari 1047 read in full in the library (Arabic and published English) against the book's sentence; he prayed at the solar eclipse and ordered prayer for both. The report that he himself prayed at a lunar eclipse is argued over (al-Dhahabi calls its isnad hasan, quoted in 1729/4083; al-Albani calls it irregular, 641/5751; Ibn Hajar finds the mention of the moon strange, 21601/687). What the sentence teaches, to go straight to prayer at either eclipse, is his own command in the sound hadith, so it was kept with the note.",
+   "change": "Verdict kept; the other scholars' remarks on the lunar eclipse added to the note."
   },
   "SAL-N118": {
    "result": "corrected",
@@ -78,8 +81,8 @@
   },
   "SAL-N119": {
    "result": "corrected",
-   "checked": "Ta'zim Qadr al-Salah 201 (13087/230), al-Hakim 3104 with al-Arna'ut's footnote (1424/2539) and al-Dhahabi (2266/3180); English compared with the Arabic. Looked at on its merits as asked: sound by two routes.",
-   "change": "Verdict kept. The second route was moved out of the note into SAL-N198, and SAL-0035 now rests on both."
+   "checked": "Ta'zim Qadr al-Salah 201 (13087/230), al-Hakim 3104 with al-Dhahabi (2266/3180) and the al-Risalah editors (1424/2539); English compared with the Arabic. Looked at on its merits as asked: sound by two routes.",
+   "change": "Verdict kept. The grading from the al-Risalah Mustadrak was under al-Arna'ut's name and is now under its editors, as supporting; the verdict rests on al-Dhahabi. The second route was moved out of the note into SAL-N198, and SAL-0035 now rests on both."
   },
   "SAL-N120": {
    "result": "confirmed",
@@ -141,7 +144,7 @@
   "SAL-N134": {
    "result": "corrected",
    "checked": "Looked at on its merits as asked. Abu Dawud 5156, Ibn Majah 1625, 2697 and 2698; al-Arna'ut (98138/1923, 117359/4354), Husayn Salim Asad on Abu Ya'la 596, 2977 and 3026, al-Albani (641/13308, 22592/2477). The web page with Zubair Ali Zai's grading of Abu Dawud 5156 was opened and does say \"isnad hasan\".",
-   "change": "Accepted verdict kept and made firmer: Husayn Salim Asad's grading added, so the verdict no longer leans on a web page; note rewritten."
+   "change": "Accepted verdict kept and made firmer: Husayn Salim Asad's grading added, Zubair Ali Zai's now cited from the library instead of a web page, note rewritten."
   },
   "SAL-N135": {
    "result": "confirmed",
@@ -254,18 +257,17 @@
    "checked": "Searched the wording across the library: no report with a grading."
   },
   "SAL-N169": {
-   "result": "overturned",
-   "checked": "Tirmidhi 170, Abu Dawud 426, al-Arna'ut on both routes (1363/407, 1363/411, 1424/651, 1729/2196), al-Albani (641/3091), Ibn Hajar's al-Talkhis (21601/247) and al-Shathri on Ibn Abi Shaybah 3252 (333/3738).",
-   "change": "sahih -> disputed: al-Tirmidhi and al-Shathri weaken Umm Farwah's chain, and al-Nawawi weakens the wording \"at the start of its time\" itself. SAL-0136 (no. 29) goes; no. 14, \"at the correct time\", stays."
+   "result": "corrected",
+   "checked": "Tirmidhi 170, Abu Dawud 426, Ibn Hibban 1479 (1729/2196, 641/3091), Ibn Khuzaymah 327 (1446/589), al-Hakim 674-675 (2266/668-669), al-Arna'ut (1363/407, 1363/411-412), the al-Risalah editors (1424/651), Ibn Hajar's al-Talkhis (21601/247), al-Nawawi's al-Majmu' 3/46-56 on the web, and al-Shathri on Ibn Abi Shaybah 3252 (333/3738).",
+   "change": "Verdict kept, source changed: Umm Farwah's chain is called weak by al-Tirmidhi and al-Shathri, so the hadith is now cited from Ibn Mas'ud's route, which al-Albani and al-Dhahabi grade sahih. The two remarks against the wording are recorded."
   },
   "SAL-N170": {
    "result": "confirmed",
    "checked": "21659/8010, weak; 'prayer is an offering' without 'of the pious' is sound (171/516)."
   },
   "SAL-N171": {
-   "result": "corrected",
-   "checked": "Musnad Ahmad 27105 with al-Arna'ut (25794/22791) and al-Albani's al-Da'ifah (12762/2580), plus the gradings listed at SAL-N169.",
-   "change": "Verdict (disputed) kept; the note no longer says that the meaning survives in no. 29."
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 27105 with al-Arna'ut (25794/22791) and al-Albani's al-Da'ifah (12762/2580). al-Albani rejects exactly this wording. The meaning does survive in nos. 14 and 29 (SAL-N102, SAL-N169), as the note says."
   },
   "SAL-N172": {
    "result": "confirmed",
@@ -292,8 +294,9 @@
    "checked": "12762/4887, 21659/6882, al-'Iraqi (21550/1306): weak."
   },
   "SAL-N179": {
-   "result": "confirmed",
-   "checked": "Tirmidhi 3549, 1363/3199, 171/396, 21659/7528, 179/181, 12762/7429. Disputed, and the words on bodily health are weak according to al-Albani too."
+   "result": "corrected",
+   "checked": "Tirmidhi 3549, 1363/3199, 171/396, 21659/7528, 179/181, 12762/7429. Disputed, and the words on bodily health are weak according to al-Albani too.",
+   "change": "Verdict (disputed) kept; the note gave the al-Risalah Mustadrak footnote as al-Arna'ut's and now names its editors."
   },
   "SAL-N180": {
    "result": "corrected",
@@ -342,8 +345,8 @@
   },
   "SAL-N191": {
    "result": "overturned",
-   "checked": "Abu Dawud 494 and 495 and Tirmidhi 407 with their gradings; al-Shathri on Ibn Abi Shaybah 3518 and 3519 (333/4034, 333/4035) and the rest of that chapter; al-Bazzar's third route with al-Haythami (61/289), Ibn Hajar (21601/316-317) and al-Albani (21659/7473).",
-   "change": "sahih -> disputed: al-Shathri graded both main routes weak and the third route is criticised by al-Haythami. SAL-0182 sentence 1 goes. This is the best known hadith lost in this batch and the loss rests on al-Shathri alone, so the owner may want to decide on it."
+   "checked": "Abu Dawud 494 and 495 and Tirmidhi 407 with their gradings; al-Shathri on Ibn Abi Shaybah 3518 and 3519 (333/4034, 333/4035) and the rest of that chapter; al-Bazzar's third route with al-Haythami (61/289), al-'Uqayli through Ibn Hajar (21601/316-317) and al-Albani (21659/7473).",
+   "change": "sahih -> disputed: al-Shathri graded both main routes weak and al-'Uqayli weakened the third route together with the subject as a whole. SAL-0182 sentence 1 goes. This is the best known hadith lost in this batch, and all the other scholars quoted accept it, so the owner may want to decide on it."
   },
   "SAL-N192": {
    "result": "overturned",
@@ -364,7 +367,7 @@
   },
   "SAL-N196": {
    "result": "corrected",
-   "checked": "Tirmidhi 188 with the gradings, al-Arna'ut on al-Hakim (1424/860), and the Companion versions in Ibn Abi Shaybah with al-Shathri (333/9616, 333/9617).",
+   "checked": "Tirmidhi 188 with the gradings, the al-Risalah editors on al-Hakim (1424/860), and the Companion versions in Ibn Abi Shaybah with al-Shathri (333/9616, 333/9617).",
    "change": "Verdict (very weak) kept; note added that the versions from 'Umar and Abu Musa do not help."
   },
   "SAL-N197": {
@@ -373,7 +376,7 @@
   },
   "SAL-N198": {
    "result": "added",
-   "checked": "Tafsir Ibn Kathir (8473/302), Shu'ab al-Iman (10660/6170) and al-Arna'ut's footnote on al-Hakim 3104 (1424/2539), all read.",
+   "checked": "Tafsir Ibn Kathir (8473/302), Shu'ab al-Iman (10660/6170), Ibn Hajar's Fath al-Bari 3/172 (web page opened) and the footnote on al-Hakim 3104 (1424/2539), all read.",
    "change": "New entry: the second sound route of the story in SAL-0035. The first agent described it only in a note, although it is the only source for two details the book gives."
   },
   "SAL-N199": {
@@ -383,6 +386,11 @@
   }
  },
  "blocks": [
+  {
+   "id": "SAL-0058",
+   "change": "Now needs SAL-N167 as well as SAL-N132. Nothing is removed.",
+   "why": "The book promises entry into Paradise; SAL-N132 as cited promises forgiveness, and SAL-N167 has Paradise for guarding the five prayers."
+  },
   {
    "id": "SAL-0035",
    "change": "Now needs SAL-N198 as well as SAL-N119.",
@@ -412,11 +420,6 @@
    "id": "SAL-0017",
    "change": "Sentences 1-2 are removed through SAL-N105; sentences 3, 5 and 6 stay.",
    "why": "The siwak rests on SAL-N107 and SAL-N108. The remainder opens with \"For example\" but is still understood."
-  },
-  {
-   "id": "SAL-0136",
-   "change": "Removed through SAL-N169.",
-   "why": "No. 29 of the list is now disputed."
   },
   {
    "id": "SAL-0005",

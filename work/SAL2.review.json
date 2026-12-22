@@ -32,8 +32,8 @@
   },
   "SAL-N208": {
    "result": "overturned",
-   "checked": "Read 'Abd al-Razzaq (84/5084), Sahih al-Targhib 330 (171/250), al-Sahihah 716 (9442/1275-1276), Da'if al-Targhib 207 (179/113), al-Da'ifah (12762/10449-10451), al-Shathri's footnote (333/42702), Ibn al-Jawzi (7351/414), Da'if al-Jami' 1779, Majma' (61/352) and al-Maqasid (23177/567).",
-   "change": "disputed -> hasan. Al-Shathri graded only Ibn Abi Shaybah's chain (Abu al-Darda' to his son, through an unnamed man), not the text, so under the ruling on chains it is not a dissent. Sentences 1-2 of SAL-0203 stay; the promise in 3-5 (SAL-N209) is still removed."
+   "checked": "Read 'Abd al-Razzaq (84/5084), Sahih al-Targhib 330 (171/250), al-Sahihah 716 (9442/1275-1276), Da'if al-Targhib 207 (179/113), al-Da'ifah (12762/10449-10451), al-Shathri's footnote (333/42702), al-Daraqutni as quoted by Ibn al-Jawzi (7351/414) and al-Albani (12762/10450), Da'if al-Jami' 1779, Majma' (61/352) and al-Maqasid (23177/567).",
+   "change": "disputed -> hasan. Al-Shathri graded only Ibn Abi Shaybah's chain (Abu al-Darda' to his son, through an unnamed man), not the text, so under the ruling on chains it is not a dissent. Al-Daraqutni's remark is about one route, and al-Albani knew it when he accepted this sentence through a second one. Sentences 1-2 of SAL-0203 stay; the promise in 3-5 (SAL-N209) is still removed."
   },
   "SAL-N209": {
    "result": "confirmed",
@@ -193,8 +193,9 @@
    "checked": "Majma' (61/361), al-Tabarani (1733/9420, 10068) and Da'if al-Targhib 198 (179/109) read; no sound route for the thrones."
   },
   "SAL-N245": {
-   "result": "confirmed",
-   "checked": "Al-Albani's discussion of Anas's chain read in full (9442/4040-4041), Ibn Hajar (22804/541) and al-'Iraqi (21550/424). No objection to Anas's chain found."
+   "result": "corrected",
+   "checked": "Al-Albani's discussion of Anas's chain read in full (9442/4040-4041), Ibn Hajar (22804/541) and al-'Iraqi (21550/424). No objection to Anas's chain found.",
+   "change": "Al-'Iraqi's remark moved from the gradings to the note, because it is about another chain. Still hasan."
   },
   "SAL-N246": {
    "result": "confirmed",
@@ -275,9 +276,9 @@
    "change": "Source changed from Muslim 1483 (dataset number) to Abu Dawud 549, which has the book's own wording (\"who pray in their houses without an excuse\"). Gradings, al-Albani's differing remarks and a clearer fidelity note added. Still sahih."
   },
   "SAL-N264": {
-   "result": "corrected",
-   "checked": "Abu Dawud 547, al-Mustadrak 900 (2266/904), Ibn Hibban (1729/3247), al-Albani (25881/945, 171/298). No dissent.",
-   "change": "Added al-Dhahabi's grading."
+   "result": "overturned",
+   "checked": "Abu Dawud 547, al-Mustadrak 900 (2266/904), Ibn Hibban (1729/3247), al-Albani (25881/945-946, 171/298), al-Arna'ut (25794/17891, 23231-23232) and al-A'zami's note on Ibn Khuzaymah 1486 (1446/2406). Looked for another sound route: none.",
+   "change": "sahih -> disputed. Al-A'zami, a recognised grader, calls this same chain weak, and nothing sound was found by another route for the same claim. SAL-0280 goes, with sentences 1-2 of SAL-0281."
   },
   "SAL-N265": {
    "result": "confirmed",
@@ -315,8 +316,13 @@
   },
   {
    "id": "SAL-0281",
-   "change": "Sentence 2 (two people should also pray together) now needs SAL-N240.",
-   "why": "That hadith is the evidence: a man's prayer with one other man is better than his prayer alone."
+   "change": "Sentence 2 (two people should also pray together) now needs SAL-N240 as well as SAL-N264. Sentences 1-2 go; the rest stays.",
+   "why": "Sentence 1 draws its ruling from SAL-N264, which is now disputed, and sentence 2 continues it (\"Even if they are two\")."
+  },
+  {
+   "id": "SAL-0280",
+   "change": "Same pieces, but the whole block now goes.",
+   "why": "SAL-N264 is disputed."
   },
   {
    "id": "SAL-0240",
