@@ -1,0 +1,243 @@
+{
+ "batch": "ZIK1",
+ "narrations": {
+  "ZIK-N101": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 7405; the text and its parts are as the book gives them."
+  },
+  "ZIK-N102": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 6308. The simile is Ibn Mas'ud's own saying; the book says only 'mentioned in one Hadith', and the note says whose words they are."
+  },
+  "ZIK-N103": {
+   "result": "confirmed",
+   "checked": "Read Sunan Ibn Majah 3792 with its gradings, and Zubair Ali Zai's own note. Nobody weakens the text."
+  },
+  "ZIK-N104": {
+   "result": "confirmed",
+   "checked": "Read al-Tirmidhi 3375, al-Arna'ut on Sahih Ibn Hibban (1729/1271, strong chain) and al-Shathri (333/43195, hasan). No dissent found."
+  },
+  "ZIK-N105": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Targhib (171/832) and al-Haythami (61/3136, hasan chain). No dissent found."
+  },
+  "ZIK-N106": {
+   "result": "corrected",
+   "checked": "Read al-Tirmidhi 3377, Ibn Majah 3790 and all of al-Arna'ut's notes on it (25794/17883, 25794/18246, 98138/2616, 1363/3057), and Zubair Ali Zai's two notes.",
+   "change": "Stays accepted. al-Arna'ut's verdict on the hadith as a whole added. The note wrongly gave Zubair Ali Zai a reason that is al-Arna'ut's, and left out that al-Arna'ut elsewhere prefers it as the Companion's words."
+  },
+  "ZIK-N107": {
+   "result": "confirmed",
+   "checked": "Searched again; the only gradings are fabricated."
+  },
+  "ZIK-N108": {
+   "result": "corrected",
+   "checked": "Found the report in Tafsir al-Tabari on 29:45 and searched for a grading of it.",
+   "change": "Still not accepted. The note said that no such report from Salman exists; it now says where it is and that nobody has graded it."
+  },
+  "ZIK-N109": {
+   "result": "corrected",
+   "checked": "Read al-Haythami in his own book and the three weak gradings on their pages.",
+   "change": "al-Haythami is now quoted from his own book instead of through al-Albani. Still disputed."
+  },
+  "ZIK-N110": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 6966 (2750 on sunnah.com)."
+  },
+  "ZIK-N111": {
+   "result": "confirmed",
+   "checked": "Searched again by its Arabic wording in the library; no graded source found."
+  },
+  "ZIK-N112": {
+   "result": "confirmed",
+   "checked": "One grader only: al-Shathri graded it sahih in two places (333/42764 and 333/36081), and the book correctly gives it as Salman's words. No scholar weakens it, so one grader is enough."
+  },
+  "ZIK-N113": {
+   "result": "confirmed",
+   "checked": "Searched again by its Arabic wording in the library; no graded source found."
+  },
+  "ZIK-N114": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 6808."
+  },
+  "ZIK-N115": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 6407."
+  },
+  "ZIK-N116": {
+   "result": "confirmed",
+   "checked": "Read al-Shathri (333/36057, weak) and al-'Iraqi (21550/949, weak chain) on their pages; no acceptance of this wording found."
+  },
+  "ZIK-N117": {
+   "result": "corrected",
+   "checked": "Read both weak gradings, and looked for the same meaning from a sound route.",
+   "change": "Note added about the Companion's saying. The verdict is unchanged."
+  },
+  "ZIK-N118": {
+   "result": "confirmed",
+   "checked": "Read al-Albani's weak grading (179/449) on its page; no acceptance found."
+  },
+  "ZIK-N119": {
+   "result": "confirmed",
+   "checked": "Read al-Albani (179/122, weak) and Husayn Salim Asad (12520/4136, weak chain); no acceptance found."
+  },
+  "ZIK-N120": {
+   "result": "corrected",
+   "checked": "Read al-Mundhiri's and al-Albani's gradings on their pages.",
+   "change": "Note added pointing to the authentic hadith on the same subject. Still disputed."
+  },
+  "ZIK-N125": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 6855 (2700 on sunnah.com)."
+  },
+  "ZIK-N126": {
+   "result": "corrected",
+   "checked": "Read both very weak gradings, and Sahih al-Targhib 2233 part by part against the book's sentence.",
+   "change": "The note now lists which parts are sound and which are not. The verdict is unchanged."
+  },
+  "ZIK-N127": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 6408."
+  },
+  "ZIK-N128": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 6857 (2701 on sunnah.com); this is the report with the boasting to the angels."
+  },
+  "ZIK-N129": {
+   "result": "corrected",
+   "checked": "Read Anas's report with al-'Iraqi, al-Arna'ut and al-Albani on it, and the separate report of Suhayl (Sahl) ibn al-Hanzaliyyah in Ibn Abi Shaybah and al-Tabarani with al-Shathri and al-Albani.",
+   "change": "Stays accepted, but the source is now the report of Suhayl ibn al-Hanzaliyyah, because al-'Iraqi called the chain from Anas weak. Fidelity changed to 'differs': the words about seeking only Allah's pleasure are in Anas's report alone."
+  },
+  "ZIK-N130": {
+   "result": "confirmed",
+   "checked": "Read al-Arna'ut (25794/5553) and al-Albani (9442/161). No dissent found."
+  },
+  "ZIK-N131": {
+   "result": "confirmed",
+   "checked": "Read Abu Dawud 4855 with its gradings; Zubair Ali Zai's own note calls the chain sahih."
+  },
+  "ZIK-N132": {
+   "result": "confirmed",
+   "checked": "Read 171/846, 9442/163 and 1733/1909; the supplication agrees with the one printed in the book. al-Shathri's remark at 333/35902 is about another, mursal, report of Abu al-'Aliyah."
+  },
+  "ZIK-N133": {
+   "result": "corrected",
+   "checked": "Read Musnad Ahmad 9965 and al-Arna'ut's note, al-Albani on Ibn Hibban 591 and Silsilah Sahihah 76.",
+   "change": "The Arabic and the translation were cut off before the end of the hadith ('even if they enter Paradise'). The full text is now given."
+  },
+  "ZIK-N134": {
+   "result": "corrected",
+   "checked": "Read the addition in al-Tirmidhi, Ahmad 10277, al-Hakim, al-Tabarani's al-Du'a and Silsilah Sahihah 74, and the notes of al-Arna'ut, Zubair Ali Zai and the al-Risalah editors (1424/1533-1534).",
+   "change": "Still disputed. al-Dhahabi's remark is no longer counted as a dissent, because it is known only through editors who answer it; the note now explains what the dispute rests on."
+  },
+  "ZIK-N135": {
+   "result": "corrected",
+   "checked": "Read the three gradings, and looked for the words 'punishment in the grave' in the other routes.",
+   "change": "Still disputed. The note now names the other routes and what was said of them."
+  },
+  "ZIK-N136": {
+   "result": "confirmed",
+   "checked": "Read al-Tirmidhi 2308 and al-Arna'ut on Musnad 454 (25794/478, sahih chain). al-Dhahabi's remark about the narrator Ibn Bahir reports both views and is not a rejection of this hadith."
+  },
+  "ZIK-N137": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 1372."
+  },
+  "ZIK-N138": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 7213 (2867 on sunnah.com)."
+  },
+  "ZIK-N139": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 1338, 1374 and 6366."
+  },
+  "ZIK-N140": {
+   "result": "corrected",
+   "checked": "Read al-Tirmidhi 2460 and both gradings.",
+   "change": "Note added about the part that is authentic elsewhere. The verdict is unchanged."
+  },
+  "ZIK-N141": {
+   "result": "corrected",
+   "checked": "Read Ibn Majah 349 and al-Shathri on it (333/1566), and Jabir's report in Musnad Abi Ya'la, al-Adab al-Mufrad, al-Matalib al-'Aliyah and al-'Iraqi.",
+   "change": "Stays accepted, but the source is now Jabir's report in Musnad Abi Ya'la, because al-Shathri called the chain of Abu Bakrah's report broken. Four graders accept Jabir's."
+  },
+  "ZIK-N142": {
+   "result": "corrected",
+   "checked": "Read all gradings, Zubair Ali Zai's note, Abu Hatim's verdict in al-Talkhis al-Habir, Irwa' 280 and 305, 'A'ishah's report in al-Nasa'i with its gradings, and Ibn 'Abbas's report.",
+   "change": "Still disputed. It no longer rests on one dissent: Abu Hatim al-Razi's rejection was missing and is added, and Zubair Ali Zai rejects the supporting reports as well. The note says why neither substitute can be cited."
+  },
+  "ZIK-N143": {
+   "result": "corrected",
+   "checked": "Read the text in al-Nasa'i's al-Kubra, both chains, and the gradings of al-Albani and al-Arna'ut (171/882, 1729/1242, 25794/6445).",
+   "change": "Stays accepted. A second grading by al-Arna'ut and a note on the version given to the Prophet himself added."
+  },
+  "ZIK-N144": {
+   "result": "corrected",
+   "checked": "Read al-Hakim 3838, al-Tirmidhi 2891, Ibn Hibban 787 and Anas's report (21659/5957), and looked for any report that promises safety from Hell for reciting it every night; none was found.",
+   "change": "Stays accepted. Two gradings and two parallel reports added, and the fidelity note now says plainly that 'guarantees' is the book's own word."
+  },
+  "ZIK-N145": {
+   "result": "confirmed",
+   "checked": "The Arabic is taken from works that quote al-Tabarani, because the original is not in the library; the record says so. Read al-Haythami (61/3139) and al-Albani (171/841 sahih, 171/1502 hasan). No dissent found."
+  },
+  "ZIK-N146": {
+   "result": "confirmed",
+   "checked": "Read al-Albani (1663/1897) and al-Haythami (61/3340), and the weak gradings at 179/852 and 22804/6193; no acceptance found."
+  },
+  "ZIK-N147": {
+   "result": "corrected",
+   "checked": "Read both weak gradings, and looked for the same meaning from another route.",
+   "change": "Note added about the nearest other report. The verdict is unchanged."
+  },
+  "ZIK-N148": {
+   "result": "confirmed",
+   "checked": "Searched again; no grading of these words. al-Albani weakened the rest of the same narration (12762/4904-4905)."
+  },
+  "ZIK-N149": {
+   "result": "confirmed",
+   "checked": "Read al-Arna'ut (weak) and Zubair Ali Zai's note, which says that its supporting reports are all weak too. That is a rejection of the text, so it stays disputed."
+  },
+  "ZIK-N150": {
+   "result": "corrected",
+   "checked": "Read al-Albani's grading and al-'Ajluni's entry on it.",
+   "change": "Note added about an unnamed teacher's acceptance, which does not count. The verdict is unchanged."
+  },
+  "ZIK-N151": {
+   "result": "confirmed",
+   "checked": "Searched again; no graded source for these words. The sound meaning is already kept under ZIK-N101 and ZIK-N103."
+  },
+  "ZIK-N152": {
+   "result": "confirmed",
+   "checked": "Read 2266/3712 and Ibn Hajar (9767/1572, sahih chain). The objection in the scan is about the next hadith on the page."
+  },
+  "ZIK-N153": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 4341 and 4347."
+  },
+  "ZIK-N154": {
+   "result": "confirmed",
+   "checked": "Searched again by several Arabic wordings; nothing found."
+  },
+  "ZIK-N155": {
+   "result": "confirmed",
+   "checked": "Read al-Albani (21659/10443, 10757/901, sahih) and al-Diya' al-Maqdisi as quoted at 18124/150. No dissent found."
+  }
+ },
+ "blocks": [
+  {
+   "id": "ZIK-0057",
+   "change": "Now needs ZIK-N128 as well as ZIK-N125.",
+   "why": "Allah's boasting to the angels, which this passage explains, is in the report of Mu'awiyah (ZIK-N128), not in ZIK-N125."
+  },
+  {
+   "id": "ZIK-0014",
+   "change": "Note says that the same words also end 8:45.",
+   "why": "The book does not say which verse it quotes, and a reader may look up either."
+  },
+  {
+   "id": "ZIK-0084",
+   "change": "Sentence 3 was first kept with a note, then removed by the project lead: it promises safety from Hell for nightly recitation, and no report gives that promise.",
+   "why": "METHODOLOGY.md: a reward that the sources do not give is removed, and a sentence is never cut."
+  }
+ ]
+}

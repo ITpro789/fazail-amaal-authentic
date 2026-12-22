@@ -1,524 +1,584 @@
 {
-"61": {
-"en": "al-Haythami, Majma' al-Zawa'id",
-"ar": "مجمع الزوائد ومنبع الفوائد",
-"author": "نور الدين الهيثمي",
-"vols": 10
-},
-"84": {
-"en": "Musannaf 'Abd al-Razzaq",
-"ar": "المصنف - عبد الرزاق - ط التأصيل الثانية",
-"author": "عبد الرزاق الصنعاني",
-"vols": 10
-},
-"171": {
-"en": "al-Albani, Sahih al-Targhib wa al-Tarhib",
-"ar": "صحيح الترغيب والترهيب",
-"author": "ناصر الدين الألباني",
-"vols": 3
-},
-"179": {
-"en": "al-Albani, Da'if al-Targhib wa al-Tarhib",
-"ar": "ضعيف الترغيب والترهيب",
-"author": "ناصر الدين الألباني",
-"vols": 2
-},
-"333": {
-"en": "Musannaf Ibn Abi Shaybah, ed. al-Shathri",
-"ar": "المصنف - ابن أبي شيبة - ت الشثري",
-"author": "أبو بكر بن أبي شيبة",
-"vols": 21
-},
-"592": {
-"en": "al-Albani, Sahih al-Sirah al-Nabawiyyah",
-"ar": "صحيح السيرة النبوية - الألباني",
-"author": "ناصر الدين الألباني",
-"vols": 1
-},
-"641": {
-"en": "al-Albani, al-Ta'liqat al-Hisan 'ala Sahih Ibn Hibban",
-"ar": "التعليقات الحسان على صحيح ابن حبان",
-"author": "ناصر الدين الألباني",
-"vols": 10
-},
-"682": {
-"en": "al-Albani, Ghayat al-Maram",
-"ar": "غاية المرام في تخريج أحاديث الحلال والحرام",
-"author": "ناصر الدين الألباني",
-"vols": 1
-},
-"684": {
-"en": "Isma'il al-Qadi, Fadl al-Salat 'ala al-Nabi",
-"ar": "تحقيق فضل الصلاة على النبي لإسماعيل القاضي",
-"author": "القاضي إسماعيل المالكي",
-"vols": 1
-},
-"700": {
-"en": "al-Albani, Mukhtasar al-Shama'il",
-"ar": "مختصر الشمائل",
-"author": "الترمذي",
-"vols": 1
-},
-"882": {
-"en": "Ibn al-Jawzi, al-Mawdu'at",
-"ar": "الموضوعات لابن الجوزي",
-"author": "ابن الجوزي",
-"vols": 3
-},
-"1144": {
-"en": "Ibn Rajab, Lata'if al-Ma'arif, ed. Tariq 'Awad Allah",
-"ar": "لطائف المعارف فيما لمواسم العام من الوظائف - ت عوض الله",
-"author": "ابن رجب الحنبلي",
-"vols": 1
-},
-"1147": {
-"en": "al-Albani, Sahih Sunan al-Nasa'i",
-"ar": "صحيح سنن النسائي",
-"author": "ناصر الدين الألباني",
-"vols": 4
-},
-"1148": {
-"en": "al-Albani, Da'if Sunan al-Nasa'i",
-"ar": "ضعيف سنن النسائي",
-"author": "ناصر الدين الألباني",
-"vols": 2
-},
-"1151": {
-"en": "Ibn Rajab, Lata'if al-Ma'arif",
-"ar": "لطائف المعارف فيما لمواسم العام من الوظائف - ت عامر",
-"author": "ابن رجب الحنبلي",
-"vols": 1
-},
-"1216": {
-"en": "al-Albani, Da'if Sunan al-Tirmidhi",
-"ar": "ضعيف سنن الترمذي",
-"author": "ناصر الدين الألباني",
-"vols": 1
-},
-"1284": {
-"en": "Sahih al-Bukhari",
-"ar": "صحيح البخاري - ط التأصيل",
-"author": "البخاري",
-"vols": 9
-},
-"1341": {
-"en": "al-Albani, Sahih al-Adab al-Mufrad",
-"ar": "صحيح الأدب المفرد",
-"author": "ناصر الدين الألباني",
-"vols": 1
-},
-"1346": {
-"en": "al-Albani, Da'if al-Adab al-Mufrad",
-"ar": "ضعيف الأدب المفرد",
-"author": "ناصر الدين الألباني",
-"vols": 1
-},
-"1363": {
-"en": "Jami' al-Tirmidhi, ed. al-Arna'ut (al-Risalah)",
-"ar": "سنن الترمذي - ط الرسالة",
-"author": "الترمذي",
-"vols": 7
-},
-"1424": {
-"en": "al-Hakim, al-Mustadrak (al-Risalah ed.)",
-"ar": "المستدرك على الصحيحين - ط الرسالة",
-"author": "أبو عبد الله الحاكم",
-"vols": 9
-},
-"1432": {
-"en": "Ibn 'Arraq, Tanzih al-Shari'ah",
-"ar": "تنزيه الشريعة المرفوعة عن الأخبار الشنيعة الموضوعة",
-"author": "ابن عراق",
-"vols": 2
-},
-"1446": {
-"en": "Sahih Ibn Khuzaymah, ed. al-A'zami",
-"ar": "صحيح ابن خزيمة",
-"author": "ابن خزيمة",
-"vols": 4
-},
-"1462": {
-"en": "Isma'il al-Qadi, Fadl al-Salat 'ala al-Nabi, ed. al-Albani",
-"ar": "فضل الصلاة على النبي لإسماعيل القاضي",
-"author": "القاضي إسماعيل المالكي",
-"vols": 1
-},
-"1663": {
-"en": "al-Albani, Da'if al-Jami' al-Saghir",
-"ar": "ضعيف الجامع الصغير وزيادته",
-"author": "ناصر الدين الألباني",
-"vols": 1
-},
-"1727": {
-"en": "Sahih Muslim",
-"ar": "صحيح مسلم - ت عبد الباقي",
-"author": "مسلم",
-"vols": 4
-},
-"1729": {
-"en": "Sahih Ibn Hibban, ed. al-Arna'ut",
-"ar": "الإحسان في تقريب صحيح ابن حبان",
-"author": "الأمير ابن بلبان الفارسي",
-"vols": 16
-},
-"1733": {
-"en": "al-Tabarani, al-Mu'jam al-Kabir",
-"ar": "المعجم الكبير للطبراني",
-"author": "الطبراني",
-"vols": 21
-},
-"1956": {
-"en": "al-Nawawi, al-Adhkar, ed. 'Abd al-Qadir al-Arna'ut",
-"ar": "الأذكار للنووي ت الأرنؤوط",
-"author": "النووي",
-"vols": 1
-},
-"2266": {
-"en": "al-Hakim, al-Mustadrak, with al-Dhahabi's notes",
-"ar": "المستدرك على الصحيحين - ط العلمية",
-"author": "أبو عبد الله الحاكم",
-"vols": 4
-},
-"2671": {
-"en": "al-Shawkani, al-Fawa'id al-Majmu'ah",
-"ar": "الفوائد المجموعة",
-"author": "الشوكاني",
-"vols": 1
-},
-"5507": {
-"en": "al-Nasa'i, Fada'il al-Qur'an",
-"ar": "فضائل القرآن للنسائي",
-"author": "النسائي",
-"vols": 1
-},
-"5914": {
-"en": "al-Albani, Da'if Abi Dawud",
-"ar": "ضعيف أبي داود - الأم",
-"author": "ناصر الدين الألباني",
-"vols": 2
-},
-"6068": {
-"en": "al-Dhahabi, Talkhis al-Mawdu'at",
-"ar": "تلخيص كتاب الموضوعات",
-"author": "شمس الدين الذهبي",
-"vols": 1
-},
-"6772": {
-"en": "al-Nasa'i, 'Amal al-Yawm wa al-Laylah",
-"ar": "عمل اليوم والليلة للنسائي",
-"author": "النسائي",
-"vols": 1
-},
-"6829": {
-"en": "Ibn al-Qayyim, Jala' al-Afham, ed. al-Arna'ut",
-"ar": "جلاء الأفهام - ت الأرنؤوط",
-"author": "ابن القيم",
-"vols": 1
-},
-"7351": {
-"en": "Ibn al-Jawzi, al-'Ilal al-Mutanahiyah",
-"ar": "العلل المتناهية في الأحاديث الواهية",
-"author": "ابن الجوزي",
-"vols": 2
-},
-"7478": {
-"en": "al-Bayhaqi, Dala'il al-Nubuwwah",
-"ar": "دلائل النبوة - البيهقي",
-"author": "أبو بكر البيهقي",
-"vols": 8
-},
-"7861": {
-"en": "al-Bayhaqi, al-Sunan al-Kubra",
-"ar": "السنن الكبرى - البيهقي - ط العلمية",
-"author": "أبو بكر البيهقي",
-"vols": 10
-},
-"7895": {
-"en": "Jami' al-Tirmidhi, ed. Bashar Awwad",
-"ar": "سنن الترمذي - ت بشار",
-"author": "الترمذي",
-"vols": 6
-},
-"8360": {
-"en": "Mishkat al-Masabih, with al-Albani's gradings",
-"ar": "مشكاة المصابيح",
-"author": "الخطيب ولي الدين التبريزي",
-"vols": 3
-},
-"8361": {
-"en": "al-Nasa'i, al-Sunan al-Kubra",
-"ar": "السنن الكبرى - النسائي - ط الرسالة",
-"author": "النسائي",
-"vols": 10
-},
-"8376": {
-"en": "Ibn Kathir, al-Bidayah wa al-Nihayah",
-"ar": "البداية والنهاية - ت شيري",
-"author": "ابن كثير",
-"vols": 14
-},
-"8473": {
-"en": "Ibn Kathir, Tafsir",
-"ar": "تفسير ابن كثير - ت السلامة",
-"author": "ابن كثير",
-"vols": 9
-},
-"9351": {
-"en": "Ibn Sa'd, al-Tabaqat al-Kubra",
-"ar": "الطبقات الكبرى - ط دار صادر",
-"author": "ابن سعد",
-"vols": 8
-},
-"9442": {
-"en": "al-Albani, al-Silsilah al-Sahihah",
-"ar": "سلسلة الأحاديث الصحيحة وشيء من فقهها وفوائدها",
-"author": "ناصر الدين الألباني",
-"vols": 9
-},
-"9576": {
-"en": "al-'Ajluni, Kashf al-Khafa'",
-"ar": "كشف الخفاء ت هنداوي",
-"author": "العجلوني",
-"vols": 2
-},
-"9767": {
-"en": "Ibn Hajar, al-Isabah",
-"ar": "الإصابة في تمييز الصحابة",
-"author": "ابن حجر العسقلاني",
-"vols": 8
-},
-"9944": {
-"en": "Musannaf Ibn Abi Shaybah",
-"ar": "المصنف - ابن أبي شيبة - ت الحوت",
-"author": "أبو بكر بن أبي شيبة",
-"vols": 7
-},
-"10480": {
-"en": "al-Diya' al-Maqdisi, al-Ahadith al-Mukhtarah",
-"ar": "الأحاديث المختارة",
-"author": "ضياء الدين المقدسي",
-"vols": 13
-},
-"10495": {
-"en": "Abu Nu'aym, Hilyat al-Awliya'",
-"ar": "حلية الأولياء وطبقات الأصفياء - ط السعادة",
-"author": "أبو نعيم الأصبهاني",
-"vols": 10
-},
-"10660": {
-"en": "al-Bayhaqi, Shu'ab al-Iman",
-"ar": "شعب الإيمان - ط الرشد",
-"author": "أبو بكر البيهقي",
-"vols": 13
-},
-"10757": {
-"en": "al-Albani, Sahih al-Jami' al-Saghir",
-"ar": "صحيح الجامع الصغير وزيادته",
-"author": "ناصر الدين الألباني",
-"vols": 2
-},
-"10906": {
-"en": "al-Dhahabi, Siyar A'lam al-Nubala', ed. al-Arna'ut",
-"ar": "سير أعلام النبلاء - ط الرسالة",
-"author": "شمس الدين الذهبي",
-"vols": 27
-},
-"12520": {
-"en": "Musnad Abi Ya'la, ed. Husayn Salim Asad",
-"ar": "مسند أبي يعلى - ت حسين أسد",
-"author": "أبو يعلى الموصلي",
-"vols": 13
-},
-"12524": {
-"en": "Abu 'Ubayd, Fada'il al-Qur'an",
-"ar": "فضائل القرآن - أبو عبيد",
-"author": "أبو عبيد القاسم بن سلام",
-"vols": 1
-},
-"12762": {
-"en": "al-Albani, al-Silsilah al-Da'ifah",
-"ar": "سلسلة الأحاديث الضعيفة والموضوعة وأثرها السيئ في الأمة",
-"author": "ناصر الدين الألباني",
-"vols": 14
-},
-"12872": {
-"en": "al-Marwazi, Mukhtasar Qiyam al-Layl",
-"ar": "مختصر قيام الليل وقيام رمضان وكتاب الوتر",
-"author": "محمد بن نصر المروزي",
-"vols": 1
-},
-"12981": {
-"en": "Musnad al-Bazzar",
-"ar": "مسند البزار = البحر الزخار",
-"author": "البزار",
-"vols": 18
-},
-"13016": {
-"en": "al-Tabarani, al-Du'a'",
-"ar": "الدعاء - الطبراني",
-"author": "الطبراني",
-"vols": 1
-},
-"13028": {
-"en": "Ibn al-Mubarak, al-Zuhd",
-"ar": "الزهد والرقائق - ابن المبارك - ت الأعظمي",
-"author": "ابن المبارك",
-"vols": 2
-},
-"13039": {
-"en": "Ibn Abi al-Dunya, al-Samt",
-"ar": "الصمت وآداب اللسان",
-"author": "ابن أبي الدنيا",
-"vols": 1
-},
-"13068": {
-"en": "al-Tabarani, al-Mu'jam al-Saghir",
-"ar": "المعجم الصغير للطبراني",
-"author": "الطبراني",
-"vols": 2
-},
-"13087": {
-"en": "al-Marwazi, Ta'zim Qadr al-Salah",
-"ar": "تعظيم قدر الصلاة - محمد بن نصر المروزي",
-"author": "محمد بن نصر المروزي",
-"vols": 2
-},
-"13136": {
-"en": "Ahmad, Fada'il al-Sahabah, ed. Wasiullah Abbas",
-"ar": "فضائل الصحابة لأحمد بن حنبل",
-"author": "أحمد بن حنبل",
-"vols": 2
-},
-"13606": {
-"en": "Ibrahim al-'Ali, Sahih al-Sirah al-Nabawiyyah",
-"ar": "صحيح السيرة النبوية - إبراهيم العلي",
-"author": "إبراهيم العلي",
-"vols": 1
-},
-"18124": {
-"en": "Ibn al-Qayyim, Jala' al-Afham",
-"ar": "جلاء الأفهام - ط عطاءات العلم",
-"author": "ابن القيم",
-"vols": 2
-},
-"21550": {
-"en": "al-'Iraqi, al-Mughni 'an Haml al-Asfar (on the Ihya')",
-"ar": "تخريج أحاديث الإحياء = المغني عن حمل الأسفار",
-"author": "العراقي",
-"vols": 1
-},
-"21601": {
-"en": "Ibn Hajar, al-Talkhis al-Habir",
-"ar": "التلخيص الحبير - ط قرطبة",
-"author": "ابن حجر العسقلاني",
-"vols": 4
-},
-"21659": {
-"en": "al-Albani, Sahih wa Da'if al-Jami' al-Saghir",
-"ar": "الجامع الصغير وزيادته",
-"author": "الجلال السيوطي",
-"vols": 1
-},
-"21795": {
-"en": "Sunan al-Darimi, ed. Husayn Salim Asad",
-"ar": "مسند الدارمي - ت حسين أسد",
-"author": "الدارمي",
-"vols": 4
-},
-"22592": {
-"en": "al-Albani, Irwa' al-Ghalil",
-"ar": "إرواء الغليل في تخريج أحاديث منار السبيل",
-"author": "ناصر الدين الألباني",
-"vols": 8
-},
-"22669": {
-"en": "al-Dhahabi, Siyar A'lam al-Nubala'",
-"ar": "سير أعلام النبلاء - ط الحديث",
-"author": "شمس الدين الذهبي",
-"vols": 16
-},
-"22804": {
-"en": "Ibn Hajar, al-Matalib al-'Aliyah",
-"ar": "المطالب العالية بزوائد المسانيد الثمانية",
-"author": "ابن حجر العسقلاني",
-"vols": 17
-},
-"23177": {
-"en": "al-Sakhawi, al-Maqasid al-Hasanah",
-"ar": "المقاصد الحسنة في بيان كثير من الأحاديث المشتهرة على الألسنة - ت الخشت",
-"author": "السخاوي",
-"vols": 1
-},
-"23659": {
-"en": "Fiqh al-Sirah, with al-Albani's notes",
-"ar": "فقه السيرة للغزالي",
-"author": "محمد الغزالي",
-"vols": 1
-},
-"23833": {
-"en": "Ibn Hisham, al-Sirah al-Nabawiyyah",
-"ar": "سيرة ابن هشام - ت السقا ورفاقه",
-"author": "عبد الملك بن هشام",
-"vols": 3
-},
-"25794": {
-"en": "Musnad Ahmad, ed. al-Arna'ut",
-"ar": "مسند أحمد - ط الرسالة",
-"author": "أحمد بن حنبل",
-"vols": 45
-},
-"25800": {
-"en": "Ibn al-Athir, Jami' al-Usul, ed. 'Abd al-Qadir al-Arna'ut",
-"ar": "جامع الأصول",
-"author": "ابن الأثير، مجد الدين أبو السعادات",
-"vols": 13
-},
-"25881": {
-"en": "al-Albani, Sahih Abi Dawud",
-"ar": "صحيح سنن أبي داود ط غراس",
-"author": "ناصر الدين الألباني",
-"vols": 8
-},
-"28107": {
-"en": "Muwatta' Malik, ed. al-A'zami",
-"ar": "موطأ مالك - رواية يحيى - ت الأعظمي",
-"author": "مالك بن أنس",
-"vols": 6
-},
-"28171": {
-"en": "al-Tabarani, al-Mu'jam al-Awsat",
-"ar": "المعجم الأوسط للطبراني",
-"author": "الطبراني",
-"vols": 9
-},
-"38171": {
-"en": "Takhrij Ahadith Ihya' 'Ulum al-Din",
-"ar": "تخريج أحاديث إحياء علوم الدين",
-"author": "مرتضى الزبيدي",
-"vols": 6
-},
-"98138": {
-"en": "Sunan Ibn Majah, ed. al-Arna'ut",
-"ar": "سنن ابن ماجه - ت الأرنؤوط",
-"author": "ابن ماجه",
-"vols": 6
-},
-"117359": {
-"en": "Sunan Abi Dawud, ed. al-Arna'ut",
-"ar": "سنن أبي داود - ت الأرنؤوط",
-"author": "أبو داود",
-"vols": 8
-},
-"123671": {
-"en": "al-Mawsu'ah fi Sahih al-Sirah al-Nabawiyyah",
-"ar": "الموسوعة في صحيح السيرة النبوية - العهد المكي",
-"author": "محمد إلياس الفالوذة",
-"vols": 1
-},
-"145435": {
-"en": "al-Barzanji, Sahih wa Da'if Tarikh al-Tabari",
-"ar": "صحيح وضعيف تاريخ الطبري",
-"author": "محمد بن طاهر البرزنجي",
-"vols": 13
-}
+ "61": {
+  "en": "al-Haythami, Majma' al-Zawa'id",
+  "ar": "مجمع الزوائد ومنبع الفوائد",
+  "author": "نور الدين الهيثمي",
+  "vols": 10
+ },
+ "84": {
+  "en": "Musannaf 'Abd al-Razzaq",
+  "ar": "المصنف - عبد الرزاق - ط التأصيل الثانية",
+  "author": "عبد الرزاق الصنعاني",
+  "vols": 10
+ },
+ "171": {
+  "en": "al-Albani, Sahih al-Targhib wa al-Tarhib",
+  "ar": "صحيح الترغيب والترهيب",
+  "author": "ناصر الدين الألباني",
+  "vols": 3
+ },
+ "179": {
+  "en": "al-Albani, Da'if al-Targhib wa al-Tarhib",
+  "ar": "ضعيف الترغيب والترهيب",
+  "author": "ناصر الدين الألباني",
+  "vols": 2
+ },
+ "333": {
+  "en": "Musannaf Ibn Abi Shaybah, ed. al-Shathri",
+  "ar": "المصنف - ابن أبي شيبة - ت الشثري",
+  "author": "أبو بكر بن أبي شيبة",
+  "vols": 21
+ },
+ "592": {
+  "en": "al-Albani, Sahih al-Sirah al-Nabawiyyah",
+  "ar": "صحيح السيرة النبوية - الألباني",
+  "author": "ناصر الدين الألباني",
+  "vols": 1
+ },
+ "641": {
+  "en": "al-Albani, al-Ta'liqat al-Hisan 'ala Sahih Ibn Hibban",
+  "ar": "التعليقات الحسان على صحيح ابن حبان",
+  "author": "ناصر الدين الألباني",
+  "vols": 10
+ },
+ "682": {
+  "en": "al-Albani, Ghayat al-Maram",
+  "ar": "غاية المرام في تخريج أحاديث الحلال والحرام",
+  "author": "ناصر الدين الألباني",
+  "vols": 1
+ },
+ "684": {
+  "en": "Isma'il al-Qadi, Fadl al-Salat 'ala al-Nabi",
+  "ar": "تحقيق فضل الصلاة على النبي لإسماعيل القاضي",
+  "author": "القاضي إسماعيل المالكي",
+  "vols": 1
+ },
+ "700": {
+  "en": "al-Albani, Mukhtasar al-Shama'il",
+  "ar": "مختصر الشمائل",
+  "author": "الترمذي",
+  "vols": 1
+ },
+ "882": {
+  "en": "Ibn al-Jawzi, al-Mawdu'at",
+  "ar": "الموضوعات لابن الجوزي",
+  "author": "ابن الجوزي",
+  "vols": 3
+ },
+ "1144": {
+  "en": "Ibn Rajab, Lata'if al-Ma'arif, ed. Tariq 'Awad Allah",
+  "ar": "لطائف المعارف فيما لمواسم العام من الوظائف - ت عوض الله",
+  "author": "ابن رجب الحنبلي",
+  "vols": 1
+ },
+ "1147": {
+  "en": "al-Albani, Sahih Sunan al-Nasa'i",
+  "ar": "صحيح سنن النسائي",
+  "author": "ناصر الدين الألباني",
+  "vols": 4
+ },
+ "1148": {
+  "en": "al-Albani, Da'if Sunan al-Nasa'i",
+  "ar": "ضعيف سنن النسائي",
+  "author": "ناصر الدين الألباني",
+  "vols": 2
+ },
+ "1151": {
+  "en": "Ibn Rajab, Lata'if al-Ma'arif",
+  "ar": "لطائف المعارف فيما لمواسم العام من الوظائف - ت عامر",
+  "author": "ابن رجب الحنبلي",
+  "vols": 1
+ },
+ "1216": {
+  "en": "al-Albani, Da'if Sunan al-Tirmidhi",
+  "ar": "ضعيف سنن الترمذي",
+  "author": "ناصر الدين الألباني",
+  "vols": 1
+ },
+ "1284": {
+  "en": "Sahih al-Bukhari",
+  "ar": "صحيح البخاري - ط التأصيل",
+  "author": "البخاري",
+  "vols": 9
+ },
+ "1341": {
+  "en": "al-Albani, Sahih al-Adab al-Mufrad",
+  "ar": "صحيح الأدب المفرد",
+  "author": "ناصر الدين الألباني",
+  "vols": 1
+ },
+ "1346": {
+  "en": "al-Albani, Da'if al-Adab al-Mufrad",
+  "ar": "ضعيف الأدب المفرد",
+  "author": "ناصر الدين الألباني",
+  "vols": 1
+ },
+ "1350": {
+  "en": "Ibn Abi Hatim, al-'Ilal",
+  "ar": "العلل لابن أبي حاتم ت الحميد",
+  "author": "ابن أبي حاتم",
+  "vols": 6
+ },
+ "1363": {
+  "en": "Jami' al-Tirmidhi, ed. al-Arna'ut (al-Risalah)",
+  "ar": "سنن الترمذي - ط الرسالة",
+  "author": "الترمذي",
+  "vols": 7
+ },
+ "1424": {
+  "en": "al-Hakim, al-Mustadrak (al-Risalah ed.)",
+  "ar": "المستدرك على الصحيحين - ط الرسالة",
+  "author": "أبو عبد الله الحاكم",
+  "vols": 9
+ },
+ "1432": {
+  "en": "Ibn 'Arraq, Tanzih al-Shari'ah",
+  "ar": "تنزيه الشريعة المرفوعة عن الأخبار الشنيعة الموضوعة",
+  "author": "ابن عراق",
+  "vols": 2
+ },
+ "1446": {
+  "en": "Sahih Ibn Khuzaymah, ed. al-A'zami",
+  "ar": "صحيح ابن خزيمة",
+  "author": "ابن خزيمة",
+  "vols": 4
+ },
+ "1462": {
+  "en": "Isma'il al-Qadi, Fadl al-Salat 'ala al-Nabi, ed. al-Albani",
+  "ar": "فضل الصلاة على النبي لإسماعيل القاضي",
+  "author": "القاضي إسماعيل المالكي",
+  "vols": 1
+ },
+ "1663": {
+  "en": "al-Albani, Da'if al-Jami' al-Saghir",
+  "ar": "ضعيف الجامع الصغير وزيادته",
+  "author": "ناصر الدين الألباني",
+  "vols": 1
+ },
+ "1727": {
+  "en": "Sahih Muslim",
+  "ar": "صحيح مسلم - ت عبد الباقي",
+  "author": "مسلم",
+  "vols": 4
+ },
+ "1729": {
+  "en": "Sahih Ibn Hibban, ed. al-Arna'ut",
+  "ar": "الإحسان في تقريب صحيح ابن حبان",
+  "author": "الأمير ابن بلبان الفارسي",
+  "vols": 16
+ },
+ "1733": {
+  "en": "al-Tabarani, al-Mu'jam al-Kabir",
+  "ar": "المعجم الكبير للطبراني",
+  "author": "الطبراني",
+  "vols": 21
+ },
+ "1956": {
+  "en": "al-Nawawi, al-Adhkar, ed. 'Abd al-Qadir al-Arna'ut",
+  "ar": "الأذكار للنووي ت الأرنؤوط",
+  "author": "النووي",
+  "vols": 1
+ },
+ "2266": {
+  "en": "al-Hakim, al-Mustadrak, with al-Dhahabi's notes",
+  "ar": "المستدرك على الصحيحين - ط العلمية",
+  "author": "أبو عبد الله الحاكم",
+  "vols": 4
+ },
+ "2671": {
+  "en": "al-Shawkani, al-Fawa'id al-Majmu'ah",
+  "ar": "الفوائد المجموعة",
+  "author": "الشوكاني",
+  "vols": 1
+ },
+ "5507": {
+  "en": "al-Nasa'i, Fada'il al-Qur'an",
+  "ar": "فضائل القرآن للنسائي",
+  "author": "النسائي",
+  "vols": 1
+ },
+ "5914": {
+  "en": "al-Albani, Da'if Abi Dawud",
+  "ar": "ضعيف أبي داود - الأم",
+  "author": "ناصر الدين الألباني",
+  "vols": 2
+ },
+ "5922": {
+  "en": "Ibn al-Mulaqqin, al-Badr al-Munir",
+  "ar": "البدر المنير في تخريج الأحاديث والأثار الواقعة في الشرح الكبير",
+  "author": "ابن الملقن",
+  "vols": 9
+ },
+ "5923": {
+  "en": "Ibn al-Qattan, Bayan al-Wahm wa al-Iham",
+  "ar": "بيان الوهم والإيهام في كتاب الأحكام",
+  "author": "ابن القطان",
+  "vols": 5
+ },
+ "6068": {
+  "en": "al-Dhahabi, Talkhis al-Mawdu'at",
+  "ar": "تلخيص كتاب الموضوعات",
+  "author": "شمس الدين الذهبي",
+  "vols": 1
+ },
+ "6772": {
+  "en": "al-Nasa'i, 'Amal al-Yawm wa al-Laylah",
+  "ar": "عمل اليوم والليلة للنسائي",
+  "author": "النسائي",
+  "vols": 1
+ },
+ "6829": {
+  "en": "Ibn al-Qayyim, Jala' al-Afham, ed. al-Arna'ut",
+  "ar": "جلاء الأفهام - ت الأرنؤوط",
+  "author": "ابن القيم",
+  "vols": 1
+ },
+ "7351": {
+  "en": "Ibn al-Jawzi, al-'Ilal al-Mutanahiyah",
+  "ar": "العلل المتناهية في الأحاديث الواهية",
+  "author": "ابن الجوزي",
+  "vols": 2
+ },
+ "7478": {
+  "en": "al-Bayhaqi, Dala'il al-Nubuwwah",
+  "ar": "دلائل النبوة - البيهقي",
+  "author": "أبو بكر البيهقي",
+  "vols": 8
+ },
+ "7861": {
+  "en": "al-Bayhaqi, al-Sunan al-Kubra",
+  "ar": "السنن الكبرى - البيهقي - ط العلمية",
+  "author": "أبو بكر البيهقي",
+  "vols": 10
+ },
+ "7895": {
+  "en": "Jami' al-Tirmidhi, ed. Bashar Awwad",
+  "ar": "سنن الترمذي - ت بشار",
+  "author": "الترمذي",
+  "vols": 6
+ },
+ "8360": {
+  "en": "Mishkat al-Masabih, with al-Albani's gradings",
+  "ar": "مشكاة المصابيح",
+  "author": "الخطيب ولي الدين التبريزي",
+  "vols": 3
+ },
+ "8361": {
+  "en": "al-Nasa'i, al-Sunan al-Kubra",
+  "ar": "السنن الكبرى - النسائي - ط الرسالة",
+  "author": "النسائي",
+  "vols": 10
+ },
+ "8376": {
+  "en": "Ibn Kathir, al-Bidayah wa al-Nihayah",
+  "ar": "البداية والنهاية - ت شيري",
+  "author": "ابن كثير",
+  "vols": 14
+ },
+ "8473": {
+  "en": "Ibn Kathir, Tafsir",
+  "ar": "تفسير ابن كثير - ت السلامة",
+  "author": "ابن كثير",
+  "vols": 9
+ },
+ "9082": {
+  "en": "al-Daraqutni, al-'Ilal",
+  "ar": "علل الدارقطني = العلل الواردة في الأحاديث النبوية",
+  "author": "الدارقطني",
+  "vols": 15
+ },
+ "9351": {
+  "en": "Ibn Sa'd, al-Tabaqat al-Kubra",
+  "ar": "الطبقات الكبرى - ط دار صادر",
+  "author": "ابن سعد",
+  "vols": 8
+ },
+ "9442": {
+  "en": "al-Albani, al-Silsilah al-Sahihah",
+  "ar": "سلسلة الأحاديث الصحيحة وشيء من فقهها وفوائدها",
+  "author": "ناصر الدين الألباني",
+  "vols": 9
+ },
+ "9576": {
+  "en": "al-'Ajluni, Kashf al-Khafa'",
+  "ar": "كشف الخفاء ت هنداوي",
+  "author": "العجلوني",
+  "vols": 2
+ },
+ "9767": {
+  "en": "Ibn Hajar, al-Isabah",
+  "ar": "الإصابة في تمييز الصحابة",
+  "author": "ابن حجر العسقلاني",
+  "vols": 8
+ },
+ "9944": {
+  "en": "Musannaf Ibn Abi Shaybah",
+  "ar": "المصنف - ابن أبي شيبة - ت الحوت",
+  "author": "أبو بكر بن أبي شيبة",
+  "vols": 7
+ },
+ "10480": {
+  "en": "al-Diya' al-Maqdisi, al-Ahadith al-Mukhtarah",
+  "ar": "الأحاديث المختارة",
+  "author": "ضياء الدين المقدسي",
+  "vols": 13
+ },
+ "10495": {
+  "en": "Abu Nu'aym, Hilyat al-Awliya'",
+  "ar": "حلية الأولياء وطبقات الأصفياء - ط السعادة",
+  "author": "أبو نعيم الأصبهاني",
+  "vols": 10
+ },
+ "10660": {
+  "en": "al-Bayhaqi, Shu'ab al-Iman",
+  "ar": "شعب الإيمان - ط الرشد",
+  "author": "أبو بكر البيهقي",
+  "vols": 13
+ },
+ "10757": {
+  "en": "al-Albani, Sahih al-Jami' al-Saghir",
+  "ar": "صحيح الجامع الصغير وزيادته",
+  "author": "ناصر الدين الألباني",
+  "vols": 2
+ },
+ "10906": {
+  "en": "al-Dhahabi, Siyar A'lam al-Nubala', ed. al-Arna'ut",
+  "ar": "سير أعلام النبلاء - ط الرسالة",
+  "author": "شمس الدين الذهبي",
+  "vols": 27
+ },
+ "11428": {
+  "en": "al-Zayla'i, Nasb al-Raya",
+  "ar": "نصب الراية",
+  "author": "الجمال الزيلعي",
+  "vols": 4
+ },
+ "12520": {
+  "en": "Musnad Abi Ya'la, ed. Husayn Salim Asad",
+  "ar": "مسند أبي يعلى - ت حسين أسد",
+  "author": "أبو يعلى الموصلي",
+  "vols": 13
+ },
+ "12524": {
+  "en": "Abu 'Ubayd, Fada'il al-Qur'an",
+  "ar": "فضائل القرآن - أبو عبيد",
+  "author": "أبو عبيد القاسم بن سلام",
+  "vols": 1
+ },
+ "12579": {
+  "en": "Ibn 'Adi, al-Kamil",
+  "ar": "الكامل في ضعفاء الرجال",
+  "author": "ابن عدي",
+  "vols": 9
+ },
+ "12762": {
+  "en": "al-Albani, al-Silsilah al-Da'ifah",
+  "ar": "سلسلة الأحاديث الضعيفة والموضوعة وأثرها السيئ في الأمة",
+  "author": "ناصر الدين الألباني",
+  "vols": 14
+ },
+ "12872": {
+  "en": "al-Marwazi, Mukhtasar Qiyam al-Layl",
+  "ar": "مختصر قيام الليل وقيام رمضان وكتاب الوتر",
+  "author": "محمد بن نصر المروزي",
+  "vols": 1
+ },
+ "12981": {
+  "en": "Musnad al-Bazzar",
+  "ar": "مسند البزار = البحر الزخار",
+  "author": "البزار",
+  "vols": 18
+ },
+ "13016": {
+  "en": "al-Tabarani, al-Du'a'",
+  "ar": "الدعاء - الطبراني",
+  "author": "الطبراني",
+  "vols": 1
+ },
+ "13028": {
+  "en": "Ibn al-Mubarak, al-Zuhd",
+  "ar": "الزهد والرقائق - ابن المبارك - ت الأعظمي",
+  "author": "ابن المبارك",
+  "vols": 2
+ },
+ "13039": {
+  "en": "Ibn Abi al-Dunya, al-Samt",
+  "ar": "الصمت وآداب اللسان",
+  "author": "ابن أبي الدنيا",
+  "vols": 1
+ },
+ "13041": {
+  "en": "al-'Uqayli, al-Du'afa' al-Kabir",
+  "ar": "الضعفاء الكبير للعقيلي",
+  "author": "العقيلي",
+  "vols": 4
+ },
+ "13068": {
+  "en": "al-Tabarani, al-Mu'jam al-Saghir",
+  "ar": "المعجم الصغير للطبراني",
+  "author": "الطبراني",
+  "vols": 2
+ },
+ "13087": {
+  "en": "al-Marwazi, Ta'zim Qadr al-Salah",
+  "ar": "تعظيم قدر الصلاة - محمد بن نصر المروزي",
+  "author": "محمد بن نصر المروزي",
+  "vols": 2
+ },
+ "13131": {
+  "en": "al-Tirmidhi, al-'Ilal al-Kabir",
+  "ar": "العلل الكبير للترمذي = ترتيب علل الترمذي الكبير",
+  "author": "الترمذي",
+  "vols": 1
+ },
+ "13136": {
+  "en": "Ahmad, Fada'il al-Sahabah, ed. Wasiullah Abbas",
+  "ar": "فضائل الصحابة لأحمد بن حنبل",
+  "author": "أحمد بن حنبل",
+  "vols": 2
+ },
+ "13606": {
+  "en": "Ibrahim al-'Ali, Sahih al-Sirah al-Nabawiyyah",
+  "ar": "صحيح السيرة النبوية - إبراهيم العلي",
+  "author": "إبراهيم العلي",
+  "vols": 1
+ },
+ "16953": {
+  "en": "al-Musnad al-Musannaf al-Mu'allal",
+  "ar": "المسند المصنف المعلل",
+  "author": "مجموعة من المؤلفين",
+  "vols": 40
+ },
+ "18124": {
+  "en": "Ibn al-Qayyim, Jala' al-Afham",
+  "ar": "جلاء الأفهام - ط عطاءات العلم",
+  "author": "ابن القيم",
+  "vols": 2
+ },
+ "21550": {
+  "en": "al-'Iraqi, al-Mughni 'an Haml al-Asfar (on the Ihya')",
+  "ar": "تخريج أحاديث الإحياء = المغني عن حمل الأسفار",
+  "author": "العراقي",
+  "vols": 1
+ },
+ "21601": {
+  "en": "Ibn Hajar, al-Talkhis al-Habir",
+  "ar": "التلخيص الحبير - ط قرطبة",
+  "author": "ابن حجر العسقلاني",
+  "vols": 4
+ },
+ "21659": {
+  "en": "al-Albani, Sahih wa Da'if al-Jami' al-Saghir",
+  "ar": "الجامع الصغير وزيادته",
+  "author": "الجلال السيوطي",
+  "vols": 1
+ },
+ "21795": {
+  "en": "Sunan al-Darimi, ed. Husayn Salim Asad",
+  "ar": "مسند الدارمي - ت حسين أسد",
+  "author": "الدارمي",
+  "vols": 4
+ },
+ "22592": {
+  "en": "al-Albani, Irwa' al-Ghalil",
+  "ar": "إرواء الغليل في تخريج أحاديث منار السبيل",
+  "author": "ناصر الدين الألباني",
+  "vols": 8
+ },
+ "22669": {
+  "en": "al-Dhahabi, Siyar A'lam al-Nubala'",
+  "ar": "سير أعلام النبلاء - ط الحديث",
+  "author": "شمس الدين الذهبي",
+  "vols": 16
+ },
+ "22804": {
+  "en": "Ibn Hajar, al-Matalib al-'Aliyah",
+  "ar": "المطالب العالية بزوائد المسانيد الثمانية",
+  "author": "ابن حجر العسقلاني",
+  "vols": 17
+ },
+ "23177": {
+  "en": "al-Sakhawi, al-Maqasid al-Hasanah",
+  "ar": "المقاصد الحسنة في بيان كثير من الأحاديث المشتهرة على الألسنة - ت الخشت",
+  "author": "السخاوي",
+  "vols": 1
+ },
+ "23659": {
+  "en": "Fiqh al-Sirah, with al-Albani's notes",
+  "ar": "فقه السيرة للغزالي",
+  "author": "محمد الغزالي",
+  "vols": 1
+ },
+ "23833": {
+  "en": "Ibn Hisham, al-Sirah al-Nabawiyyah",
+  "ar": "سيرة ابن هشام - ت السقا ورفاقه",
+  "author": "عبد الملك بن هشام",
+  "vols": 3
+ },
+ "25794": {
+  "en": "Musnad Ahmad, ed. al-Arna'ut",
+  "ar": "مسند أحمد - ط الرسالة",
+  "author": "أحمد بن حنبل",
+  "vols": 45
+ },
+ "25800": {
+  "en": "Ibn al-Athir, Jami' al-Usul, ed. 'Abd al-Qadir al-Arna'ut",
+  "ar": "جامع الأصول",
+  "author": "ابن الأثير، مجد الدين أبو السعادات",
+  "vols": 13
+ },
+ "25881": {
+  "en": "al-Albani, Sahih Abi Dawud",
+  "ar": "صحيح سنن أبي داود ط غراس",
+  "author": "ناصر الدين الألباني",
+  "vols": 8
+ },
+ "26075": {
+  "en": "Ibn Qudama, al-Muntakhab min 'Ilal al-Khallal",
+  "ar": "المنتخب من علل الخلال",
+  "author": "ابن قدامة",
+  "vols": 2
+ },
+ "28107": {
+  "en": "Muwatta' Malik, ed. al-A'zami",
+  "ar": "موطأ مالك - رواية يحيى - ت الأعظمي",
+  "author": "مالك بن أنس",
+  "vols": 6
+ },
+ "28171": {
+  "en": "al-Tabarani, al-Mu'jam al-Awsat",
+  "ar": "المعجم الأوسط للطبراني",
+  "author": "الطبراني",
+  "vols": 9
+ },
+ "38171": {
+  "en": "Takhrij Ahadith Ihya' 'Ulum al-Din",
+  "ar": "تخريج أحاديث إحياء علوم الدين",
+  "author": "مرتضى الزبيدي",
+  "vols": 6
+ },
+ "98138": {
+  "en": "Sunan Ibn Majah, ed. al-Arna'ut",
+  "ar": "سنن ابن ماجه - ت الأرنؤوط",
+  "author": "ابن ماجه",
+  "vols": 6
+ },
+ "117359": {
+  "en": "Sunan Abi Dawud, ed. al-Arna'ut",
+  "ar": "سنن أبي داود - ت الأرنؤوط",
+  "author": "أبو داود",
+  "vols": 8
+ },
+ "123671": {
+  "en": "al-Mawsu'ah fi Sahih al-Sirah al-Nabawiyyah",
+  "ar": "الموسوعة في صحيح السيرة النبوية - العهد المكي",
+  "author": "محمد إلياس الفالوذة",
+  "vols": 1
+ },
+ "145435": {
+  "en": "al-Barzanji, Sahih wa Da'if Tarikh al-Tabari",
+  "ar": "صحيح وضعيف تاريخ الطبري",
+  "author": "محمد بن طاهر البرزنجي",
+  "vols": 13
+ }
 }

@@ -1,0 +1,3078 @@
+{
+ "batch": "DUR1",
+ "narrations": {
+  "DUR-N101": {
+   "title": "Whoever sends one blessing on me, Allah sends ten on him (Abu Hurayra)",
+   "source": {
+    "coll": "muslim",
+    "num": "912"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "DUR-N102": {
+   "title": "Whoever hears me mentioned should send blessings on me (Anas)",
+   "source": {
+    "book": 8361,
+    "pid": 13516,
+    "ar": "مَنْ ذُكِرْتُ عِنْدَهُ فَلْيُصَلِّ عَلَيَّ، وَمَنْ صَلَّى عَلَيَّ مَرَّةً صَلَّى الله عَلَيْهِ عَشْرًا",
+    "en": "Whoever hears me mentioned in his presence, let him send blessings upon me; and whoever sends blessings upon me once, Allah sends blessings upon him ten times.",
+    "cite": "al-Nasa'i, al-Sunan al-Kubra 9806"
+   },
+   "also": [
+    "al-Nasa'i, 'Amal al-Yawm wa al-Layla 61"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 917
+     },
+     "quote": "١٦٥٧ - (٢) [صحيح لغيره] وعن أنسِ بن مالكٍ"
+    },
+    {
+     "who": "al-Nawawi",
+     "grade": "Its chain is good (jayyid)",
+     "norm": "hasan",
+     "ref": {
+      "book": 1956,
+      "pid": 114
+     },
+     "quote": "بإسناد جيد، عن أنس"
+    },
+    {
+     "who": "Ibn al-Qayyim",
+     "grade": "Its chain is sahih (Jala' al-Afham)",
+     "norm": "sahih",
+     "ref": {
+      "book": 18124,
+      "pid": 505
+     },
+     "quote": "وهذا إسناد صحيح، والأمْرُ ظاهِرُهُ"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Notes a break in the chain (Abu Ishaq from Anas); quoted by 'Abd al-Qadir al-Arna'ut, who answers that supports of the same meaning strengthen it",
+     "norm": "supporting",
+     "ref": {
+      "book": 1956,
+      "pid": 114
+     },
+     "quote": "لكن في السند انقطاع"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "al-Albani also notes the break and says it is sahih through its supports. al-Sakhawi (p.111) reports that al-Daraqutni preferred another route. Both halves are sound from other routes: the first in DUR-N152, the second in Sahih Muslim (DUR-N101)."
+  },
+  "DUR-N103": {
+   "title": "Ten blessings, ten sins removed, ten degrees raised (Anas)",
+   "source": {
+    "coll": "nasai",
+    "num": "1297"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "1297"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "1297"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih, on the same hadith in Sahih Ibn Hibban 904",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 1360
+     },
+     "quote": "إسناده صحيح، وأخرجه ابن أبي شيبة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "DUR-N104": {
+   "title": "The long prostration of thanks ('Abd al-Rahman ibn 'Awf)",
+   "source": {
+    "book": 25794,
+    "pid": 1205,
+    "ar": "خَرَجَ رَسُولُ اللهِ ﷺ فَتَوَجَّهَ نَحْوَ صَدَقَتِهِ فَدَخَلَ، فَاسْتَقْبَلَ الْقِبْلَةَ، فَخَرَّ سَاجِدًا، فَأَطَالَ السُّجُودَ، حَتَّى ظَنَنْتُ أَنَّ اللهَ ﷿ قَبَضَ نَفْسَهُ فِيهَا، فَدَنَوْتُ مِنْهُ، ثُمَّ جَلَسْتُ، فَرَفَعَ رَأْسَهُ، فَقَالَ: \" مَنْ هَذَا؟ \" قُلْتُ: عَبْدُ الرَّحْمَنِ. قَالَ: \" مَا شَأْنُكَ؟ \" قُلْتُ: يَا رَسُولَ اللهِ، سَجَدْتَ سَجْدَةً خَشِيتُ أَنْ يَكُونَ اللهُ ﷿ قَدْ قَبَضَ نَفْسَكَ فِيهَا. فَقَالَ: \" إِنَّ جِبْرِيلَ ﵇ أَتَانِي فَبَشَّرَنِي، فَقَالَ: إِنَّ اللهَ ﷿ يَقُولُ: مَنْ صَلَّى عَلَيْكَ، صَلَّيْتُ عَلَيْهِ، وَمَنْ سَلَّمَ عَلَيْكَ، سَلَّمْتُ عَلَيْهِ، فَسَجَدْتُ لِلَّهِ ﷿ شُكْرًا",
+    "en": "'Abd al-Rahman ibn 'Awf said: The Messenger of Allah ﷺ went out towards his charitable land and entered it. He faced the qiblah and fell down in prostration, and he made the prostration so long that I thought Allah had taken his soul in it. I came close to him and sat down. He raised his head and said: \"Who is this?\" I said: \"'Abd al-Rahman.\" He said: \"What is the matter with you?\" I said: \"O Messenger of Allah, you made a prostration in which I feared that Allah had taken your soul.\" He said: \"Jibril came to me and gave me good news. He said: Allah says: whoever sends blessings upon you, I send blessings upon him, and whoever greets you with salaam, I greet him with salaam. So I prostrated to Allah in thanks.\"",
+    "cite": "Musnad Ahmad 1664"
+   },
+   "also": [
+    "Musnad Ahmad 1662, 1663",
+    "Musnad Abi Ya'la 869"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 1205
+     },
+     "quote": "حسن لغيره، عبد الواحد بن محمد بن عبد الرحمن لم يوثقه غير ابن حبان"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 918
+     },
+     "quote": "١٦٥٨ - (٣) [حسن لغيره] وعن عبد الرحمن بن عوف"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is hasan, on the same event in Musnad Abi Ya'la 869",
+     "norm": "hasan",
+     "ref": {
+      "book": 12520,
+      "pid": 842
+     },
+     "quote": "إسناده حسن"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih on the conditions of al-Bukhari and Muslim, agreeing with al-Hakim",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 809
+     },
+     "quote": "٨١٠ - على شرطهما"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source has his charitable land (a palm grove) where the book has 'a garden', and only the prostration where the book has 'salaah'. In this version the good news is 'whoever sends blessings upon you, I send blessings upon him'; the ten good deeds are in DUR-N153 and the ten sins in DUR-N103.",
+   "note": "al-Sakhawi (al-Qawl al-Badi' p.113, shamela.ws/book/1391/105) calls the version in al-Diya' a hasan hadith. The first agent quoted this event from Abu Ya'la 858, whose chain Husayn Salim Asad, al-Shathri and al-Sakhawi call weak; that version is now DUR-N105."
+  },
+  "DUR-N105": {
+   "title": "The long prostration: the four or five Companions, the crying ('Abd al-Rahman ibn 'Awf, chain of Musa ibn 'Ubayda)",
+   "source": {
+    "book": 684,
+    "pid": 11,
+    "ar": "كان لا يفارق فئ النبي ﷺ بالليل والنهار خمسة نفر من أصحابه أو أربعة لما ينوبه من حوائجة قال فجئت فوجدته قد خرج فتبعته فدخل حائطا من حيطان الأسواف فصلى فسجد سجدة أطال فيها فحزنت وبكيت فقلت لأرى رسول الله ﷺ قد قبض الله روحه قال فرفع رأسه وتراءيت له فدعاني فقال: مالك قلت يا رسول الله سجدت سجدة أطلت فيها فحزنت وبكيت وقلت لأرى رسول الله ﷺ قد قبض الله روحه قال: (هذه سجدة سجدتها شكرا لربي فيما آتاني في أمتي من صلى علي صلاة كتب الله له عشر حسنات)",
+    "en": "('Abd al-Rahman) ibn 'Awf said: Five or four of his Companions would not leave the shade of the Prophet ﷺ, by night and by day, because of the needs that came up for him. I came and found that he had gone out, so I followed him. He entered one of the walled gardens of al-Aswaf, prayed, and made a long prostration. I grieved and wept and said: I think Allah has taken the soul of the Messenger of Allah ﷺ. He raised his head and I appeared before him, so he called me and said: \"What is the matter with you?\" I said: \"O Messenger of Allah, you made such a long prostration that I grieved and wept and said: I think Allah has taken the soul of the Messenger of Allah ﷺ.\" He said: \"This is a prostration I made in thanks to my Lord for what He gave me concerning my Ummah: whoever sends one blessing upon me, Allah writes ten good deeds for him.\"",
+    "cite": "Isma'il al-Qadi, Fadl al-Salat 'ala al-Nabi 10"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi, in his later Sahih al-Targhib",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 918
+     },
+     "quote": "[حسن لغيره] ورواه ابن أبي الدنيا وأبو يعلى"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak, on Musnad Abi Ya'la 858",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 831
+     },
+     "quote": "إسناده ضعيف"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Unknown, because Qays ibn 'Abd al-Rahman is unknown",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 10138
+     },
+     "quote": "مجهول؛ لجهالة قيس بن عبد الرحمن، أخرجه أبو يعلى (٨٥٨)"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Musa ibn 'Ubayda is in it, who is very weak (al-Qawl al-Badi', Dar al-Rayyan ed., p.113)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/105"
+     },
+     "quote": "وفيه موسى بن عميدة الزبدي ضعيف جداً"
+    },
+    {
+     "who": "Ibn al-Qayyim",
+     "grade": "Musa ibn 'Ubayda has some weakness, but the report supports the ones before it (Jala' al-Afham)",
+     "norm": "supporting",
+     "ref": {
+      "book": 18124,
+      "pid": 128
+     },
+     "quote": "وموسى بن عبيدة وإن كان في حديثه بعض الضعف، فهو شاهد لما تقدم"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The event itself is sound (DUR-N104). The four or five Companions who took turns, and the crying, are only in this chain. al-Albani's earlier verdict was sahih li-ghayrihi (book 684 pid 11).",
+   "also": [
+    "Musnad Abi Ya'la 858"
+   ]
+  },
+  "DUR-N106": {
+   "title": "All my time for sending blessings: Allah will suffice you in this world and the Hereafter (Habban ibn Munqidh)",
+   "source": {
+    "book": 1733,
+    "pid": 4297,
+    "ar": "أَنَّ رَجُلًا قَالَ: يَا رَسُولَ اللهِ أَجْعَلُ ثُلُثَ صَلَاتِي عَلَيْكَ؟، قَالَ: «نَعَمْ إِنْ شِئْتَ» ، قَالَ: الثُّلُثَيْنِ؟، قَالَ: «نَعَمْ» ، قَالَ: فَصَلَاتِي كُلَّهَا؟ قَالَ رَسُولُ اللهِ ﷺ: «إِذَنْ يَكْفِيكَ اللهُ مَا أَهَمَّكَ مِنْ أَمْرِ دُنْيَاكَ وَآخِرَتِكَ»",
+    "en": "A man said: \"O Messenger of Allah, shall I devote a third of my supplication to (sending blessings upon) you?\" He said: \"Yes, if you wish.\" He said: \"Two thirds?\" He said: \"Yes.\" He said: \"Then all of my supplication?\" The Messenger of Allah ﷺ said: \"Then Allah will suffice you in whatever concerns you of the affairs of this world and the Hereafter.\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 3574"
+   },
+   "also": [
+    "Musnad Ahmad 21242 (Ubayy ibn Ka'b, short form)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 925
+     },
+     "quote": "١٦٧١ - (١٦) [حسن لغيره] وعن محمد بن يحيى بن حبان"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 925
+     },
+     "quote": "رواه الطبراني بإسناد حسن"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 3222
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ، وَإِسْنَادُهُ حَسَنٌ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan hadith, on the same wording from Ubayy in Musnad Ahmad 21242, citing this report as support",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 17497
+     },
+     "quote": "حديث حسن، عبد الله بن محمد بن عقيل ضعيف عند التفرد"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The book gives only the last question and its answer. That short form is word for word Musnad Ahmad 21242.",
+   "note": "al-Arna'ut (book 25794 pid 17497) calls Habban's own chain weak and the hadith hasan. al-Sakhawi (al-Qawl al-Badi' p.125, shamela.ws/book/1391/117) says most weaken two of its narrators, then that al-Haythami and al-Mundhiri made it hasan for its supports. al-Shathri's weak verdict (book 333 pid 10137) is on Ubayy's short form, a different Companion. The long report of Ubayy (DUR-N121) is separate and disputed."
+  },
+  "DUR-N107": {
+   "title": "No one greets me with salaam except that I return it (Abu Hurayra)",
+   "source": {
+    "coll": "abudawud",
+    "num": "2041"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2041"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2041"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2041"
+     }
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "Used as evidence for the author's statement, not quoted by him.",
+   "note": "Ibn 'Abd al-Hadi discusses it at length (al-Sarim al-Munki, chapter 2): not 'on the conditions of Muslim', but its chain is near to sound and fit to support others. That is not a rejection. al-Sakhawi (p.161) gives it with a hasan chain."
+  },
+  "DUR-N108": {
+   "title": "The card with the two testimonies outweighs ninety-nine scrolls ('Abdullah ibn 'Amr)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2639"
+   },
+   "also": [
+    "Ibn Majah 4300"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2639"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2639"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book summarises the report in one sentence. The source has ninety-nine scrolls, each as far as the eye can see."
+  },
+  "DUR-N109": {
+   "title": "The best day is Friday; on it Adam was created and on it he died (Abu Hurayra)",
+   "source": {
+    "coll": "abudawud",
+    "num": "1046"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1046"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1046"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1046"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'the best day on which the sun has risen' and that Adam was created on it; the book says 'the best amongst your days' and that he 'was born'."
+  },
+  "DUR-N110": {
+   "title": "Send many blessings on me on Friday (Anas)",
+   "source": {
+    "book": 7861,
+    "pid": 6843,
+    "ar": "أَكْثِرُوا الصَّلَاةَ عَلَيَّ يَوْمَ الْجُمُعَةِ وَلَيْلَةَ الْجُمُعَةِ؛ فَمَنْ صَلَّى عَلَيَّ صَلَاةً صَلَّى الله عَلَيْهِ عَشْرًا",
+    "en": "Send many blessings upon me on the day of Friday and the night of Friday, for whoever sends one blessing upon me, Allah sends ten blessings upon him.",
+    "cite": "al-Bayhaqi, al-Sunan al-Kubra 5994"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan at the least; sahih without the words 'the night of Friday'",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 2086
+     },
+     "quote": "فالحديث بهذا الطرق حسن على أقل الدرجات، وهو صحيح"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Its chain is acceptable (salih), quoted by al-Albani, who answers that Abu Ishaq is a mudallis and relies on the combined routes",
+     "norm": "supporting",
+     "ref": {
+      "book": 9442,
+      "pid": 2085
+     },
+     "quote": "إسناده صالح"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "Covers only the command to send blessings abundantly on Friday.",
+   "note": "Abu Hatim's 'munkar with this chain' (quoted by al-Albani, book 9442 pid 2086) is about Sa'id ibn Bashir's chain, a different route from the one cited."
+  },
+  "DUR-N111": {
+   "title": "Your blessings reach me wherever you are (Abu Hurayra)",
+   "source": {
+    "coll": "abudawud",
+    "num": "2042"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2042"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2042"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2042"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'reaches me'; the book says 'is presented to me'. The wording 'presented to me' is in DUR-N112 and DUR-N134, which are disputed; the meaning is the same."
+  },
+  "DUR-N112": {
+   "title": "The closest to me are those who send the most blessings; they are presented every Friday (Abu Umama)",
+   "source": {
+    "book": 7861,
+    "pid": 6844,
+    "ar": "أَكْثِرُوا عَلَيَّ مِنَ الصَّلَاةِ فِي كُلِّ يَوْمِ جُمُعَةٍ؛ فَإِنَّ صَلَاةَ أُمَّتِي تُعْرَضُ عَلَيَّ فِي كُلِّ يَوْمِ جُمُعَةٍ، فَمَنْ كَانَ أَكْثَرَهُمْ عَلَيَّ صَلَاةً كَانَ أَقْرَبَهُمْ مِنِّي مَنْزِلَةً",
+    "en": "Send many blessings upon me every Friday, for the blessings of my Ummah are presented to me every Friday. Whoever of them sends the most blessings upon me is the closest of them to me in station.",
+    "cite": "al-Bayhaqi, al-Sunan al-Kubra 5995"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 926
+     },
+     "quote": "١٦٧٣ - (١٨) [حسن لغيره] وعن أبي أُمامة"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Its chain is hasan, though it is said Makhul did not hear from Abu Umama",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 926
+     },
+     "quote": "رواه البيهقي بإسناد حسن؛ إلا أن مكحولاً قيل: لم يسمع من أبي أمامة"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Nothing wrong with its chain (Fath al-Bari 11/167), quoted by al-Arna'ut",
+     "norm": "hasan",
+     "ref": {
+      "book": 1729,
+      "pid": 1367
+     },
+     "quote": "وقال الحافظ في \" الفتح \" ١١/١٦٧: لا بأس بسنده"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its chain is hasan, nothing wrong with it (al-Qawl al-Badi', Dar al-Rayyan ed., p.164)",
+     "norm": "hasan",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/156"
+     },
+     "quote": "رواه البيهقي بسند حسن لا بأس به إلا أن مكحولاً قيل لم يسمع من أبي أمامة في قول الجمهور"
+    },
+    {
+     "who": "Ibn 'Abd al-Hadi",
+     "grade": "It is broken: Makhul did not hear from Abu Umama; said in answer to the words 'this chain is good' (al-Sarim al-Munki, chapter 2)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D9%86%D9%83%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B1%D8%AF_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B3%D8%A8%D9%83%D9%8A/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A"
+     },
+     "quote": "فيه إرسال، فإن مكحولا لم يسمع من أبي أمامة"
+    },
+    {
+     "who": "Ibn al-Qayyim",
+     "grade": "This hadith has two defects (Jala' al-Afham); he reports them and later uses the hadith as evidence",
+     "norm": "supporting",
+     "ref": {
+      "book": 18124,
+      "pid": 140
+     },
+     "quote": "لكن لهذا الحديث علتان"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Someone unknown is in its chain, yet Ibn Hajar accepts it; no verdict of his own",
+     "norm": "supporting",
+     "ref": {
+      "book": 1363,
+      "pid": 721
+     },
+     "quote": "وفي سنده من لا يعرف، ومع ذلك فقد قال الحافظ"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The closest decision in this batch. Four scholars accept it. Ibn 'Abd al-Hadi objects to this very chain because it is broken, and by METHODOLOGY a recognised scholar's bare 'it is broken' counts as weak. 'The closest to me send the most durood' was not found in any undisputed report: the other one (DUR-N124) is disputed too. The rest is sound elsewhere: sending much on Friday (DUR-N110) and durood reaching him (DUR-N111). al-Albani's earlier verdict was weak (Da'if al-Jami' 1115); al-Da'ifah 2892 is about al-Daylami's chain. To restore it, only DUR-0059 has to come back."
+  },
+  "DUR-N113": {
+   "title": "I am the leader of the children of Adam (Abu Hurayra)",
+   "source": {
+    "coll": "muslim",
+    "num": "5940"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Used as evidence for the author's statement, not quoted by him."
+  },
+  "DUR-N114": {
+   "title": "The best day on which the sun has risen is Friday (Abu Hurayra)",
+   "source": {
+    "coll": "muslim",
+    "num": "1976"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Used as evidence for the author's statement, not quoted by him."
+  },
+  "DUR-N115": {
+   "title": "Answer the mu'adhdhin, send blessings, then ask for al-Wasila ('Abdullah ibn 'Amr)",
+   "source": {
+    "coll": "muslim",
+    "num": "849"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "DUR-N116": {
+   "title": "The du'a after the adhan (Jabir)",
+   "source": {
+    "coll": "bukhari",
+    "num": "614"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "DUR-N117": {
+   "title": "Du'a on entering the masjid (Abu Humayd or Abu Usayd)",
+   "source": {
+    "coll": "abudawud",
+    "num": "465"
+   },
+   "also": [
+    "Ibn Majah 772",
+    "Sahih Muslim 713 (the du'as without the salaam)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "465"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "465"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "465"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'let him send salaam upon the Prophet'; the book says 'durood'."
+  },
+  "DUR-N118": {
+   "title": "Salaam upon the Prophet on leaving the masjid, then 'I ask You of Your bounty' (Abu Humayd and Abu Usayd)",
+   "source": {
+    "book": 25794,
+    "pid": 12505,
+    "ar": "إذا جاء أحدكم المسجد فليسلم على النبي ﷺ، وليقل: اللهم افتح لي أبواب رحمتك، وإذا خرج فليسلم على النبي ﷺ وليقل: اللهم إني أسألك من فضلك",
+    "en": "When one of you comes to the masjid, let him send salaam upon the Prophet ﷺ and say: 'O Allah, open for me the doors of Your mercy.' And when he leaves, let him send salaam upon the Prophet ﷺ and say: 'O Allah, I ask You of Your bounty.'",
+    "cite": "Sahih Abi 'Awana 1234, as quoted by al-Arna'ut under Musnad Ahmad 16057"
+   },
+   "also": [
+    "al-Tabarani, al-Du'a 426",
+    "Ibn Majah 773 (Abu Hurayra, salaam on leaving with a different closing du'a)",
+    "Sahih Muslim 713 (the du'as without the salaam)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih, on this wording; he cites al-Darimi, Abu 'Awana and al-Bayhaqi for it (Sahih al-Jami' 515)",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 516
+     },
+     "quote": "اللهم إني أسْألُكَ مِنْ فَضْلِكَ\n(د) عَن أبي حميد أوْ أبي أسيد (هـ) عَن أبي حميد.\n\n[حكم الألباني]\n(صحيح)"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih on the conditions of Muslim, on the hadith without the salaam; he lists this wording among its routes without objection",
+     "norm": "supporting",
+     "ref": {
+      "book": 25794,
+      "pid": 12504
+     },
+     "quote": "إسناده صحيح على شرط مسلم، عبد الملك بن سعيد بن سويد الأنصاري"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'let him send salaam upon the Prophet'; the book says 'durood'.",
+   "note": "The first agent cited Abu Hurayra (Ibn Majah 773), whose closing du'a is different. al-Albani and Zubair Ali Zai call that report sahih and Ibn Hajar and al-Arna'ut hasan for its supports, but al-Nasa'i (book 8361 pid 13554) holds that it is Ka'b's own words, and al-Shathri (book 333 pid 3956) calls it defective. The route cited here is not touched by that objection and has the book's own words."
+  },
+  "DUR-N121": {
+   "title": "How much of my du'a should I give to durood? (Ubayy ibn Ka'b)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2457"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2457"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih, in his later Sahih al-Targhib",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 923
+     },
+     "quote": "١٦٧٠ - (١٥) [حسن صحيح] وعن أبيّ بن كعبٍ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan hadith",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 2335
+     },
+     "quote": "حديث حسن، عبد الله بن محمد بن عقيل ضعيف عند التفرد"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih, agreeing with al-Hakim",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 3725
+     },
+     "quote": "٣٥٧٨ - صحيح"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Its chain is weak: Sufyan al-Thawri did not say that he heard it",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2457"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Weak, because 'Abdullah ibn Muhammad ibn 'Aqil is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 10137
+     },
+     "quote": "ضعيف؛ عبد الله بن محمد بن عقيل ضعيف"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Zubair Ali Zai's own words were read (Anwar al-Sahifah p.258, at en.tohed.com/hadith/tirmidhi/2457/). al-Shathri's verdict stands under the short form of the same report from Ubayy, and his references include Tirmidhi 2457. The core meaning survives in DUR-N106."
+  },
+  "DUR-N122": {
+   "title": "Send as few or as many as you wish ('Amir ibn Rabi'a)",
+   "source": {
+    "book": 28171,
+    "pid": 1678,
+    "ar": "مَا مِنْ عَبْدٍ يُصَلِّي عَلَيَّ إِلَّا صَلَّتْ عَلَيْهِ الْمَلَائِكَةُ مَا صَلَّى عَلَيَّ، فَلْيُكْثِرْ أَوْ لِيُقِلَّ",
+    "en": "No servant sends blessings upon me except that the angels send blessings upon him for as long as he sends blessings upon me. So let him do much, or let him do little.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 1654"
+   },
+   "also": [
+    "Ibn Majah 907",
+    "Musnad Ahmad 15680"
+   ],
+   "gradings": [
+    {
+     "who": "al-'Iraqi",
+     "grade": "Its chain in al-Awsat is hasan (the chain in Ibn Majah is weak)",
+     "norm": "hasan",
+     "ref": {
+      "book": 21550,
+      "pid": 1043
+     },
+     "quote": "وَالطَّبَرَانِيّ فِي الْأَوْسَط بِإِسْنَاد حسن"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 923
+     },
+     "quote": "١٦٦٩ - (١٤) [حسن لغيره] وعن عامر بن ربيعة"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan where other routes support it",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 923
+     },
+     "quote": "وهذا الحديث حسن في المتابعات"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan hadith; 'Asim ibn 'Ubaydillah is supported by another narrator",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 11995
+     },
+     "quote": "حديث حسن، عاصم بن عبيد الله توبع"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Hasan, reported by his student al-Sakhawi (al-Qawl al-Badi', Dar al-Rayyan ed., p.121)",
+     "norm": "hasan",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/113"
+     },
+     "quote": "وكذا حسن شيخنا هذا الحديث"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Reports al-Mundhiri's and Ibn Hajar's hasan verdicts without objection, and calls the chain of al-Tabarani soft (al-Qawl al-Badi', Dar al-Rayyan ed., p.121)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/113"
+     },
+     "quote": "لكن قد رواه الطبراني من غير طريقه بسند لين"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The source joins the choice to the prayer of the angels; the book joins it to the ten mercies of Sahih Muslim (DUR-N101). Only 'send as little or as much as you wish' rests on this narration.",
+   "note": "Zubair Ali Zai (Ibn Majah 907), al-Shathri (book 333 pid 10127) and Husayn Salim Asad (book 12520 pid 7280) weaken it only because of 'Asim ibn 'Ubaydillah. The route cited here comes through Ya'la ibn 'Ata' instead, and none of them weighed it. al-Tabarani remarks that others gave it from Shu'ba through 'Asim. al-Arna'ut's own note on Ibn Majah calls 'Asim's chain weak and says that the report has come by another route with sounder wording (book 98138 pid 643 and 644); there he quotes the wording 'whoever sends one blessing upon me, Allah sends ten upon him, so do much or do little', the nearest to the book."
+  },
+  "DUR-N123": {
+   "title": "Ten durood bring a hundred, a hundred bring a thousand",
+   "source": {
+    "book": 28171,
+    "pid": 7563,
+    "ar": "مَنْ صَلَّى عَلَيَّ صَلَاةً وَاحِدَةً صَلَّى اللَّهُ عَلَيْهِ عَشْرًا، وَمَنْ صَلَّى عَلَيَّ عَشْرًا صَلَّى اللَّهُ عَلَيْهِ مِائَةً، وَمَنْ صَلَّى عَلَيَّ مِائَةً كَتَبَ اللَّهُ بَيْنَ عَيْنَيْهِ: بَرَاءَةً مِنَ النِّفَاقِ، وَبَرَاءَةً مِنَ النَّارِ، وأَسْكَنَهُ اللَّهُ يَوْمَ الْقِيَامَةِ مَعَ الشُّهَدَاءِ",
+    "en": "Whoever sends one blessing upon me, Allah sends ten upon him; whoever sends ten upon me, Allah sends a hundred upon him; and whoever sends a hundred upon me, Allah writes between his eyes freedom from hypocrisy and freedom from the Fire, and settles him with the martyrs on the Day of Resurrection.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 7235 (Anas)"
+   },
+   "also": [
+    "al-Tabarani, al-Mu'jam al-Saghir 899"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak; everything after its first sentence is rejected (munkar)",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 509
+     },
+     "quote": "١٠٢٨ - (١) [ضعيف]"
+    },
+    {
+     "who": "Mughaltay",
+     "grade": "Nothing wrong with its chain, on Abu Hurayra's version in Abu Musa al-Madini, quoted by al-Sakhawi (al-Qawl al-Badi', Dar al-Rayyan ed., p.110)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/102"
+     },
+     "quote": "أخرجه أبو موسى المديني بسند قال الشيخ مغلطاي لا بأس به"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The first sentence, ten for one, is in Sahih Muslim (DUR-N101). The words 'a thousand' and 'more out of love' are only in the version of Abu Musa al-Madini, whose chain was not found. By METHODOLOGY Mughaltay's acceptance alone is supporting."
+  },
+  "DUR-N124": {
+   "title": "The closest to me on the Day of Qiyama send the most durood (Ibn Mas'ud)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "484"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "484"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 641,
+      "pid": 1954
+     },
+     "quote": "حسن لغيره"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "484"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 1363,
+      "pid": 720
+     },
+     "quote": "إسناده ضعيف لضعف موسى بن يعقوب الزمعي"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Unknown, because 'Abdullah ibn Kaysan is unknown",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 39010
+     },
+     "quote": "مجهول؛ لجهالة عبد اللَّه بن كيسان، أخرجه الترمذي (٤٨٤)"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Two recent scholars reject its chain. al-Albani graded it weak earlier (his grading of Tirmidhi) and hasan li-ghayrihi later. The other report of the same meaning, from Abu Umama (DUR-N112), is disputed as well, so the statement is not kept anywhere."
+  },
+  "DUR-N125": {
+   "title": "Closest at every stage; a hundred needs on Friday; the angel brings it like gifts (Anas)",
+   "source": {
+    "book": 10660,
+    "pid": 2144,
+    "ar": "إن أقربكم مني يوم القياهة في كل موطن أكثركم علي صلاة في الدنيا، من صلى علي في يوم الجمعة وليلة الجمعة",
+    "en": "The closest of you to me on the Day of Resurrection at every place is the one who sent the most blessings upon me in the world. Whoever sends blessings upon me on the day of Friday and the night of Friday ...",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 2773"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 8538
+     },
+     "quote": "موضوع. أخرجه الأصبهاني"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Not sound in either of its two versions",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 8539
+     },
+     "quote": "فالحديث غير صحيح بروايتيه"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Weak chain (al-Qawl al-Badi', Dar al-Rayyan ed., p.162)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/154"
+     },
+     "quote": "رواه البيهقي في حياة الأنبياء في قبورهم، به بسند ضعيف وكذا ابن بشكوال"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "Same report behind DUR-0013 sentence 2 and DUR-0021. The Arabic word القياهة is a misprint for القيامة in the printed page."
+  },
+  "DUR-N126": {
+   "title": "The first thing you are asked about in the grave is me",
+   "source": null,
+   "gradings": [
+    {
+     "who": "al-Sakhawi",
+     "grade": "I have not found its chain (al-Qawl al-Badi', Dar al-Rayyan ed., p.44)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/36"
+     },
+     "quote": "مما لم أقف على سنده أنه قال أكثروا من الصلارة علي لأن أول ما تسألون في القبر عني"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "al-Sakhawi mentions the text and says he could not find a chain for it."
+  },
+  "DUR-N127": {
+   "title": "Durood is light in the darkness of the Bridge; the large scale",
+   "source": null,
+   "gradings": [
+    {
+     "who": "al-Sakhawi",
+     "grade": "I have not found it (al-Qawl al-Badi', Dar al-Rayyan ed., p.53)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/45"
+     },
+     "quote": "مما لم أقف عليه أنه قال الصلاة على نور يوم القيامة عند ظلمة الصراط"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "Related reports are also weak: 'light on the Bridge' (DUR-N141) and Abu Dawud 982 on being given a full measure (al-Albani, al-Arna'ut and Zubair Ali Zai all Daif)."
+  },
+  "DUR-N128": {
+   "title": "Beautify your gatherings with durood",
+   "source": {
+    "book": 12762,
+    "pid": 4914,
+    "ar": "زينوا مجالسكم بالصلاة علي، فإن صلاتكم علي نور لكم يوم القيامة",
+    "en": "Beautify your gatherings with blessings upon me, for your blessings upon me are a light for you on the Day of Resurrection.",
+    "cite": "al-Daylami, Musnad al-Firdaws, as quoted in al-Silsila al-Da'ifa 3673"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 4914
+     },
+     "quote": "موضوع\nأخرجه الديلمي"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 1663,
+      "pid": 3177
+     },
+     "quote": "(موضوع)"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Weak chain (al-Qawl al-Badi', Dar al-Rayyan ed., p.134)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/126"
+     },
+     "quote": "زينوا مجالسكم بالصلاة علي فإن صلاتكم علي نور لكم يوم القيامة أخرجه الديلمي أيضاً بسند ضعيف"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "The book says 'Umar; the source has Ibn 'Umar."
+  },
+  "DUR-N129": {
+   "title": "Whoever writes durood in a book, the angels keep praying for him (Abu Hurayra)",
+   "source": {
+    "book": 28171,
+    "pid": 1869,
+    "ar": "مَنْ صَلَّى عَلَيَّ فِي كِتَابٍ لَمْ تَزَلِ الْمَلَائِكَةُ تَسْتَغْفِرُ لَهُ مَا دَامَ اسْمِي فِي ذَلِكَ الْكِتَابِ",
+    "en": "Whoever sends blessings upon me in a book, the angels keep asking forgiveness for him as long as my name is in that book.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 1835"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 54
+     },
+     "quote": "٧٦ - (٣) [موضوع] ورُوي عن أبي هريرةَ"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 882,
+      "pid": 225
+     },
+     "quote": "هَذَانِ حديثان موضوعان"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 1049
+     },
+     "quote": "بِسَنَد ضَعِيف"
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "DUR-N130": {
+   "title": "A hundred durood daily fulfil a hundred needs (Jabir)",
+   "source": {
+    "book": 18124,
+    "pid": 559,
+    "ar": "من صلى علي كل يوم مائة مرة، قضى الله له مائة حاجة، سبعين منها لآخرته، وثلاثين منها لدنياه",
+    "en": "Whoever sends blessings upon me a hundred times every day, Allah fulfils a hundred needs for him: seventy for his Hereafter and thirty for his world.",
+    "cite": "Ibn Mandah, as quoted by Ibn al-Qayyim, Jala' al-Afham 468"
+   },
+   "gradings": [
+    {
+     "who": "Abu Musa al-Madini",
+     "grade": "Hasan, quoted by Ibn al-Qayyim (Jala' al-Afham)",
+     "norm": "supporting",
+     "ref": {
+      "book": 18124,
+      "pid": 559
+     },
+     "quote": "هذا حديث حسن"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "By METHODOLOGY the acceptance of Abu Musa al-Madini alone is supporting, not enough. The chain has Abu Bakr al-Hudhali, and the editor of Jala' al-Afham calls the report fabricated in the footnote on the same page."
+  },
+  "DUR-N131": {
+   "title": "The angel at the grave who hears all creation ('Ammar ibn Yasir)",
+   "source": {
+    "book": 6829,
+    "pid": 82,
+    "ar": "يَا عمار إِن لله ملكا أعطَاهُ أسماع الْخَلَائق كلهَا وَهُوَ قَائِم على قَبْرِي إِذا مت إِلَى يَوْم الْقِيَامَة فَلَيْسَ أحد من أمتِي يُصَلِّي عَليّ صَلَاة إِلَّا سَمَّاهُ باسمه وَاسم أَبِيه قَالَ يَا مُحَمَّد صلى عَلَيْك فلَان بن فلَان كَذَا وَكَذَا فَيصَلي الرب ﷿ على ذَلِك الرجل بِكُل وَاحِدَة عشرا",
+    "en": "O 'Ammar, Allah has an angel to whom He has given the hearing of all creatures, who will stand at my grave once I die until the Day of Resurrection. No one of my Ummah sends a blessing upon me except that he names him by his name and his father's name and says: \"O Muhammad, so-and-so son of so-and-so has sent such and such blessings upon you.\" And the Lord sends upon that man ten for every one.",
+    "cite": "al-Tabarani, as quoted by Ibn al-Qayyim, Jala' al-Afham"
+   },
+   "also": [
+    "Musnad al-Bazzar 1425"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 922
+     },
+     "quote": "١٦٦٧ - (١٢) [حسن لغيره] (*) وعن عمار بن ياسر"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan, if Allah wills, with this support and others of its meaning",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 2239
+     },
+     "quote": "وغيره مما في معناه حسن إن شاء الله تعالى"
+    },
+    {
+     "who": "Ibn 'Abd al-Hadi",
+     "grade": "This hadith is not established (al-Sarim al-Munki, chapter 2)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D9%86%D9%83%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B1%D8%AF_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B3%D8%A8%D9%83%D9%8A/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A"
+     },
+     "quote": "هذا حديث ليس بثابت وعمران بن حميري مجهول"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Ibn 'Abd al-Hadi, whom METHODOLOGY counts both ways, rejects the hadith itself in his own words, and also quotes al-Bukhari that 'Imran ibn Himyari 'is not followed' in it. al-Albani is the only one found accepting it. What is sound from other routes: ten blessings for one (DUR-N101) and salaam carried by travelling angels (al-Nasa'i 1282, Sahih)."
+  },
+  "DUR-N132": {
+   "title": "Whoever sends durood at my grave, I hear it (Abu Hurayra)",
+   "source": {
+    "book": 882,
+    "pid": 300,
+    "ar": "من صَلَّى عَلَيَّ عِنْدَ قَبْرِي سَمِعْتُهُ، وَمَنْ صَلَّى عَلَيَّ نَائِيًا وَكَّلَ اللَّهُ ﷿ مَلَكًا يُبْلِغُنِي وَكُفِيَ أَمْرَ دُنْيَاهُ وَآخِرَتِهِ وَكُنْتُ لَهُ شَهِيدًا أَوْ شَفِيعًا",
+    "en": "Whoever sends blessings upon me at my grave, I hear him; and whoever sends blessings upon me from afar, Allah appoints an angel who conveys it to me, he is spared the concerns of his world and his Hereafter, and I will be a witness or an intercessor for him.",
+    "cite": "Ibn al-Jawzi, al-Mawdu'at; also al-Bayhaqi, Shu'ab al-Iman 1481"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated in this complete form",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 397
+     },
+     "quote": "موضوع بهذا التمام"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 1663,
+      "pid": 5616
+     },
+     "quote": "(موضوع)"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not authentic (in his book of fabrications)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 882,
+      "pid": 300
+     },
+     "quote": "هَذَا حَدِيثٌ لَا يَصِحُّ"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its chain is good, following his teacher Ibn Hajar, on the version of Abu al-Shaykh (al-Qawl al-Badi', Dar al-Rayyan ed., p.160)",
+     "norm": "hasan",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/152"
+     },
+     "quote": "وقال ابن القيم أنه غريب قلت: وسنده جيد كما أفاده شيخنا"
+    },
+    {
+     "who": "Ibn 'Abd al-Hadi",
+     "grade": "Fabricated, it has no basis (al-Sarim al-Munki, chapter 2)",
+     "norm": "fabricated",
+     "ref": {
+      "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D9%86%D9%83%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B1%D8%AF_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B3%D8%A8%D9%83%D9%8A/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A"
+     },
+     "quote": "هذا الحديث موضوع على رسول الله ليس له أصل"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-'Uqayli said it has no basis from al-A'mash. al-Sakhawi and Ibn Hajar accepted another chain, so it is recorded as disputed; either way it goes."
+  },
+  "DUR-N133": {
+   "title": "The Prophets are alive in their graves, praying (Anas)",
+   "source": {
+    "book": 12520,
+    "pid": 3444,
+    "ar": "الْأَنْبِيَاءُ أَحْيَاءٌ فِي قُبُورِهِمْ يُصَلُّونَ",
+    "en": "The Prophets are alive in their graves, praying.",
+    "cite": "Musnad Abi Ya'la 3425"
+   },
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 12520,
+      "pid": 3444
+     },
+     "quote": "إسناده صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Its chain is strong",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 1132
+     },
+     "quote": "تبين لي أنه إسناد قوي"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "A rejected report (munkar), in Mizan al-I'tidal; known here only through Ibn Hajar and al-Albani, who answer that he took a trustworthy narrator for an unknown one",
+     "norm": "supporting",
+     "ref": {
+      "book": 9442,
+      "pid": 1130
+     },
+     "quote": "فأتى بخبر منكر عنه عن\nأنس"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 98138,
+      "pid": 757
+     },
+     "quote": "عند أبي يعلى (٣٤٢٥) وغيره، وسنده حسن"
+    }
+   ],
+   "verdict": "sahih",
+   "note": "al-Dhahabi's objection is known only through scholars who report it in order to answer it, so by METHODOLOGY it is not a dissent. Nothing returns to the book: sentence 1 of DUR-0028 uses this for a claim that rests on DUR-N132, and sentence 2 adds the claim that rests on DUR-N134.",
+   "fidelity": "minor",
+   "fidelity_note": "The source says they are alive in their graves, praying. It does not say that he hears durood himself or that the earth cannot decompose his body."
+  },
+  "DUR-N134": {
+   "title": "Allah has forbidden the earth to consume the bodies of the Prophets; Friday (Aws ibn Aws)",
+   "source": {
+    "coll": "abudawud",
+    "num": "1047"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1047"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1047"
+     }
+    },
+    {
+     "who": "al-Nawawi",
+     "grade": "With sahih chains",
+     "norm": "sahih",
+     "ref": {
+      "book": 1956,
+      "pid": 113
+     },
+     "quote": "بالأسانيد الصحيحة (٢) عن أوس بن أوس"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1047"
+     }
+    },
+    {
+     "who": "Ibn 'Abd al-Hadi",
+     "grade": "A sahih hadith; its critics brought no clear proof (al-Sarim al-Munki, chapter 2)",
+     "norm": "sahih",
+     "ref": {
+      "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D9%86%D9%83%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B1%D8%AF_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B3%D8%A8%D9%83%D9%8A/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A"
+     },
+     "quote": "حديثا صحيحا، لأن رواته كلهم مشهورون بالصدق والأمانة والثقة والعدالة"
+    },
+    {
+     "who": "'Abd al-Qadir al-Arna'ut",
+     "grade": "A sahih hadith",
+     "norm": "sahih",
+     "ref": {
+      "book": 1956,
+      "pid": 113
+     },
+     "quote": "وهو حديث صحيح"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "On the conditions of al-Bukhari, agreeing with al-Hakim",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 1024
+     },
+     "quote": "١٠٢٩ - على شرط البخاري"
+    },
+    {
+     "who": "al-A'zami",
+     "grade": "Its chain is sahih, on Sahih Ibn Khuzayma 1733",
+     "norm": "sahih",
+     "ref": {
+      "book": 1446,
+      "pid": 2842
+     },
+     "quote": "قال الأعظمي: إسناده صحيح"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 10128
+     },
+     "quote": "صحيح، أخرجه أحمد (١٦١٦٢)، وأبو داود (١٠٤٧)"
+    },
+    {
+     "who": "Abu Hatim al-Razi",
+     "grade": "A rejected hadith (munkar); quoted by Ibn al-Qayyim and al-Albani in order to answer it",
+     "norm": "supporting",
+     "ref": {
+      "book": 18124,
+      "pid": 134
+     },
+     "quote": "وهو حديث منكر، لا أعلم أحدًا رواه غير"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Removed because of Zubair Ali Zai alone, against eight scholars who accept it. His own words were read (at en.tohed.com/hadith/abu-dawud/1047/): the narrator is Ibn Tamim, who is weak, not Ibn Jabir, as al-Bukhari, Abu Dawud and others found, and whoever says Ibn Jabir is mistaken. He does not add another route. Abu Hatim's objection is of the same kind and is known here through scholars who answer it (Jala' al-Afham; al-Albani, book 25881 pid 1544). No undisputed route was found for the bodies of the Prophets or for both blowings of the Trumpet on a Friday. The owner may want to look at this one."
+  },
+  "DUR-N135": {
+   "title": "Ten durood morning and evening bring intercession (Abu al-Darda')",
+   "source": {
+    "book": 6829,
+    "pid": 389,
+    "ar": "من صلى عَليّ حِين يصبح عشرا وَحين يُمْسِي عشرا أَدْرَكته شَفَاعَتِي يَوْم الْقِيَامَة",
+    "en": "Whoever sends blessings upon me ten times in the morning and ten times in the evening, my intercession will reach him on the Day of Resurrection.",
+    "cite": "al-Tabarani, as quoted by Ibn al-Qayyim, Jala' al-Afham"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 198
+     },
+     "quote": "٣٩٦ - (١٨) [ضعيف] وعن أبي الدرداء"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 8390
+     },
+     "quote": "ضعيف. أخرجه الطبراني"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "One of its two chains is good",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 3182
+     },
+     "quote": "وَإِسْنَادُ أَحَدِهِمَا جَيِّدٌ"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "One of its two chains is good but it is broken (al-Qawl al-Badi', Dar al-Rayyan ed., p.127)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/119"
+     },
+     "quote": "رواه الطبراني باسنادين أحدهما جيد لكن فيه إنقطاع لأن خالداً لم يسمع من أبي الدرداء"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-Albani called it hasan earlier (Sahih al-Jami' 6357) and weak in his later work."
+  },
+  "DUR-N136": {
+   "title": "Whoever sends durood on me, I will intercede for him (Abu Bakr)",
+   "source": {
+    "book": 18124,
+    "pid": 173,
+    "ar": "من صلي علي كنت شفيعه يوم القيامة",
+    "en": "Whoever sends blessings upon me, I will be his intercessor on the Day of Resurrection.",
+    "cite": "Ibn Shahin, al-Targhib 12, as quoted by Ibn al-Qayyim, Jala' al-Afham"
+   },
+   "gradings": [
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its chain has Isma'il ibn Yahya, very weak, whom they agreed to abandon (al-Qawl al-Badi', Dar al-Rayyan ed., p.127)",
+     "norm": "very_weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/119"
+     },
+     "quote": "وفي إسناده إسماعيل بن يحي بن عبيد الله التيمي ضعيف جداً واتفقوا على تركه"
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "DUR-N137": {
+   "title": "The angel presents the durood before Allah, then it is taken to the grave ('A'isha)",
+   "source": {
+    "book": 18124,
+    "pid": 174,
+    "ar": "ما من عبد صلي علي صلاة إلا عرج بها ملك حتي يجيء بها وجه الرحمن ﷿، فيقول ربنا ﵎: اذهبوا بها إلي قبر عبدي تستغفر لصاحبها وتقر بها عينه",
+    "en": "No servant sends a blessing upon me except that an angel ascends with it until he brings it before the Most Merciful. Our Lord says: \"Take it to the grave of My servant, to seek forgiveness for the one who said it and to comfort his eyes.\"",
+    "cite": "Quoted by Ibn al-Qayyim, Jala' al-Afham 138"
+   },
+   "gradings": [
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its chain has 'Umar ibn Habib al-Qadi, whom al-Nasa'i and others weakened (al-Qawl al-Badi', Dar al-Rayyan ed., p.124)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/116"
+     },
+     "quote": "وفي سنده عمر بن حبيب القاضي، ضعفه النسائي وغيره"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "DUR-N138": {
+   "title": "The slip of paper that makes the scale heavy ('Abdullah ibn 'Amr)",
+   "source": null,
+   "gradings": [
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its chain is ruined (al-Qawl al-Badi', Dar al-Rayyan ed., p.129)",
+     "norm": "very_weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/121"
+     },
+     "quote": "وذكره ابن البنا وسنده هالك"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "Recorded by Ibn Abi al-Dunya in Husn al-Zann 79, as words of a Companion. The book joins it to the 'A'isha report as if it were one hadith."
+  },
+  "DUR-N139": {
+   "title": "The du'a that counts as charity for one who has nothing (Abu Sa'id)",
+   "source": {
+    "book": 1729,
+    "pid": 1359,
+    "ar": "أَيُّمَا رَجُلٌ مُسْلِمٌ لَمْ يَكُنْ عِنْدَهُ صَدَقَةٌ، فَلْيَقُلْ فِي دُعَائِهِ: اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ عَبْدِكَ وَرَسُولِكَ، وَصَلِّ عَلَى الْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ، وَالْمُسْلِمِينَ وَالْمُسْلِمَاتِ، فَإِنَّهَا زَكَاةٌ",
+    "en": "Whichever Muslim man has nothing to give in charity, let him say in his supplication: \"O Allah, send blessings upon Muhammad Your servant and Messenger, and send blessings upon the believing men and believing women, and the Muslim men and Muslim women\"; for it is a purification.",
+    "cite": "Sahih Ibn Hibban 903"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 512
+     },
+     "quote": "١٠٣٥ - (٨) [ضعيف] وعن أبي سعيدٍ الخدريِّ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 1729,
+      "pid": 1359
+     },
+     "quote": "إسناده ضعيف، لضعف دراج في روايته عن أبي الهيثم"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain is hasan, quoted by al-Arna'ut",
+     "norm": "hasan",
+     "ref": {
+      "book": 1729,
+      "pid": 1359
+     },
+     "quote": "رواه أبو يعلى، وإسناده حسن"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "DUR-N140": {
+   "title": "The believer is never satisfied with good until he reaches Paradise (Abu Sa'id)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2686"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2686"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2686"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 1363,
+      "pid": 2504
+     },
+     "quote": "إسناده ضعيف لضعف درّاج"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "DUR-N141": {
+   "title": "Durood is light on the Bridge; eighty times on Friday (Abu Hurayra)",
+   "source": {
+    "book": 12762,
+    "pid": 5081,
+    "ar": "الصلاة علي نور على الصراط، ومن صلى علي يوم الجمعة ثمانين مرة؛ غفرت له ذنوب ثمانين عاماً",
+    "en": "Sending blessings upon me is a light on the Bridge, and whoever sends blessings upon me eighty times on Friday, the sins of eighty years are forgiven him.",
+    "cite": "al-Daylami, Musnad al-Firdaws, as quoted in al-Silsila al-Da'ifa 3804"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 5081
+     },
+     "quote": "ضعيف\nأخرجه الديلمي"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 1663,
+      "pid": 3551
+     },
+     "quote": "(ضعيف جدا)"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "All four narrators are weak, quoted by al-Albani from al-Munawi",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 5081
+     },
+     "quote": "والأربعة ضعفاء"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its chain is weak (al-Qawl al-Badi', Dar al-Rayyan ed., p.198)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/189"
+     },
+     "quote": "والديلمي في مسند الفردوس وأبو نعيم وسنده ضعيف"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Hasan, on the al-Daraqutni version of 'eighty times on Friday'; al-Sakhawi, who quotes him, says this needs another look (al-Qawl al-Badi' p.199)",
+     "norm": "hasan",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/190"
+     },
+     "quote": "وحسنه العراقس ومن قبله أبو عبد الله بن النعمان ويحتاج إلى نظر"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "In the quote for al-'Iraqi the digital text has the misprint العراقس for العراقي."
+  },
+  "DUR-N142": {
+   "title": "The eighty durood after 'Asr on Friday, with the reward of eighty years",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "al-Sakhawi, al-Qawl al-Badi' p.198-199, quotes it from Ibn Bashkuwal without a grade. No recognised grading was found. The nearest version (Anas, with a different durood) is fabricated according to al-Albani, al-Silsila al-Da'ifa 215 (book 12762 pid 414)."
+  },
+  "DUR-N143": {
+   "title": "A hundred durood on Friday bring light enough for all creation ('Ali)",
+   "source": {
+    "book": 10495,
+    "pid": 2747,
+    "ar": "من صلى علي يوم الجمعة مائة مرة جاء يوم القيامة ومعه نور لو قسم ذلك النور بين الخلق كلهم لوسعهم",
+    "en": "Whoever sends blessings upon me a hundred times on Friday will come on the Day of Resurrection with a light which, if it were divided among all creation, would be enough for them.",
+    "cite": "Abu Nu'aym, Hilyat al-Awliya'"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "No recognised grading was found. Abu Nu'aym only calls it gharib on the same page, and al-Sakhawi p.199 gives no grade."
+  },
+  "DUR-N144": {
+   "title": "Durood on me is a zakat for you (Abu Hurayra)",
+   "source": {
+    "book": 9944,
+    "pid": 9664,
+    "ar": "صَلُّوا عَلَيَّ فَإِنَّ الصَّلَاةَ عَلَيَّ زَكَاةٌ لَكُمْ",
+    "en": "Send blessings upon me, for sending blessings upon me is a purification for you.",
+    "cite": "Musannaf Ibn Abi Shayba 8704"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 7013
+     },
+     "quote": "إسناده ضعيف، شريك"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 6441
+     },
+     "quote": "إسناده ضعيف"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "There is weakness in its chain (al-Qawl al-Badi', Dar al-Rayyan ed., p.133)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/125"
+     },
+     "quote": "أخرجه أحمد وأبو الشيخ في الصلاة النبوية له وكذا ابن أبي عاصم وفي سنده ضعف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Accepted in al-Silsila al-Sahiha 3268 with a support (da'if in the earlier Da'if al-Jami' 3486)",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 5606
+     },
+     "quote": "فمثله يستشهد به، وقد وجدت له شاهداً كما يأتي"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "DUR-N145": {
+   "title": "Your durood protects your du'as and pleases your Lord ('Ali)",
+   "source": null,
+   "gradings": [
+    {
+     "who": "al-Sakhawi",
+     "grade": "al-Daylami mentioned it, following his father, without a chain (al-Qawl al-Badi', Dar al-Rayyan ed., p.133)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/125"
+     },
+     "quote": "صلاتكم علي محرزة لدعائكم ومرضاة لربكم وزكاة لأعمالكم، وذكره الديلمي تبعاً لأبيه بلا إسناد"
+    }
+   ],
+   "verdict": "not_found"
+  },
+  "DUR-N146": {
+   "title": "Durood on me is an expiation for you (Anas)",
+   "source": {
+    "book": 18124,
+    "pid": 546,
+    "ar": "صلوا عليَّ فإن الصلاة عليَّ كفارةٌ لكم، فمن صلى عليَّ صلى الله عليه عشرًا",
+    "en": "Send blessings upon me, for sending blessings upon me is an expiation for you. Whoever sends a blessing upon me, Allah sends ten upon him.",
+    "cite": "Ibn Abi 'Asim, al-Salat 'ala al-Nabi 40, as quoted by Ibn al-Qayyim, Jala' al-Afham 450"
+   },
+   "gradings": [
+    {
+     "who": "al-'Iraqi",
+     "grade": "Its chain is sahih, quoted by al-Sakhawi (p.111)",
+     "norm": "sahih",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/103"
+     },
+     "quote": "وهذا السند صحيح فيما قاله العراقي"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "It is not so (he rejects al-'Iraqi's verdict) (al-Qawl al-Badi', Dar al-Rayyan ed., p.111)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/103"
+     },
+     "quote": "وهذا السند صحيح فيما قاله العراقي وليس كذلك فقد قال أبو حاتم أن أبا إسحاق لا يصح له من لأنس سماع بل ولا رؤية"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The second half, ten blessings for one, is authentic by itself (DUR-N101)."
+  },
+  "DUR-N147": {
+   "title": "Send much durood on Friday, the angels witness it (Abu al-Darda')",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "1637"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi (Daif in his grading of Ibn Majah)",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 925
+     },
+     "quote": "١٦٧٢ - (١٧) [حسن لغيره] وعن أبي الدرداء"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Its chain is good",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 926
+     },
+     "quote": "رواه ابن ماجه بإسناد جيد"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1637"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1637"
+     }
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Its chain is not sound, quoted by al-Sakhawi (p.164)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/156"
+     },
+     "quote": "وقال العراقي إن إسناده لا يصح"
+    },
+    {
+     "who": "Ibn 'Abd al-Hadi",
+     "grade": "It is broken, but it supports other reports (al-Sarim al-Munki, chapter 2)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D9%86%D9%83%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B1%D8%AF_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B3%D8%A8%D9%83%D9%8A/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A"
+     },
+     "quote": "وهذا الحديث وإن كان في إسناده شيء، فهو شاهد لغيره، وعاضد له"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "DUR-N148": {
+   "title": "The conversation about what al-Wasila is (Abu Hurayra)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3612"
+   },
+   "also": [
+    "Musnad Ahmad 7598"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3612"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3612"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Gharib, its chain is not strong",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3612"
+     },
+     "quote": "إِسْنَادُهُ لَيْسَ بِالْقَوِيِّ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak; the hadith in Sahih Muslim 384 makes it unnecessary",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 6131
+     },
+     "quote": "إسناده ضعيف، ليث -وهو ابن أبي سُليم- ضعيف"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 6441
+     },
+     "quote": "إسناده ضعيف"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Asking for al-Wasila and what it is are in Sahih Muslim (DUR-N115), which stays in the book just above this passage, so nothing is lost. The question and answer itself is found only in Abu Hurayra's report, and al-Tirmidhi, al-Arna'ut and Husayn Salim Asad call its chain weak."
+  },
+  "DUR-N149": {
+   "title": "Durood when the ear buzzes (Abu Rafi')",
+   "source": {
+    "book": 1733,
+    "pid": 1138,
+    "ar": "إِذَا طَنَّتْ أُذُنُ أَحَدِكُمْ فَلْيَذْكُرْنِي، وَلْيُصَلِّ عَلَيَّ، وَلْيَقُلْ: ذَكَرَ اللهُ بِخَيْرٍ مَنْ ذَكَرَنِي",
+    "en": "When the ear of one of you rings, let him remember me and send blessings upon me and say: may Allah mention with good whoever mentions me.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 958"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 3570
+     },
+     "quote": "٢٦٣١ - (إذا طنت أذن أحدكم فليذكرني وليصل علي وليقل: ذكر الله من ذكرني بخير) .\nموضوع"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 1663,
+      "pid": 587
+     },
+     "quote": "(موضوع)"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its chain is weak (al-Qawl al-Badi', Dar al-Rayyan ed., p.225)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://shamela.ws/book/1391/215"
+     },
+     "quote": "وأبو موسى المديني وابن بشكوال وسنده ضعيف"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "al-Sakhawi adds that Ibn Khuzayma recorded it in his Sahih, which he finds strange, because its chain is odd and its soundness doubtful."
+  },
+  "DUR-N150": {
+   "title": "Two friends who meet and send durood are forgiven (Anas)",
+   "source": {
+    "book": 12520,
+    "pid": 3001,
+    "ar": "مَا مِنْ عَبْدَيْنِ مُتَحَابَّيْنِ فِي اللَّهِ يَسْتَقْبِلُ أَحَدُهُمَا صَاحِبَهُ فَيُصَافِحُهُ وَيُصَلِّيَانِ عَلَى النَّبِيِّ ﷺ إِلَّا لَمْ يَفْتَرِقَا حَتَّى تُغْفَرَ ذُنُوبُهُمَا مَا تَقَدَّمَ مِنْهُمَا وَمَا تَأَخَّرَ",
+    "en": "No two servants who love each other for Allah meet, shake hands and send blessings upon the Prophet ﷺ except that they do not part until their sins are forgiven, the earlier and the later of them.",
+    "cite": "Musnad Abi Ya'la 2960"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 512
+     },
+     "quote": "١٠٣٧ - (١٠) [ضعيف] وروي عن أنسِ بنِ مالكٍ"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "A strange, rejected hadith",
+     "norm": "weak",
+     "ref": {
+      "book": 22669,
+      "pid": 7186
+     },
+     "quote": "هذا حديث غريب منكر"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 3001
+     },
+     "quote": "إسناده ضعيف"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "DUR-N151": {
+   "title": "The du'a for memorising the Qur'an (Ibn 'Abbas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3570"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu",
+     "norm": "fabricated",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3570"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3570"
+     }
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "DUR-N152": {
+   "title": "The miser is the one before whom I am mentioned and who does not send blessings on me ('Ali, or his son al-Husayn)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3546"
+   },
+   "also": [
+    "Tirmidhi 3545 (Abu Hurayra)",
+    "Sahih Ibn Hibban 909 (al-Husayn)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih gharib",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3546"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3546"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3546"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is strong, on Musnad Ahmad 1736",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 1262
+     },
+     "quote": "إسناده قوي، رجاله ثقات رجال الصحيح"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is sahih, on Musnad Abi Ya'la 6776",
+     "norm": "sahih",
+     "ref": {
+      "book": 12520,
+      "pid": 6793
+     },
+     "quote": "إسناده صحيح"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Not below the grade of hasan (Fath al-Bari 11/168), quoted by al-Arna'ut",
+     "norm": "hasan",
+     "ref": {
+      "book": 1729,
+      "pid": 1364
+     },
+     "quote": "ولا يقصر عن درجة الحسن"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Carries the same meaning as the book's first sentence (blessings are due from whoever hears him mentioned) in other words. The book's own wording is DUR-N102.",
+   "note": "al-Arna'ut (book 1363 pid 3195 and 3196) calls the hadith sahih and explains that most sources give it from al-Husayn himself, not from his father 'Ali. al-Albani's weak verdicts in Da'if al-Jami' 1355, 1422 and 5585 are on other wordings from other Companions."
+  },
+  "DUR-N153": {
+   "title": "Ten good deeds are written for one blessing (Abu Hurayra)",
+   "source": {
+    "book": 1729,
+    "pid": 1361,
+    "ar": "مَنْ صَلَّى عَلَيَّ مَرَّةً وَاحِدَةً، كُتِبَ لَهُ بِهَا عَشْرُ حَسَنَاتٍ",
+    "en": "Whoever sends blessings upon me once, ten good deeds are written for him because of it.",
+    "cite": "Sahih Ibn Hibban 905"
+   },
+   "also": [
+    "Musnad Ahmad 7561"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 1361
+     },
+     "quote": "إسناده صحيح، وخالد بن عبد الله: هو ابن عبد الرحمن"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 1942
+     },
+     "quote": "= (٩٠٥) [٢: ١]\n\nصحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "al-Sakhawi (p.111, shamela.ws/book/1391/103) gives from Anas, with a hasan chain, ten good deeds, ten sins erased and ten degrees together."
+  }
+ },
+ "blocks": {
+  "DUR-0001": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0002": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0003": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "33:56"
+   }
+  ],
+  "DUR-0004": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0005": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0006": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N101"
+    ]
+   }
+  ],
+  "DUR-0007": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "DUR-N101"
+    ]
+   },
+   {
+    "s": "3",
+    "drop": "saint_story",
+    "why": "The number of durood said daily by the author's family elders, with no authentic source."
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "DUR-N101"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "DUR-N122"
+    ]
+   }
+  ],
+  "DUR-0008": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0009": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "DUR-N102",
+     "DUR-N152"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "DUR-N101",
+     "DUR-N102"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "DUR-N103"
+    ]
+   }
+  ],
+  "DUR-0010": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N123"
+    ]
+   }
+  ],
+  "DUR-0011": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "DUR-N105"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "DUR-N104"
+    ],
+    "note": "The one speaking is 'Abd al-Rahman ibn 'Awf."
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "DUR-N105"
+    ]
+   },
+   {
+    "s": "5-8",
+    "role": "narration",
+    "needs": [
+     "DUR-N104"
+    ]
+   },
+   {
+    "s": "9",
+    "role": "narration",
+    "needs": [
+     "DUR-N104",
+     "DUR-N103",
+     "DUR-N153"
+    ]
+   }
+  ],
+  "DUR-0012": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0013": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "DUR-N124"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "DUR-N125"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "DUR-N126"
+    ]
+   },
+   {
+    "s": "4-5",
+    "role": "narration",
+    "needs": [
+     "DUR-N127"
+    ]
+   }
+  ],
+  "DUR-0014": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N128"
+    ]
+   }
+  ],
+  "DUR-0015": [
+   {
+    "s": "1",
+    "drop": "depends_on_removed",
+    "why": "It explains 'abundance', a word found only in the removed narrations above. al-Sakhawi (p.169) only quotes Abu Talib al-Makki's figure of three hundred, says he does not know its basis, and does not say 'daily'."
+   },
+   {
+    "s": "2",
+    "drop": "saint_story",
+    "why": "What a later scholar told his students. It also explains 'abundance' in the removed hadith above."
+   }
+  ],
+  "DUR-0016": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N129"
+    ]
+   }
+  ],
+  "DUR-0017": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N130"
+    ]
+   }
+  ],
+  "DUR-0018": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0019": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N131"
+    ]
+   }
+  ],
+  "DUR-0020": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N131"
+    ]
+   }
+  ],
+  "DUR-0021": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N125"
+    ]
+   }
+  ],
+  "DUR-0022": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0023": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N132"
+    ]
+   }
+  ],
+  "DUR-0024": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "DUR-N132"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "DUR-N131"
+    ],
+    "note": "Refers to 'the previous ahaadith' about the appointed angel, which are removed."
+   }
+  ],
+  "DUR-0025": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "DUR-N132"
+    ]
+   },
+   {
+    "s": "2-4",
+    "drop": "saint_story",
+    "why": "A later person's dream, with no authentic chain."
+   }
+  ],
+  "DUR-0026": [
+   {
+    "s": "1-2",
+    "drop": "saint_story",
+    "why": "A later person's experience at the grave, with no authentic chain."
+   },
+   {
+    "s": "3-4",
+    "role": "narration",
+    "needs": [
+     "DUR-N132"
+    ]
+   }
+  ],
+  "DUR-0027": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "DUR-N132"
+    ],
+    "note": "'From this' refers to the removed passage before it."
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "DUR-N107"
+    ]
+   }
+  ],
+  "DUR-0028": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "DUR-N132",
+     "DUR-N133"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "DUR-N133",
+     "DUR-N134"
+    ]
+   }
+  ],
+  "DUR-0029": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3-4",
+    "drop": "unsourced",
+    "why": "Says as a fact that Jibreel and Mikaeel used to visit; no authentic narration found for Mikaeel frequenting it."
+   },
+   {
+    "s": "5-6",
+    "role": "commentary"
+   },
+   {
+    "s": "7",
+    "role": "commentary",
+    "needs": [
+     "DUR-N132"
+    ]
+   },
+   {
+    "s": "8",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0030": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0031": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N121"
+    ]
+   }
+  ],
+  "DUR-0032": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "DUR-N121"
+    ]
+   },
+   {
+    "s": "3-4",
+    "role": "narration",
+    "needs": [
+     "DUR-N106"
+    ]
+   }
+  ],
+  "DUR-0033": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0034": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "DUR-N135"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "DUR-N136"
+    ]
+   }
+  ],
+  "DUR-0035": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "DUR-N136"
+    ]
+   }
+  ],
+  "DUR-0036": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N132"
+    ]
+   }
+  ],
+  "DUR-0037": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "DUR-N132"
+    ]
+   }
+  ],
+  "DUR-0038": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0039": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "DUR-N137"
+    ]
+   },
+   {
+    "s": "3-9",
+    "role": "narration",
+    "needs": [
+     "DUR-N138"
+    ]
+   }
+  ],
+  "DUR-0040": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "DUR-N138"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "DUR-N108"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "DUR-N108"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "commentary",
+    "needs": [
+     "DUR-N108"
+    ]
+   }
+  ],
+  "DUR-0041": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0042": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N139"
+    ]
+   }
+  ],
+  "DUR-0043": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N139"
+    ]
+   }
+  ],
+  "DUR-0044": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "DUR-N139"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "DUR-N140"
+    ]
+   }
+  ],
+  "DUR-0045": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "DUR-N144"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "DUR-N145"
+    ]
+   }
+  ],
+  "DUR-0046": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "DUR-N146"
+    ]
+   },
+   {
+    "s": "2-4",
+    "role": "commentary",
+    "needs": [
+     "DUR-N140"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "commentary",
+    "needs": [
+     "DUR-N139",
+     "DUR-N140"
+    ]
+   }
+  ],
+  "DUR-0047": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0048": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0049": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "One long sentence that mixes a few authentic rewards with many that have no authentic source (the shade of the Throne, safety from thirst, seeing one's palace before death, the large scale). It cannot be split."
+   }
+  ],
+  "DUR-0050": [
+   {
+    "s": "1",
+    "drop": "unsourced",
+    "why": "States unseen rewards (charity, blessings in wealth) that rest on disputed or unknown narrations."
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "DUR-N130"
+    ]
+   },
+   {
+    "s": "3",
+    "drop": "unsourced",
+    "why": "'The most beloved of deeds to Allah' is a claim about the unseen with no authentic source found."
+   },
+   {
+    "s": "4",
+    "role": "commentary",
+    "needs": [
+     "DUR-N128"
+    ]
+   },
+   {
+    "s": "5",
+    "drop": "unsourced",
+    "why": "Being the closest on the Day of Qiyama rests on two disputed narrations (DUR-N112, DUR-N124), and the benefit to children and grandchildren has no authentic source."
+   },
+   {
+    "s": "6",
+    "drop": "incoherent_remainder",
+    "why": "'It' has nothing to refer to once the sentences before it are gone."
+   },
+   {
+    "s": "7",
+    "drop": "unsourced",
+    "why": "The light and the overpowering of enemies have no authentic source."
+   }
+  ],
+  "DUR-0051": [
+   {
+    "s": "1",
+    "drop": "unsourced",
+    "why": "'An immense light' rests on the removed narrations about light."
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   },
+   {
+    "s": "4",
+    "drop": "unsourced",
+    "why": "Promises specific rewards of the Hereafter without an authentic narration."
+   }
+  ],
+  "DUR-0052": [
+   {
+    "s": "all",
+    "drop": "layout",
+    "why": "A line of Arabic poetry, not a verse or a hadith, garbled in the PDF. Its translation is kept in the next block."
+   }
+  ],
+  "DUR-0053": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0054": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0055": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0056": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N147"
+    ]
+   }
+  ],
+  "DUR-0057": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "DUR-N134"
+    ]
+   }
+  ],
+  "DUR-0058": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "DUR-N109"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "DUR-N134"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "DUR-N110",
+     "DUR-N111"
+    ]
+   },
+   {
+    "s": "5-6",
+    "role": "narration",
+    "needs": [
+     "DUR-N134"
+    ]
+   }
+  ],
+  "DUR-0059": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N112"
+    ]
+   }
+  ],
+  "DUR-0060": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "DUR-N113",
+     "DUR-N114"
+    ]
+   }
+  ],
+  "DUR-0061": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0062": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "DUR-N141"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "DUR-N142"
+    ]
+   }
+  ],
+  "DUR-0063": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N142"
+    ]
+   }
+  ],
+  "DUR-0064": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N142"
+    ]
+   }
+  ],
+  "DUR-0065": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N143"
+    ]
+   }
+  ],
+  "DUR-0066": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0067": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N115"
+    ]
+   }
+  ],
+  "DUR-0068": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "DUR-N115",
+     "DUR-N116"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "DUR-N116"
+    ]
+   }
+  ],
+  "DUR-0069": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N148"
+    ]
+   }
+  ],
+  "DUR-0070": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0071": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "DUR-N117"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "DUR-N117",
+     "DUR-N118"
+    ]
+   }
+  ],
+  "DUR-0072": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "DUR-N117"
+    ]
+   }
+  ],
+  "DUR-0073": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0074": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "note": "This is a scholar's list of occasions, not a hadith. For 'after wudu', al-Sakhawi points to al-Nawawi, who gives it as the opinion of Shaykh Nasr. The hadith about it is fabricated according to al-Albani (Da'if al-Jami' 605)."
+   }
+  ],
+  "DUR-0075": [
+   {
+    "s": "1",
+    "drop": "factual_error",
+    "why": "Says al-Sakhawi calls it Sunnah at all of these times. In al-Qawl al-Badi' (p.14 and p.175) he only lists occasions on which it is said, with emphasis after Fajr and Maghrib; the report he gives for Fajr and Maghrib has a weak chain in his own words (p.179)."
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0076": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "DUR-N149"
+    ],
+    "note": "One long sentence; it includes the ringing of the ear, whose only basis is a fabricated hadith, and it cannot be split."
+   }
+  ],
+  "DUR-0077": [
+   {
+    "s": "1",
+    "drop": "unsourced",
+    "why": "The only basis found is a story of a man cleared by a talking camel, which al-Sakhawi says is not authentic (p.239)."
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "DUR-N150",
+     "DUR-N151"
+    ],
+    "note": "One sentence; it includes meeting friends and the du'a for memorising the Qur'an, which rest on a weak and a fabricated hadith."
+   }
+  ],
+  "DUR-0078": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0079": [
+   {
+    "s": "all",
+    "drop": "layout",
+    "why": "The same line of poetry as DUR-0052, garbled in the PDF. Its translation is kept in the next block."
+   }
+  ],
+  "DUR-0080": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ]
+ }
+}

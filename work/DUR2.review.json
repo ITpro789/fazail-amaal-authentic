@@ -1,0 +1,217 @@
+{
+ "batch": "DUR2",
+ "narrations": {
+  "DUR-N201": {
+   "result": "corrected",
+   "checked": "Al-Mustadrak 7256 (2266/8081) read against all 12 sentences of DUR-0083; al-Dhahabi's 'sahih' on the same page; al-Albani 1677 (171/927); al-Haythami; al-Shathri's Ibn Abi Shaybah searched, no dissent found.",
+   "change": "The grading in book 1424 is now given to the al-Risalah editors of al-Mustadrak, as supporting only. The verdict still rests on al-Albani and al-Dhahabi."
+  },
+  "DUR-N202": {
+   "result": "corrected",
+   "checked": "Al-Adab al-Mufrad 646 read; al-Albani 501/644 (1341/208); al-Sakhawi p.148 and p.151 on shamela.ws; al-Da'ifa 5223, Da'if al-Jami' 5585, al-Adhkar 337 with 'Abd al-Qadir al-Arna'ut's note (1956/114).",
+   "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. The note now explains why the weak verdicts on Ibn al-Sunni's chain do not touch the wording cited. Verdict unchanged."
+  },
+  "DUR-N203": {
+   "result": "overturned",
+   "checked": "Zubair Ali Zai's own words on Ibn Majah 908 (en.tohed.com); al-Shathri in Ibn Abi Shaybah 33956 (333/39016); al-Haythami 17307 (61/3226); al-Sahiha 2337 (9442/3305); al-Bayhaqi 19177; Siyar note (10906/4387); al-Sakhawi p.151-152.",
+   "change": "Accepted -> disputed. The first agent said that only single chains were criticised, but Zubair Ali Zai rejects the text together with its supports. The strongest route (Abu Hurayra) is now the one cited."
+  },
+  "DUR-N204": {
+   "result": "confirmed",
+   "checked": "Ibn Hibban 907 with al-Arna'ut's note 'its chain is hasan' (1729/1362); al-Albani 1679 (171/928); al-Haythami's remarks are on other Companions' routes, one of which he calls hasan (61/2468). Not printed now, because its only sentence falls with DUR-N203."
+  },
+  "DUR-N205": {
+   "result": "corrected",
+   "checked": "'Abd al-Razzaq 3228 (84/1052); al-Albani, Da'if al-Jami' 5287 (1663/5237) and al-Da'ifa 4516 (12762/5986, 'a sound mursal chain', graded da'if); Ibn al-Qayyim (18124/515); al-Sakhawi p.152. No connected route found.",
+   "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. Verdict unchanged."
+  },
+  "DUR-N206": {
+   "result": "corrected",
+   "checked": "Jala' al-Afham 40 (18124/106); al-Da'ifa 214 (12762/413-414) read in full; al-Sakhawi p.156 on shamela.ws.",
+   "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. Verdict unchanged."
+  },
+  "DUR-N207": {
+   "result": "corrected",
+   "checked": "Al-Sakhawi p.156 on shamela.ws, 'I have not found its chain'; the text searched for in the whole library, nothing found.",
+   "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. Verdict unchanged."
+  },
+  "DUR-N208": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 3546 read; Zubair Ali Zai's own words 'its chain is hasan' (en.tohed.com); al-Arna'ut 1363/3196 (sahih hadith) and 1729/1364 (strong chain); al-Sakhawi p.153 quotes 'not below hasan'. Al-Albani's da'if at 684 no. 34 is about one chain only."
+  },
+  "DUR-N209": {
+   "result": "corrected",
+   "checked": "Fadl al-Salat 38 (1462/36) with al-Albani's labels on nos. 28, 29, 38 and 39 in book 684; al-Arna'ut's note at 1729/1364; al-'Iraqi 21550/1045; al-Sakhawi p.152 and p.154.",
+   "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. The note now shows that al-Albani's grade is on the text and not only on the mursal chain. Verdict unchanged."
+  },
+  "DUR-N210": {
+   "result": "corrected",
+   "checked": "Jala' al-Afham with the al-Arna'uts' 'its chain is weak' on this very hadith (6829/94); al-Albani 1684 (171/930) and Fadl al-Salat 37; Da'if al-Jami' 1355 (1663/1355); al-Sakhawi p.154. The other route, through 'Ali ibn Yazid al-Alhani, is weak too. No undisputed route has 'the stingiest of all people'.",
+   "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. Still disputed."
+  },
+  "DUR-N211": {
+   "result": "corrected",
+   "checked": "Musnad Ahmad 9965 with al-Arna'ut's note (25794/7781); al-Sahiha 76 (9442/157-158); Zubair Ali Zai's own words under Tirmidhi 3380 (en.tohed.com). No dissent found.",
+   "change": "Zubair Ali Zai is now cited from a page where his own words were read. Verdict unchanged."
+  },
+  "DUR-N212": {
+   "result": "corrected",
+   "checked": "Tirmidhi 3380 with al-Arna'ut (1363/3060, 25794/7662, 25794/7932); al-Mustadrak 1826 (2266/1860, 1424/1533-1534); al-Tabarani, al-Du'a 1923-1924; al-Sahiha 74 and its preface (9442/23, 156-158); Zubair Ali Zai on Tirmidhi 3380 and Abu Dawud 3191. No route without Salih has the clause.",
+   "change": "Al-Dhahabi's objection is now supporting only, under the rule on reported objections. Zubair Ali Zai's words are quoted from a page that was read, and the note gives the reason why the other route does not settle it. Still disputed. Page number of al-Qawl al-Badi' corrected and the link changed to the exact page."
+  },
+  "DUR-N213": {
+   "result": "corrected",
+   "checked": "Shu'ab al-Iman 1470 (10660/1291); al-Albani 7624 (21659/13582); al-Sakhawi p.156; Ibn al-Jawzi's two pages (7351/836-837) compared chain by chain with the one cited.",
+   "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. The note now says why Ibn al-Jawzi's rejection does not reach this chain. Verdict unchanged."
+  },
+  "DUR-N214": {
+   "result": "corrected",
+   "checked": "Shu'ab al-Iman 1469 (10660/1290); al-Albani 5506 (21659/10443) and al-Sahiha 80 (9442/161-162); al-Sakhawi p.156. No dissent found.",
+   "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. Fidelity note completed with the source's own wording. Verdict unchanged."
+  },
+  "DUR-N215": {
+   "result": "corrected",
+   "checked": "Tirmidhi 3476 and 3477, Nasa'i 1284 and al-Arna'ut's notes on both (1363/3137); Zubair Ali Zai's own words 'hasan' (en.tohed.com); Ibn al-Qayyim's discussion of Rishdin's wording (6829/320-323) read in full.",
+   "change": "Added al-Arna'ut's grading, a fuller fidelity note and a note on Ibn al-Qayyim's remark about Rishdin. Verdict unchanged."
+  },
+  "DUR-N216": {
+   "result": "confirmed",
+   "checked": "Al-Tabarani 8780 (1733/10817); al-Sahiha 3204 (9442/5428-5429) read in full; al-Haythami 'a jayyid hadith' (61/3222); Tirmidhi 593 with Zubair Ali Zai's words. Both critics of the chain accept the text, and the book gives it as Ibn Mas'ud's words."
+  },
+  "DUR-N217": {
+   "result": "corrected",
+   "checked": "Siyar with al-Dhahabi's 'its chain is dark' (22669/7426); al-Sahiha 2035 (9442/2916-2918), where al-Albani uses it only as a support; Jala' al-Afham 399 with its editor's notes (18124/497-498). No scholar found who accepted this wording.",
+   "change": "The note no longer points to DUR-N218, which is now disputed, and adds al-Dhahabi's second verdict. Verdict unchanged."
+  },
+  "DUR-N218": {
+   "result": "overturned",
+   "checked": "Tirmidhi 486; al-Matalib 3321 (22804/4485), which has the book's exact words from 'Umar; al-Albani 1675-1676 (171/926-927) and Irwa' 432 (22592/499); al-Arna'ut (1363/722); Zubair Ali Zai (en.tohed.com); Ibn al-Qayyim (6829/108); al-Sakhawi p.223; 'Ali's saying (28171/730).",
+   "change": "Accepted -> disputed. The first agent accepted it on the strength of a saying of 'Ali, although the book credits 'Umar and has the picture of duas hanging between heaven and earth. That report is rejected by al-Arna'ut and Zubair Ali Zai."
+  },
+  "DUR-N219": {
+   "result": "corrected",
+   "checked": "Al-Sakhawi p.223 on shamela.ws, with the text and 'I have not found its origin'; al-'Iraqi (21550/1041), who found it only as a saying of Abu al-Darda'.",
+   "change": "Page number of al-Qawl al-Badi' corrected and the link changed to the exact page. Verdict unchanged."
+  },
+  "DUR-N220": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 479 with al-Tirmidhi's and al-Arna'ut's words (1363/711); Ibn Majah 1384; Zubair Ali Zai's own words 'its chain is very weak' (en.tohed.com); al-Albani 'very weak'. The same verdict was reached for SAL-N122."
+  },
+  "DUR-N221": {
+   "result": "corrected",
+   "checked": "Shu'ab al-Iman 3869-3870 (10660/2835); Ibn 'Abd al-Hadi, al-Sarim al-Munki, chapter 3, read for every chain he discusses; al-Sakhawi p.213.",
+   "change": "Page number of al-Sakhawi corrected in the note. Verdict unchanged."
+  },
+  "DUR-N222": {
+   "result": "corrected",
+   "checked": "Searched the library three ways for Adam, Hawwa, mahr or sadaq and durood: nothing. Al-Sakhawi's whole text searched: only the chapter headings on p.13 and p.43 name it.",
+   "change": "Page numbers of al-Sakhawi corrected in the note. Verdict unchanged."
+  },
+  "DUR-N223": {
+   "result": "confirmed",
+   "checked": "Al-Da'ifa 7129 (12762/11224-11226); Ibn al-Jawzi (7351/694); al-Haythami (61/2158-2159); Ibn al-Qayyim and his editor's note 'the hadith is not sound' (18124/583); al-Sakhawi p.130."
+  },
+  "DUR-N224": {
+   "result": "corrected",
+   "checked": "Hilyat al-Awliya' (10495/1953) read: Ka'b al-Ahbar's words, with no link to the Prophet; al-Sakhawi p.137; library searched for a grade, none found.",
+   "change": "Page number of al-Sakhawi corrected in the note. Verdict unchanged."
+  }
+ },
+ "blocks": [
+  {
+   "id": "DUR-0085",
+   "change": "Sentence 3 is now removed, through DUR-N203.",
+   "why": "It joins three sound warnings to 'having lost the path to Jannah', which is disputed. The book's sentences are not cut in the middle. The sound parts are named in the note of DUR-N203."
+  },
+  {
+   "id": "DUR-0091",
+   "change": "Sentences 3-4 are given their own reason (incoherent_remainder).",
+   "why": "They contain no numbers and no story, so the first agent's reason did not fit them. They still go, because 'He would say' has no one to refer to."
+  },
+  {
+   "id": "DUR-0098",
+   "change": "Note extended with al-Nawawi's report of agreement.",
+   "why": "The hadith of Fadala covers only the beginning of the dua; the sentence also speaks of its end."
+  },
+  {
+   "id": "DUR-0101",
+   "change": "Now removed, through DUR-N218.",
+   "why": "The saying is not established from 'Umar without dispute."
+  },
+  {
+   "id": "DUR-0111",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0112",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0113",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0114",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0115",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0116",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0117",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0118",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0162",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0166",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0201",
+   "change": "Page number of al-Sakhawi corrected in the reason.",
+   "why": "The digital text puts the page number at the end of each page. The pages were checked on shamela.ws."
+  },
+  {
+   "id": "DUR-0128",
+   "change": "Restored as commentary, with a note on the date.",
+   "why": "The first agent dropped a sound ruling because of a wrong date. A wrong detail that does not change what is taught stays with a correction. Al-Sakhawi p.24 and p.43 and Ibn al-Qayyim (6829/307) were read. The ruling itself, that durood is an obligation at least once in a lifetime, is well known among the scholars."
+  },
+  {
+   "id": "DUR-0129",
+   "change": "Restored as commentary, with a note on the date.",
+   "why": "The first agent dropped a sound ruling because of a wrong date. A wrong detail that does not change what is taught stays with a correction. Al-Sakhawi p.24 and p.43 and Ibn al-Qayyim (6829/307) were read. The ruling itself, that durood is an obligation at least once in a lifetime, is well known among the scholars."
+  },
+  {
+   "id": "DUR-0130",
+   "change": "Restored as commentary, with a note on the date.",
+   "why": "The first agent dropped a sound ruling because of a wrong date. A wrong detail that does not change what is taught stays with a correction. Al-Sakhawi p.24 and p.43 and Ibn al-Qayyim (6829/307) were read. The ruling itself, that durood is an obligation at least once in a lifetime, is well known among the scholars."
+  },
+  {
+   "id": "DUR-0143",
+   "change": "Note added about the other prophets.",
+   "why": "As printed, the rule would forbid sending blessings upon the other prophets, which the scholars allow."
+  }
+ ]
+}

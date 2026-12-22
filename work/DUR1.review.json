@@ -1,0 +1,282 @@
+{
+ "batch": "DUR1",
+ "narrations": {
+  "DUR-N101": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim (dataset no. 912, printed no. 408) read; same words as the book (ten blessings for one)."
+  },
+  "DUR-N102": {
+   "result": "corrected",
+   "checked": "al-Nasa'i, al-Kubra 9806 (8361/13516), Sahih al-Targhib 1657 (171/917), Jala' al-Afham (18124/505), al-Adhkar with its footnotes (1956/114), al-Sakhawi p.111 read.",
+   "change": "Still accepted. Added Ibn al-Qayyim's sahih and, as supporting, Ibn Hajar's remark on a break in the chain, which the first agent did not mention. The same meaning is now also cited from a sound route (DUR-N152)."
+  },
+  "DUR-N103": {
+   "result": "confirmed",
+   "checked": "Nasa'i 1297 and Ibn Hibban 904 (1729/1360) read; ten blessings, ten sins, ten degrees as in the book. al-Shathri and the al-Da'ifah books searched for an objection: none. Added al-Arna'ut's grading."
+  },
+  "DUR-N104": {
+   "result": "corrected",
+   "checked": "Musnad Ahmad 1662 to 1664 (25794/1204 to 1206), Abu Ya'la 847, 858 and 869 (12520/831 and 842), Sahih al-Targhib 1658 and 1659 (171/918), Irwa' (22592/551), al-Mustadrak with al-Dhahabi (2266/809), al-Shathri (333/10138), al-Sakhawi p.113 read.",
+   "change": "The source was a chain that Husayn Salim Asad, al-Shathri and al-Sakhawi call weak. It is now Musnad Ahmad 1664, the sound route of the same event, with four scholars accepting it and none found against it. Verdict hasan -> sahih, because al-Dhahabi calls it sahih."
+  },
+  "DUR-N105": {
+   "result": "overturned",
+   "checked": "Fadl al-Salat 10 (684/11), Abu Ya'la 858 (12520/831), al-Shathri (333/10138), Sahih al-Targhib 1659 (171/918), Jala' al-Afham (18124/128), al-Sakhawi p.113 (1391/105) read; the other routes of the event searched for the crying.",
+   "change": "accepted -> disputed. Husayn Salim Asad, al-Shathri and al-Sakhawi reject this very chain, and the two details it adds are in no sound route."
+  },
+  "DUR-N106": {
+   "result": "corrected",
+   "checked": "al-Tabarani 3574 (1733/4297), Sahih al-Targhib 1671 (171/925), al-Haythami (61/3222), al-Arna'ut (25794/17497), al-Shathri (333/10137 and 39006), al-Sakhawi p.125 (1391/117) read.",
+   "change": "Verdict unchanged. The note now says exactly which remarks are on this chain and which on Ubayy's, because al-Shathri's rejection had been missed."
+  },
+  "DUR-N107": {
+   "result": "corrected",
+   "checked": "Abu Dawud 2041, al-Sarim al-Munki chapter 2, al-Adhkar 334 with Ibn Hajar's hasan (1956/113) and al-Sakhawi p.161 (1391/153) read; no scholar found rejecting it.",
+   "change": "Still accepted. Fidelity set to minor, because the book does not quote it, and Ibn 'Abd al-Hadi's criticism is explained in the note."
+  },
+  "DUR-N108": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 2639 and Ibn Majah 4300 read; the card, the ninety-nine scrolls and the outcome agree. Searched for a dissent: none."
+  },
+  "DUR-N109": {
+   "result": "corrected",
+   "checked": "Abu Dawud 1046 and Muslim (dataset no. 1976) read; the creation of Adam and his death on Friday are in the text.",
+   "change": "Fidelity note completed: the source says 'created', the book says 'born'."
+  },
+  "DUR-N110": {
+   "result": "corrected",
+   "checked": "al-Bayhaqi 5994 (7861/6843) and al-Albani's study in al-Sahihah 1407 (9442/2084 to 2087) read in full.",
+   "change": "Verdict unchanged. Added a note on Abu Hatim's objection, which is about another chain."
+  },
+  "DUR-N111": {
+   "result": "corrected",
+   "checked": "Abu Dawud 2042 read with its gradings; al-Nawawi and Ibn Hajar on it (1956/113) read.",
+   "change": "Fidelity note corrected, because the report it pointed to is now disputed."
+  },
+  "DUR-N112": {
+   "result": "overturned",
+   "checked": "al-Bayhaqi 5995 (7861/6844), Sahih al-Targhib 1673 (171/926), al-Da'ifah (12762/3925), Ibn Hajar through al-Arna'ut (1729/1367), Jala' al-Afham (18124/140 and 531), al-Arna'ut (1363/721), al-Sakhawi p.164 (1391/156) and al-Sarim al-Munki chapter 2 read.",
+   "change": "accepted -> disputed: Ibn 'Abd al-Hadi says of this very chain that it is broken, which the first agent did not find, and nothing undisputed carries the same meaning. al-Sakhawi's words read on the page itself (shamela 1391/156, p.164) and cited there instead of a raw text file."
+  },
+  "DUR-N113": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim (dataset no. 5940) read; he is the leader of the children of Adam. Evidence for the commentary in DUR-0060."
+  },
+  "DUR-N114": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim (dataset no. 1976) read; the best day on which the sun has risen is Friday. Evidence for the commentary in DUR-0060."
+  },
+  "DUR-N115": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim (dataset no. 849) read in full; answering the adhan, blessings, then al-Wasila, in the same order."
+  },
+  "DUR-N116": {
+   "result": "confirmed",
+   "checked": "al-Bukhari 614 read; the du'a after the adhan and the promise of intercession agree."
+  },
+  "DUR-N117": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 465, Ibn Majah 772 and Muslim 713 read; al-Bayhaqi (7861/4909) says the words of salaam in it are well preserved."
+  },
+  "DUR-N118": {
+   "result": "corrected",
+   "checked": "al-Arna'ut on Musnad Ahmad 16057 (25794/12504 and 12505), Ibn Majah 772 and 773 (98138/551 and 552), Ibn Hibban 2047 (1729/3160 and 3161), al-Nasa'i, al-Kubra (8361/13554), al-Albani (21659/515 to 517, 10757/88), al-Bayhaqi (7861/4909 to 4911), al-Tabarani, al-Du'a (13016/438), al-Shathri (333/3956 and 36447) read.",
+   "change": "Re-sourced from Abu Hurayra to Abu Humayd and Abu Usayd in Sahih Abi 'Awana. The new source has exactly the book's words on leaving, and it avoids the objections of al-Nasa'i and al-Shathri to Abu Hurayra's report. Still sahih."
+  },
+  "DUR-N121": {
+   "result": "corrected",
+   "checked": "Tirmidhi 2457, Zubair Ali Zai's own words (en.tohed.com and islamicurdubooks.com), al-Shathri (333/10137), al-Arna'ut (1363/2335), Sahih al-Targhib 1670 (171/923), al-Dhahabi (2266/3725) read.",
+   "change": "Verdict unchanged, but it no longer rests on one scholar: al-Shathri rejects it as well. Added three scholars who accept it."
+  },
+  "DUR-N122": {
+   "result": "overturned",
+   "checked": "al-Awsat 1654 (28171/1678), al-'Iraqi (21550/1043), Ibn Majah 907 with al-Arna'ut (98138/643 and 644), his later note on Ahmad 15680 (25794/11995), Sahih al-Targhib 1669 (171/923), al-Shathri (333/10127), Husayn Salim Asad (12520/7280), al-Sakhawi p.121 (1391/113) and Zubair Ali Zai's own words (en.tohed.com) read.",
+   "change": "disputed -> hasan. Every rejection is of 'Asim's chain in Ibn Majah. al-Tabarani has another chain, which al-'Iraqi calls hasan, and al-Albani, al-Mundhiri, Ibn Hajar and al-Arna'ut (later verdict) accept the text. DUR-0007 sentence 5 returns."
+  },
+  "DUR-N123": {
+   "result": "corrected",
+   "checked": "al-Awsat 7235 (28171/7563), al-Saghir 899 (13068/1040), Da'if al-Targhib 1028 with its footnote (179/509), al-Sakhawi p.110 (1391/102) read.",
+   "change": "not_found -> weak: the nearest report with a chain is graded by al-Albani, and it is now cited. Mughaltay's remark recorded as supporting."
+  },
+  "DUR-N124": {
+   "result": "corrected",
+   "checked": "Tirmidhi 484, al-Arna'ut (1363/720), al-Shathri (333/39010), al-Albani (641/1954 and 171/923), Zubair Ali Zai (en.tohed.com) read.",
+   "change": "Verdict unchanged. Added al-Shathri's rejection. The note said that the meaning is kept from DUR-N112; that is no longer true."
+  },
+  "DUR-N125": {
+   "result": "corrected",
+   "checked": "al-Da'ifah (12762/8538 and 8539), Shu'ab 2773 (10660/2144), al-Sakhawi p.162 (1391/154) read; the same meaning searched from other Companions.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/154, p.162) and cited there instead of a raw text file."
+  },
+  "DUR-N126": {
+   "result": "corrected",
+   "checked": "al-Sakhawi p.44 (1391/36) read; searched the library for the first question of the grave being about him with a command to send durood: nothing.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/36, p.44) and cited there instead of a raw text file."
+  },
+  "DUR-N127": {
+   "result": "corrected",
+   "checked": "al-Sakhawi p.53 (1391/45) read; searched the library for light on the Bridge and the full measure: only the weak reports in the note.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/45, p.53) and cited there instead of a raw text file."
+  },
+  "DUR-N128": {
+   "result": "corrected",
+   "checked": "al-Da'ifah 3673 (12762/4914), Da'if al-Jami' (1663/3177), al-Sakhawi p.134 (1391/126) read.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/126, p.134) and cited there instead of a raw text file."
+  },
+  "DUR-N129": {
+   "result": "confirmed",
+   "checked": "al-Awsat 1835 (28171/1869), Da'if al-Targhib (179/54), al-Mawdu'at (882/225), al-'Iraqi (21550/1049) read; no scholar found accepting it."
+  },
+  "DUR-N130": {
+   "result": "corrected",
+   "checked": "Jala' al-Afham (18124/559) read; searched for the hundred needs in the library and in al-Sakhawi: no recognised grading.",
+   "change": "Verdict unchanged. Abu Musa al-Madini's verdict is now recorded as supporting, as METHODOLOGY requires."
+  },
+  "DUR-N131": {
+   "result": "corrected",
+   "checked": "al-Sarim al-Munki chapter 2 (his own words, not a quotation), Sahih al-Targhib 1667 (171/922), al-Sahihah 1530 (9442/2239), Jala' al-Afham (6829/82) read.",
+   "change": "Verdict unchanged. The first agent's question is settled: Ibn 'Abd al-Hadi is a named grader now, so his rejection counts."
+  },
+  "DUR-N132": {
+   "result": "corrected",
+   "checked": "al-Da'ifah 203 (12762/397), al-Mawdu'at (882/300), al-Sakhawi p.160 (1391/152), al-Sarim al-Munki chapter 2 read.",
+   "change": "Verdict unchanged. Added Ibn 'Abd al-Hadi's rejection. al-Sakhawi's words read on the page itself (shamela 1391/152, p.160) and cited there instead of a raw text file."
+  },
+  "DUR-N133": {
+   "result": "overturned",
+   "checked": "Abu Ya'la 3425 (12520/3444), al-Sahihah 621 (9442/1129 to 1132), al-Da'ifah (12762/397), al-Haythami (61/2540), al-Arna'ut (98138/757) read; al-Sarim al-Munki searched for a verdict by Ibn 'Abd al-Hadi: none.",
+   "change": "disputed -> accepted, because al-Dhahabi's remark is known only through its answers. No text returns, since both sentences also rest on removed narrations."
+  },
+  "DUR-N134": {
+   "result": "corrected",
+   "checked": "Abu Dawud 1047, 1531 and Ibn Majah 1636 with Zubair Ali Zai's own words (en.tohed.com, islamicurdubooks.com), Jala' al-Afham (18124/134 to 139), al-Albani (25881/1544), al-Sarim al-Munki chapter 2, al-Shathri (333/10128), Ibn Khuzayma 1733 (1446/2842), al-Dhahabi (2266/1024), al-Adhkar (1956/113) read.",
+   "change": "Verdict unchanged. Zubair Ali Zai's rejection is real and is of this text. Added five more scholars who accept it and Abu Hatim's objection as supporting, so that the owner sees the full picture."
+  },
+  "DUR-N135": {
+   "result": "corrected",
+   "checked": "Da'if al-Targhib 396 (179/198), al-Da'ifah (12762/8390), al-Haythami (61/3182), al-Sakhawi p.127 (1391/119) read.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/119, p.127) and cited there instead of a raw text file."
+  },
+  "DUR-N136": {
+   "result": "corrected",
+   "checked": "Jala' al-Afham (18124/173) and al-Sakhawi p.127 (1391/119) read; intercession for whoever sends durood searched from other Companions: only the du'a after the adhan (DUR-N115, DUR-N116) is sound.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/119, p.127) and cited there instead of a raw text file."
+  },
+  "DUR-N137": {
+   "result": "corrected",
+   "checked": "Jala' al-Afham (18124/174) and al-Sakhawi p.124 (1391/116) read; Ibn al-Qayyim gives no verdict there.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/116, p.124) and cited there instead of a raw text file."
+  },
+  "DUR-N138": {
+   "result": "corrected",
+   "checked": "al-Sakhawi p.129 (1391/121) read; the slip of paper searched in the library: only the card with the two testimonies (DUR-N108), a different report.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/121, p.129) and cited there instead of a raw text file."
+  },
+  "DUR-N139": {
+   "result": "confirmed",
+   "checked": "Ibn Hibban 903 with al-Arna'ut (1729/1359) and Da'if al-Targhib 1035 (179/512) read; Darraj from Abu al-Haytham is the reason, and al-Haythami's hasan makes it disputed."
+  },
+  "DUR-N140": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 2686 and al-Arna'ut (1363/2504) read; al-Tirmidhi accepts, al-Albani and al-Arna'ut reject."
+  },
+  "DUR-N141": {
+   "result": "corrected",
+   "checked": "al-Da'ifah 3804 (12762/5081), Da'if al-Jami' (1663/3551), al-Sakhawi p.198 and p.199 (1391/189 and 190) read.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/189 and 190, p.198 and 199) and cited there instead of a raw text file."
+  },
+  "DUR-N142": {
+   "result": "confirmed",
+   "checked": "al-Sakhawi p.198 and p.199 (1391/189 to 191) and al-Da'ifah 215 (12762/414) read; no recognised grading of the version after 'Asr."
+  },
+  "DUR-N143": {
+   "result": "confirmed",
+   "checked": "Hilyat al-Awliya' (10495/2747) and al-Sakhawi p.199 (1391/190) read; no recognised grading found."
+  },
+  "DUR-N144": {
+   "result": "corrected",
+   "checked": "al-Arna'ut (25794/7013), Husayn Salim Asad (12520/6441), al-Sahihah 3268 (9442/5606), al-Sakhawi p.133 (1391/125) read.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/125, p.133) and cited there instead of a raw text file."
+  },
+  "DUR-N145": {
+   "result": "corrected",
+   "checked": "al-Sakhawi p.133 (1391/125) read; no chain found in the library.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/125, p.133) and cited there instead of a raw text file."
+  },
+  "DUR-N146": {
+   "result": "corrected",
+   "checked": "Jala' al-Afham (18124/546) and al-Sakhawi p.111 (1391/103) read.",
+   "change": "Verdict unchanged. al-Sakhawi's words read on the page itself (shamela 1391/103, p.111) and cited there instead of a raw text file."
+  },
+  "DUR-N147": {
+   "result": "corrected",
+   "checked": "Ibn Majah 1637, Sahih al-Targhib 1672 (171/925), al-Sakhawi p.164 (1391/156), al-Sarim al-Munki chapter 2 read.",
+   "change": "Verdict unchanged. Added Ibn 'Abd al-Hadi's view as supporting. al-Sakhawi's words read on the page itself (shamela 1391/156, p.164) and cited there instead of a raw text file."
+  },
+  "DUR-N148": {
+   "result": "corrected",
+   "checked": "Tirmidhi 3612, al-Arna'ut on Ahmad 7598 (25794/6131), Husayn Salim Asad (12520/6441), Muslim (dataset no. 849) read.",
+   "change": "Verdict unchanged. The first agent's open question is answered: three scholars weaken it and the meaning stays through DUR-N115."
+  },
+  "DUR-N149": {
+   "result": "corrected",
+   "checked": "al-Da'ifah 2631 (12762/3570), Da'if al-Jami' (1663/587), al-Sakhawi p.225 (1391/215) read.",
+   "change": "Verdict unchanged. The page was wrong: it is p.225, not p.224. al-Sakhawi's words read on the page itself (shamela 1391/215, p.225) and cited there instead of a raw text file."
+  },
+  "DUR-N150": {
+   "result": "confirmed",
+   "checked": "Abu Ya'la 2960 (12520/3001), Da'if al-Targhib 1037 (179/512), al-Dhahabi (22669/7186) read."
+  },
+  "DUR-N151": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 3570 read with its gradings; al-Albani fabricated, Zubair Ali Zai weak."
+  },
+  "DUR-N152": {
+   "result": "added",
+   "checked": "Tirmidhi 3545 and 3546, Ibn Hibban 909 (1729/1364), al-Arna'ut on Tirmidhi (1363/3195 and 3196), Musnad Ahmad 1736 (25794/1262), Abu Ya'la 6776 (12520/6793), Sahih al-Targhib 1683 (171/930), Fadl al-Salat 32 to 35 (684/32 to 35) read.",
+   "change": "A sound route for the meaning of DUR-0009 sentence 1, because Ibn Hajar found a break in the chain of DUR-N102."
+  },
+  "DUR-N153": {
+   "result": "added",
+   "checked": "Ibn Hibban 905 (1729/1361), Musnad Ahmad 7561 (25794/6096), al-Albani (641/1942), al-Sakhawi p.111 (1391/103) read.",
+   "change": "The ten good deeds in DUR-0011 sentence 9 rested only on the chain that is now disputed (DUR-N105). This is a sound source for them."
+  }
+ },
+ "blocks": [
+  {
+   "id": "DUR-0007",
+   "change": "Sentence 5 returns (it needs DUR-N122, now accepted).",
+   "why": "'As little or as much as you wish' has a hasan chain in al-Tabarani, al-Awsat."
+  },
+  {
+   "id": "DUR-0009",
+   "change": "Sentences 1 and 2 also need DUR-N152 and DUR-N101.",
+   "why": "Each half now has a sound route besides the chain that Ibn Hajar found broken."
+  },
+  {
+   "id": "DUR-0011",
+   "change": "Sentences 1 and 4 now need DUR-N105 and go. The rest stays on sound routes.",
+   "why": "The four or five Companions and the crying are only in Musa ibn 'Ubayda's chain, which three scholars reject. The rest reads on without them: sentence 5 names 'Abd al-Rahman, and a note now says who is speaking."
+  },
+  {
+   "id": "DUR-0015",
+   "change": "Sentence 1 is an explicit drop.",
+   "why": "al-Sakhawi's page (1391/161) read: the book gives another man's figure as his and leaves out that he found no basis for it."
+  },
+  {
+   "id": "DUR-0050",
+   "change": "Reason rewritten.",
+   "why": "It called DUR-N112 authentic; that narration is now disputed."
+  },
+  {
+   "id": "DUR-0059",
+   "change": "Goes, because DUR-N112 is now disputed.",
+   "why": "Ibn 'Abd al-Hadi rejects this chain as broken. Sending much durood on Friday stays in DUR-0058."
+  },
+  {
+   "id": "DUR-0074",
+   "change": "Stays; the request to the reviewer is answered in the note.",
+   "why": "al-Sakhawi's list (p.175 and p.176, shamela 1391/167 and 168) read: it has wudu, tayammum and ghusl, and the times in, after and at the iqamah of salah. The sentence reports a scholar and claims no hadith."
+  }
+ ]
+}

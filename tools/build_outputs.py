@@ -5,10 +5,11 @@
 """
 import json, re, sqlite3, sys
 from collections import Counter
+from multiprocessing import Pool
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from ref import DB
-from validate import GOOD, decide, expand
+from validate import GOOD, check, decide, expand
 R = Path(__file__).resolve().parent.parent
 DRAFT = '--draft' in sys.argv
 BATCHES = [f'{c}{i}' for c, n in dict(SAH=7, SAL=3, QUR=3, ZIK=3, DUR=2, RAM=3, TAB=2).items() for i in range(1, n + 1)]
@@ -72,7 +73,7 @@ def narration(k, n):
         if s['coll'] == 'muslim':
             m = re.search(r'muslim:(\w+)', url or '')
             num = m[1] if m else num
-        o.update(cite=s.get('cite') or f"{COLL[s['coll']]} {num}", url=url or '', ar=clean_ar(ar), en=clean_en(en), enBy='published')
+        o.update(cite=s.get('cite') or f"{COLL[s['coll']]} {num}", url=s.get('url') or url or '', ar=clean_ar(ar), en=clean_en(en), enBy='published')
         if not o['en'] and s.get('en'):
             o.update(en=s['en'], enBy='project')
         if s['coll'] in ('bukhari', 'muslim'):
@@ -102,6 +103,39 @@ def verse(q, names, ayat):
                 ar=' '.join(f"{ayat[f'{s}:{i}']} ﴿{str(i).translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩'))}﴾" for i in range(int(a), int(b) + 1)))
 
 
+CUT = '[…]'
+NUMBERED = re.compile(r'(Had(?:ith|eeth)|Story)\b.*\d')
+
+
+def checked(f):
+    return f, check(f)[1]
+
+
+def add_note(item, note):
+    if note and note not in item.get('note', ''):
+        item['note'] = (item.get('note', '') + ' ' + note).strip()
+
+
+def printed_label(title, raw, full, blocks):
+    """Say whose text stands under a numbered heading. `raw` lists the source blocks: ('kept'|'gone'|'other', narration ids).
+
+    If the hadith printed there was removed, a narration quoted later in the commentary must not be mistaken for it."""
+    m = NUMBERED.match(title)
+    if not m:
+        return ''
+    story = m[1] == 'Story'
+    first = next((x for x in raw if x[0] != 'other'), None)
+    quoted = [k for x in blocks for k in x['n']]
+    if first and first[0] == 'kept':
+        return full[first[1][0]]['title']
+    if story and quoted:
+        return f"{full[quoted[0]]['title']} (the opening of this story was removed)"
+    if first or not any(x['t'] == 'verse' for x in blocks):
+        what = 'story' if story else 'hadith'
+        return f'The {what} printed here was removed' + (f". The commentary quotes: {full[quoted[0]]['title']}" if quoted else '; only commentary is left')
+    return ''
+
+
 def main():
     book = json.load(open(R / 'data/book.json', encoding='utf8'))
     q = json.load(open(R / 'data/quran_uthmani.json', encoding='utf8'))
@@ -111,109 +145,139 @@ def main():
         if not f.exists() and DRAFT:
             f = R / f'work/{b}.json'
         if f.exists():
-            d = json.load(open(f, encoding='utf8')); N.update(d['narrations']); B.update(d['blocks']); used.append(b)
+            d = json.load(open(f, encoding='utf8')); N.update(d['narrations']); B.update(d['blocks']); used.append(f)
         elif not DRAFT:
             sys.exit(f'missing {f}')
+    # refuse to build from decisions that do not pass the machine checks
+    with Pool() as pool:
+        bad = [(f.name, e) for f, e in pool.imap(checked, used) if e]
+    for f, e in bad:
+        print(f"{f}: {len(e)} errors, first: {e[0]}", file=sys.stderr)
+    if bad and not DRAFT:
+        sys.exit('not built: fix the errors above')
+    undecided = [b['id'] for b in book['blocks'] if b['id'] not in B]
+    if undecided and not DRAFT:
+        sys.exit(f'not built: {len(undecided)} blocks have no decision, first {undecided[0]}')
+    ok = lambda k: decide(N[k]) in GOOD
     full = {k: narration(k, n) for k, n in N.items()}
-    chapters, removed = [], []
-    words = Counter()
-    kept_ids = set()
+    chapters, removed, cuts, words = [], [], 0, Counter()
     for ch in book['chapters']:
-        path, secs, cur = {}, [], None
-        for b in (x for x in book['blocks'] if x['chapter'] == ch['id']):
-            if b['id'] not in B:
-                continue
+        blocks = [x for x in book['blocks'] if x['chapter'] == ch['id'] and x['id'] in B]
+        path, secs, cur, prev = {}, [], None, None
+        for bi, b in enumerate(blocks):
             pieces = sorted(B[b['id']], key=lambda p: expand(p['s'], len(b['s']))[0])
-            out, vs = [], None
+            head, arabic = b['type'][0] == 'h', b['type'] == 'arabic'
+            out, gap, state = [], False, []
             for p in pieces:
-                idx = expand(p['s'], len(b['s'])); txt = ''.join(b['s'][i - 1] for i in idx).strip()
-                bad = [x for x in p.get('needs', []) if decide(N[x]) not in GOOD]
+                txt = ''.join(b['s'][i - 1] for i in expand(p['s'], len(b['s']))).strip()
+                needs = p.get('needs', []); bad = [x for x in needs if not ok(x)]
                 if 'drop' in p or bad:
-                    if b['type'] != 'arabic':
+                    if not arabic:
                         words['removed'] += len(txt.split())
                     cat = p.get('drop') or ('narration' if p['role'] == 'narration' else 'depends_on_removed')
                     if cat != 'layout':
-                        removed.append(dict(block=b['id'], page=b['pages'][0], ch=ch['id'], cat=cat, why=p.get('why', ''), needs=bad, text='(Arabic text)' if b['type'] == 'arabic' else txt,
-                                            role=p.get('role', 'heading' if b['type'][0] == 'h' else '')))
+                        removed.append(dict(block=b['id'], page=b['pages'][0], ch=ch['id'], cat=cat, why=p.get('why', ''), needs=bad, text='(Arabic text)' if arabic else txt,
+                                            role=p.get('role', 'heading' if head else '')))
+                        gap = True; state.append(('gone', needs))
+                    prev = None                          # never run text together across something that was removed
                     continue
-                if b['type'][0] == 'h':
+                if head:
                     continue
-                if b['type'] != 'arabic':
+                state.append(('kept', needs) if p['role'] == 'narration' else ('other', needs))
+                if not arabic:
                     words['kept'] += len(txt.split())
-                item = dict(t=p['role'], text='' if b['type'] == 'arabic' else txt, n=[x for x in p.get('needs', []) if p['role'] == 'narration'], p=b['pages'][0])
+                item = dict(t=p['role'], text='' if arabic else txt, n=needs if p['role'] == 'narration' else [], b=[] if p['role'] == 'narration' else needs, p=b['pages'][0],
+                            q=int(b['type'] == 'quote'), id=b['id'])
+                add_note(item, p.get('note'))
                 if p['role'] == 'verse':
                     item['v'] = verse(p['quran'], q['names'], q['ayat'])
-                    if p.get('note'):
-                        item['note'] = p['note']
-                if p['role'] == 'narration':
-                    kept_ids.update(item['n'])
-                item['q'] = int(b['type'] == 'quote'); item['id'] = b['id']
-                # neighbouring pieces of one paragraph with the same treatment stay one paragraph
+                if gap and not arabic:                   # show where a sentence was taken out of this paragraph
+                    if out and out[-1]['text'] and out[-1]['t'] != 'verse':
+                        out[-1]['text'] += ' ' + CUT; cuts += 1
+                    elif item['t'] != 'verse':
+                        item['text'] = CUT + ' ' + item['text']; cuts += 1
+                gap = False
                 # the PDF prints some lists one line per paragraph: glue a line onto the unfinished one before it
-                prev = (out or (cur or {}).get('blocks') or [None])[-1]
                 if (prev and not out and b['type'] == 'body' and prev['t'] == item['t'] == 'commentary' and prev.get('open')
                         and not re.match(r'(\d+[.)]|•|\([a-z0-9]+\))\s', item['text'])):
-                    prev['text'] += ' ' + item['text']; prev['open'] = not re.search(r'[.!?:”"’\')]$', item['text'])
+                    prev['text'] += ' ' + item['text']; prev['b'] = list(dict.fromkeys(prev['b'] + item['b'])); add_note(prev, item.get('note'))
+                    prev['open'] = not re.search(r'[.!?:”"’\')\]]$', item['text'])
                     continue
-                item['open'] = b['type'] == 'body' and not re.search(r'[.!?:”"’\')]$', txt)
-                if out and out[-1]['t'] == item['t'] == 'commentary' or out and out[-1]['t'] == item['t'] and out[-1]['n'] == item['n'] and item['t'] == 'narration':
-                    out[-1]['text'] += ' ' + item['text']
+                item['open'] = b['type'] == 'body' and not re.search(r'[.!?:”"’\')\]]$', txt)
+                # neighbouring pieces of one paragraph with the same treatment stay one paragraph
+                if out and out[-1]['t'] == item['t'] and (item['t'] == 'commentary' or item['t'] == 'narration' and out[-1]['n'] == item['n']):
+                    o = out[-1]; o['text'] += ' ' + item['text']; o['b'] = list(dict.fromkeys(o['b'] + item['b'])); o['open'] = item['open']; add_note(o, item.get('note'))
                 else:
                     out.append(item)
-            if b['type'][0] == 'h':
-                lvl = b['type'][1]
-                dead = any('drop' in p or any(decide(N[x]) not in GOOD for x in p.get('needs', [])) for p in pieces)
+                prev = out[-1]
+            if gap and out and out[-1]['text'] and out[-1]['t'] != 'verse':
+                out[-1]['text'] += ' ' + CUT; out[-1]['open'] = False; cuts += 1
+            if head:
+                lvl, prev = b['type'][1], None
+                dead = any('drop' in p or any(not ok(x) for x in p.get('needs', [])) for p in pieces)
                 path = {k: v for k, v in path.items() if k < lvl}
+                # "Part Eight" / "Zeal for Knowledge" / first story: the middle line is the theme of the part, not a page of its own
+                nxt = blocks[bi + 1]['type'] if bi + 1 < len(blocks) else ''
+                if not dead and nxt == b['type'] and bi and blocks[bi - 1]['type'][0] == 'h' and blocks[bi - 1]['type'] < b['type'] and path:
+                    path[max(path)] += ': ' + b['text']
+                    cur = None
+                    continue
                 if not dead:
                     path[lvl] = b['text']
-                cur = dict(id=b['id'], title=b['text'] if not dead else '', path=[path[k] for k in sorted(path)][:-1] if not dead else [path[k] for k in sorted(path)], p=b['pages'][0], blocks=[])
+                up = [path[k] for k in sorted(path)]
+                cur = dict(id=b['id'], title=up.pop() if up else ch['title'], path=up, p=b['pages'][0], blocks=[], raw=[])
                 secs.append(cur)
             else:
                 if cur is None:
-                    cur = dict(id=ch['id'] + '-0', title=ch['title'], path=[], p=b['pages'][0], blocks=[]); secs.append(cur)
+                    cur = dict(id=ch['id'] + '-0', title=ch['title'], path=[], p=b['pages'][0], blocks=[], raw=[]); secs.append(cur)
                 cur['blocks'] += out
-        def arabic_only(s):
-            return all(not x['text'] and x['t'] != 'verse' for x in s['blocks'])
-        secs = [s for s in secs if s['blocks'] and not arabic_only(s)]
+                if not arabic:                           # one entry per printed block: kept if any of its narration text stayed
+                    k = next((x for x in state if x[0] == 'kept'), None) or next((x for x in state if x[0] == 'gone'), None)
+                    cur['raw'].append(k or ('other', []))
         for s in secs:
-            s['title'] = s['title'] or (s['path'][-1] if s['path'] else ch['title'])
-            ns = [x for b in s['blocks'] for x in b['n']]
-            numbered = re.match(r'(Had(ith|eeth)|Story)\b', s['title'])
-            s['label'] = full[ns[0]]['title'] if ns and numbered else ''
-            if numbered and re.search(r'\d', s['title']) and not ns and not any(x['t'] == 'verse' for x in s['blocks']):
-                s['label'] = 'Commentary only (its hadith was removed)'
-            # verse Arabic printed separately from its translation: merge the pair
+            told = {k for x in s['blocks'] if x['text'] for k in x['n']}
             m = []
             for x in s['blocks']:
+                if x['t'] != 'verse' and not x['text']:
+                    # Arabic print that the PDF garbles: the evidence card shows the real Arabic, unless a neighbour already brings that card
+                    x['t'], x['n'], x['b'] = 'narration', [k for k in x['n'] + x['b'] if k not in told], []
+                    told.update(x['n'])
+                    if not x['n']:
+                        continue
                 if x['t'] == 'verse' and m and m[-1]['t'] == 'verse' and m[-1]['v']['ref'] == x['v']['ref'] and (not m[-1]['text'] or not x['text']):
-                    m[-1]['text'] = m[-1]['text'] or x['text']; m[-1]['note'] = m[-1].get('note') or x.get('note') or ''
-                elif x['t'] == 'narration' and not x['text']:
-                    continue                    # garbled Arabic: the narration card shows the real Arabic
-                else:
-                    m.append(x)
-            # show each evidence card once, after the last of the consecutive passages that rest on it
-            nb = [x for x in m if x['t'] == 'narration']; shown = set()
-            for i, x in enumerate(nb):
-                nxt = nb[i + 1]['n'] if i + 1 < len(nb) else []
+                    m[-1]['text'] = m[-1]['text'] or x['text']; m[-1]['b'] = list(dict.fromkeys(m[-1]['b'] + x['b'])); add_note(m[-1], x.get('note'))
+                    continue                             # verse Arabic printed separately from its translation: one box
+                m.append(x)
+            # each evidence card is shown once on a page, under the last of an unbroken run of passages that rest on it
+            shown = set()
+            for i, x in enumerate(m):
+                nxt = m[i + 1]['n'] if i + 1 < len(m) and m[i + 1]['t'] == 'narration' else []
                 x['e'] = [k for k in x['n'] if k not in shown and k not in nxt]
                 shown.update(x['e'])
-            for x in m:
                 x.pop('open', None)
             s['blocks'] = m
-        chapters.append(dict(id=ch['id'], title=ch['title'], sections=secs))
-    kept = {k: full[k] for k in full if k in kept_ids}
-    # narrations accepted but only supporting commentary are kept in the evidence file
-    stats = dict(narrationsChecked=len(full), narrationsKept=len(kept), narrationsRejected=sum(decide(n) not in GOOD for n in N.values()),
+            s['label'] = printed_label(s['title'], s.pop('raw'), full, m)
+        chapters.append(dict(id=ch['id'], title=ch['title'], sections=[s for s in secs if s['blocks']]))
+    here = {k for c in chapters for s in c['sections'] for x in s['blocks'] for k in x['n'] + x['b']}
+    kept = {k: full[k] for k in full if k in here}
+    good = [k for k in N if ok(k)]
+    nolink = [k for k, v in kept.items() if not v['url']]
+    if nolink:
+        print('no link for', ', '.join(f"{k} ({kept[k]['cite']})" for k in nolink), file=sys.stderr)
+        if not DRAFT:
+            sys.exit('not built: every narration needs a link to its source')
+    stats = dict(narrationsChecked=len(full), narrationsKept=len(kept), narrationsRejected=len(N) - len(good), narrationsUnused=len(good) - len(kept),
                  sahih=sum(v['grade'] == 'sahih' for v in kept.values()), hasan=sum(v['grade'] == 'hasan' for v in kept.values()),
-                 wordsKept=words['kept'], wordsRemoved=words['removed'], verses=sum(b['t'] == 'verse' for c in chapters for s in c['sections'] for b in s['blocks']))
+                 wordsKept=words['kept'], wordsRemoved=words['removed'], cuts=cuts, verses=sum(b['t'] == 'verse' for c in chapters for s in c['sections'] for b in s['blocks']))
     # ids mean nothing to a reader of the app, so notes name the source instead
     def plain(t):
         return re.sub(r'\b[A-Z]{3}-N\d+\b', lambda m: full[m[0]]['cite'] if full.get(m[0], {}).get('cite') else 'another report', t)
     app = {k: dict(v, note=plain(v['note'])) for k, v in kept.items()}
-    json.dump(dict(meta=dict(version='1.0.0', stats=stats), chapters=chapters, narrations=app),
+    pages = [dict(c, sections=[dict(s, blocks=[dict(x, note=plain(x.get('note', ''))) for x in s['blocks']]) for s in c['sections']]) for c in chapters]
+    json.dump(dict(meta=dict(version='1.0.0', draft=DRAFT, stats=stats), chapters=pages, narrations=app),
               open(R / 'data/app_book.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     write_md(chapters, kept, full, N, removed, stats, book)
-    print(json.dumps(stats), 'batches', len(used), '/', len(BATCHES))
+    print(json.dumps(stats), 'batches', len(used), '/', len(BATCHES), 'DRAFT' if DRAFT else '')
 
 
 def md_narration(n, h='####'):
@@ -235,7 +299,7 @@ def write_md(chapters, kept, full, N, removed, st, book):
         f.unlink()
     files = []
     for i, c in enumerate(chapters, 1):
-        L = [f"# {i}. {c['title']}", '', '*Text in plain paragraphs and in "Book wording" is exactly as printed in the abridged book. Everything under "Source and authentication" was added by this project.*', '']
+        L = [f"# {i}. {c['title']}", '', '*Text in plain paragraphs and in "Book wording" is exactly as printed in the abridged book, and […] marks the place where a sentence was removed. Everything under "Source and authentication" was added by this project.*', '']
         seen, last = set(), []
         for s in c['sections']:
             for d, p in enumerate(s['path']):
@@ -246,14 +310,17 @@ def write_md(chapters, kept, full, N, removed, st, book):
             todo = []
             for b in s['blocks']:
                 if b['t'] == 'narration':
-                    L += [f"**Book wording** `{b['id']}` ({', '.join(b['n'])}):", '', b['text'], '']
+                    L += [f"**Book wording** `{b['id']}` ({', '.join(b['n'])}):", '', b['text'] or '*(printed in Arabic only; see the source below)*', '']
                     todo += [x for x in b['n'] if x not in todo]
                 elif b['t'] == 'verse':
                     L += [f"> {b['v']['ar']}", '', (f"{b['text']} " if b['text'] else '') + f"([{b['v']['name']}]({b['v']['url']}))", '']
-                    if b.get('note'):
-                        L += [f"*Project note: {b['note']}*", '']
                 else:
                     L += [b['text'], '']
+                if b['b']:
+                    L += [f"*This passage rests on {', '.join(b['b'])}.*", '']
+                    todo += [x for x in b['b'] if x not in todo]
+                if b.get('note'):
+                    L += [f"*Project note: {b['note']}*", '']
             for x in todo:
                 if x in seen:
                     L += [f"*{x}: source and authentication given above in this chapter.*", '']
@@ -298,7 +365,7 @@ def write_md(chapters, kept, full, N, removed, st, book):
     (out / '92-disputed.md').write_text('\n'.join(L) + '\n', encoding='utf8')
     L = ['# Fazail-e-Amaal: Authenticated Selections', '', 'The abridged English *Fazail-e-Amaal* of Shaykh Muhammad Zakariyya Kandhlawi, reduced to the narrations that recognised hadith scholars graded **sahih** or **hasan**, with the source and the authenticating scholar for each.', '',
          '**This is an edited selection, not the author\'s complete book.** The checking was done by AI agents that looked up and quoted published gradings. It has not been reviewed by a qualified scholar.', '',
-         '| | |', '|---|---|', f"| Narrations checked | {st['narrationsChecked']} |", f"| Kept in the app | {st['narrationsKept']} ({st['sahih']} sahih, {st['hasan']} hasan) |", f"| Rejected | {st['narrationsRejected']} |",
+         '| | |', '|---|---|', f"| Narrations checked | {st['narrationsChecked']} |", f"| Kept in the app | {st['narrationsKept']} ({st['sahih']} sahih, {st['hasan']} hasan) |", f"| Rejected | {st['narrationsRejected']} |", f"| Authentic, but the sentence using it was removed for another reason | {st['narrationsUnused']} |",
          f"| Book text kept | {st['wordsKept']:,} words ({100 * st['wordsKept'] // max(1, st['wordsKept'] + st['wordsRemoved'])}%) |", f"| Book text removed | {st['wordsRemoved']:,} words |", '', '## Files', '']
     L += [f"- [{c['title']}]({fn})" for fn, c in files] + ['- [Removed text and why](90-removed.md)', '- [Where the book differs from its source](91-wording-differences.md)', '- [Disputed narrations, with both sides](92-disputed.md)', '- [How narrations are checked](../docs/METHODOLOGY.md)', '',
           '## If you are an AI reviewing this', '', '1. Pick narrations by id (for example `SAL-N101`). Open the linked page and confirm that the quoted grading is there and is about this text.', '2. Look for a recognised scholar who graded a kept narration weak. If one exists, it should have been removed as disputed.',

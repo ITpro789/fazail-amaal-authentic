@@ -55,6 +55,12 @@ Where the book says only "it is stated in one Hadith", without naming the Prophe
 
 Inclusion in Sahih Ibn Hibban or Sahih Ibn Khuzaymah without a stated grade is `supporting` only.
 
+**The early critics** (al-Bukhari, Abu Hatim, Abu Zur'ah, Ahmad, al-Nasa'i, al-Daraqutni and their like) often judge a route and not a text. Their remarks are read in their own books with `tools/critics_scan.py`.
+
+* If one of them says that a narration is false, unsound or munkar, or that the correct version is mursal or only a Companion's words, he rejects the route he is speaking of. If the narration cited here comes by that route, first look for another graded route that he does not fault and cite that. If there is none, it is a dissent.
+* If he only corrects a name in the chain, or prefers one connected route to another ("this is a mistake, it is from 'A'ishah"), the hadith stands. Cite the route he prefers.
+* al-Musnad al-Musannaf al-Mu'allal (book 16953) is used to find these remarks. The verdicts of its own editors ("we say: its chain is weak") are `supporting` only.
+
 The gradings in al-Risalah's edition of al-Mustadrak (book 1424) are the work of Shu'ayb al-Arna'ut's students, as he says himself in its foreword. They must not be given under his name. Write "The al-Risalah editors of al-Mustadrak", as `supporting`.
 
 A scholar's later verdict replaces his earlier one. (Zubair Ali Zai's grades in the English Darussalam editions are replaced by his own published notes where the two conflict.) List only the later one and mention the earlier one in `note`. When the English dataset and his own later book disagree, the book wins.
@@ -98,7 +104,7 @@ The book is a simplified translation. For each kept narration compare it with th
 Gradings were read in an offline library so that every quotation could be checked by script. It was built from public data:
 
 * Hadith collections with English translations and graders: `fawazahmed0/hadith-api` (GitHub), `meeAtif/hadith_datasets` (Hugging Face, for sunnah.com links), `alcoder01/Hadith_Books` (Hugging Face), and HadeethEnc.com.
-* 87 works of the scholars from al-Maktabah al-Shamilah through `mundiah/shamela-db` (Hugging Face). Page ids are the same as on the website, so each citation links to `https://shamela.ws/book/<book>/<page>`. Their titles are in `data/library.json`.
+* 97 works of the scholars from al-Maktabah al-Shamilah through `mundiah/shamela-db` (Hugging Face). Page ids are the same as on the website, so each citation links to `https://shamela.ws/book/<book>/<page>`. Their titles are in `data/library.json`.
 * The Qur'an: Tanzil Uthmani text.
 
 A few works that are not in the library were read online. `tools/check_web.py` fetches those pages and confirms the quotations.
