@@ -1523,9 +1523,29 @@
     "cite": "al-Bayhaqi, Shu'ab al-Iman 8608"
    },
    "also": [],
-   "gradings": [],
-   "verdict": "not_found",
-   "note": "The companion's name is Abu Razin, not Abu Raazi. No recognised scholar accepted this wording. The rest of the same narration, about visiting a brother, was graded weak by al-Albani because of its chain through 'Ata' al-Khurasani (Silsilah Da'ifah 3664, library book 12762 page 4904)."
+   "gradings": [
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "url": "https://en.tohed.com/hadith/mishkat-al-masabih/5025/"
+     },
+     "quote": "إسناده ضعيف، رواه البيھقي في شعب الإيمان"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak (the same report of Abu Razin through 'Ata' al-Khurasani)",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 4904
+     },
+     "quote": "وهذا إسناد ضعيف من الطريقين؛ لأن مدارهما على عطاء الخراساني"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The companion's name is Abu Razin, not Abu Raazi. Zubair Ali Zai grades this wording in his notes on al-Mishkat, and al-Albani the rest of the same report, which comes through the same two narrators. Nobody was found who accepts it. The same report is TAB-N223. The virtue of gatherings of remembrance is sound: Sahih Muslim 2700 (TAB-N229)."
   },
   "ZIK-N149": {
    "title": "The gardens of Paradise are the circles of remembrance (Anas)",

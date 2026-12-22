@@ -193,8 +193,9 @@
    "change": "Note added about the nearest other report. The verdict is unchanged."
   },
   "ZIK-N148": {
-   "result": "confirmed",
-   "checked": "Searched again; no grading of these words. al-Albani weakened the rest of the same narration (12762/4904-4905)."
+   "result": "corrected",
+   "checked": "Zubair Ali Zai on al-Mishkat 5025 (web page) and al-Albani (12762/4904).",
+   "change": "Verdict changed from not_found to weak, as in TAB-N223, where the gradings were found. It is still removed."
   },
   "ZIK-N149": {
    "result": "confirmed",
