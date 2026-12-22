@@ -280,7 +280,8 @@
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "In the source it is one Companion, Mu'adh b. Jabal, who had seen the people of al-Sham prostrate to their bishops and leaders, and he prostrated to the Prophet ﷺ himself. The book says 'the Sahaabah' and 'foreign countries'."
+   "fidelity_note": "In the source it is one Companion, Mu'adh b. Jabal, who had seen the people of al-Sham prostrate to their bishops and leaders, and he prostrated to the Prophet ﷺ himself. The book says 'the Sahaabah' and 'foreign countries'.",
+   "note": "The early critics point out that the narrators differ over its chain, and that the confusion comes from al-Qasim b. 'Awf (Abu Hatim, book 1350; al-Daraqutni, quoted in book 16953, page id 10923). None of them rejects the text, and Abu Zur'ah prefers this route, from Ayyub (book 16953, page id 10922). Al-Arna'ut also finds this chain weak because of the confusion, but calls the hadith sahih through its supports. The last sentence, on what a wife owes her husband, also comes from Zayd b. Arqam by a chain that does not have al-Qasim in it, which al-Albani calls sahih (book 9442, page id 5907)."
   },
   "SAH-N516": {
    "title": "The camel that prostrated, and the Companions who asked to do the same (Anas)",
@@ -418,11 +419,22 @@
       "pid": 1020
      },
      "quote": "بإسناد جيد، والحاكم"
+    },
+    {
+     "who": "al-Daraqutni",
+     "grade": "Its correct version is only the words of a Companion (mawquf)",
+     "norm": "weak",
+     "ref": {
+      "book": 9082,
+      "pid": 4815
+     },
+     "quote": "مَوْقُوفًا، وَهُوَ الصَّوَابُ"
     }
    ],
-   "verdict": "sahih",
+   "verdict": "disputed",
    "fidelity": "minor",
-   "fidelity_note": "The source adds that this lasts until the slave goes back to his masters and the wife goes back to obedience."
+   "fidelity_note": "The source adds that this lasts until the slave goes back to his masters and the wife goes back to obedience.",
+   "note": "Al-Daraqutni says that everything goes back to Ibrahim b. Muhajir, and that the correct version from him stops at Ibn 'Umar. The nearest hadith by another route, from Abu Umamah (Jami' al-Tirmidhi 360: 'three whose prayer does not go beyond their ears'), is hasan according to al-Tirmidhi, al-Albani and Zubair Ali Zai, but al-Shathri calls it weak (book 333, page id 20554), so it cannot be cited in its place. That the prayer of a runaway slave is not accepted is authentic (Sahih Muslim 70); nothing undisputed was found that says the same of the prayer of a disobedient wife."
   },
   "SAH-N520": {
    "title": "'Rejoice, family of 'Ammar and family of Yasir: your meeting place is Paradise' (Jabir)",
@@ -675,51 +687,19 @@
    "fidelity_note": "The hadith confirms that he spent his wealth for the Prophet ﷺ. 'Always' is the book's word."
   },
   "SAH-N527": {
-   "title": "'No one's wealth has benefited us as the wealth of Abu Bakr has' ('A'ishah)",
+   "title": "No one did more for the Prophet ﷺ with his person and his wealth than Abu Bakr (Ibn 'Abbas)",
    "source": {
-    "book": 12520,
-    "pid": 4452,
-    "ar": "مَا نَفَعَنَا مَالُ أَحَدٍ مَا نَفَعَنَا مَالُ أَبِي بَكْرٍ",
-    "en": "No one's wealth has benefited us as the wealth of Abu Bakr has benefited us.",
-    "cite": "Musnad Abi Ya'la 4418"
+    "coll": "bukhari",
+    "num": "467"
    },
    "also": [
-    "Musnad Ahmad 7446 (from Abu Hurayrah)"
+    "Sahih al-Bukhari 3654 (from Abu Sa'id al-Khudri)"
    ],
-   "gradings": [
-    {
-     "who": "Husayn Salim Asad",
-     "grade": "Its chain is sahih",
-     "norm": "sahih",
-     "ref": {
-      "book": 12520,
-      "pid": 4452
-     },
-     "quote": "[حكم حسين سليم أسد] : إسناده صحيح"
-    },
-    {
-     "who": "al-Albani",
-     "grade": "Its chain is sahih on the condition of al-Bukhari and Muslim",
-     "norm": "sahih",
-     "ref": {
-      "book": 9442,
-      "pid": 4015
-     },
-     "quote": "قلت: وهذا إسناد صحيح على شرط الشيخين"
-    },
-    {
-     "who": "Sa'd al-Shathri",
-     "grade": "Sahih (the same words from Abu Hurayrah)",
-     "norm": "sahih",
-     "ref": {
-      "book": 333,
-      "pid": 39169
-     },
-     "quote": "صحيح؛ أخرجه أحمد (٧٤٤٦)"
-    }
-   ],
+   "gradings": [],
    "verdict": "sahih",
-   "fidelity": "matches"
+   "fidelity": "minor",
+   "fidelity_note": "Al-Bukhari's wording is: 'There is no one who has done more for me with his person and his wealth than Abu Bakr.' The book's wording is closer to another version, 'No wealth has ever benefited me as the wealth of Abu Bakr has'.",
+   "note": "The closer version ('No wealth has ever benefited me ...') is not cited, because scholars differ over it. From Abu Hurayrah (Ibn Majah 94) al-Albani, al-Arna'ut and al-Shathri call it sahih, but Zubair Ali Zai calls it weak. From 'A'ishah (Musnad Abi Ya'la 4418) Husayn Salim Asad and al-Albani call its chain sahih, but Ahmad ibn Hanbal called it a mistake and gave it only from Sa'id b. al-Musayyab, without a Companion (book 26075, page id 108), while al-Daraqutni held that both are preserved (book 9082, page id 5603)."
   },
   "SAH-N528": {
    "title": "'No one did us a favour but we repaid it, except Abu Bakr; Allah will repay him' (Abu Hurayrah)",
@@ -759,7 +739,7 @@
     }
    ],
    "verdict": "disputed",
-   "note": "The part about his wealth is authentic from other routes (SAH-N527). The one-word grade 'Sahih' in the dataset is for the hadith as a whole; in his book al-Albani puts the sentence about repaying the favours in brackets as weak."
+   "note": "The part about his wealth is authentic by itself (Sahih al-Bukhari 467). The one-word grade 'Sahih' in the dataset is for the hadith as a whole; in his book al-Albani puts the sentence about repaying the favours in brackets as weak."
   },
   "SAH-N529": {
    "title": "'I never saw two women more generous than 'A'ishah and Asma'' ('Abdullah b. al-Zubayr)",
@@ -2103,8 +2083,7 @@
     "s": "all",
     "role": "commentary",
     "needs": [
-     "SAH-N518",
-     "SAH-N519"
+     "SAH-N518"
     ]
    }
   ],
@@ -2174,7 +2153,7 @@
    {
     "s": "6",
     "drop": "unsourced",
-    "why": "No authentic report was found. The hadith of Ibn Mas'ud (Ibn Majah 150) says that all of those who were tortured except Bilal gave in outwardly to what was demanded of them."
+    "why": "No authentic report was found that says this of her. A report over which scholars differ (Ibn Majah 150) says that all of those who were tortured except Bilal gave in outwardly to what was demanded of them."
    },
    {
     "s": "7-10",
@@ -2650,12 +2629,12 @@
    {
     "s": "2",
     "drop": "unsourced",
-    "why": "It joins authentic numbers to others that no authentic report supports. Authentic are 'more than three hundred and ten' Muslims (Sahih al-Bukhari 3957-3959) and one thousand idolaters (Sahih Muslim 1763). The horses, camels, coats of mail and swords are given by al-Waqidi and other Sirah writers without a sound chain, and the book's three horses do not agree with 'Ali's words that only al-Miqdad had a horse that day (Musnad Abi Ya'la, book 12520, page id 267)."
+    "why": "It joins authentic numbers to others that no authentic report supports. Authentic are 'more than three hundred and ten' Muslims (Sahih al-Bukhari 3957-3959) and one thousand idolaters (Sahih Muslim 1763). The seventy camels are in the account of al-Waqidi, whom al-Barzanji calls abandoned (book 145435, page id 2516). That account has two horses and not three, and 'Ali said that only al-Miqdad had a horse that day (Musnad Abi Ya'la 280; its chain is sahih according to Husayn Salim Asad). No graded report was found for the armour, the swords or the animals of the Quraysh."
    },
    {
     "s": "3",
     "drop": "unsourced",
-    "why": "It is told by Ibn Ishaq without a connected chain (book 8376, page id 1139). No graded report was found."
+    "why": "No graded report was found. In Ibn Ishaq's account, which has no connected chain at this place, Abu Jahl says that singing girls would play for them at Badr (book 145435, page id 2496)."
    },
    {
     "s": "4",

@@ -181,8 +181,8 @@
   },
   "QUR-N241": {
    "result": "overturned",
-   "checked": "Ibn Hibban 124 in al-Arna'ut's edition (1729 pid 261), Sahih al-Targhib 1423, al-Sahihah 2019, al-Shathri on Ibn Abi Shaybah 32049. Early critics: al-Daraqutni's 'Ilal no. 748 (9082 pid 1418), Abu Hatim's 'Ilal no. 1681 (1350 pid 2574-2575), Ibn 'Adi (12579 pid 1610) and al-Albani's discussion (9442 pid 2891-2892) read. All other routes in the library were looked at: Ibn Mas'ud (attributed to the Prophet, and his own words), Anas and Ma'qil ibn Yasar. None has an unopposed grading.",
-   "change": "accepted -> disputed. al-Daraqutni names the very chain that is cited and says that the correct version is Ibn Mas'ud's own words. There is no other graded route that he does not fault. QUR-0192 and QUR-0193 go. (Before this check it was accepted, with al-Shathri's remark on another route in the note.)"
+   "checked": "Ibn Hibban 124 in al-Arna'ut's edition (1729 pid 261), Sahih al-Targhib 1423, al-Sahihah 2019, al-Shathri on Ibn Abi Shaybah 32049. Early critics: al-Daraqutni's 'Ilal no. 748 (9082 pid 1418), Abu Hatim's 'Ilal no. 1681 (1350 pid 2574-2575), Ibn 'Adi (12579 pid 1610) and al-Albani's discussion (9442 pid 2891-2892) read. All other routes in the library were looked at: Ibn Mas'ud (attributed to the Prophet, and his own words), Anas and Ma'qil ibn Yasar. None has an unopposed grading. Each sentence of QUR-0192 and QUR-0193 was compared with Sahih Muslim 804, 805 and 223, Abu Dawud 1400 and the report of Anas that Surah al-Mulk argued for its reader until it brought him into Paradise (21659 pid 5957).",
+   "change": "accepted -> disputed. al-Daraqutni names the very chain that is cited and says that the correct version is Ibn Mas'ud's own words, and no other graded route of these words was found that he does not fault. QUR3 came to the same view of this chain (QUR-N309). There the book only makes a general statement, which Muslim 804 and QUR-N339 carry; here it quotes the disputed words as the Prophet's, so QUR-0192 and QUR-0193 go."
   },
   "QUR-N242": {
    "result": "confirmed",
@@ -213,12 +213,12 @@
   {
    "id": "QUR-0192",
    "change": "No longer shown, because QUR-N241 is now disputed.",
-   "why": "al-Daraqutni says that this saying is correct only as the words of Ibn Mas'ud, and the book gives it as the Prophet's."
+   "why": "The book quotes the disputed words as the Prophet's. Muslim 804 and QUR-N339 carry the accepted intercession in the first half of sentence 1, but nothing sound carries its second half (a disputant whose dispute is upheld) or sentence 2 (it leads to Paradise or throws into the Fire). A sentence is not cut in the middle."
   },
   {
    "id": "QUR-0193",
    "change": "No longer shown, because QUR-N241 is now disputed.",
-   "why": "It only explains the removed hadith. QUR-0194 and QUR-0195 rest on Sahih al-Bukhari 1386 and stay under the heading \"Hadith No -32\"."
+   "why": "Sentences 1, 3 and 4 only explain the removed words. Sentence 2 says that the Qur'an asks for the punishment of those who neglect it, and nothing sound was found for that. QUR-0194 and QUR-0195 rest on Sahih al-Bukhari 1386 and stay under the heading \"Hadith No -32\"."
   }
  ]
 }
