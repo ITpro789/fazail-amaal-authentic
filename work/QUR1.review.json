@@ -1,0 +1,152 @@
+{
+ "batch": "QUR1",
+ "narrations": {
+  "QUR-N101": {
+   "result": "confirmed",
+   "checked": "Read al-Dhahabi's 'mursal' (2266/5419), Husayn Salim Asad's 'broken' (21795/4658) and al-Haythami (61/3028). Searched for falling unconscious: not in the library. A web search for a scholar who accepts it found none."
+  },
+  "QUR-N102": {
+   "result": "corrected",
+   "checked": "Ibn Majah 1350 with al-Arna'ut (98138/942 and 25794/17640), al-Shathri (333/9748), al-'Iraqi (21550/923), al-Dhahabi (2266/888), Mustadrak editors (1424/719), Mishkat 1205 and al-Da'ifah 6037 (12762/8853 to 8861) read. Verse 5:118 compared.",
+   "change": "Still accepted. The first agent missed al-Albani's criticism in al-Da'ifah 6037. It is of the longer story, and he accepts the short text, so it is not a dissent. The note now says so."
+  },
+  "QUR-N103": {
+   "result": "confirmed",
+   "checked": "al-Bukhari 5027 read; same words."
+  },
+  "QUR-N104": {
+   "result": "confirmed",
+   "checked": "al-'Iraqi (21550/881 and 3880), Da'if al-Jami' (1663/5403) and al-Zabidi (38171/673) read. No sound route found for the same meaning."
+  },
+  "QUR-N105": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib (179/428), al-Da'ifah 7036, al-Shathri 333/36710 and the Mustadrak editors (1424/1718) read. Al-Albani's rejection stands beside al-Dhahabi's agreement, so it is disputed."
+  },
+  "QUR-N106": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/8468 and 11034) read. Searched for shade promised to teachers of children: nothing found. Neighbouring reports are weak too."
+  },
+  "QUR-N107": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 2926, Da'if al-Targhib 860 (179/426) and al-Arna'ut 1363/2687 read. Rejected by al-Albani and Zubair Ali Zai, accepted by al-Tirmidhi and al-Arna'ut."
+  },
+  "QUR-N108": {
+   "result": "confirmed",
+   "checked": "Muslim 803 read in full; the camels, the places and the verses agree."
+  },
+  "QUR-N109": {
+   "result": "confirmed",
+   "checked": "al-Bukhari 3581 read; it says the people of the Suffah were poor."
+  },
+  "QUR-N110": {
+   "result": "confirmed",
+   "checked": "Muslim 798 and al-Bukhari 4937 read; same meaning."
+  },
+  "QUR-N111": {
+   "result": "corrected",
+   "checked": "Shu'ab al-Iman (10660/1534), Ibn Hajar (22804/4726) and al-Haythami (61/2139) read. No other route found.",
+   "change": "al-Haythami's remark changed from supporting to weak, as the present ruling requires. Verdict unchanged."
+  },
+  "QUR-N112": {
+   "result": "confirmed",
+   "checked": "al-Bukhari 7529 read in full; same two persons."
+  },
+  "QUR-N113": {
+   "result": "confirmed",
+   "checked": "al-Bukhari 6064 read; it forbids mutual envy."
+  },
+  "QUR-N114": {
+   "result": "confirmed",
+   "checked": "al-Bukhari 5427 read in full; the four examples agree."
+  },
+  "QUR-N115": {
+   "result": "confirmed",
+   "checked": "Muslim 817 read in full; the quoted words agree."
+  },
+  "QUR-N116": {
+   "result": "confirmed",
+   "checked": "Own Arabic searches for the angels' prayer or curse on a reciter: nothing found in the library."
+  },
+  "QUR-N117": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/1975 and 1976) and Da'if al-Jami' (1663/2572) read. The quotation from al-'Uqayli is right."
+  },
+  "QUR-N118": {
+   "result": "corrected",
+   "checked": "al-Shathri 333/36832 to 36834, al-Sahihah 2829 (9442/4320 to 4322), al-Awsat (28171/6060), al-Haythami (61/2139), al-Arna'ut (25794/5294 and 19090) and Ibn Majah 3780 read. Searched for a third route of 'recite in the slow manner'.",
+   "change": "Stays disputed. Al-Shathri's grading now says exactly which words he rejects, his sahih grading of the rest is listed, and the note is rewritten."
+  },
+  "QUR-N119": {
+   "result": "confirmed",
+   "checked": "Own Arabic searches on remembering or forgetting the Qur'an in the Hereafter: nothing found."
+  },
+  "QUR-N120": {
+   "result": "confirmed",
+   "checked": "Own Arabic searches on dying while memorising: nothing found except the weak QUR-N111."
+  },
+  "QUR-N121": {
+   "result": "corrected",
+   "checked": "Tirmidhi 2910, al-Sahihah 3327 (9442/5779 to 5781), al-Arna'ut (1363/2675) and al-Shathri (333/36686 to 36689) read. The only criticism is of other routes, plus a doubt of al-Bukhari.",
+   "change": "Added al-Arna'ut's grading (hasan). The note now records al-Bukhari's doubt. Still accepted."
+  },
+  "QUR-N122": {
+   "result": "corrected",
+   "checked": "Shu'ab (10660/1528), al-Haythami (61/2142), al-Albani (9442/5780) and al-Shathri (333/36687) read.",
+   "change": "al-Haythami changed from supporting to weak, and al-Shathri's weak grading added. Verdict unchanged."
+  },
+  "QUR-N123": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 1453, al-Arna'ut (117359/1205 and 25794/11947), Mustadrak editors (1424/1774), Husayn Salim Asad on Abu Ya'la (12520/1516) and al-Sahihah (9442/5171) read. All reject the parents' crown."
+  },
+  "QUR-N124": {
+   "result": "corrected",
+   "checked": "Mustadrak in both editions (2266/2138 and 1424/1775), al-Shathri (333/36821), al-Arna'ut (117359/1205, 98138/2610, 25794/19089), Sahih al-Targhib 1434 and al-Sahihah (9442/4320 to 4322 and 4517) read.",
+   "change": "Stays disputed. The note now explains why the report of Abu Hurayrah does not rescue it and how al-Arna'ut's editions differ."
+  },
+  "QUR-N125": {
+   "result": "confirmed",
+   "checked": "al-Arna'ut (25794/13895 and 13926), Husayn Salim Asad (21795/4615) and al-Sahihah 3562 (9442/6330 to 6332) read. The supporting reports are very weak."
+  },
+  "QUR-N126": {
+   "result": "confirmed",
+   "checked": "al-Tabarani (1733/7204), al-Arna'ut (25794/13895), al-'Iraqi (21550/883) and al-Albani (21659/9413) read."
+  },
+  "QUR-N127": {
+   "result": "corrected",
+   "checked": "al-Darimi 3362 (21795/4624 and 4625), al-Shathri (333/36860 and 42841) and al-Da'ifah 2865 (12762/3883) read.",
+   "change": "The note now covers the two criticised chains and the book's unclear attribution. The saying is sound, but its sentence still goes with QUR-N125."
+  },
+  "QUR-N128": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 2905, Ibn Majah 216, 1363/2670, Da'if al-Jami' 5761 and Da'if al-Targhib (179/430) read. The report of Jabir (1663/4626) is weak too."
+  },
+  "QUR-N129": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 2876, Ibn Majah 217, 1363/2651, Da'if al-Jami' 2452 and Da'if al-Targhib (179/428) read. No other route found."
+  },
+  "QUR-N130": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 2913, al-Arna'ut (25794/1421), Husayn Salim Asad (21795/4611) and Da'if al-Targhib 871 read. The similar words of Ibn Mas'ud (21795/4612) are his own."
+  },
+  "QUR-N131": {
+   "result": "confirmed",
+   "checked": "al-Darimi 3352 (21795/4614) read. al-Shathri (333/36798) speaks of another chain, and al-Albani (12762/6233) of the version attributed to the Prophet. The book names Abu Hurayrah as the speaker. One grader is enough under the rules."
+  },
+  "QUR-N132": {
+   "result": "confirmed",
+   "checked": "Mustadrak editors (1424/1768 and 1769), al-Shathri (333/36793), Sahih al-Targhib 1444 and Ibn al-Mubarak (13028/817, a broken chain from al-Hasan) read. Sound only as Ibn Mas'ud's words, and the book gives them as the Prophet's."
+  }
+ },
+ "blocks": [
+  {
+   "id": "QUR-0070",
+   "change": "Note expanded; the verse stays.",
+   "why": "In 2:26 \"it\" is the example Allah gives, not the Qur'an by name, and the verse goes on to say whom He misleads. The reader should see both."
+  },
+  {
+   "id": "QUR-0083",
+   "change": "Sentence 3 is tied to QUR-N118 in place of a drop.",
+   "why": "It is plain advice under this hadith. It goes while the hadith is disputed, and comes back with it if the hadith is restored."
+  }
+ ]
+}

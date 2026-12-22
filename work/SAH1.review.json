@@ -1,0 +1,256 @@
+{
+ "batch": "SAH1",
+ "narrations": {
+  "SAH-N101": {
+   "result": "corrected",
+   "checked": "Bukhari 3231 read in Arabic and English and compared with every sentence of SAH-0017 to SAH-0019; Ibn Hajar's explanation of al-Akhshabayn read in Fath al-Bari 6/316 (shamela 1673 pid 3510).",
+   "change": "Fidelity note rewritten: 'this town' is Makkah and not Ta'if, the angel calls out himself, and the note now says who is speaking, because the sentence that opens the quotation was removed."
+  },
+  "SAH-N102": {
+   "result": "confirmed",
+   "checked": "Bukhari 3852 read in full: Khabbab complains of severe hardship from the idolaters. It supports the general statement only, as the note says."
+  },
+  "SAH-N103": {
+   "result": "confirmed",
+   "checked": "Bukhari 3856 read in full: 'Uqbah b. Abi Mu'ayt strangles the Prophet with his garment until Abu Bakr pushes him away."
+  },
+  "SAH-N104": {
+   "result": "confirmed",
+   "checked": "Bukhari 3883 read in full: al-'Abbas says that Abu Talib protected the Prophet and was angry on his behalf."
+  },
+  "SAH-N105": {
+   "result": "confirmed",
+   "checked": "Bukhari 3884 read in full: Abu Talib's last words were that he was on the religion of 'Abd al-Muttalib."
+  },
+  "SAH-N106": {
+   "result": "confirmed",
+   "checked": "Fiqh al-Sirah with al-Albani's notes, book 23659 pid 126, read: Ibn Ishaq's chain is mursal, 'fal-hadith da'if'. Looked for a sound report with the three chiefs, the stoning or the bleeding feet and found none."
+  },
+  "SAH-N107": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah, book 12762 pid 3985, read: al-Albani grades the du'a weak, and again in book 23659 pid 126. No sound route for the wording was found."
+  },
+  "SAH-N108": {
+   "result": "corrected",
+   "checked": "Ibn Majah 150 and its gradings, al-Shathri's footnote (book 333 pid 44923), al-Dhahabi (book 10906 pid 314), and al-Arna'ut's note in the Siyar (pid 1774, chain hasan) read. Searched for a connected route without 'Asim: only Mujahid's mursal.",
+   "change": "Verdict (disputed) kept. The note now says which sentences still depend on this hadith and which are kept through SAH-N109."
+  },
+  "SAH-N109": {
+   "result": "overturned",
+   "checked": "Searched the whole library for Umayyah with the hot ground, the rock and 'Ahad'. Read Ibn Hisham 1/631-632 (book 23833 pid 654-655), al-Tabari (145435:500), al-Hakim 2548 with al-Dhahabi's note (2266:2638), the footnote of the newer edition of the Mustadrak (1424:2149, which sends the reader to Ibn Hisham 1/632), al-Haythami (61:1732), Ibn Kathir (8376:1172) and Bukhari 2301.",
+   "change": "not_found -> sahih. The first agent had only seen Ibn Ishaq's version without a chain (1/318). The same facts stand in a connected report of 'Abd al-Rahman b. 'Awf whose chain al-Hakim and al-Dhahabi call sahih on the condition of Muslim. New source, grading and notes; the note says openly that their copy is shorter. Settled afterwards: al-Barzanji (Sahih wa Da'if Tarikh al-Tabari 2/106) grades the full report, including the part about Bilal, so the grade no longer rests on the shorter copy alone."
+  },
+  "SAH-N110": {
+   "result": "confirmed",
+   "checked": "Bukhari 604 read in full: 'Bilal, stand and call to the prayer.'"
+  },
+  "SAH-N111": {
+   "result": "confirmed",
+   "checked": "Bukhari 595 read in full: Bilal gives the adhan on a night journey."
+  },
+  "SAH-N112": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 3055 read in full: 'the mu'adhdhin of the Messenger of Allah', 'O Abyssinian', 'tend the sheep as you did before', and Bilal managing the Prophet's affairs until he died. al-Albani, al-Arna'ut and Zubair Ali Zai all accept it; no dissent found in book 333, 61 or 117359."
+  },
+  "SAH-N113": {
+   "result": "confirmed",
+   "checked": "Bukhari 3755 read in full: 'If you bought me for yourself... if you bought me for Allah.'"
+  },
+  "SAH-N114": {
+   "result": "confirmed",
+   "checked": "Bukhari 3754 read in full: 'Abu Bakr is our chief and he freed our chief', meaning Bilal."
+  },
+  "SAH-N115": {
+   "result": "confirmed",
+   "checked": "Muslim's report of 'Amr b. 'Abasah (dataset number 1930) read: 'a free man and a slave', with Abu Bakr and Bilal with him that day."
+  },
+  "SAH-N116": {
+   "result": "corrected",
+   "checked": "Ibn Majah 151 and its gradings, and al-Shathri's footnote on the same hadith (book 333 pid 38925), read.",
+   "change": "Added al-Shathri's grading (sahih). Verdict unchanged."
+  },
+  "SAH-N117": {
+   "result": "confirmed",
+   "checked": "Siyar, book 10906 pid 1784, read in full: al-Dhahabi says 'its chain is soft and it is munkar'. Also Tanzih al-Shari'ah, book 1432 pid 536. No recognised scholar accepting it was found."
+  },
+  "SAH-N118": {
+   "result": "confirmed",
+   "checked": "al-Hakim 5666 with al-Dhahabi's note (2266:6114), al-Albani in Fiqh al-Sirah (23659:102, 'hasan sahih') and al-Arna'ut on Ahmad 439 (25794:468) read. Not in al-Shathri's book. The newer Mustadrak edition (1424:4560) notes a mursal version of the same chain but still calls the hadith hasan. No dissent found."
+  },
+  "SAH-N119": {
+   "result": "corrected",
+   "checked": "All versions of Mujahid's report in the library read (333:41492, 43949, 44916; 7478:803; 8376:898; 10906:314 and 1835; 9767:4103). Looked for a connected report of her killing and found only the closing remark that Ibn Kathir quotes with Jabir's hadith.",
+   "change": "Verdict (not_found) kept under the ruling on mursal reports. Added Ibn Kathir's 'this is mursal' and the evidence about Jabir's report to the note."
+  },
+  "SAH-N120": {
+   "result": "confirmed",
+   "checked": "al-Shathri (book 333 pid 39517, 'mursal da'if') and al-Haythami (61:340, 'its chain is broken') read."
+  },
+  "SAH-N121": {
+   "result": "confirmed",
+   "checked": "al-Hakim's report of al-Hakam b. 'Utaybah read (2266:6098): no grading by al-Hakim or al-Dhahabi, and al-Hakam did not witness it. No other route found."
+  },
+  "SAH-N122": {
+   "result": "corrected",
+   "checked": "Musnad 18880 with al-Arna'ut's full footnote (25794:15379-15380), al-Shathri (333:46301), al-Silsilah al-Sahihah 3217 (9442:5471-5472) and al-Hakim 5668 (2266:6116) read.",
+   "change": "Source changed from Musnad 18880, whose chain is broken and is rejected by al-Shathri, to the connected chain that al-Arna'ut, al-Albani and al-Dhahabi call sahih. Under the ruling on dissents the old citation would have counted as disputed."
+  },
+  "SAH-N123": {
+   "result": "corrected",
+   "checked": "al-Tabarani's text (28171:6780), al-Hakim 5668 (2266:6116) and al-Silsilah al-Sahihah 3217 (9442:5471-5472) read.",
+   "change": "The note now says that 'he' is 'Ammar, because the removed sentences leave the pronoun unclear."
+  },
+  "SAH-N124": {
+   "result": "corrected",
+   "checked": "al-Haythami (61:2941, 'its chain is hasan'), al-Albani (9442:5471) and Abu Nu'aym's text (10495:139-140) read.",
+   "change": "Verdict unchanged. The note now explains why al-Albani's remark is not a dissent and mentions the parallel report in the Musnad."
+  },
+  "SAH-N125": {
+   "result": "confirmed",
+   "checked": "Bukhari 3862 read in full: 'I have seen myself tied up by 'Umar because of Islam, before 'Umar accepted Islam.'"
+  },
+  "SAH-N126": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah, book 12762 pid 10025-10027, al-Mukhtarah (10480:3769), Talkhis al-Habir (21601:217) and Majma' al-Zawa'id (61:2705-2706) read. Every version of the sword, sister and Surah Taha story is rejected, and nobody on the list was found to accept one."
+  },
+  "SAH-N127": {
+   "result": "corrected",
+   "checked": "Ibn Sa'd (9351:1152), al-Hakim 4487 with al-Dhahabi's note (2266:4767) and al-Albani in Sahih al-Sirah (592:186-187) read; searched book 333 for a dissent, none.",
+   "change": "Source changed from al-Hakim to Ibn Sa'd: it is the chain al-Albani actually calls sound, and its words are closer to the book."
+  },
+  "SAH-N128": {
+   "result": "confirmed",
+   "checked": "al-Albani (592:186), al-Shathri on a similar wording (333:39232), al-Haythami (61:2706 and 61:2721), Ibn Sa'd (9351:1152) and al-Tabarani (1733:10844, 10859) read. Every chain is broken or through 'Asim from Zirr, and no recognised scholar was found who accepts the sentence."
+  },
+  "SAH-N129": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 3681 and its gradings, and Ibn Majah 105, read. The du'a is sound; Khabbab's sentence about Thursday night is only in the rejected story, so it rightly goes with it."
+  },
+  "SAH-N130": {
+   "result": "corrected",
+   "checked": "Ibn Majah 1350, al-Hakim 879 with al-Dhahabi (2266:888), al-'Iraqi (21550:923), al-Arna'ut (25794:17640), al-Shathri (333:9748, 38990) Ibn Khuzaymah (1446:892) and al-Albani's discussion in al-Da'ifah 6037 (12762:8854-8861) read. Searched for a version that mentions weeping: none.",
+   "change": "Verdict unchanged. Added a note on Ibn Khuzaymah's doubt, al-Shathri's agreement, and al-Albani's rejection of a longer version, which the first agent had not mentioned and which does not reject this short text. The 'differs' note is right: weeping all night while repeating this verse is not in any single report."
+  },
+  "SAH-N131": {
+   "result": "confirmed",
+   "checked": "Muslim's report (dataset number 499) read in full: he recited 14:36 and 5:118, said 'My ummah, my ummah' and wept."
+  },
+  "SAH-N132": {
+   "result": "confirmed",
+   "checked": "Ibn Hibban 620 with al-Arna'ut's note (1729:992) and Sahih al-Targhib 1468 (171:814) read: he prayed and wept until Bilal came for the dawn prayer. The verse is 3:190."
+  },
+  "SAH-N133": {
+   "result": "confirmed",
+   "checked": "Ibn al-Mubarak's al-Zuhd 1495-1496 (13028:1521) read to the end, and Shu'ab al-Iman (10660:3364). The book's last sentence is in neither. No grading by a recognised scholar found."
+  },
+  "SAH-N134": {
+   "result": "confirmed",
+   "checked": "al-Shathri's footnote (333:43692, 'sahih') read, and the same report in Fada'il al-Sahabah 1843 and 1930, the Hilyah and the Siyar. No other grading found."
+  },
+  "SAH-N135": {
+   "result": "corrected",
+   "checked": "Bukhari 4418 read in full in Arabic and compared with every sentence of SAH-0072 to SAH-0120.",
+   "change": "Fidelity note rewritten: added Talhah, the greeting on the way, Ka'b's hope for pardon, Badr and the hinting. The items about Ka'b's plan to repent later, the turned face, the tears of joy and 'worst calamity' were taken out of the note because those sentences are now removed."
+  },
+  "SAH-N136": {
+   "result": "confirmed",
+   "checked": "Bukhari 4677 read: 'nothing worried me more than that I might die and the Prophet would not pray over me, or that he would die and I would stay in that position among the people.'"
+  },
+  "SAH-N137": {
+   "result": "confirmed",
+   "checked": "Ibn Abi Shaybah in both editions (9944:41808; 333:45383 with al-Shathri's footnotes) read: 'hasan', and the variant 'and to Him we return' is in the other edition. Ibn Hajar quotes the same addition from Ibn Abi Shaybah in Fath al-Bari 8/121."
+  },
+  "SAH-N138": {
+   "result": "corrected",
+   "checked": "Fath al-Bari 8/119 read on shamela.ws (book 1673 pid 4466): Ibn Hajar quotes the orchard story as a mursal of al-Hasan without a grade. Searched the library for the orchard and the returning family and found no graded report.",
+   "change": "Verdict (not_found) kept. The citation now points to the page I read."
+  },
+  "SAH-N139": {
+   "result": "corrected",
+   "checked": "Fath al-Bari 8/119-121 read on shamela.ws (book 1673 pid 4466-4469). Searched the library for the turned face, the plea, the complaint and the weeping at the good news.",
+   "change": "Now also covers 'He turned his face with a scornful smile' (SAH-0083) and 'tears of joy' (SAH-0098), which come only from Ibn 'A'idh. Those two sentences are therefore removed."
+  }
+ },
+ "blocks": [
+  {
+   "id": "SAH-0007",
+   "change": "Sentence 1 stays removed; the reason now names the sound part",
+   "why": "The ruling on sentences that join a sound core to an unsupported addition asks for this."
+  },
+  {
+   "id": "SAH-0008",
+   "change": "Sentence 2 stays removed, with a better reason",
+   "why": "I found a hadith that supports the core of the sentence, but the dating is unsupported and counts from a removed sentence."
+  },
+  {
+   "id": "SAH-0021",
+   "change": "Heading now also needs SAH-N109",
+   "why": "His sufferings are now authenticated by that report."
+  },
+  {
+   "id": "SAH-0022",
+   "change": "Sentences 3 and 4 restored through SAH-N109",
+   "why": "A connected and graded report describes Umayyah's torture of Bilal with the hot ground and the rock."
+  },
+  {
+   "id": "SAH-0023",
+   "change": "Restored through SAH-N109",
+   "why": "Umayyah's threat is in that report."
+  },
+  {
+   "id": "SAH-0024",
+   "change": "Now needs SAH-N109 instead of the disputed SAH-N108",
+   "why": "'Ahad, Ahad' is in that report."
+  },
+  {
+   "id": "SAH-0026",
+   "change": "Now needs SAH-N109 instead of SAH-N108",
+   "why": "It explains the words 'Ahad, Ahad'."
+  },
+  {
+   "id": "SAH-0027",
+   "change": "Sentences 1 and 2 restored; 3 and 4 stay removed",
+   "why": "Only the disputed report has the children dragging Bilal through the streets."
+  },
+  {
+   "id": "SAH-0028",
+   "change": "Sentence 1 restored through SAH-N109",
+   "why": "His steadfastness is now authenticated."
+  },
+  {
+   "id": "SAH-0034",
+   "change": "Needs only SAH-N124",
+   "why": "The new source of SAH-N122 does not describe him asking for the drink; SAH-N124 does."
+  },
+  {
+   "id": "SAH-0058",
+   "change": "Note extended (also in SAH-0059)",
+   "why": "With the story about Imam Abu Hanifah gone, this verse would look like part of the report about the Prophet ﷺ."
+  },
+  {
+   "id": "SAH-0080",
+   "change": "Sentence 3 removed",
+   "why": "It adds to Ka'b's thoughts a plan to lie now and repent later, which Bukhari 4418 does not have."
+  },
+  {
+   "id": "SAH-0083",
+   "change": "Sentence 1 removed (now also needs SAH-N139)",
+   "why": "Bukhari says the Prophet ﷺ smiled the smile of an angry man. The turned face comes only from Ibn 'A'idh, ungraded, and 'scornful' is not in any report."
+  },
+  {
+   "id": "SAH-0093",
+   "change": "Sentence 8 removed",
+   "why": "A separate sentence that puts words in Ka'b's mouth which the sources do not have."
+  },
+  {
+   "id": "SAH-0098",
+   "change": "Sentence 5 removed (now also needs SAH-N139)",
+   "why": "It joins the sound prostration to 'tears of joy', which only Ibn 'A'idh has, without a grading."
+  },
+  {
+   "id": "SAH-0100",
+   "change": "Sentences 5 and 6 restored",
+   "why": "A wrong name inside an otherwise authentic sentence stays with a correction, as was done for Abu Qatadah. The note on SAH-N135 now says that the man was Talhah b. 'Ubaydillah."
+  }
+ ]
+}

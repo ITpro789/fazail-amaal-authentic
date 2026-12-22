@@ -1,0 +1,3269 @@
+{
+ "batch": "ZIK2",
+ "narrations": {
+  "ZIK-N201": {
+   "title": "Too weak for the night, too miserly to spend, too afraid to fight: remember Allah much (Ibn 'Abbas)",
+   "source": {
+    "book": 12981,
+    "pid": 5203,
+    "ar": "مَنْ عَجَزَ مِنْكُمْ عَنِ اللَّيْلِ أَنْ يُكَابِدَهُ وَبَخِلَ بِالْمَالِ أَنْ يُنْفِقَهُ وَجَبُنَ عَنِ الْعَدُوِّ أَنْ يُجَاهِدَهُ فَلْيُكْثِرْ ذِكْرَ اللَّهِ",
+    "en": "Whoever of you is too weak to struggle through the night, too miserly to spend his wealth, and too afraid of the enemy to strive against him, let him remember Allah much.",
+    "cite": "Musnad al-Bazzar 4904"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 834
+     },
+     "quote": "١٤٩٦ - (١٠) [صحيح لغيره] وعن ابن عباسٍ"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain has Abu Yahya al-Qattat, who was called reliable but whom the majority called weak (he gives no verdict of his own)",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 3136
+     },
+     "quote": "وَفِيهِ أَبُو يَحْيَى الْقَتَّاتُ، وَقَدْ وُثِّقَ، وَضَعَّفَهُ الْجُمْهُورُ"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "al-Albani accepts it because of its supporting reports. The nearest is from Ibn Mas'ud: whoever clings to his wealth, fears the enemy and dreads the night should say often 'Subhanallah, al-hamdu lillah, la ilaha illallah, Allahu akbar'. al-Albani calls its chain to the Prophet ﷺ sahih (al-Sahihah 2714, library book 9442 page 4010), and al-Shathri calls it sahih as Ibn Mas'ud's own words (book 333 page 36393). A third is from Abu Umamah (Sahih al-Targhib 1541, sahih li-ghayrihi). al-Bazzar says of Abu Yahya on the cited page that he knows no harm in him."
+  },
+  "ZIK-N202": {
+   "title": "Remembrance is the sign of faith, freedom from hypocrisy and a fortress against Shaytan (Anas)",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched the library twice in Arabic (sign of faith, freedom from hypocrisy, fortress against Shaytan, protection from the Fire) and once on the web. No source or grading was found. That remembrance guards from Shaytan is sound from other hadiths (Sahih al-Bukhari 3293)."
+  },
+  "ZIK-N203": {
+   "title": "Shaytan crouches over the heart of the son of Adam",
+   "source": {
+    "book": 25800,
+    "pid": 1107,
+    "ar": "الشَّيطانُ جَاثِمٌ على قَلْبِ ابنِ آدَمَ، فإذا ذكرَ الله خَنَسَ وإذا غَفَلَ وَسْوَسَ",
+    "en": "Shaytan crouches over the heart of the son of Adam. When he remembers Allah, Shaytan slinks away; when he is heedless, Shaytan whispers.",
+    "cite": "Jami' al-Usul 899, given there as words of the Prophet ﷺ; al-Tabari records it from Ibn 'Abbas"
+   },
+   "gradings": [
+    {
+     "who": "'Abd al-Qadir al-Arna'ut",
+     "grade": "Broken chain (on al-Tabari's version)",
+     "norm": "weak",
+     "ref": {
+      "book": 25800,
+      "pid": 1107
+     },
+     "quote": "أخرجه الطبري ٣٠ / ٢٢٨ من حديث جرير عن منصور عن سفيان عن ابن عباس، وهو منقطع"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak, on the version in which the Prophet ﷺ says it (Anas)",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 2015
+     },
+     "quote": "ضعيف"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Weak chain (Anas)",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 4335
+     },
+     "quote": "فَذَلِكَ الْوَسْوَاسُ الْخَنَّاسُ»\n[حكم حسين سليم أسد] : إسناده ضعيف"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih as the words of Ibn 'Abbas",
+     "norm": "supporting",
+     "ref": {
+      "book": 333,
+      "pid": 42887
+     },
+     "quote": "صحيح؛ أخرجه ابن جرير ٣٠/ ٣٥٥"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The rulebook does not fit this one neatly. The words are sound as Ibn 'Abbas's own explanation of Surah al-Nas (al-Shathri, book 333 page 42887). The book says 'It is stated in one Hadith', which a reader takes to mean the Prophet ﷺ. Every version in which the Prophet ﷺ says it was graded weak, so it is removed. If the owner is content to show it as a saying of Ibn 'Abbas, it can be restored with that correction."
+  },
+  "ZIK-N204": {
+   "title": "Remember Allah until people say 'mad'",
+   "source": {
+    "book": 25794,
+    "pid": 9001,
+    "ar": "أَكْثِرُوا ذِكْرَ اللهِ حَتَّى يَقُولُوا مَجْنُونٌ",
+    "en": "Remember Allah so much that they say: a madman.",
+    "cite": "Musnad Ahmad 11653"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 9001
+     },
+     "quote": "إسناده ضعيف، وهو إسناد الحديث رقم (١١٦٥٠"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 833
+     },
+     "quote": "أكثروا ذكر الله حتى يقولوا: مجنون \".\nضعيف"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 1388
+     },
+     "quote": "حَتَّى يَقُولُوا: مَجْنُونٌ \"\n[حكم حسين سليم أسد] : إسناده ضعيف"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Ibn Hibban put it in his Sahih (817) and al-Hakim called its chain sahih. No other recognised scholar was found who accepts it. al-Albani rejects it again in his notes on Ibn Hibban (book 641 page 1769)."
+  },
+  "ZIK-N205": {
+   "title": "Remember Allah until the hypocrites say you are showing off",
+   "source": {
+    "book": 1733,
+    "pid": 14909,
+    "ar": "اذْكُرُوا اللهَ ذِكْرًا يَقُولُ الْمُنَافِقُونَ إِنَّكُمْ تُرَاءُونَ",
+    "en": "Remember Allah with such remembrance that the hypocrites say: you are showing off.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 12786"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 12762,
+      "pid": 831
+     },
+     "quote": "المنافقون: إنكم تراءون \".\nضعيف جدا"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 21659,
+      "pid": 1751
+     },
+     "quote": "ضعيف جدا) انظر حديث رقم: ٧٣٨ في ضعيف الجامع"
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "ZIK-N206": {
+   "title": "No limit was set for remembrance (Ibn 'Abbas)",
+   "source": {
+    "book": 8473,
+    "pid": 3338,
+    "ar": "عذر أهلها في حال عذر، غير الذكر، فإن الله لم يجعل له حدًّا ينتهي إليه، ولم يعذر أحدًا في تركه، إلا مغلوبا على تركه",
+    "en": "He excused its people when they had an excuse, except for remembrance, for Allah set no limit for it at which it ends, and He excused no one for leaving it unless he was overpowered.",
+    "cite": "Tafsir Ibn Kathir on 33:41, from 'Ali ibn Abi Talhah from Ibn 'Abbas"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Ibn Kathir quotes it without a grade. No scholar's grading of this report was found. The verse it explains (33:41) stays."
+  },
+  "ZIK-N207": {
+   "title": "Jibril urged remembrance until I thought nothing else would help (Jabir)",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched the library in Arabic and once on the web (Jibril, remembrance, 'until I thought that no words help except with it'). No source or grading was found."
+  },
+  "ZIK-N208": {
+   "title": "Seven whom Allah will shade",
+   "source": {
+    "coll": "bukhari",
+    "num": "1423"
+   },
+   "also": [
+    "Sahih al-Bukhari 660",
+    "Sahih Muslim 1031a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'His shade'; 'of His Mercy' is the book's explanation. The woman is described as one of rank and beauty."
+  },
+  "ZIK-N209": {
+   "title": "Whoever weeps from fear of Allah will not enter the Fire (Abu Hurayrah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "1633"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1633"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1633"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1633"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih as the words of Abu Hurayrah; he adds that others report it from the Prophet ﷺ",
+     "norm": "supporting",
+     "ref": {
+      "book": 333,
+      "pid": 23454
+     },
+     "quote": "صحيح؛ أخرجه النسائي ٦/ ١٢، ووكيع في الزهد (٢٣"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N210": {
+   "title": "Tears that reach the ground: no punishment on the Day of Resurrection (Anas)",
+   "source": {
+    "book": 2266,
+    "pid": 8516,
+    "ar": "مَنْ ذَكَرَ اللَّهَ فَفَاضَتْ عَيْنَاهُ مِنْ خَشْيَةِ اللَّهِ حَتَّى يُصِيبَ الْأَرْضَ مِنْ دُمُوعِهِ لَمْ يُعَذِّبْهُ اللَّهُ تَعَالَى يَوْمَ الْقِيَامَةِ",
+    "en": "Whoever remembers Allah and his eyes overflow from fear of Allah until some of his tears reach the ground, Allah will not punish him on the Day of Resurrection.",
+    "cite": "al-Hakim, al-Mustadrak 7668"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 8516
+     },
+     "quote": "لَمْ يُعَذِّبْهُ اللَّهُ تَعَالَى يَوْمَ الْقِيَامَةِ» هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ وَلَمْ يُخَرِّجَاهُ \"\n٧٦٦٨ - صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 923
+     },
+     "quote": "١٩٣١ - (١) [ضعيف] وعن أنسٍ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 12358
+     },
+     "quote": "ضعيف) انظر حديث رقم: ٥٥٨٣ في ضعيف الجامع"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The neighbouring hadiths give a sound promise for the same act: whoever weeps from fear of Allah will not enter the Fire (al-Tirmidhi 1633), and the Fire will not touch his eye (al-Tirmidhi 1639)."
+  },
+  "ZIK-N211": {
+   "title": "Two eyes the Fire will not touch (Ibn 'Abbas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "1639"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1639"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1639"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1639"
+     },
+     "quote": "وَحَدِيثُ ابْنِ عَبَّاسٍ حَدِيثٌ حَسَنٌ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi, with a weak chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 1363,
+      "pid": 1729
+     },
+     "quote": "صحيح لغيره، وهذا إسناد ضعيف، لأن شعيب بن رزيق"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'an eye that spent the night on guard in the way of Allah'. The book words this as guarding Islam and the Muslims against the enemy."
+  },
+  "ZIK-N212": {
+   "title": "Remembering Allah alone is like going out alone against the enemy",
+   "source": {
+    "book": 21659,
+    "pid": 6780,
+    "ar": "ذاكِرُ الله خالِياً كَمُبارَزَةٍ إِلى الكُفَّارِ مِنْ بَيْنِ الصُّفُوفِ خالِياً",
+    "en": "The one who remembers Allah alone is like one who goes out alone from the ranks to fight the disbelievers.",
+    "cite": "al-Shirazi, al-Alqab, as quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 6780
+     },
+     "quote": "ضعيف) انظر حديث رقم: ٣٠٣٥ في ضعيف الجامع"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "ZIK-N213": {
+   "title": "A caller on the Day of Resurrection: where are the people of understanding?",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched the library in Arabic (caller, people of understanding, a banner tied for them, enter it for ever) and once on the web. No source or grading was found. The description of the people of understanding is the Qur'an's own (3:190-191)."
+  },
+  "ZIK-N214": {
+   "title": "The Prophet ﷺ weeps in prayer over 3:190 ('A'ishah)",
+   "source": {
+    "book": 1729,
+    "pid": 992,
+    "ar": "لَمَّا كَانَ لَيْلَةٌ مِنَ اللَّيَالِي قَالَ \"يَا عَائِشَةُ ذَرِينِي أَتَعَبَّدُ اللَّيْلَةَ لِرَبِّي\" قُلْتُ وَاللَّهِ إِنِّي لَأُحِبُّ قُرْبَكَ وَأُحِبُّ مَا سَرَّكَ قَالَتْ فَقَامَ فَتَطَهَّرَ ثُمَّ قَامَ يُصَلِّي قَالَتْ فَلَمْ يَزَلْ يَبْكِي حَتَّى بَلَّ حِجْرَهُ قَالَتْ ثُمَّ بَكَى فَلَمْ يَزَلْ يَبْكِي حَتَّى بَلَّ لِحْيَتَهُ قَالَتْ ثُمَّ بَكَى فَلَمْ يَزَلْ يَبْكِي حَتَّى بَلَّ الْأَرْضَ فَجَاءَ بِلَالٌ يُؤْذِنُهُ بِالصَّلَاةِ فَلَمَّا رَآهُ يَبْكِي قَالَ يَا رَسُولَ اللَّهِ لِمَ تَبْكِي وَقَدْ غَفَرَ اللَّهُ لَكَ مَا تَقَدَّمَ وَمَا تَأَخَّرَ قَالَ \"أَفَلَا أَكُونُ عَبْدًا شَكُورًا لَقَدْ نَزَلَتْ عَلَيَّ اللَّيْلَةَ آيَةٌ وَيْلٌ لِمَنْ قَرَأَهَا وَلَمْ يَتَفَكَّرْ فِيهَا",
+    "en": "One night he said: 'A'ishah, let me worship my Lord tonight. I said: By Allah, I love being near you and I love what pleases you. He got up and purified himself, then stood in prayer. He kept weeping until his lap was wet. Then he wept and kept weeping until his beard was wet. Then he wept and kept weeping until the ground was wet. Bilal came to tell him of the prayer, and when he saw him weeping he said: Messenger of Allah, why do you weep, when Allah has forgiven you what is past and what is to come? He said: Should I not be a thankful servant? Tonight a verse was sent down to me. Woe to him who recites it and does not reflect on it.",
+    "cite": "Sahih Ibn Hibban 620"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain, on Muslim's condition",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 992
+     },
+     "quote": "إسناده صحيح على شرط مسلم، وأخرجه أبو الشيخ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 641,
+      "pid": 1381
+     },
+     "quote": "حسن ـ ((الصحيحة)) (٦٨"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Good chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 147
+     },
+     "quote": "وهذا إسناد جيد، رجاله كلهم ثقات"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "In the sound report the tears wet his lap, his beard and the ground, not his chest, and it was Bilal, not 'A'ishah, who asked him why he wept. The first question was that she tell of the most wonderful thing she had seen from him. The source ends: 'Woe to him who recites it and does not reflect on it.'",
+   "note": "Only the sentences covered by this report are kept. The longer version with 'which of his affairs was not wonderful?', coming to her bed and weeping in ruku' and sajdah is recorded separately (ZIK-N215). The end of the story is also in Sahih al-Bukhari 4837 and Muslim: 'Should I not be a thankful servant?'"
+  },
+  "ZIK-N215": {
+   "title": "Longer version of the same night: 'which of his affairs was not wonderful?'",
+   "source": {
+    "book": 21550,
+    "pid": 3832,
+    "ar": "يُصَلِّي فَبَكَى حَتَّى سَالَتْ دُمُوعه عَلَى صَدره ثمَّ ركع فَبَكَى ثمَّ سجد فَبَكَى ثمَّ رفع رَأسه فَبَكَى فَلم يزل كَذَلِك يبكي حَتَّى جَاءَ بِلَال فآذنه بِالصَّلَاةِ",
+    "en": "He prayed and wept until his tears ran down on his chest, then bowed and wept, then prostrated and wept, then raised his head and wept, and he kept weeping like that until Bilal came and told him of the prayer.",
+    "cite": "Abu al-Shaykh, Akhlaq al-Nabi, as quoted by al-'Iraqi, al-Mughni"
+   },
+   "gradings": [
+    {
+     "who": "al-'Iraqi",
+     "grade": "Its chain has Abu Janab, whom the majority called weak; Ibn Hibban's version does not have 'which of his affairs was not wonderful?'",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 3832
+     },
+     "quote": "وَفِيه أَبُو جناب واسْمه يَحْيَى بن أبي حَيَّة ضعفه الْجُمْهُور"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Its narrators are reliable apart from Abu Janab, who was called weak for hiding his sources, and here he says that he heard it (no grade given)",
+     "norm": "supporting",
+     "ref": {
+      "book": 9442,
+      "pid": 147
+     },
+     "quote": "ورجالها ثقات أيضا، غير أبي جناب الكلبي"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The details found only in this version are the words 'There was nothing about him that was not wonderful', that he lay down in her bed first, and that he wept in ruku' and sajdah. al-Albani and al-Arna'ut (book 1729 page 992) both answer the usual objection to Abu Janab but neither states a grade for his version. If the owner accepts that as approval, three sentences can be restored."
+  },
+  "ZIK-N216": {
+   "title": "He went out looking for those who call on their Lord (18:28) and found men in worn clothes",
+   "source": {
+    "book": 61,
+    "pid": 2000,
+    "ar": "خَرَجَ يَلْتَمِسُ، فَوَجَدَ قَوْمًا يَذْكُرُونَ اللَّهَ، مِنْهُمْ ثَائِرُ الرَّأْسِ وَحَافِ الْجِلْدِ وَذُو الثَّوْبِ الْوَاحِدِ، فَلَمَّا رَآهُمْ جَلَسَ مَعَهُمْ فَقَالَ: \" الْحَمْدُ لِلَّهِ الَّذِي جَعَلَ فِي أُمَّتِي مَنْ أَمَرَنِي أَنْ أَصْبِرَ نَفْسِي مَعَهُمْ",
+    "en": "He went out looking and found people remembering Allah. Some had dishevelled hair, dry skin and a single garment. When he saw them he sat with them and said: Praise be to Allah, who has put in my nation those with whom He has commanded me to keep patient.",
+    "cite": "al-Tabarani, as quoted in Majma' al-Zawa'id 10998"
+   },
+   "gradings": [
+    {
+     "who": "al-Haythami",
+     "grade": "Its narrators are those of the Sahih",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 2000
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ، وَرِجَالُهُ رِجَالُ الصَّحِيحِ"
+    },
+    {
+     "who": "al-'Askari (quoted by Ibn Hajar)",
+     "grade": "I think it is mursal (the narrator did not hear the Prophet ﷺ)",
+     "norm": "supporting",
+     "ref": {
+      "book": 9767,
+      "pid": 2413
+     },
+     "quote": "قال العسكري: أحسبه مرسلا"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "Remarks about the narrators are not a grading of the hadith, and it is doubted whether 'Abd al-Rahman ibn Sahl was a Companion. Nobody was found who grades the text. The verse itself is 18:28."
+  },
+  "ZIK-N217": {
+   "title": "'With you is my life and with you is my death' (Salman)",
+   "source": {
+    "book": 10495,
+    "pid": 343,
+    "ar": "فقام نبى الله يلتمسهم حتى أصابهم في مؤخر المسجد يذكرون الله، فقال رسول الله ﷺ: «الحمد لله الذي لم يمتني حتى أمرني أن أصبر نفسى مع قوم أمتي، معكم المحيا ومعكم الممات",
+    "en": "The Prophet of Allah went to look for them until he found them at the back of the mosque remembering Allah. He said: Praise be to Allah, who did not let me die until He commanded me to keep patient with people of my nation. With you is my life and with you is my death.",
+    "cite": "Abu Nu'aym, Hilyat al-Awliya', vol. 1 (Salman)"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Also in Shu'ab al-Iman (book 10660 page 6648), where only the modern editor comments on the chain. No recognised scholar's grading was found."
+  },
+  "ZIK-N218": {
+   "title": "I saw mercy descending on you and wished to share in it (Salman)",
+   "source": {
+    "book": 2266,
+    "pid": 401,
+    "ar": "كَانَ سَلْمَانُ فِي عِصَابَةٍ يَذْكُرُونَ اللَّهَ فَمَرَّ بِهِمْ رَسُولُ اللَّهِ ﷺ فَجَاءَهُمْ قَاصِدًا حَتَّى دَنَا مِنْهُمْ فَكَفُّوا عَنِ الْحَدِيثِ إِعْظَامًا لِرَسُولِ اللَّهِ ﷺ، فَقَالَ: «مَا كُنْتُمْ تَقُولُونَ؟ فَإِنِّي رَأَيْتُ الرَّحْمَةَ تَنْزِلُ عَلَيْكُمْ، فَأَحْبَبْتُ أَنْ أُشَارِكَكُمْ فِيهَا",
+    "en": "Salman was in a group remembering Allah. The Messenger of Allah passed by them and came towards them until he was near, and they fell silent out of respect for him. He said: What were you saying? I saw mercy descending on you and wished to share in it with you.",
+    "cite": "al-Hakim, al-Mustadrak 419"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 401
+     },
+     "quote": "٤١٩ - صحيح"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain (edition prepared under his direction)",
+     "norm": "weak",
+     "ref": {
+      "book": 1424,
+      "pid": 499
+     },
+     "quote": "إسناده ضعيف، الخضر بن أبان ضعفه الدارقطني والحاكم"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The closing words of praise in the book are not in this report. They are only in a separate version with a broken chain in Hilyat al-Awliya'. A sound hadith on the same subject: people who sit remembering Allah are covered by mercy (Sahih Muslim 2700a)."
+  },
+  "ZIK-N219": {
+   "title": "Remember Me after Fajr and after 'Asr and I will suffice you in between (qudsi)",
+   "source": {
+    "book": 10495,
+    "pid": 2913,
+    "ar": "ابن آدم اذكرني بعد الفجر وبعد العصر ساعة أكفك ما بينهما",
+    "en": "Son of Adam, remember Me for a while after Fajr and after 'Asr, and I will suffice you for what is between them.",
+    "cite": "Abu Nu'aym, Hilyat al-Awliya', vol. 8 (Ibn al-Sammak)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 5372
+     },
+     "quote": "اذكرني بعد الفجر وبعد العصر ساعة؛ أكفك ما بينهما) .\nضعيف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 8471
+     },
+     "quote": "ضعيف) انظر حديث رقم: ٤٠٤٠ في ضعيف الجامع"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Recorded by Ibn al-Mubarak as mursal (from al-Hasan, with no Companion)",
+     "norm": "supporting",
+     "ref": {
+      "book": 21550,
+      "pid": 1205
+     },
+     "quote": "أخرجه ابْن الْمُبَارك فِي الزّهْد هَكَذَا مُرْسلا"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "ZIK-N220": {
+   "title": "Remember Allah, for it helps you in what you seek",
+   "source": {
+    "book": 21659,
+    "pid": 1749,
+    "ar": "أُذْكُرِ الله فإِنَّهُ عَوْنٌ لَكَ على مَا تَطْلُبُ",
+    "en": "Remember Allah, for it is a help to you in what you seek.",
+    "cite": "Ibn 'Asakir, as quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 12762,
+      "pid": 11250
+     },
+     "quote": "اذكر الله؛ فإنه عون لك على ما تطلب) .\nضعيف جداً"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 1749
+     },
+     "quote": "ضعيف) انظر حديث رقم: ٧٣٦ في ضعيف الجامع"
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "ZIK-N221": {
+   "title": "Fajr in congregation, remembrance until sunrise, then two rak'ahs: a Hajj and an 'Umrah (Abu Umamah)",
+   "source": {
+    "book": 1733,
+    "pid": 9577,
+    "ar": "مَنْ صَلَّى صَلَاةَ الْغَدَاةِ فِي جَمَاعَةٍ، ثُمَّ جَلَسَ يَذْكُرُ اللهَ حَتَّى تَطْلُعَ الشَّمْسُ، ثُمَّ قَامَ فَرَكَعَ رَكْعَتَيْنِ، انْقَلَبَ بِأَجْرِ حَجَّةٍ وَعُمْرَةٍ",
+    "en": "Whoever prays the morning prayer in congregation, then sits remembering Allah until the sun rises, then stands and prays two rak'ahs, returns with the reward of a Hajj and an 'Umrah.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 7741"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 586 (from Anas)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 316
+     },
+     "quote": "٤٦٧ - (٤) [حسن صحيح] وعنه"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Good chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 3166
+     },
+     "quote": "انْقَلَبَ بِأَجْرِ حَجَّةٍ وَعُمْرَةٍ» \".\nرَوَاهُ الطَّبَرَانِيُّ، وَإِسْنَادُهُ جَيِّدٌ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi (on Anas's report of the same meaning, al-Tirmidhi 586)",
+     "norm": "sahih",
+     "ref": {
+      "book": 1363,
+      "pid": 809
+     },
+     "quote": "صحيح لغيره، وهذا إسناد حسن في الشواهد"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "'Perfect' (complete) is in Anas's report, al-Tirmidhi 586, not in this one.",
+   "note": "Zubair Ali Zai calls the chain of Anas's report weak because of the narrator Abu Zilal (al-Tirmidhi 586). That is a different route from the one cited here."
+  },
+  "ZIK-N222": {
+   "title": "Remembrance after Fajr and after 'Asr is dearer to me than the world and all it holds (Anas)",
+   "source": {
+    "book": 1663,
+    "pid": 4600,
+    "ar": "لأن أذكر الله تعالى مع قوم بعد صلاة الفجر إلى طلوع الشمس أحب إلي من الدنيا وما فيها ولأن أذكر الله مع قوم بعد صلاة العصر إلى أن تغيب الشمس أحب إلي من الدنيا وما فيها",
+    "en": "That I remember Allah with people after the Fajr prayer until sunrise is dearer to me than the world and all it holds, and that I remember Allah with people after the 'Asr prayer until the sun sets is dearer to me than the world and all it holds.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 559, as quoted in Da'if al-Jami'"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 3159
+     },
+     "quote": "تغيب الشمس أحب إلي من\nالدنيا وما فيها \".\nضعيف"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Yahya ibn 'Isa is weak, and al-A'mash did not hear from Anas",
+     "norm": "weak",
+     "ref": {
+      "book": 117359,
+      "pid": 3089
+     },
+     "quote": "ويحيى بن عيسى ضعيف، والأعمش لم يسمع من أنس"
+    }
+   ],
+   "verdict": "weak",
+   "note": "A related report from Anas says that sitting with such people at these two times is dearer to the Prophet ﷺ than freeing four slaves (Abu Dawud 3667). al-Albani accepts that one and Zubair Ali Zai does not."
+  },
+  "ZIK-N223": {
+   "title": "Ten times after Fajr before speaking: la ilaha illallahu wahdah (Abu Dharr)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3474"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3474"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 318
+     },
+     "quote": "٤٧٢ - (١) [حسن لغيره] عن أبي ذر"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3474"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi, with a weak chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 3135
+     },
+     "quote": "حديث حسن لغيره، وهذا إسناد ضعيف لضعف شهر بن حوشب"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'ten degrees are raised for him'; 'in Jannah' is added. It also says that no sin can reach him that day except associating partners with Allah. 'This world and the Hereafter belong to Him' is the book's wording for 'His is the dominion', and 'He controls the faith [taqdeer] of everything' for 'He has power over all things'.",
+   "note": "The English dataset still shows al-Albani's older grade, Da'if, for al-Tirmidhi 3474. In Sahih al-Targhib he grades this hadith hasan li-ghayrihi, and his book is followed here."
+  },
+  "ZIK-N224": {
+   "title": "Its root is in the earth and its branch in heaven: a phrase after every prayer (Qatadah)",
+   "source": {
+    "book": 84,
+    "pid": 1066,
+    "ar": "أُخْبِرُكُمْ بِشَيْءٍ أَصْلُهُ فِي الْأَرْضِ وَفَرْعُهُ فِي السَّمَاءِ",
+    "en": "... tell you of something whose root is in the earth and whose branch is in heaven?",
+    "cite": "Musannaf 'Abd al-Razzaq 3296, from Qatadah"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Qatadah was a Tabi'i and names no Companion, so the chain is broken. No scholar was found who accepts the text. The sound hadith of the poor Companions, with Subhanallah, al-hamdu lillah and Allahu akbar after each prayer, is Sahih al-Bukhari 843."
+  },
+  "ZIK-N225": {
+   "title": "Angels walk in the believer's funeral and pray over him with the people (Ibn 'Abbas)",
+   "source": {
+    "book": 8473,
+    "pid": 2301,
+    "ar": "فإذا مات مَشَوا مع جنازته، ثم صَلَّوا عليه مع الناس",
+    "en": "When he dies they walk with his funeral, then pray over him with the people.",
+    "cite": "Tafsir Ibn Kathir on 14:27, from al-'Awfi from Ibn 'Abbas"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Ibn Kathir quotes it without a grade and no grading was found. The sound report of al-Bara' (ZIK-N248) does not have this part."
+  },
+  "ZIK-N226": {
+   "title": "The best good is la ilaha illallah (Ibn 'Abbas on 3:110)",
+   "source": {
+    "book": 13016,
+    "pid": 1663,
+    "ar": "يَأْمُرُونَهُمْ أَنْ يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَالْإِقْرَارِ بِهَا، وَيُقَاتِلُونَهُمْ عَلَيْهَا، وَلَا إِلَهَ إِلَّا اللَّهُ هُوَ أَعْظَمُ الْمَعْرُوفِ",
+    "en": "They command them to bear witness that there is no god but Allah and to accept it, and they fight them for it; and 'there is no god but Allah' is the greatest good.",
+    "cite": "al-Tabarani, al-Du'a, on 3:110"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "No scholar's grading of this report was found."
+  },
+  "ZIK-N227": {
+   "title": "La ilaha illallah is the best of good deeds (Abu Dharr)",
+   "source": {
+    "book": 25794,
+    "pid": 17716,
+    "ar": "قُلْتُ: يَا رَسُولَ اللهِ، أَوْصِنِي. قَالَ: \" إِذَا عَمِلْتَ سَيِّئَةً فَأَتْبِعْهَا حَسَنَةً تَمْحُهَا \". قَالَ: قُلْتُ: يَا رَسُولَ اللهِ، أَمِنَ الْحَسَنَاتِ لَا إِلَهَ إِلَّا اللهُ؟ قَالَ: \"هِيَ أَفْضَلُ الْحَسَنَاتِ",
+    "en": "I said: Messenger of Allah, advise me. He said: When you do a bad deed, follow it with a good deed that wipes it out. I said: Messenger of Allah, is la ilaha illallah among the good deeds? He said: It is the best of good deeds.",
+    "cite": "Musnad Ahmad 21487"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi, with a weak chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 17716
+     },
+     "quote": "حسن لغيره، وهذا إسناد ضعيف لجهالة أشياخ شِمْر بن عطية"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 2049
+     },
+     "quote": "وهذا إسناد حسن، رجاله ثقات غير أشياخ شمر"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih through all its routes",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 2050
+     },
+     "quote": "أن حديث الترجمة صحيح بمجموع طرقه"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N228": {
+   "title": "The Kalimah at any hour wipes the bad deeds from the page (Anas)",
+   "source": {
+    "book": 12520,
+    "pid": 3628,
+    "ar": "مَا قَالَ عَبْدٌ: لَا إِلَهَ إِلَّا اللَّهُ فِي سَاعَةٍ مِنْ لَيْلٍ أَوْ نَهَارٍ إِلَّا طُمِسَتْ مَا فِي صَحِيفَتِهِ مِنَ السَّيِّئَاتِ حَتَّى يَسْكُنَ إِلَى مِثْلِهَا مِنَ الْحَسَنَاتِ",
+    "en": "No servant says la ilaha illallah in any hour of night or day but the bad deeds on his page are wiped out, until good deeds like them take their place.",
+    "cite": "Musnad Abi Ya'la 3611"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 460
+     },
+     "quote": "٩٢٧ - (٦) [موضوع] وروي عن أنسٍ"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 3628
+     },
+     "quote": "حَتَّى يَسْكُنَ إِلَى مِثْلِهَا مِنَ الْحَسَنَاتِ \"\n[حكم حسين سليم أسد] : إسناده ضعيف"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "al-Albani explains the fabrication in al-Da'ifah 5124 (book 12762 page 7047)."
+  },
+  "ZIK-N229": {
+   "title": "'Speak straight words' (33:70) means la ilaha illallah (Ibn 'Abbas and 'Ikrimah)",
+   "source": {
+    "book": 13016,
+    "pid": 1778,
+    "ar": "قُولُوا لَا إِلَهَ إِلَّا اللَّهُ",
+    "en": "Say: la ilaha illallah.",
+    "cite": "al-Tabarani, al-Du'a 1624, from 'Ikrimah"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "The saying of 'Ikrimah was found without any scholar's grading. It was not found from Ibn 'Abbas in the library."
+  },
+  "ZIK-N230": {
+   "title": "Three deeds that are the hardest: remembrance in every state, fairness against oneself, sharing wealth",
+   "source": {
+    "book": 333,
+    "pid": 42422,
+    "ar": "أشد الأعمال ثلاثة: ذكر اللَّه على كل حال، والإنصاف من نفسك، والمواساة في المال",
+    "en": "The hardest deeds are three: remembering Allah in every state, being fair against yourself, and sharing wealth.",
+    "cite": "Musannaf Ibn Abi Shaybah 37059"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 2389
+     },
+     "quote": "ومواساة الأخ في المال \".\nضعيف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 1849
+     },
+     "quote": "ضعيف) انظر حديث رقم: ٨٣٨ في ضعيف الجامع"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Mursal: Abu Ja'far was a Tabi'i",
+     "norm": "supporting",
+     "ref": {
+      "book": 333,
+      "pid": 42422
+     },
+     "quote": "مرسل؛ أبو جعفر تابعي"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "ZIK-N231": {
+   "title": "Salman recited the Kalimah before Islam (Ibn 'Umar on 39:17-18)",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched the library in Arabic. No source or grading was found for this saying of Ibn 'Umar."
+  },
+  "ZIK-N232": {
+   "title": "39:17-18 was revealed about Zayd ibn 'Amr, Abu Dharr and Salman (Zayd ibn Aslam)",
+   "source": {
+    "book": 8473,
+    "pid": 3588,
+    "ar": "نزلت في زيد بن عمرو بن نُفَيل، وأبي ذر، وسلمان الفارسي",
+    "en": "It was revealed about Zayd ibn 'Amr ibn Nufayl, Abu Dharr and Salman the Persian.",
+    "cite": "Tafsir Ibn Kathir on 39:17, from 'Abd al-Rahman ibn Zayd ibn Aslam from his father"
+   },
+   "gradings": [
+    {
+     "who": "Ibn Kathir",
+     "grade": "The correct view is that the verse covers them and others",
+     "norm": "supporting",
+     "ref": {
+      "book": 8473,
+      "pid": 3588
+     },
+     "quote": "والصحيح أنها شاملةٌ لهم ولغيرهم"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "Zayd ibn Aslam was a Tabi'i. No grading was found."
+  },
+  "ZIK-N233": {
+   "title": "The best remembrance is la ilaha illallah and the best supplication al-hamdu lillah (Jabir)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3383"
+   },
+   "also": [
+    "Sunan Ibn Majah 3800"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3383"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3383"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3383"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan hadith",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 3062
+     },
+     "quote": "حديث حسن، وأخرجه ابن ماجه (٣٨٠٠"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "matches"
+  },
+  "ZIK-N234": {
+   "title": "The Hour will not come upon anyone who says la ilaha illallah (Anas)",
+   "source": {
+    "book": 1729,
+    "pid": 9986,
+    "ar": "لَا تَقُومُ السَّاعَةُ عَلَى أَحَدٍ يَقُولُ: لَا إِلَهَ إلا الله",
+    "en": "The Hour will not come upon anyone who says: la ilaha illallah.",
+    "cite": "Sahih Ibn Hibban 6848"
+   },
+   "also": [
+    "Musnad Ahmad 13833"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 9986
+     },
+     "quote": "إسناده صحيح، رجاله ثقات رجال الشيخين غير نوح بن حبيب"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 13790
+     },
+     "quote": "صحيح ـ ((الصحيحة)) (٣٠١٦"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N235": {
+   "title": "The Hour will not come until 'Allah, Allah' is no longer said on earth (Anas)",
+   "source": {
+    "coll": "muslim",
+    "num": "375"
+   },
+   "also": [
+    "Sahih Muslim 148b"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N236": {
+   "title": "Musa asks for a special remembrance (Abu Sa'id)",
+   "source": {
+    "book": 1729,
+    "pid": 9132,
+    "ar": "قَالَ مُوسَى: يَا رَبِّ عَلِّمْنِي شَيْئًا أَذْكُرُكَ بِهِ، وَأَدْعُوكَ بِهِ، قَالَ: قُلْ يَا مُوسَى: لَا إِلَهَ إِلَّا اللَّهُ، قَالَ: يَا رَبِّ كُلُّ عِبَادِكَ يَقُولُ هَذَا، قَالَ: قُلْ لَا إِلَهَ إِلَّا اللَّهُ، قَالَ: إِنَّمَا أُرِيدُ شَيْئًا تَخُصُّنِي بِهِ، قَالَ: يَا مُوسَى لَوْ أَنَّ أَهْلَ السَّمَاوَاتِ السَّبْعِ وَالْأَرَضِينَ السَّبْعِ فِي كِفَّةٍ، وَلَا إِلَهَ إِلَّا اللَّهُ فِي كِفَّةٍ، مَالَتْ بِهِمْ لَا إِلَهَ إِلَّا اللَّهُ",
+    "en": "Musa said: My Lord, teach me something by which I remember You and call on You. He said: Say, Musa: la ilaha illallah. He said: My Lord, all Your servants say this. He said: Say: la ilaha illallah. He said: I only want something that You give to me alone. He said: Musa, if the people of the seven heavens and the seven earths were in one pan and la ilaha illallah in another, la ilaha illallah would outweigh them.",
+    "cite": "Sahih Ibn Hibban 6218"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Agreed with al-Hakim that it is sahih (reported by al-Arna'ut)",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 9132
+     },
+     "quote": "وصححه الحاكم ووافقه الذهبي"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Called it sahih in Fath al-Bari 11/208 (reported by al-Arna'ut)",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 9132
+     },
+     "quote": "وكذا صححه الحافظ ابن حجر في \"الفتح\" ١١/٢٠٨"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 1729,
+      "pid": 9132
+     },
+     "quote": "إسناده ضعيف، دراج أبو السمح في روايته عن أبي الهيثم ضعف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 458
+     },
+     "quote": "٩٢٣ - (٢) [ضعيف] وعن أبي سعيد الخدريِّ"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 1406
+     },
+     "quote": "مَالَتْ بِهِنَّ لَا إِلَهَ إِلَّا اللَّهُ \"\n[حكم حسين سليم أسد] : إسناده ضعيف"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "That la ilaha illallah outweighs the seven heavens and the seven earths is sound from Nuh's advice to his son (ZIK-N247). The conversation with Musa is what is disputed."
+  },
+  "ZIK-N237": {
+   "title": "The one most blessed by my intercession (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "99"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N238": {
+   "title": "Whoever bears witness sincerely enters Paradise (Mu'adh)",
+   "source": {
+    "book": 641,
+    "pid": 532,
+    "ar": "مَنْ شَهِدَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ مُخْلِصًا من قلبه دخل الجنة",
+    "en": "Whoever bears witness that there is no god but Allah, sincerely from his heart, enters Paradise.",
+    "cite": "Sahih Ibn Hibban 200"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 381
+     },
+     "quote": "إسناده صحيح، وأخرجه الحميدي"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 532
+     },
+     "quote": "صحيح - ((الصحيحة)) (٢٣٥٥"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book names Zayd ibn Arqam as the narrator. The sound report with these words is from Mu'adh ibn Jabal. It says 'bears witness' where the book says 'reads'.",
+   "note": "The version from Zayd ibn Arqam is recorded as ZIK-N239 because of its extra question and answer about sincerity."
+  },
+  "ZIK-N239": {
+   "title": "Its sincerity is that it holds him back from what Allah forbade (Zayd ibn Arqam)",
+   "source": {
+    "book": 28171,
+    "pid": 1251,
+    "ar": "وَمَا إِخْلَاصُهَا؟ قَالَ: «أَنْ تَحْجُزَهُ عَنْ مَحَارِمِ اللَّهِ",
+    "en": "And what is its sincerity? He said: That it holds him back from the things Allah has forbidden.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 1235"
+   },
+   "gradings": [
+    {
+     "who": "al-'Iraqi",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 21550,
+      "pid": 1657
+     },
+     "quote": "فِي مُعْجَمه الْكَبِير والأوسط بِإِسْنَاد حسن"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 458
+     },
+     "quote": "٩٢٢ - (١) [موضوع] وروي عن زيد بنْ أرْقَمَ"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain has Muhammad ibn 'Abd al-Rahman ibn Ghazwan, who invented hadiths",
+     "norm": "fabricated",
+     "ref": {
+      "book": 61,
+      "pid": 13
+     },
+     "quote": "مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ غَزْوَانَ، وَهُوَ وَضَّاعٌ"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-Albani gives the reasons in al-Da'ifah 5148 (book 12762 page 7087)."
+  },
+  "ZIK-N240": {
+   "title": "The gates of heaven are opened for it until it reaches the Throne (Abu Hurayrah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3590"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3590"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3590"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3590"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 3233
+     },
+     "quote": "إسناده حسن، الحسين بن علي بن يزيد وشيخه الوليد بن القاسم صدوقان"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The source adds 'sincerely'."
+  },
+  "ZIK-N241": {
+   "title": "Raise your hands and say la ilaha illallah (Shaddad and 'Ubadah)",
+   "source": {
+    "book": 25794,
+    "pid": 13647,
+    "ar": "هَلْ فِيكُمْ غَرِيبٌ؟ \" يَعْنِي أَهْلَ الْكِتَابِ. فَقُلْنَا: لَا يَا رَسُولَ اللهِ. فَأَمَرَ بِغَلْقِ (١) الْبَابِ، وَقَالَ: \" ارْفَعُوا أَيْدِيَكُمْ، وَقُولُوا: لَا إِلَهَ إِلَّا اللهُ \" فَرَفَعْنَا أَيْدِيَنَا سَاعَةً، ثُمَّ وَضَعَ رَسُولُ اللهِ ﷺ يَدَهُ، ثُمَّ قَالَ: \" الْحَمْدُ لِلَّهِ، اللهُمَّ بَعَثْتَنِي بِهَذِهِ الْكَلِمَةِ، وَأَمَرْتَنِي بِهَا، وَوَعَدْتَنِي عَلَيْهَا الْجَنَّةَ، وَإِنَّكَ لَا تُخْلِفُ الْمِيعَادَ \" ثُمَّ قَالَ: \" أَبْشِرُوا، فَإِنَّ اللهَ ﷿ قَدْ غَفَرَ لَكُمْ",
+    "en": "Is there a stranger among you? (He meant the People of the Book.) We said: No, Messenger of Allah. He ordered the door to be shut and said: Raise your hands and say: la ilaha illallah. We raised our hands for a while. Then the Messenger of Allah put his hand down and said: Praise be to Allah. O Allah, You sent me with this word, commanded me with it and promised me Paradise for it, and You do not break the promise. Then he said: Good news for you, for Allah, mighty and majestic, has forgiven you.",
+    "cite": "Musnad Ahmad 17121"
+   },
+   "gradings": [
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 459
+     },
+     "quote": "قد غَفَرَ لَكُمْ\".\nرواه أحمد بإسناد حسن"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 13647
+     },
+     "quote": "إسناده ضعيف، لضعف راشد بن داود"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 459
+     },
+     "quote": "٩٢٤ - (٣) [ضعيف] وعن يعلى بن شدَّاد"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "ZIK-N242": {
+   "title": "Renew your faith by saying la ilaha illallah often (Abu Hurayrah)",
+   "source": {
+    "book": 25794,
+    "pid": 6962,
+    "ar": "جَدِّدُوا إِيمَانَكُمْ \"، قِيلَ: يَا رَسُولَ اللهِ، وَكَيْفَ نُجَدِّدُ إِيمَانَنَا؟ قَالَ: \" أَكْثِرُوا مِنْ قَوْلِ: لَا إِلَهَ إِلَّا اللهُ",
+    "en": "Renew your faith. It was said: Messenger of Allah, how do we renew our faith? He said: Say often: la ilaha illallah.",
+    "cite": "Musnad Ahmad 8710"
+   },
+   "gradings": [
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan chain in Ahmad",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 460
+     },
+     "quote": "وإسناد أحمد حسن"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 6962
+     },
+     "quote": "إسناده ضعيف، وهو بإسناد سابقيه"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 1260
+     },
+     "quote": "أكثروا من قول: لا إله إلا الله \".\nضعيف"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Rejected al-Hakim's grading: Sadaqah was called weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 1260
+     },
+     "quote": "ورده الذهبي بقوله: \" قلت: صدقة ضعفوه"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "That faith wears out and is to be renewed is sound from the next hadith (ZIK-N243). It teaches asking Allah for this."
+  },
+  "ZIK-N243": {
+   "title": "Faith wears out as a garment wears out ('Abdullah ibn 'Amr)",
+   "source": {
+    "book": 2266,
+    "pid": 7,
+    "ar": "إِنَّ الْإِيمَانَ لَيَخْلَقُ فِي جَوْفِ أَحَدِكُمْ كَمَا يَخْلَقُ الثَّوْبُ الْخَلِقُ، فَاسْأَلُوا اللَّهَ أَنْ يُجَدِّدَ الْإِيمَانَ فِي قُلُوبِكُمْ",
+    "en": "Faith wears out inside one of you as a worn garment wears out, so ask Allah to renew the faith in your hearts.",
+    "cite": "al-Hakim, al-Mustadrak 5"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 2470
+     },
+     "quote": "صحيح) انظر حديث رقم: ١٥٩٠ في صحيح الجامع"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 47
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ فِي الْكَبِيرِ، وَإِسْنَادُهُ حَسَنٌ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan chain (edition prepared under his direction)",
+     "norm": "hasan",
+     "ref": {
+      "book": 1424,
+      "pid": 206
+     },
+     "quote": "إسناده حسن من أجل عبد الرحمن بن ميسرة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N244": {
+   "title": "A black spot on the heart with each sin (Abu Hurayrah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3334"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3334"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 1556
+     },
+     "quote": "٣١٤١ - (٧) [حسن] وعن أبي هريرة"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Strong chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 6425
+     },
+     "quote": "إسناده قوي، محمد بن عجلان صدوق قوي الحديث"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3334"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The strongest hadith removed from this batch. The only objection found is Zubair Ali Zai's, and he gives one reason: Muhammad ibn 'Ajlan did not say that he heard it (his words are at https://en.tohed.com/hadith/tirmidhi/3334/). al-Tirmidhi, al-Albani and al-Arna'ut accept it, and it explains the verse 'what they earned has covered their hearts' (83:14). al-Shathri calls a similar saying of Ibn Mas'ud sahih, but it does not mention repentance (book 333 page 37171). Sahih Muslim 144a speaks of black spots on the heart from trials, not from sins in general. By the rule of one dissent it goes."
+  },
+  "ZIK-N245": {
+   "title": "A word that makes the Fire forbidden ('Umar)",
+   "source": {
+    "book": 2266,
+    "pid": 233,
+    "ar": "إِنِّي لَأَعْلَمُ كَلِمَةً لَا يَقُولُهَا عَبْدٌ حَقًّا مِنْ قَلْبِهِ فَيَمُوتُ عَلَى ذَلِكَ إِلَّا حَرَّمَهُ اللَّهُ عَلَى النَّارِ، لَا إِلَهَ إِلَّا اللَّهُ",
+    "en": "I know a word that no servant says truly from his heart and then dies upon it but Allah forbids him to the Fire: la ilaha illallah.",
+    "cite": "al-Hakim, al-Mustadrak (from 'Uthman, from 'Umar)"
+   },
+   "also": [
+    "Musnad Ahmad 447"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 850
+     },
+     "quote": "١٥٢٨ - (٩) [صحيح] وعن عمر"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Strong chain (on Musnad Ahmad 447)",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 474
+     },
+     "quote": "إسناده قوي، عبد الوهَّاب الخفاف سمع من سعيد"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Its chain is sahih, but taken literally it conflicts with the sound hadiths that some believers enter the Fire and are brought out",
+     "norm": "supporting",
+     "ref": {
+      "book": 21550,
+      "pid": 3954
+     },
+     "quote": "وَإِسْنَاده صَحِيح وَلَكِن هَذَا وَنَحْوه شَاذ"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "al-'Iraqi's remark is about how the promise is understood, and he makes it of this and similar hadiths together. The same meaning is in Sahih al-Bukhari 425 ('Itban) and 128 (Mu'adh), so it does not count as a rejection of the text."
+  },
+  "ZIK-N246": {
+   "title": "The plants of Paradise are planted by remembrance",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3464"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3464"
+     },
+     "quote": "حَسَنٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3464"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Two supporting reports strengthen it, so it becomes sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 1283
+     },
+     "quote": "فيتقوى بهما الحديث ويصح"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3464"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "This is about the twelfth benefit in Ibn al-Qayyim's list. Zubair Ali Zai rejects this hadith, says its supporting reports are weak too (https://en.tohed.com/hadith/tirmidhi/3464/), and grades Abu Hurayrah's version weak as well (Ibn Majah 3807). al-Shathri calls the version of 'Abdullah ibn 'Amr weak and broken (book 333 page 36036). On the other side al-Haythami calls the chain of 'Abdullah ibn 'Amr's report in al-Bazzar good (book 61 page 3156), and al-Albani accepts Ibn 'Abbas's report with others (Sahih al-Targhib 1552). A strong candidate for restoring."
+  },
+  "ZIK-N247": {
+   "title": "La ilaha illallah outweighs the seven heavens and the seven earths (Nuh's advice to his son)",
+   "source": {
+    "book": 25794,
+    "pid": 5040,
+    "ar": "فَإِنَّ السَّمَاوَاتِ السَّبْعَ، وَالْأَرْضِينَ السَّبْعَ، لَوْ وُضِعَتْ فِي كِفَّةٍ، وَوُضِعَتْ \" لَا إِلَهَ إِلَّا اللهُ \" فِي كِفَّةٍ، رَجَحَتْ بِهِنَّ \" لَا إِلَهَ إِلَّا اللهُ",
+    "en": "for if the seven heavens and the seven earths were placed in one pan and la ilaha illallah in the other pan, la ilaha illallah would outweigh them.",
+    "cite": "Musnad Ahmad 6583"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 5041
+     },
+     "quote": "إسناده صحيح، الصقعبُ بن زهير روى عنه جمع"
+    },
+    {
+     "who": "Ibn Kathir",
+     "grade": "Sahih chain (al-Bidayah, quoted by al-Arna'ut)",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 5042
+     },
+     "quote": "وهذا إسناد صحيح، ولم يخرجوه"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 259
+     },
+     "quote": "وهذا سند صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "In the sound report the Prophet ﷺ tells what the prophet Nuh said to his son when he was dying. It has the seven heavens and the seven earths in the scale. The oath, and 'all the people and all the things between them', are from another version whose chain is broken.",
+   "note": "The wording in the book is al-Tabarani's, from Ibn 'Abbas (al-Mu'jam al-Kabir, book 1733 page 15195). al-Haythami says 'Ali ibn Abi Talhah did not hear from Ibn 'Abbas (book 61 page 653). The meaning, that the Kalimah outweighs the heavens and the earth, is sound from the report cited. al-Shathri calls a different chain of Nuh's advice, from Jabir, weak (book 333 page 36023)."
+  },
+  "ZIK-N248": {
+   "title": "Angels come to the dying believer with good news (al-Bara')",
+   "source": {
+    "book": 25794,
+    "pid": 15073,
+    "ar": "إِنَّ الْعَبْدَ الْمُؤْمِنَ إِذَا كَانَ فِي انْقِطَاعٍ مِنَ الدُّنْيَا وَإِقْبَالٍ مِنَ الْآخِرَةِ، نَزَلَ إِلَيْهِ مَلَائِكَةٌ مِنَ السَّمَاءِ بِيضُ الْوُجُوهِ، كَأَنَّ وُجُوهَهُمُ الشَّمْسُ، مَعَهُمْ كَفَنٌ مِنْ أَكْفَانِ الْجَنَّةِ، وَحَنُوطٌ مِنْ حَنُوطِ الْجَنَّةِ، حَتَّى يَجْلِسُوا مِنْهُ مَدَّ الْبَصَرِ",
+    "en": "When the believing servant is leaving this world and coming to the next, angels come down to him from heaven with white faces, as if their faces were the sun. They have with them a shroud from the shrouds of Paradise and scent from the scent of Paradise, and they sit as far from him as the eye can see.",
+    "cite": "Musnad Ahmad 18534"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 15077
+     },
+     "quote": "إسناده صحيح، رجاله رجال الصحيح. أبو معاوية"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 14138
+     },
+     "quote": "صحيح، أخرجه أو بعضه أحمد (١٨٥٣٤"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4753"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4753"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The book gives this as a saying of Ibn 'Abbas. The sound report is the Prophet's ﷺ own words, from al-Bara' ibn 'Azib. In it the angel of death says to the soul: 'Come out to forgiveness from Allah and His good pleasure.' The greeting of peace and the news of Paradise are in the Qur'an (16:32 and 41:30).",
+   "note": "The version from Ibn 'Abbas (Tafsir Ibn Kathir on 14:27, through al-'Awfi) was found without a grading."
+  },
+  "ZIK-N249": {
+   "title": "A hundred times la ilaha illallahu wahdah: a protection from Shaytan that day",
+   "source": {
+    "coll": "bukhari",
+    "num": "3293"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Used to support the general statement that remembrance protects from Shaytan."
+  },
+  "ZIK-N250": {
+   "title": "Islam is built on five: the two testimonies",
+   "source": {
+    "coll": "bukhari",
+    "num": "8"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Cited because the page shows the Arabic of the Kalimah, 'la ilaha illallah, Muhammadur Rasulullah'. Both parts stand in this hadith."
+  },
+  "ZIK-N251": {
+   "title": "Angels surround those who remember Allah, and He mentions them to those near Him",
+   "source": {
+    "coll": "muslim",
+    "num": "6855"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Used to support two items in Ibn al-Qayyim's list."
+  },
+  "ZIK-N252": {
+   "title": "Whoever said la ilaha illallah with some good in his heart is brought out of the Fire (Anas)",
+   "source": {
+    "coll": "bukhari",
+    "num": "44"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Used to support the author's explanation that a sinner who believed will in the end be taken to Paradise."
+  },
+  "ZIK-N253": {
+   "title": "Islam wipes out what came before it ('Amr ibn al-'As)",
+   "source": {
+    "coll": "muslim",
+    "num": "321"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Used to support the statement that a new Muslim's earlier sins are forgiven."
+  },
+  "ZIK-N254": {
+   "title": "The keys of Paradise: bearing witness that there is no god but Allah (Mu'adh)",
+   "source": {
+    "book": 25794,
+    "pid": 18267,
+    "ar": "مَفَاتِيحُ الْجَنَّةِ شَهَادَةُ أَنْ لَا إِلَهَ إِلَّا اللهُ",
+    "en": "The keys of Paradise are bearing witness that there is no god but Allah.",
+    "cite": "Musnad Ahmad 22102"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 18267
+     },
+     "quote": "إسناده ضعيف، شهر بن حوشب ضعيف ولم يدرك معاذاً"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 12043
+     },
+     "quote": "ضعيف) انظر حديث رقم: ٥٢٦٤ في ضعيف الجامع"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Broken between Shahr and Mu'adh, and Isma'il ibn 'Ayyash is weak from the people of the Hijaz",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 11
+     },
+     "quote": "وَفِيهِ انْقِطَاعٌ بَيْنَ شَهْرٍ وَمُعَاذٍ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Arna'ut adds that the meaning is sound from Mu'adh in other words, that whoever bears witness truly enters Paradise. That hadith is ZIK-N238. The word 'key' was not found in any accepted hadith. In al-Bukhari it is only in a chapter heading, from the Tabi'i Wahb ibn Munabbih, without a chain."
+  },
+  "ZIK-N255": {
+   "title": "A pillar of light before the Throne shakes at la ilaha illallah (Abu Hurayrah)",
+   "source": {
+    "book": 12981,
+    "pid": 7932,
+    "ar": "عمودا من نور بين يدي العرش فإذا قال العبد لا إله إلَاّ الله أهتز ذلك العمود. فيقول الله ﵎: اسكن. فيقول: كيف أسكن ولم تغفر لقائلها؟ فيقول: إني قد غفرت له فيسكن عند ذَلِكَ",
+    "en": "... a pillar of light before the Throne. When the servant says la ilaha illallah, that pillar shakes. Allah, blessed and exalted, says: Be still. It says: How can I be still when You have not forgiven the one who said it? He says: I have forgiven him. Then it becomes still.",
+    "cite": "Musnad al-Bazzar 8065"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 460
+     },
+     "quote": "٩٢٨ - (٧) [موضوع] وروي عن أبي هريرة"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain has 'Abdullah ibn Ibrahim, who is very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 61,
+      "pid": 3144
+     },
+     "quote": "وَهُوَ ضَعِيفٌ جِدًّا"
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "ZIK-N256": {
+   "title": "I made him recite the Kalimah so that I might forgive him (qudsi)",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Two searches of the library in Arabic found no source."
+  },
+  "ZIK-N257": {
+   "title": "No loneliness in the grave for the people of la ilaha illallah (Ibn 'Umar)",
+   "source": {
+    "book": 28171,
+    "pid": 9887,
+    "ar": "لَيْسَ عَلَى أَهْلِ لَا إِلَهَ إِلَّا اللَّهُ وَحْشَةٌ فِي قُبُورِهِمْ، وَلَا مَنْشَرِهِمْ، وَكَأَنِّي أَنْظُرُ إِلَى أَهْلِ لَا إِلَهَ إِلَّا اللَّهُ وَهُمْ يَنْفُضُونَ التُّرَابَ عَنْ رُءُوسِهِمْ، وَيَقُولُونَ: الْحَمْدُ لِلَّهِ الَّذِي أَذْهَبَ عَنَّا الْحَزَنَ",
+    "en": "The people of la ilaha illallah will feel no loneliness in their graves or when they are raised. It is as if I see the people of la ilaha illallah shaking the dust from their heads and saying: Praise be to Allah, who has taken sorrow away from us.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 179,
+      "pid": 460
+     },
+     "quote": "٩٢٩ - (٨) [ضعيف جداً] وعن ابن عمر"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 966
+     },
+     "quote": "من حَدِيث ابْن عمر بِسَنَد ضَعِيف"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Weak: its chain has Yahya al-Himmani",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 3145
+     },
+     "quote": "وَفِي الرِّوَايَةِ الْأُولَى يَحْيَى الْحِمَّانِيُّ، وَفِي الْأُخْرَى مُجَاشِعُ بْنُ عَمْرٍو، وَكِلَاهُمَا ضَعِيفٌ"
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "ZIK-N258": {
+   "title": "No loneliness at death or in the grave (Ibn 'Umar, second version)",
+   "source": {
+    "book": 21659,
+    "pid": 10366,
+    "ar": "ليس على أهل لا إله إِلَاّ الله وَحْشَةٌ فِي المَوْتِ وَلَا فِي الْقُبُورِ وَلَا فِي النُّشُورِ",
+    "en": "The people of la ilaha illallah will feel no loneliness at death, in the graves or at the resurrection.",
+    "cite": "al-Tabarani, as quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 5140
+     },
+     "quote": "وهذا موضوع؛ آفته مجاشع بن عمرو"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 10366
+     },
+     "quote": "ضعيف) انظر حديث رقم: ٤٨٩٨ في ضعيف الجامع"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Weak: its chain has Mujashi' ibn 'Amr",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 3145
+     },
+     "quote": "وَفِي الْأُخْرَى مُجَاشِعُ بْنُ عَمْرٍو، وَكِلَاهُمَا ضَعِيفٌ"
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "ZIK-N259": {
+   "title": "A hundred times a day: his face like the full moon (Abu al-Darda')",
+   "source": {
+    "book": 21659,
+    "pid": 10398,
+    "ar": "ليس من عبد يقول: لا إله إِلَاّ الله مِائَةَ مَرَّةٍ إِلَاّ بَعَثَهُ الله تَعَالَى يَوْمَ الْقِيَامَةِ وَجْهُهُ كَالْقَمَرِ لَيْلَةَ الْبَدْرِ",
+    "en": "No servant says la ilaha illallah a hundred times but Allah raises him on the Day of Resurrection with his face like the moon on the night it is full.",
+    "cite": "al-Tabarani, as quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 179,
+      "pid": 485
+     },
+     "quote": "٩٨١ - (٩) [ضعيف جداً] ورُوِيَ عن أبي الدرداء"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain has 'Abd al-Wahhab ibn al-Dahhak, who is abandoned",
+     "norm": "very_weak",
+     "ref": {
+      "book": 61,
+      "pid": 3148
+     },
+     "quote": "وَفِيهِ عَبْدُ الْوَهَّابِ بْنُ الضَّحَّاكِ، وَهُوَ مَتْرُوكٌ"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "The sound hadith on saying it a hundred times a day is Sahih al-Bukhari 3293 (ZIK-N249)."
+  },
+  "ZIK-N260": {
+   "title": "The card and the ninety-nine scrolls ('Abdullah ibn 'Amr)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2639"
+   },
+   "also": [
+    "Sunan Ibn Majah 4300",
+    "Musnad Ahmad 6994"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2639"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2639"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2639"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Strong chain (on Musnad Ahmad 6994)",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 5461
+     },
+     "quote": "إسناده قوي، رجاله ثقات رجال الصحيح غير إبراهيم بن إسحاق الطالقاني"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "On the card are both testimonies: that there is no god but Allah and that Muhammad is His servant and messenger. The source says 'nothing is heavier than the name of Allah'."
+  },
+  "ZIK-N261": {
+   "title": "Three men ask: do you know of no god besides Allah? (Ibn 'Abbas)",
+   "source": {
+    "book": 23833,
+    "pid": 591,
+    "ar": "يَا مُحَمَّدُ، أَمَا تَعْلَمُ مَعَ اللَّهِ إلَهًا غَيْرَهُ؟\nفَقَالَ رَسُولُ اللَّهِ ﷺ: اللَّهُ لَا إلَهَ إلَّا هُوَ، بِذَلِكَ بُعِثْتُ، وَإِلَى ذَلِكَ أَدْعُو",
+    "en": "Muhammad, do you not know of any god together with Allah? The Messenger of Allah said: Allah, there is no god but He. With that I was sent, and to that I call.",
+    "cite": "Ibn Hisham, al-Sirah al-Nabawiyyah, vol. 1, from Ibn Ishaq (al-Nahham ibn Zayd, Qardam ibn Ka'b, Bahri ibn 'Amr)"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Ibn Ishaq gives it without a chain, as the occasion of 6:19. No scholar's grading was found. That every prophet was sent with this call is in the Qur'an (21:25 and 16:36), so the author's general sentences after it stay."
+  },
+  "ZIK-N262": {
+   "title": "By it creation is given its provision (Nuh's advice to his son)",
+   "source": {
+    "book": 25794,
+    "pid": 5041,
+    "ar": "سُبْحَانَ اللهِ، وَبِحَمْدِهِ \"، فَإِنَّهَا صَلَاةُ كُلِّ شَيْءٍ، وَبِهَا يُرْزَقُ الْخَلْقُ",
+    "en": "Subhanallahi wa bihamdih, for it is the prayer of every thing, and by it creation is given its provision.",
+    "cite": "Musnad Ahmad 6583"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 5041
+     },
+     "quote": "إسناده صحيح، الصقعبُ بن زهير روى عنه جمع"
+    },
+    {
+     "who": "Ibn Kathir",
+     "grade": "Sahih chain (al-Bidayah, quoted by al-Arna'ut)",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 5042
+     },
+     "quote": "وهذا إسناد صحيح، ولم يخرجوه"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 259
+     },
+     "quote": "وهذا سند صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says this of 'Subhanallahi wa bihamdih'. The book states it of remembrance in general."
+  },
+  "ZIK-N263": {
+   "title": "The believer sits up in his grave and gives the two testimonies (al-Bara')",
+   "source": {
+    "coll": "bukhari",
+    "num": "1369"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The book gives this as a saying of Ibn 'Abbas. The sound report is the Prophet's ﷺ own words, from al-Bara' ibn 'Azib, and he adds that this is the meaning of 14:27."
+  },
+  "ZIK-N264": {
+   "title": "Fear Allah wherever you are, and follow a bad deed with a good one (Abu Dharr)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "1987"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1987"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1987"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1987"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 17614
+     },
+     "quote": "حسن لغيره، وهذا إسناد رجاله ثقات رجال الشيخين غير ميمون بن أبي شبيب"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N265": {
+   "title": "'The keys of the heavens and the earth' (39:63) explained as the Kalimah ('Uthman)",
+   "source": {
+    "book": 61,
+    "pid": 3177,
+    "ar": "تَفْسِيرُهَا: لَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَسُبْحَانَ اللَّهِ وَبِحَمْدِهِ، وَأَسْتَغْفِرُ اللَّهَ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+    "en": "Its explanation is: la ilaha illallah, Allahu akbar, subhanallahi wa bihamdih, I ask Allah's forgiveness, and there is no might or power except with Allah.",
+    "cite": "Abu Ya'la, as quoted in Majma' al-Zawa'id 17000"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 199
+     },
+     "quote": "٣٩٨ - (٢٠) [موضوع] ورُوي عن عثمانَ بنِ عفانَ"
+    },
+    {
+     "who": "Ibn Kathir",
+     "grade": "Strange, and in it is something seriously objectionable",
+     "norm": "weak",
+     "ref": {
+      "book": 8473,
+      "pid": 3610
+     },
+     "quote": "وهو غريب، وفيه نكارة شديدة"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain has al-Aghlab ibn Tamim, who is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 3177
+     },
+     "quote": "وَفِيهِ الْأَغْلَبُ بْنُ تَمِيمٍ، وَهُوَ ضَعِيفٌ"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "The book's sentence lists names that the Qur'an is said to give the Kalimah. The only narration found for 'key of the heavens and the earth' is this one, so the whole sentence goes. The sound part: 'the word of piety' in 48:26 is la ilaha illallah (al-Tirmidhi 3265, sahih according to al-Albani; Ibn Hibban 218, sahih according to al-Arna'ut), and 'a good word' is in 14:24."
+  }
+ },
+ "blocks": {
+  "ZIK-0096": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0097": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N201"
+    ]
+   }
+  ],
+  "ZIK-0098": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N201"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N202"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N202"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N249"
+    ]
+   }
+  ],
+  "ZIK-0099": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N203"
+    ]
+   }
+  ],
+  "ZIK-0100": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream or vision of an unnamed pious man about how Shaytan attacks the heart. No source was given and none of this detail is in an authentic narration."
+   }
+  ],
+  "ZIK-0101": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "ZIK-N204"
+    ]
+   }
+  ],
+  "ZIK-0102": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N204"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N205"
+    ]
+   }
+  ],
+  "ZIK-0103": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N206"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "verse",
+    "quran": "33:41"
+   },
+   {
+    "s": "3",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0104": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N207"
+    ]
+   }
+  ],
+  "ZIK-0105": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0106": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N208"
+    ]
+   }
+  ],
+  "ZIK-0107": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N208"
+    ]
+   },
+   {
+    "s": "3-4",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0108": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N209"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N209"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N210"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "ZIK-N211"
+    ]
+   }
+  ],
+  "ZIK-0109": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N212"
+    ]
+   }
+  ],
+  "ZIK-0110": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0111": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N213"
+    ]
+   }
+  ],
+  "ZIK-0112": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N214"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N215"
+    ]
+   },
+   {
+    "s": "4-5",
+    "role": "narration",
+    "needs": [
+     "ZIK-N214"
+    ]
+   }
+  ],
+  "ZIK-0113": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N215"
+    ]
+   },
+   {
+    "s": "2",
+    "drop": "factual_error",
+    "why": "The sound report says only that he wept until Bilal came to tell him of the prayer. al-Albani points out that it does not say he prayed the whole night (al-Silsilah al-Sahihah 68, library book 9442 page 148), and 'A'ishah said he never stood a whole night in prayer until morning (Sahih Muslim 746a)."
+   },
+   {
+    "s": "3-6",
+    "role": "narration",
+    "needs": [
+     "ZIK-N214"
+    ]
+   }
+  ],
+  "ZIK-0114": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N214"
+    ]
+   }
+  ],
+  "ZIK-0115": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0116": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N216"
+    ]
+   }
+  ],
+  "ZIK-0117": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N217"
+    ]
+   }
+  ],
+  "ZIK-0118": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N218"
+    ]
+   }
+  ],
+  "ZIK-0119": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0120": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N219"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N220"
+    ]
+   }
+  ],
+  "ZIK-0121": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N221",
+     "ZIK-N223"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N219"
+    ]
+   }
+  ],
+  "ZIK-0122": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N221"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N222"
+    ]
+   }
+  ],
+  "ZIK-0123": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N221",
+     "ZIK-N223"
+    ]
+   },
+   {
+    "s": "2-4",
+    "role": "narration",
+    "needs": [
+     "ZIK-N223"
+    ]
+   }
+  ],
+  "ZIK-0124": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0125": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N249"
+    ]
+   }
+  ],
+  "ZIK-0126": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0127": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0128": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0129": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0130": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N262"
+    ]
+   }
+  ],
+  "ZIK-0131": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0132": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0133": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0134": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N251"
+    ]
+   }
+  ],
+  "ZIK-0135": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N251"
+    ]
+   }
+  ],
+  "ZIK-0136": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0137": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0138": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0139": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0140": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N246"
+    ]
+   }
+  ],
+  "ZIK-0141": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0142": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0143": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N251"
+    ]
+   }
+  ],
+  "ZIK-0144": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0145": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0146": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "note": "The Qur'an says that Allah and His angels send blessings on those who remember Him much (33:41-43), and that angels ask forgiveness for the believers (40:7)."
+   }
+  ],
+  "ZIK-0147": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0148": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N250"
+    ]
+   }
+  ],
+  "ZIK-0149": [
+   {
+    "s": "1-3",
+    "role": "commentary"
+   },
+   {
+    "s": "4",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N265"
+    ]
+   }
+  ],
+  "ZIK-0150": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N224"
+    ]
+   }
+  ],
+  "ZIK-0151": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N224"
+    ]
+   }
+  ],
+  "ZIK-0152": [
+   {
+    "s": "1",
+    "drop": "incoherent_remainder",
+    "why": "'It' refers to verse 14:27, which this edition of the book leaves out, so the sentence has nothing to refer to."
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N248"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N225"
+    ]
+   },
+   {
+    "s": "4-5",
+    "role": "narration",
+    "needs": [
+     "ZIK-N263"
+    ]
+   }
+  ],
+  "ZIK-0153": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N263"
+    ]
+   }
+  ],
+  "ZIK-0154": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "3:110"
+   }
+  ],
+  "ZIK-0155": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N226"
+    ]
+   }
+  ],
+  "ZIK-0156": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "11:114"
+   }
+  ],
+  "ZIK-0157": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N227"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N227"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N264"
+    ]
+   },
+   {
+    "s": "4-6",
+    "role": "narration",
+    "needs": [
+     "ZIK-N227"
+    ]
+   },
+   {
+    "s": "7",
+    "role": "narration",
+    "needs": [
+     "ZIK-N228"
+    ]
+   }
+  ],
+  "ZIK-0158": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "33:70-71",
+    "note": "'The highest pass' is the book's wording for 'a great success'."
+   }
+  ],
+  "ZIK-0159": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N229"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N230"
+    ]
+   }
+  ],
+  "ZIK-0160": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "39:17-18",
+    "note": "The book quotes the end of verse 17 and verse 18."
+   }
+  ],
+  "ZIK-0161": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N231"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N232"
+    ]
+   }
+  ],
+  "ZIK-0162": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0163": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N233"
+    ]
+   }
+  ],
+  "ZIK-0164": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N233"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N234"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "ZIK-N234"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "ZIK-N235"
+    ]
+   }
+  ],
+  "ZIK-0165": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0166": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N236"
+    ]
+   }
+  ],
+  "ZIK-0167": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0168": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N237"
+    ]
+   }
+  ],
+  "ZIK-0169": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N237"
+    ]
+   }
+  ],
+  "ZIK-0170": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0171": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N238"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N239"
+    ]
+   }
+  ],
+  "ZIK-0172": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N238"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N252"
+    ]
+   }
+  ],
+  "ZIK-0173": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0174": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0175": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N240"
+    ]
+   }
+  ],
+  "ZIK-0176": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N240"
+    ]
+   }
+  ],
+  "ZIK-0177": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0178": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N241"
+    ]
+   }
+  ],
+  "ZIK-0179": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0180": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N242"
+    ]
+   }
+  ],
+  "ZIK-0181": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N243"
+    ]
+   }
+  ],
+  "ZIK-0182": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N243"
+    ]
+   },
+   {
+    "s": "2-5",
+    "role": "narration",
+    "needs": [
+     "ZIK-N244"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N244"
+    ]
+   }
+  ],
+  "ZIK-0183": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0184": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N245"
+    ]
+   }
+  ],
+  "ZIK-0185": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N245",
+     "ZIK-N253"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N245"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "verse",
+    "quran": "4:48"
+   }
+  ],
+  "ZIK-0186": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "ZIK-N254"
+    ]
+   }
+  ],
+  "ZIK-0187": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N254"
+    ]
+   }
+  ],
+  "ZIK-0188": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N254"
+    ]
+   }
+  ],
+  "ZIK-0189": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0190": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0191": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N255"
+    ]
+   }
+  ],
+  "ZIK-0192": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N256"
+    ]
+   }
+  ],
+  "ZIK-0193": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N256"
+    ]
+   }
+  ],
+  "ZIK-0194": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0195": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N257"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N258"
+    ]
+   }
+  ],
+  "ZIK-0196": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N259"
+    ]
+   }
+  ],
+  "ZIK-0197": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0198": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N260"
+    ]
+   }
+  ],
+  "ZIK-0199": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N260"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0200": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0201": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N247"
+    ]
+   }
+  ],
+  "ZIK-0202": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N247"
+    ]
+   }
+  ],
+  "ZIK-0203": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "ZIK-N261"
+    ]
+   }
+  ],
+  "ZIK-0204": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N261"
+    ]
+   }
+  ],
+  "ZIK-0205": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N261"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   }
+  ]
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "batch": "SAL2",
+ "narrations": {
+  "SAL-N201": {
+   "result": "confirmed",
+   "checked": "Read Da'if al-Targhib 312 (179/162), Da'if al-Jami' 2851, al-Albani on Ibn Hibban 1465 (641/3066), al-Arna'ut (25794/5031-5032) and al-Darimi. Al-Albani rejects it, the others accept it. No other sound route found."
+  },
+  "SAL-N202": {
+   "result": "confirmed",
+   "checked": "Al-Mustadrak 3263 (2266/3384) read in full; al-Bayhaqi, Ibn Sa'd and Ibn Kathir compared. The details of the horse, Abu Sufyan and Lat and 'Uzza have no connected chain, and the passage only explains the removed Hadith 6."
+  },
+  "SAL-N203": {
+   "result": "confirmed",
+   "checked": "Tanzih al-Shari'ah (1432/531-532) read; searched again for the five favours and the fifteen punishments: nothing sound found."
+  },
+  "SAL-N204": {
+   "result": "corrected",
+   "checked": "Al-Bukhari 7047 and 1386 read in Arabic and English and compared with SAL-0201 sentences 1-9.",
+   "change": "Added al-Bukhari 1386, which has the book's words about not acting on the Qur'an. Fidelity note rewritten."
+  },
+  "SAL-N205": {
+   "result": "confirmed",
+   "checked": "Muslim 2275 (dataset 5937) read in full: he turned to them after the dawn prayer and asked about dreams."
+  },
+  "SAL-N206": {
+   "result": "confirmed",
+   "checked": "Majma' (61/62), al-Bazzar 9518 and Da'if al-Targhib 315 (179/163) read. The sound report of the crushed head is SAL-N204."
+  },
+  "SAL-N207": {
+   "result": "confirmed",
+   "checked": "Da'if al-Jami' 1751 (21659/3674) and al-Da'ifah (12762/11194) read; no other route found."
+  },
+  "SAL-N208": {
+   "result": "overturned",
+   "checked": "Read 'Abd al-Razzaq (84/5084), Sahih al-Targhib 330 (171/250), al-Sahihah 716 (9442/1275-1276), Da'if al-Targhib 207 (179/113), al-Da'ifah (12762/10449-10451), al-Shathri's footnote (333/42702), Ibn al-Jawzi (7351/414), Da'if al-Jami' 1779, Majma' (61/352) and al-Maqasid (23177/567).",
+   "change": "disputed -> hasan. Al-Shathri graded only Ibn Abi Shaybah's chain (Abu al-Darda' to his son, through an unnamed man), not the text, so under the ruling on chains it is not a dissent. Sentences 1-2 of SAL-0203 stay; the promise in 3-5 (SAL-N209) is still removed."
+  },
+  "SAL-N209": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 207 (179/113), al-Da'ifah (12762/10449-10451) and Ibn al-Jawzi (7351/414) read. Al-Albani strengthens only the first sentence and rejects this promise."
+  },
+  "SAL-N210": {
+   "result": "corrected",
+   "checked": "Ibn Hibban 405 (641/942), Sahih al-Targhib (171/114), al-Mustadrak 7862 (2266/8717), Ahmad 21220-21224 (25794/17475 on). No dissent.",
+   "change": "Added al-Dhahabi's grading (sahih)."
+  },
+  "SAL-N211": {
+   "result": "confirmed",
+   "checked": "Searched again in Arabic (pleasure of the Lord, love of the angels, light of knowledge, root of faith): no chain and no grading."
+  },
+  "SAL-N212": {
+   "result": "corrected",
+   "checked": "Al-Bukhari 1149 read in full and compared with SAL-0206.",
+   "change": "Fidelity note: Bilal's footsteps were in front of the Prophet; the book says \"follow me\"."
+  },
+  "SAL-N243": {
+   "result": "corrected",
+   "checked": "Tirmidhi 3689 read in full; al-Arna'ut on Tirmidhi (1363/3312-3313) and on Ahmad 22996 (25794/19148-19149); Sahih al-Targhib (171/196).",
+   "change": "Added al-Arna'ut's grading, and noted that the source says Bilal went ahead of him, not followed him."
+  },
+  "SAL-N213": {
+   "result": "corrected",
+   "checked": "Al-Bukhari 3598 and 7108 read in full and compared with SAL-0207 sentences 3-7.",
+   "change": "Added a note: the comment that punishment reaches everyone is supported by al-Bukhari 7108."
+  },
+  "SAL-N214": {
+   "result": "confirmed",
+   "checked": "Searched again in Arabic (missed until its time passed, huqb): nothing found about a missed prayer."
+  },
+  "SAL-N215": {
+   "result": "confirmed",
+   "checked": "Hilyat al-Awliya' 7/254 read; al-Zabidi (38171/324) only quotes it. Searched al-Albani, al-Haythami and al-'Iraqi: no grading found."
+  },
+  "SAL-N216": {
+   "result": "confirmed",
+   "checked": "Searched again in Arabic with two wordings (wretched and deprived): nothing found."
+  },
+  "SAL-N217": {
+   "result": "confirmed",
+   "checked": "Searched again in Arabic: only other hadiths about losing Allah's protection were found."
+  },
+  "SAL-N218": {
+   "result": "confirmed",
+   "checked": "Searched again in Arabic: nothing found."
+  },
+  "SAL-N219": {
+   "result": "confirmed",
+   "checked": "Searched again: the Lamlam report in Ibn al-Mubarak's al-Zuhd (13028/2044) does not mention prayer."
+  },
+  "SAL-N220": {
+   "result": "confirmed",
+   "checked": "Al-Bazzar 15/176, Majma' (61/287) and Da'if al-Targhib 301 (179/159) read. As the words of Companions it is sound (171/367, SAL-N223), but the book gives it as the Prophet's."
+  },
+  "SAL-N221": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 213 (179/117) and 21659/14331 read; no sound route found."
+  },
+  "SAL-N222": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 303 (179/160), al-Da'ifah 4573 (12762/6057), Majma' (61/290) and al-Bayhaqi's version (7861/4186) read. Al-Mundhiri accepts the chain, al-Albani rejects it."
+  },
+  "SAL-N223": {
+   "result": "confirmed",
+   "checked": "Ibn Abi Shaybah with al-Shathri's footnote (333/45456: sahih), Muwatta' 82, al-Irwa' (22592/218)."
+  },
+  "SAL-N224": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 3700 read in full in English: stabbed while leading Fajr by a non-Arab unbeliever, and died of the wound."
+  },
+  "SAL-N225": {
+   "result": "overturned",
+   "checked": "Read al-Bayhaqi's text (10660/2002), al-Sahihah 1428 (9442/2102), Sahih al-Jami' 860 (21659/862), al-Arna'ut on Ahmad 22154 and 22227 (25794/18325-18326, 18410) and on Abu Dawud 4928 (117359/4178), Majma' (61/1207) and Abu Ya'la 3383 (12520/3402).",
+   "change": "disputed -> hasan. Al-Arna'ut's later edition of Abu Dawud calls this same hadith's chain hasan with support, and his Musnad note lists sound support. The rule is to take his verdict on the text as a whole and his later one. Al-Albani graded this exact wording hasan. SAL-0215 stays."
+  },
+  "SAL-N226": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 645 read in full; same meaning."
+  },
+  "SAL-N227": {
+   "result": "overturned",
+   "checked": "Read al-Mustadrak 3507 with al-Dhahabi (2266/3645), Ahmad 9424 with al-Arna'ut's footnote (25794/7435-7436), Sahih al-Targhib 329 (171/249) and al-Sahihah 3401 (9442/5998). Searched for other routes: only Sa'id b. al-Musayyib's own words (333/42704) and a mursal of 'Ata' al-Khurasani.",
+   "change": "sahih -> disputed. The accepted route is a Companion's own words, and the book gives the saying as a hadith. The only version from the Prophet (now the source) is accepted by al-Albani and called weak by al-Arna'ut. SAL-0221 goes."
+  },
+  "SAL-N228": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 647 read in full and compared with SAL-0223 and SAL-0224."
+  },
+  "SAL-N229": {
+   "result": "corrected",
+   "checked": "Muslim 665 (dataset 1519) and 664 (dataset 1518) and al-Bukhari 655 read in full.",
+   "change": "Added Sahih Muslim 664, which has the reward for every step in so many words."
+  },
+  "SAL-N230": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 558 with al-Arna'ut's note (117359/547) and Ahmad 22304 ('sahih hadith'). No dissent."
+  },
+  "SAL-N231": {
+   "result": "corrected",
+   "checked": "Al-Bukhari 780 and 6402 read in full.",
+   "change": "Added al-Bukhari 6402, which states that the angels say Amin."
+  },
+  "SAL-N232": {
+   "result": "confirmed",
+   "checked": "Da'if al-Jami' 301, al-'Iraqi (21550/398), al-Bayhaqi (10660/2210) and Da'if al-Targhib (179/148) read. All versions weak."
+  },
+  "SAL-N233": {
+   "result": "corrected",
+   "checked": "Muslim 654a and 654b (dataset 1487, 1488) read in full and compared clause by clause with SAL-0228 and SAL-0229.",
+   "change": "Fidelity note rewritten: the sentence about the hypocrites follows from the report, so it stays, and the note now says so. The sick man is in 654a."
+  },
+  "SAL-N234": {
+   "result": "corrected",
+   "checked": "Al-Bukhari 687 and 664 read in full; Tirmidhi 362 compared for who followed whom.",
+   "change": "Added al-Bukhari 664, which covers \"could hardly stand\", and named the second man."
+  },
+  "SAL-N235": {
+   "result": "corrected",
+   "checked": "Read Sahih al-Targhib 418 (171/294), al-Sahihah 1474 (9442/2149-2150), Sahih al-Jami' 1038 (21659/1918), Majma' (61/370), al-Shathri (333/3885), al-Arna'ut (25794/3738) and Ibn Hajar's al-Matalib (22804/4221). No scholar found rejects the text.",
+   "change": "Stays hasan although one grader accepted the whole. Ibn Hajar's remark added, support for each clause listed, and the fidelity note now says that Abu al-Darda' heard it rather than being addressed."
+  },
+  "SAL-N236": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 657 read in full; same meaning."
+  },
+  "SAL-N237": {
+   "result": "corrected",
+   "checked": "Tirmidhi 241 with al-Arna'ut's long footnote (1363/489-491), al-Sahihah 1979 and 2652 (9442/2822, 3842), Ibn al-Jawzi (7351/438), Ibn Majah 798.",
+   "change": "Added al-Arna'ut's grading (weak). Still disputed."
+  },
+  "SAL-N238": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 564 and al-Arna'ut on Ahmad 8947 ('chain hasan'). No dissent."
+  },
+  "SAL-N239": {
+   "result": "confirmed",
+   "checked": "Al-Tabarani, Sahih al-Targhib 412 (171/290), al-Sahihah 1912 (9442/2736), al-Mustadrak (2266/7306) and al-Arna'ut (25794/17521). Al-Arna'ut calls the only chain weak while listing it beside Ubayy's hadith, and accepts it nowhere. Ibn Hajar also doubted its chain. The numbers differ between versions, so Ubayy's hadith cannot support them."
+  },
+  "SAL-N240": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 554 with al-Arna'ut (117359/545: hasan sahih). No dissent."
+  },
+  "SAL-N241": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 200, al-Da'ifah 3453 (12762/4644), Abu Ya'la (12520/1011) and al-Shathri (333/23406): all weak, through Mujalid."
+  },
+  "SAL-N242": {
+   "result": "corrected",
+   "checked": "Read Abu Dawud 561, Ibn Majah 780-781, al-Mustadrak 768 with al-Dhahabi (2266/763), Ibn Khuzaymah 1498 (1446/2429) and Ibn al-Jawzi's criticism of every chain (7351/410-413).",
+   "change": "The first agent did not mention Ibn al-Jawzi, who criticised the chain cited (Buraydah). Source moved to al-Mustadrak 768 (Sahl b. Sa'd), where Abu Ghassan supports Zuhayr, a route he did not address. Gradings added. Still sahih."
+  },
+  "SAL-N244": {
+   "result": "confirmed",
+   "checked": "Majma' (61/361), al-Tabarani (1733/9420, 10068) and Da'if al-Targhib 198 (179/109) read; no sound route for the thrones."
+  },
+  "SAL-N245": {
+   "result": "confirmed",
+   "checked": "Al-Albani's discussion of Anas's chain read in full (9442/4040-4041), Ibn Hajar (22804/541) and al-'Iraqi (21550/424). No objection to Anas's chain found."
+  },
+  "SAL-N246": {
+   "result": "confirmed",
+   "checked": "Muslim 671 (dataset 1528) read in full; same meaning."
+  },
+  "SAL-N247": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 3509 and al-Da'ifah 2710 (12762/3680) read. Al-Tirmidhi calls it hasan gharib, al-Albani weak because of an unknown narrator."
+  },
+  "SAL-N248": {
+   "result": "confirmed",
+   "checked": "Muslim 251 (dataset 587) read in full; same meaning."
+  },
+  "SAL-N249": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 651 read in full; same meaning."
+  },
+  "SAL-N250": {
+   "result": "corrected",
+   "checked": "Ibn Abi Shaybah (9944/8249), al-Shathri (333/8654), and al-Albani's discussion (12762/10685-10686).",
+   "change": "Added al-Albani, who calls the chain of the Companion report sahih while rejecting the version about the Prophet himself."
+  },
+  "SAL-N251": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 615 read in full and compared with SAL-0255 to SAL-0259."
+  },
+  "SAL-N252": {
+   "result": "corrected",
+   "checked": "Al-Bukhari 660 read in full; Muslim 2864 (dataset 7206) read for the heat of the sun.",
+   "change": "Fidelity note now points to Sahih Muslim 2864 as the evidence for the heat of the sun, which the book adds."
+  },
+  "SAL-N253": {
+   "result": "confirmed",
+   "checked": "Muslim 1031 (dataset 2380) read in full."
+  },
+  "SAL-N254": {
+   "result": "confirmed",
+   "checked": "Al-Tabarani (28171/6689), Da'if al-Jami' 5482 and al-'Iraqi (21550/419): only through Ibn Lahi'ah from Darraj, weak."
+  },
+  "SAL-N255": {
+   "result": "corrected",
+   "checked": "Ibn Majah 793; al-Arna'ut in Ibn Hibban 2064 (1729/3184-3185), Ibn Majah (98138/564) and Abu Dawud 1056 (117359/909: 'with a sound chain'); al-Albani (25881/953, 171/298); 'Abd al-Qadir al-Arna'ut (25800/4029); al-Shathri (333/4014).",
+   "change": "Added 'Abd al-Qadir al-Arna'ut's grading and explained why the view that these are Ibn 'Abbas's own words does not overturn it. Still sahih."
+  },
+  "SAL-N256": {
+   "result": "confirmed",
+   "checked": "Al-Albani (25881/953, 179/125, 1663/5580) and al-Arna'ut (117359/542, 98138/564). Al-Albani calls the hadith sound only in the wording without this question."
+  },
+  "SAL-N257": {
+   "result": "confirmed",
+   "checked": "Searched again in Arabic: \"has disobeyed Allah and His Messenger\" is found only about refusing an invitation. Nearest: Muslim 655 and Ibn 'Abbas's words in 171/301."
+  },
+  "SAL-N258": {
+   "result": "confirmed",
+   "checked": "Al-Shathri (333/4016: broken), 'Abd al-Razzaq (84/749-750) and al-Bayhaqi (7861/5602): only from 'A'ishah, not Ibn 'Abbas."
+  },
+  "SAL-N259": {
+   "result": "corrected",
+   "checked": "Read Ibn Abi Shaybah (9944/3846) and al-Shathri's footnote (333/4015: sahih). Searched for other gradings: none found.",
+   "change": "The grading stays (sahih), but the sentence in the book is now removed: the wording changes what Abu Hurayrah said."
+  },
+  "SAL-N260": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 233 (179/125) and al-Arna'ut (25794/11934) read; both weak."
+  },
+  "SAL-N261": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib (179/126), Da'if al-Jami' 2711 (21659/6457) and Majma' (61/372) read."
+  },
+  "SAL-N262": {
+   "result": "corrected",
+   "checked": "Muwatta' 293, Sahih al-Targhib 423 (171/296), 'Abd al-Qadir al-Arna'ut (25800/7302), al-Shathri (333/3891), and al-Isabah (9767/1431) for the post in the market.",
+   "change": "Added 'Abd al-Qadir al-Arna'ut (sahih) and recorded al-Shathri's remark on another chain."
+  },
+  "SAL-N263": {
+   "result": "corrected",
+   "checked": "Read Abu Dawud 548-549, Muslim 651 and al-Bukhari 644 and 657, al-Arna'ut (117359/541), al-Albani's long discussion (25881/948), Da'if al-Jami' 4706 (1663/4670) and Sahih al-Targhib 428 (171/298).",
+   "change": "Source changed from Muslim 1483 (dataset number) to Abu Dawud 549, which has the book's own wording (\"who pray in their houses without an excuse\"). Gradings, al-Albani's differing remarks and a clearer fidelity note added. Still sahih."
+  },
+  "SAL-N264": {
+   "result": "corrected",
+   "checked": "Abu Dawud 547, al-Mustadrak 900 (2266/904), Ibn Hibban (1729/3247), al-Albani (25881/945, 171/298). No dissent.",
+   "change": "Added al-Dhahabi's grading."
+  },
+  "SAL-N265": {
+   "result": "confirmed",
+   "checked": "Al-Arna'ut (25794/18207 and 18270), Da'if al-Jami' 1477 (1663/1478) and Da'if al-Targhib 231 (179/125) read. Accepted by one, rejected by the other. The clause shares a sentence with the lone sheep, so sentence 3 of SAL-0280 goes whole."
+  },
+  "SAL-N266": {
+   "result": "corrected",
+   "checked": "Abu Dawud 560, al-Albani (25881/973-974), al-Arna'ut (117359/549, 1729/3170), al-Dhahabi (2266/748), Abu Ya'la 1011 (12520/1018), al-Shathri (333/9775), and the objection in book 1424 page id 749.",
+   "change": "Added Husayn Salim Asad and al-Shathri. The one objection found comes from editors who are not recognised graders; it is recorded in the note."
+  },
+  "SAL-N267": {
+   "result": "corrected",
+   "checked": "Abu Dawud 1203 read in full; also 171/215, 171/292, 1147/151, 21659/14062 and al-Arna'ut (117359/1023). No dissent.",
+   "change": "Fidelity note made more exact: the command to look is plural in the source, which is where the angels come from."
+  },
+  "SAL-N268": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 218, Da'if al-Tirmidhi (1216/54), 'Abd al-Razzaq (84/768) and al-Shathri (333/4025) read: every version goes through Layth."
+  },
+  "SAL-N269": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 358, Ibn al-Jawzi (7351/443) and al-Arna'ut (1363/604) read."
+  }
+ },
+ "blocks": [
+  {
+   "id": "SAL-0271",
+   "change": "Sentence 3 is now dropped (factual_error).",
+   "why": "The wording changes what a Companion said into a harsh recommendation against people. A sentence whose meaning is changed cannot be kept with a note."
+  },
+  {
+   "id": "SAL-0277",
+   "change": "Now also needs SAL-N255.",
+   "why": "The words \"without any excuse\" rest on SAL-N255 as well as on Abu Dawud 549."
+  },
+  {
+   "id": "SAL-0281",
+   "change": "Sentence 2 (two people should also pray together) now needs SAL-N240.",
+   "why": "That hadith is the evidence: a man's prayer with one other man is better than his prayer alone."
+  },
+  {
+   "id": "SAL-0240",
+   "change": "Sentences 2-5 now also need SAL-N228.",
+   "why": "Sentence 3 speaks of the reward of praying in the masjid, which rests on that hadith."
+  },
+  {
+   "id": "SAL-0203",
+   "change": "Same pieces, but sentences 1-2 now stay.",
+   "why": "SAL-N208 is accepted (hasan). Sentences 3-5 are still removed with SAL-N209, which al-Albani rejects."
+  },
+  {
+   "id": "SAL-0215",
+   "change": "Same pieces, but the block now stays.",
+   "why": "SAL-N225 is accepted (hasan)."
+  },
+  {
+   "id": "SAL-0221",
+   "change": "Same pieces, but the block now goes.",
+   "why": "SAL-N227 is disputed as a hadith of the Prophet."
+  }
+ ]
+}

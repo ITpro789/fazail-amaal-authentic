@@ -1,0 +1,1793 @@
+{
+ "batch": "DUR2",
+ "narrations": {
+  "DUR-N201": {
+   "title": "Aameen on the three steps of the mimbar (Ka'b ibn 'Ujra)",
+   "source": {
+    "book": 2266,
+    "pid": 8081,
+    "ar": "«احْضَرُوا الْمِنْبَرَ» فَحَضَرْنَا فَلَمَّا ارْتَقَى دَرَجَةً قَالَ: «آمِينَ» ، فَلَمَّا ارْتَقَى الدَّرَجَةَ الثَّانِيَةَ قَالَ: «آمِينَ» فَلَمَّا ارْتَقَى الدَّرَجَةَ الثَّالِثَةَ قَالَ: «آمِينَ» ، فَلَمَّا نَزَلَ قُلْنَا: يَا رَسُولَ اللَّهِ لَقَدْ سَمِعْنَا مِنْكَ الْيَوْمَ شَيْئًا مَا كُنَّا نَسْمَعُهُ قَالَ: \" إِنَّ جِبْرِيلَ ﵊ عَرَضَ لِي فَقَالَ: بُعْدًا لِمَنْ أَدْرَكَ رَمَضَانَ فَلَمْ يَغْفَرْ لَهُ قُلْتُ: آمِينَ، فَلَمَّا رَقِيتُ الثَّانِيَةَ قَالَ: بُعْدًا لِمَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيْكَ قُلْتُ: آمِينَ، فَلَمَّا رَقِيتُ الثَّالِثَةَ قَالَ: بُعْدًا لِمَنْ أَدْرَكَ أَبَوَاهُ الْكِبَرَ عِنْدَهُ أَوْ أَحَدُهُمَا فَلَمْ يُدْخِلَاهُ الْجَنَّةَ قُلْتُ: آمِينَ",
+    "en": "'Come to the minbar.' So we came. When he went up one step he said, 'Aameen.' When he went up the second step he said, 'Aameen.' When he went up the third step he said, 'Aameen.' When he came down we said, 'O Messenger of Allah, today we heard from you something we did not use to hear.' He said, 'Jibril, peace be upon him, came before me and said: Away with him who reaches Ramadan and is not forgiven. I said: Aameen. When I went up the second he said: Away with him in whose presence you are mentioned and who does not send blessings upon you. I said: Aameen. When I went up the third he said: Away with him whose two parents, or one of them, reach old age with him and they do not cause him to enter Paradise. I said: Aameen.'",
+    "cite": "al-Hakim, al-Mustadrak 7256"
+   },
+   "also": [
+    "al-Bayhaqi, Shu'ab al-Iman 1471",
+    "al-Bukhari, al-Adab al-Mufrad (from Jabir and from Abu Hurayra)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 927
+     },
+     "quote": "١٦٧٧ - (٢٢) [صحيح لغيره] وعن كعب بن عجرة"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih, agreeing with al-Hakim",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 8081
+     },
+     "quote": "٧٢٥٦ - صحيح"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi; the chain itself may be regarded as hasan",
+     "norm": "sahih",
+     "ref": {
+      "book": 1424,
+      "pid": 5601
+     },
+     "quote": "(^١) صحيح لغيره، وهذا إسناد محتمل للتحسين من أجل إسحاق بن كعب بن عجرة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'away with him' (far from mercy) where the book says 'may that person be destroyed', and 'when he came down' where the book adds 'once he had finished the talk'."
+  },
+  "DUR-N202": {
+   "title": "Wretched is he who hears my name and does not send durood (Jabir)",
+   "source": {
+    "coll": "aladab_almufrad",
+    "num": "646"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 1341,
+      "pid": 208
+     },
+     "quote": "٥٠١/٦٤٤ (صحيح لغيره) عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "A hasan hadith (al-Qawl al-Badi', Dar al-Rayyan ed., p.147)",
+     "norm": "hasan",
+     "ref": {
+      "url": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0902Sakhawi/0902Sakhawi.QawlBadic/0902Sakhawi.QawlBadic.Shamela0001391-ara1"
+     },
+     "quote": "والدارقطني في الأفراد وهو حديث حسن"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "In the source these are the words of Jibril, 'Wretched is a slave in whose presence you are mentioned and who does not send blessings upon you', to which the Prophet ﷺ said Aameen. The book gives them as the Prophet's own sentence and says 'most wretched'.",
+   "note": "The shorter wording the book follows ('Whoever hears me mentioned and does not send blessings on me is wretched', Ibn al-Sunni) has a weak chain: al-Nawawi, al-Adhkar 337 (book 1956 pid 114), al-Sakhawi p.150, al-Albani, Da'if al-Jami' 5585 and al-Da'ifa 5223. In al-Da'ifa al-Albani adds that the hadith is sound in another wording and refers to al-Sahiha 2337. The wording cited here is the one he grades sahih li-ghayrihi in Sahih al-Adab al-Mufrad."
+  },
+  "DUR-N203": {
+   "title": "He has missed the path to Jannah (al-Husayn ibn 'Ali)",
+   "source": {
+    "book": 1733,
+    "pid": 3436,
+    "ar": "مَنْ ذُكِرْتُ عِنْدَهُ فَخَطِئَ الصَّلَاةَ عَلَيَّ؛ خَطِئَ طَرِيقَ الْجَنَّةِ",
+    "en": "Whoever hears me mentioned in his presence and misses sending blessings upon me has missed the path to Paradise.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 2887"
+   },
+   "also": [
+    "Ibn Majah 908 (Ibn 'Abbas)",
+    "al-Bayhaqi, al-Sunan al-Kubra 19177 (Abu Hurayra)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 929
+     },
+     "quote": "١٦٨١ - (٢٦) [صحيح لغيره] وعن حسين بن علي"
+    },
+    {
+     "who": "'Abd al-Qadir al-Arna'ut",
+     "grade": "Hasan by its various routes",
+     "norm": "hasan",
+     "ref": {
+      "book": 1956,
+      "pid": 114
+     },
+     "quote": "فَلَمْ يُصَلِّ عَليَّ خطئ طريق الجنة.\nوهو حديث حسن بطرقه"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Single chains are criticised: Ibn Majah 908 from Ibn 'Abbas is weak according to al-Arna'ut (book 98138 pid 644) and Zubair Ali Zai, and al-Haythami names a doubtful narrator in this chain without giving a verdict (book 61 pid 132). The text is accepted because of its several routes. Al-Sakhawi (p.151) says they strengthen one another, and al-Arna'ut calls the chain from Abu Hurayra hasan (book 10906 pid 4387)."
+  },
+  "DUR-N204": {
+   "title": "He dies, enters the Fire and is cast far away (Abu Hurayra)",
+   "source": {
+    "book": 1729,
+    "pid": 1362,
+    "ar": "وَمَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيْكَ فَمَاتَ فَدَخَلَ النَّارَ فَأَبْعَدَهُ اللَّهُ، قُلْ: آمِينَ، فَقُلْتُ: آمِينَ",
+    "en": "[Jibril said:] 'And whoever has you mentioned in his presence and does not send blessings upon you, then dies and enters the Fire, may Allah cast him far away. Say: Aameen.' So I said, 'Aameen.'",
+    "cite": "Sahih Ibn Hibban 907"
+   },
+   "also": [
+    "Ibn Khuzayma 1888"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 928
+     },
+     "quote": "١٦٧٩ - (٢٤) [حسن صحيح] وعن أبي هريرة"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 1729,
+      "pid": 1362
+     },
+     "quote": "(^١) إسناده حسن، محمد بن عمرو: هو ابن علقمة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source is Jibril's prayer against such a person, to which the Prophet ﷺ said Aameen; the book sums it up as a warning of 'entry into Jahannam'."
+  },
+  "DUR-N205": {
+   "title": "It is a great wrong (jafa') that I am mentioned and he does not send durood (Qatada)",
+   "source": {
+    "book": 84,
+    "pid": 1052,
+    "ar": "مِنَ الْجَفَاءِ أَنْ أُذْكَرَ عِنْدَ الرَّجُلِ فَلَا يُصَلِّي عَلَيَّ",
+    "en": "It is a kind of rudeness that I am mentioned in a man's presence and he does not send blessings upon me.",
+    "cite": "'Abd al-Razzaq, al-Musannaf 3228"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if (mursal, from Qatada)",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 5237
+     },
+     "quote": "٥٢٨٧ - من الجفاء أن أذكر عند الرجل فلا يصلي علي\n(عب) عن قتادة مرسلا.\n_________\n(ضعيف)"
+    },
+    {
+     "who": "Ibn al-Qayyim",
+     "grade": "This mursal report alone could not be used as proof, but it has supports in the reports calling such a person a miser",
+     "norm": "supporting",
+     "ref": {
+      "book": 18124,
+      "pid": 515
+     },
+     "quote": "ولو تركنا وهذا المُرْسَل وحْده لم نحتجّ به، ولكن له أصول وشواهد"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its narrators are trustworthy (al-Qawl al-Badi', Dar al-Rayyan ed., p.151)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0902Sakhawi/0902Sakhawi.QawlBadic/0902Sakhawi.QawlBadic.Shamela0001391-ara1"
+     },
+     "quote": "أخهرجه النميري هكذا من وجهين من طريق عبد الرزاق وهو جامعة ورواته ثقات"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Qatada is a Tabi'i, so the link to the Prophet ﷺ is missing. Al-Albani also grades the same words from Muhammad al-Baqir da'if (al-Da'ifa 4516, book 12762 pid 5986). The sound hadith on the subject call such a person a miser, not an oppressor."
+  },
+  "DUR-N206": {
+   "title": "Whoever does not send durood on me has no religion (Ibn Mas'ud)",
+   "source": {
+    "book": 18124,
+    "pid": 106,
+    "ar": "من لم يصل عليَّ فلا دين له",
+    "en": "Whoever does not send blessings upon me has no religion.",
+    "cite": "Muhammad ibn Hamdan al-Marwazi, quoted by Ibn al-Qayyim, Jala' al-Afham 40"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 413
+     },
+     "quote": "٢١٤ - \" من لم يصل علي فلا دين له \". ضعيف"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its chain has a narrator who is not named (al-Qawl al-Badi', Dar al-Rayyan ed., p.155)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0902Sakhawi/0902Sakhawi.QawlBadic/0902Sakhawi.QawlBadic.Shamela0001391-ara1"
+     },
+     "quote": "من لم يصل علي فلا دين له أخرجه محمد بن حمدان المروزي وفي سنده من لم يسم"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The closest source for the book's 'has weak Imaan'. Al-Albani shows that the sound form is Ibn Mas'ud's own saying 'whoever does not pray has no religion', about the salaah (book 12762 pid 414)."
+  },
+  "DUR-N207": {
+   "title": "He will not see my face ('A'isha)",
+   "source": null,
+   "gradings": [
+    {
+     "who": "al-Sakhawi",
+     "grade": "I have not found its chain (al-Qawl al-Badi', Dar al-Rayyan ed., p.155)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0902Sakhawi/0902Sakhawi.QawlBadic/0902Sakhawi.QawlBadic.Shamela0001391-ara1"
+     },
+     "quote": "وعن عائشة - رضي الله عنها - مرفوعا ولم أقف على سنده قال لا يرى وجهي ثلاثة"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "'Three will not see my face: ... and whoever does not send blessings upon me when I am mentioned before him.' Al-Sakhawi could not find a chain, and nothing was found in the library."
+  },
+  "DUR-N208": {
+   "title": "The miser is he who does not send durood when I am mentioned ('Ali)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3546"
+   },
+   "also": [
+    "Musnad Ahmad 1736 (al-Husayn ibn 'Ali; al-Arna'ut: its chain is strong)",
+    "Sahih Ibn Hibban 909"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih gharib",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3546"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3546"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3546"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "DUR-N209": {
+   "title": "It is enough miserliness that he does not send durood when I am mentioned",
+   "source": {
+    "book": 1462,
+    "pid": 36,
+    "ar": "بِحَسْبِ امْرِئٍ فِي الْبُخْلِ أَنْ أُذْكَرَ عِنْدَهُ فَلَا يُصَلِّي عَلَيَّ",
+    "en": "It is enough miserliness for a man that I am mentioned in his presence and he does not send blessings upon me.",
+    "cite": "Isma'il al-Qadi, Fadl al-Salat 'ala al-Nabi 38"
+   },
+   "also": [
+    "Ibn al-Mubarak, al-Zuhd 1025"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 684,
+      "pid": 37
+     },
+     "quote": "٣٨ - (صحيح)\nسمعت الحسن يقول"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its narrators are trustworthy (mursal, from al-Hasan al-Basri) (al-Qawl al-Badi', Dar al-Rayyan ed., p.153)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0902Sakhawi/0902Sakhawi.QawlBadic/0902Sakhawi.QawlBadic.Shamela0001391-ara1"
+     },
+     "quote": "أخرجه سعيد بن منصور وإسماعيل القاضي من وجهين ورواته ثقات"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "This chain is mursal: al-Hasan al-Basri, a Tabi'i, quotes the Prophet ﷺ directly. Al-Albani still grades this wording sahih, and its meaning is that of the sound hadith of 'Ali and al-Husayn, 'The miser is he in whose presence I am mentioned...' (DUR-N208). Al-'Iraqi (book 21550 pid 1045) and al-Sakhawi (p.151) also trace this wording to al-Hasan ibn 'Ali through Qasim ibn Asbagh. A different wording from al-Hasan al-Basri, 'kafa bihi shuhhan', is graded da'if by al-Albani (no. 39 of the same book; Da'if al-Jami' 4187)."
+  },
+  "DUR-N210": {
+   "title": "Shall I not tell you of the stingiest of people? (Abu Dharr)",
+   "source": {
+    "book": 6829,
+    "pid": 94,
+    "ar": "أَلا أخْبركُم بأبخل النَّاس قَالُوا بلَى يَا رَسُول الله قَالَ من ذكرت عِنْده فَلم يصل عَليّ فَذَلِك أبخل النَّاس",
+    "en": "'Shall I not tell you of the most miserly of people?' They said, 'Yes, O Messenger of Allah.' He said, 'Whoever hears me mentioned in his presence and does not send blessings upon me; that is the most miserly of people.'",
+    "cite": "Ibn Abi 'Asim, al-Salat 'ala al-Nabi 29, quoted by Ibn al-Qayyim, Jala' al-Afham"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 930
+     },
+     "quote": "١٦٨٤ - (٢٩) [صحيح لغيره] وعن أبي ذرٍّ"
+    },
+    {
+     "who": "Shu'ayb and 'Abd al-Qadir al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 6829,
+      "pid": 94
+     },
+     "quote": "قَالَ من ذكرت عِنْده فَلم يصل عَليّ فَذَلِك أبخل النَّاس // إِسْنَاده ضَعِيف //"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "The hadith is gharib; its men are those of the Sahih, but among them is an unnamed man I do not know (al-Qawl al-Badi', Dar al-Rayyan ed., p.153)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0902Sakhawi/0902Sakhawi.QawlBadic/0902Sakhawi.QawlBadic.Shamela0001391-ara1"
+     },
+     "quote": "والحديث غريب ورجاله رجال الصحيح لكن فيهم رجل مبهم لا أعرفه"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Both chains from Abu Dharr are weak in themselves. Al-Albani accepts the text because of its supports (also in Fadl al-Salat 37), but he graded the same words from 'Awf ibn Malik da'if (Da'if al-Jami' 1355). The sound hadith of 'Ali, 'The miser is he in whose presence I am mentioned...' (DUR-N208), carries the lesson without the words 'the stingiest of all people'."
+  },
+  "DUR-N211": {
+   "title": "A gathering without the remembrance of Allah and durood is a regret on the Day of Qiyaamah (Abu Hurayra)",
+   "source": {
+    "book": 25794,
+    "pid": 7781,
+    "ar": "مَا قَعَدَ قَوْمٌ مَقْعَدًا لَا يَذْكُرُونَ فِيهِ اللهَ ﷿، وَيُصَلُّونَ عَلَى النَّبِيِّ، إِلَّا كَانَ عَلَيْهِمْ حَسْرَةً يَوْمَ الْقِيَامَةِ، وَإِنْ دَخَلُوا الْجَنَّةَ، لِلثَّوَابِ",
+    "en": "No people sit in a gathering in which they do not remember Allah, the Mighty and Majestic, and send blessings upon the Prophet, but it will be a regret for them on the Day of Resurrection, even if they enter Paradise, because of the reward [they missed].",
+    "cite": "Musnad Ahmad 9965"
+   },
+   "also": [
+    "Sahih Ibn Hibban 591"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih by the standard of al-Bukhari and Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 7781
+     },
+     "quote": "(٣) إسناده صحيح على شرط الشيخين. الأعمش: هو سليمان بن مهران"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Its chain is sahih (al-Sahiha 76)",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 157
+     },
+     "quote": "عن أبي صالح عن أبي هريرة مرفوعا.\nوإسناده صحيح"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "url": "https://islamicurdubooks.com/hadith/hadith-.php?hadith_number=3380&bookid=6"
+     },
+     "quote": "وسنده صحيح وهو يغني عنه"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'a regret for them'; the book says 'a problem for them'. The source adds 'even if they enter Paradise'."
+  },
+  "DUR-N212": {
+   "title": "If He wills He will punish them, and if He wills He will forgive them (Abu Hurayra)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3380"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3380"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3380"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "A sahih hadith; this chain is hasan",
+     "norm": "sahih",
+     "ref": {
+      "book": 1363,
+      "pid": 3060
+     },
+     "quote": "(^١) حديث صحيح، وهذا سند حسن، صالح مولى التوأمة حسن الحديث"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "He answered al-Hakim's 'sahih' with 'Salih is weak'",
+     "norm": "weak",
+     "ref": {
+      "book": 1424,
+      "pid": 1533
+     },
+     "quote": "تعقبه الذهبي في \"التلخيص\" بقوله: صالح ضعيف"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Its chain is weak; the hadith of Musnad Ahmad 9965 suffices in its place",
+     "norm": "weak",
+     "ref": {
+      "url": "https://islamicurdubooks.com/hadith/hadith-.php?hadith_number=3380&bookid=6"
+     },
+     "quote": "إسناده ضعيف سفيان الثوري عنعن فالسند ضعيف"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "al-Tirmidhi graded it hasan only for its supports, because Salih mawla al-Taw'ama is weak (al-Qawl al-Badi', Dar al-Rayyan ed., p.154)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0902Sakhawi/0902Sakhawi.QawlBadic/0902Sakhawi.QawlBadic.Shamela0001391-ara1"
+     },
+     "quote": "وإنما حسنة لشاهده لأنه عنده من رواية صالح مولى التوئمة وهو ضعيف"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Only this clause is disputed. It comes through Salih mawla al-Taw'ama alone; the sound versions (DUR-N211) speak of regret and do not have it. The editor of Ibn al-Qayyim's Jala' al-Afham (book 18124 pid 502) says the hadith is established except for this clause. For the first part of the hadith see DUR-N211, which stays. In the English dataset Zubair Ali Zai has two entries, Da'if and Sahih; his own words on the web page cited are given here."
+  },
+  "DUR-N213": {
+   "title": "They will regret it even if they enter Jannah (Abu Sa'id)",
+   "source": {
+    "book": 10660,
+    "pid": 1291,
+    "ar": "لا يجلسُ قومٌ مجلسا لا يُصلّون فيه على رسول الله ﷺ إلا كان عليهم حسرةً وإن دخَلوا الجنّة لمِا يَرَون من الثواب",
+    "en": "No people sit in a gathering in which they do not send blessings upon the Messenger of Allah ﷺ but it will be a regret for them, even if they enter Paradise, because of the reward they see.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 1470"
+   },
+   "also": [
+    "al-Nasa'i, 'Amal al-Yawm wa al-Layla 409"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 13582
+     },
+     "quote": "[حكم الألباني]\n(صحيح) انظر حديث رقم: ٧٦٢٤ في صحيح الجامع"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "It is a sahih hadith (al-Qawl al-Badi', Dar al-Rayyan ed., p.155)",
+     "norm": "sahih",
+     "ref": {
+      "url": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0902Sakhawi/0902Sakhawi.QawlBadic/0902Sakhawi.QawlBadic.Shamela0001391-ara1"
+     },
+     "quote": "والبغوي في الجعديات وهو حديث صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Ibn al-Jawzi (book 7351 pid 836) rejects only one chain of it, through an unknown narrator, Ahmad al-Saqati. The chain cited here is a different one."
+  },
+  "DUR-N214": {
+   "title": "As if they had stood up from a rotting carcass (Jabir)",
+   "source": {
+    "book": 10660,
+    "pid": 1290,
+    "ar": "ما اجتمعَ قوم ثم تفرَّقوا عن غير ذكر الله وصلاة على النبي ﷺ إلاّ قامُوا على أنتن من جيفة",
+    "en": "No people gather and then part without the remembrance of Allah and blessings upon the Prophet ﷺ but they have risen from something fouler than a carcass.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 1469"
+   },
+   "also": [
+    "al-Nasa'i, 'Amal al-Yawm wa al-Layla 58"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 10443
+     },
+     "quote": "[حكم الألباني]\n(صحيح) انظر حديث رقم: ٥٥٠٦ في صحيح الجامع"
+    },
+    {
+     "who": "al-Sakhawi",
+     "grade": "Its men are those of the Sahih, by the standard of Muslim (al-Qawl al-Badi', Dar al-Rayyan ed., p.155)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0902Sakhawi/0902Sakhawi.QawlBadic/0902Sakhawi.QawlBadic.Shamela0001391-ara1"
+     },
+     "quote": "ورجاله رجال الصحيح على شرط مسلم"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The words in brackets about filth 'which will spoil their minds' are the author's explanation, not part of the hadith."
+  },
+  "DUR-N215": {
+   "title": "You have been hasty, O person performing salaah (Fadala ibn 'Ubayd)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3476"
+   },
+   "also": [
+    "al-Nasa'i 1284",
+    "al-Tirmidhi 3477",
+    "Abu Dawud 1481"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3476"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3476"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3476"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'when you have prayed and sat, then praise Allah...'."
+  },
+  "DUR-N216": {
+   "title": "Begin with praise, then durood, then ask (Ibn Mas'ud)",
+   "source": {
+    "book": 1733,
+    "pid": 10817,
+    "ar": "إِذَا أَرَادَ أَحَدُكُمْ أَنْ يَسْأَلَ، فَلْيَبْدَأْ بِالْمِدْحَةِ، وَالثَّنَاءِ عَلَى اللهِ بِمَا هُوَ أَهْلُهُ، ثُمَّ لْيُصَلِّ عَلَى النَّبِيِّ ﷺ، ثُمَّ لِيَسْأَلْ بَعْدُ فَإِنَّهُ أَجْدَرُ أَنْ يَنْجَحَ",
+    "en": "When one of you wishes to ask [Allah], let him begin by praising and extolling Allah as He deserves, then let him send blessings upon the Prophet ﷺ, then let him ask after that, for that is more likely to succeed.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 8780"
+   },
+   "also": [
+    "al-Tirmidhi 593"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Good because of its supports (al-Sahiha 3204)",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 5429
+     },
+     "quote": "إلا إن كان يريد أنه جيد لشواهده، فهو كما قال"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "It is a good (jayyid) hadith",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 3222
+     },
+     "quote": "حَدِيثُ ابْنِ مَسْعُودٍ، وَهُوَ حَدِيثٌ جَيِّدٌ"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "matches",
+   "note": "This chain is broken: Abu 'Ubayda did not hear from his father Ibn Mas'ud, as al-Haythami and al-Albani both say. They accept the text because of its supports, above all al-Tirmidhi 593, where Ibn Mas'ud himself does this and the Prophet ﷺ tells him 'Ask, you will be given' (al-Tirmidhi: hasan sahih). It is Ibn Mas'ud's own saying, as the book has it."
+  },
+  "DUR-N217": {
+   "title": "All duas are veiled until they begin with praise of Allah and durood ('Abdullah ibn Busr)",
+   "source": {
+    "book": 22669,
+    "pid": 7426,
+    "ar": "الدعاء كله محجوب حتى يكون أوله ثناءً على الله، وصلاةً على النبي ﷺ، ثم يدعوه، فيستجاب الدعاء به",
+    "en": "Every supplication is veiled until it begins with praise of Allah and blessings upon the Prophet ﷺ; then he calls upon Him, and the supplication is answered through it.",
+    "cite": "al-Dhahabi, Siyar A'lam al-Nubala', with his own chain; also from al-Nasa'i through Ibn Bashkuwal"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Its chain is dark (full of unknown men)",
+     "norm": "weak",
+     "ref": {
+      "book": 22669,
+      "pid": 7426
+     },
+     "quote": "إسناده مظلم"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "He uses it as one of the supports for the shorter text 'Every dua is veiled until durood is sent', which he grades hasan by all its routes together",
+     "norm": "supporting",
+     "ref": {
+      "book": 9442,
+      "pid": 2917
+     },
+     "quote": "وخلاصة القول أن الحديث بمجموع هذه الطرق والشواهد لا ينزل عن مرتبة الحسن"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The condition that a dua must begin with the praise of Allah to be answered comes only through this chain. The part about durood is sound from 'Ali (DUR-N218), and praising Allah before a dua is established by DUR-N215 and DUR-N216. The book writes the Companion's name as 'Yusr'; it is Busr."
+  },
+  "DUR-N218": {
+   "title": "Duas are held back until durood is sent ('Ali; similar from 'Umar)",
+   "source": {
+    "book": 28171,
+    "pid": 730,
+    "ar": "كُلُّ دُعَاءٍ مَحْجُوبٌ حَتَّى يُصَلِّيَ عَلَى مُحَمَّدٍ وَآلِ مُحَمَّدٍ ﷺ",
+    "en": "Every supplication is veiled until blessings are sent upon Muhammad and the family of Muhammad ﷺ.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 721 (725 in another edition), from 'Ali"
+   },
+   "also": [
+    "al-Tirmidhi 486 ('Umar)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 926
+     },
+     "quote": "١٦٧٥ - (٢٠) [صحيح لغيره] وعن عليّ"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Its chain is good (jayyid), quoted by al-Arna'ut",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 722
+     },
+     "quote": "وجوَّد إسناده الحافظ العراقي في \"شرحه على الترمذي\""
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its narrators are trustworthy",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 3222
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ فِي الْأَوْسَطِ، وَرِجَالُهُ ثِقَاتٌ"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The sound report cited is a saying of 'Ali: 'Every dua is veiled until durood is sent.' The book has it from 'Umar, with 'suspended between the heavens and the earth' and 'I have been informed'. That version is al-Tirmidhi 486 and Musnad Ishaq ibn Rahwayh; its meaning is the same but its chain is criticised.",
+   "note": "The chain of 'Umar's saying has the unknown narrator Abu Qurra al-Asadi: weak according to al-Arna'ut (book 1363 pid 722) and Zubair Ali Zai. Al-Albani once graded it da'if (Irwa' 432) and later sahih li-ghayrihi (Sahih al-Targhib 1676, book 171 pid 927). Al-Sakhawi (p.222) says such a thing cannot be said from opinion, so it has the standing of the Prophet's own words. The version from 'Ali given as the Prophet's words with 'and his household' is graded da'if by al-Albani (Da'if al-Jami' 3002)."
+  },
+  "DUR-N219": {
+   "title": "Your durood is certainly accepted, and Allah will not accept part and refuse part (Ibn 'Abbas)",
+   "source": null,
+   "gradings": [
+    {
+     "who": "al-Sakhawi",
+     "grade": "al-Baji reported it from Ibn 'Abbas; I have not found its origin (al-Qawl al-Badi', Dar al-Rayyan ed., p.222)",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://raw.githubusercontent.com/OpenITI/0925AH/master/data/0902Sakhawi/0902Sakhawi.QawlBadic/0902Sakhawi.QawlBadic.Shamela0001391-ara1"
+     },
+     "quote": "وخرج الباجي عن ابن عباس رضي الله عنهما مما لم أقف على أصله"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "Al-Sakhawi gives exactly this text and says he could not find its origin. Al-'Iraqi (book 21550 pid 1041) knows similar words only as a saying of Abu al-Darda', without a grade."
+  },
+  "DUR-N220": {
+   "title": "Salaah of need, with its dua ('Abdullah ibn Abi Awfa)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "479"
+   },
+   "also": [
+    "Ibn Majah 1384"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very da'if",
+     "norm": "very_weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "479"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Very da'if",
+     "norm": "very_weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1384"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "479"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Gharib; there is something to be said about its chain, and Fa'id ibn 'Abd al-Rahman is weakened in hadith",
+     "norm": "weak",
+     "ref": {
+      "book": 1363,
+      "pid": 711
+     },
+     "quote": "هذا حَديثٌ غريبٌ، وفي إسْنادِهِ مَقالٌ، فَائِدُ بن عبدِ الرَّحْمنِ يُضَعَّفُ في الحَديثِ"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "The dataset's text of al-Tirmidhi reads 'hasan gharib'; al-Arna'ut's edition, cited here, has only 'gharib'. In both he says there is something to be said about the chain and names the weak narrator."
+  },
+  "DUR-N221": {
+   "title": "'Umar ibn 'Abd al-'Aziz sending a courier from Syria with his salaam",
+   "source": {
+    "book": 10660,
+    "pid": 2835,
+    "ar": "كان عمر بن عبد العزيز يوجه بالبريد قاصدًا إلى المدينة ليقرئ عنه النبي ﷺ السلام",
+    "en": "'Umar ibn 'Abd al-'Aziz used to send the courier especially to Madinah to convey his greeting of peace to the Prophet ﷺ.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 3869"
+   },
+   "gradings": [
+    {
+     "who": "Ibn 'Abd al-Hadi",
+     "grade": "It is not sound from him; there is weakness and a break in its chain (al-Sarim al-Munki, chapter 3)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85_%D8%A7%D9%84%D9%85%D9%86%D9%83%D9%8A_%D9%81%D9%8A_%D8%A7%D9%84%D8%B1%D8%AF_%D8%B9%D9%84%D9%89_%D8%A7%D9%84%D8%B3%D8%A8%D9%83%D9%8A/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB"
+     },
+     "quote": "ليس بصحيح عنه، بل في إسناده عنه ضعيف وانقطاع"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Ibn 'Abd al-Hadi goes through every chain and rejects each one, including this one ('broken and not established': Hatim ibn Wardan never met 'Umar). The best of them only has 'Umar asking a man who was going home to Madinah to pass on his salaam, and he doubts that too. Al-Sakhawi (p.212) quotes the report without a grade."
+  },
+  "DUR-N222": {
+   "title": "The dowry of Hawwa was three durood",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "No source or grading was found in the library (searched for Adam, Hawwa, mahr and durood in all works, including the collections of fabricated hadith). Al-Sakhawi only names the subject in his chapter headings (al-Qawl al-Badi' p.12 and p.42)."
+  },
+  "DUR-N223": {
+   "title": "The man crawling on the Bridge, helped by his durood ('Abd al-Rahman ibn Samura)",
+   "source": {
+    "book": 18124,
+    "pid": 583,
+    "ar": "ورأيت رجلًا من أمتي يزحف على الصراط، ويحبو أحيانًا ويتعلق أحيانًا، فجاءته صلاته عليَّ فأقامته على قدميه وأنقذته",
+    "en": "And I saw a man of my Ummah dragging himself over the Bridge, sometimes crawling and sometimes clinging, and his blessings upon me came to him, stood him on his feet and saved him.",
+    "cite": "Quoted by Ibn al-Qayyim, Jala' al-Afham 484, from Abu Musa al-Madini; also al-Tabarani, al-Mu'jam al-Kabir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very munkar (al-Da'ifa 7129)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 12762,
+      "pid": 11226
+     },
+     "quote": "قلت: منكر جداً. اضطرب فيه الرواة سنداً ومتناً واتفق الحفاظ المتقدمون"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "This hadith is not sound",
+     "norm": "weak",
+     "ref": {
+      "book": 7351,
+      "pid": 694
+     },
+     "quote": "وهذا حديث لا يصح أما الطريق الأول ففيه هلال أَبُو جبلة وهو مجهول"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Two chains, each with a weak narrator",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 2158
+     },
+     "quote": "وَفِي الْآخَرِ خَالِدُ بْنُ عَبْدِ الرَّحْمَنِ الْمَخْزُومِيُّ، وَكِلَاهُمَا ضَعِيفٌ"
+    },
+    {
+     "who": "Abu Musa al-Madini",
+     "grade": "A very good (hasan jiddan) hadith, quoted by Ibn al-Qayyim",
+     "norm": "supporting",
+     "ref": {
+      "book": 18124,
+      "pid": 583
+     },
+     "quote": "وقال: \"هذا حديث حسن جدًا\""
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "Al-Albani answers the later scholars who accepted it. In Da'if al-Jami' 2086 he had graded it da'if."
+  },
+  "DUR-N224": {
+   "title": "Allah's words to Musa: send much durood to be close to Me (Ka'b al-Ahbar)",
+   "source": {
+    "book": 10495,
+    "pid": 1953,
+    "ar": "يا موسى أتريد أن أكون لك أقرب من كلامك إلى لسانك، ومن وساوس قلبك إلى قلبك، ومن روحك إلى بدنك، ومن نور بصرك إلى عينك.\nقال نعم! يا رب قال: فأكثر الصلاة على محمد ﷺ",
+    "en": "'O Musa, do you want Me to be closer to you than your speech is to your tongue, than the whispers of your heart are to your heart, than your soul is to your body, and than the light of your sight is to your eye?' He said, 'Yes, O Lord.' He said, 'Then send many blessings upon Muhammad ﷺ.'",
+    "cite": "Abu Nu'aym, Hilyat al-Awliya' 6/33"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "A report of Ka'b al-Ahbar from earlier scriptures, not from the Prophet ﷺ. Al-Sakhawi (p.136) quotes it from Abu Nu'aym without a grade, and no scholar was found who authenticated it."
+  }
+ },
+ "blocks": {
+  "DUR-0081": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0082": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0083": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N201"
+    ]
+   }
+  ],
+  "DUR-0084": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "DUR-N201"
+    ]
+   }
+  ],
+  "DUR-0085": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "DUR-N202"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "DUR-N201",
+     "DUR-N202",
+     "DUR-N203",
+     "DUR-N204"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "DUR-N205",
+     "DUR-N210"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "DUR-N206",
+     "DUR-N207"
+    ]
+   }
+  ],
+  "DUR-0086": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0087": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "DUR-N208"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "DUR-N209"
+    ]
+   }
+  ],
+  "DUR-0088": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N210"
+    ]
+   }
+  ],
+  "DUR-0089": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0090": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N205"
+    ]
+   }
+  ],
+  "DUR-0091": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "DUR-N205"
+    ]
+   },
+   {
+    "s": "2-4",
+    "drop": "saint_story",
+    "why": "What a later scholar, Maulana Gangohi, told his students. The daily numbers of three hundred and one hundred have no source in the hadith."
+   }
+  ],
+  "DUR-0092": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0093": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "DUR-N211"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "DUR-N212"
+    ]
+   }
+  ],
+  "DUR-0094": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N213"
+    ]
+   }
+  ],
+  "DUR-0095": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N214"
+    ]
+   }
+  ],
+  "DUR-0096": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0097": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N215"
+    ]
+   }
+  ],
+  "DUR-0098": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "note": "The view of the scholars, which rests on the hadith of Fadala before it (DUR-N215)."
+   }
+  ],
+  "DUR-0099": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N216"
+    ]
+   }
+  ],
+  "DUR-0100": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N217"
+    ]
+   }
+  ],
+  "DUR-0101": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N218"
+    ]
+   }
+  ],
+  "DUR-0102": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N219"
+    ]
+   }
+  ],
+  "DUR-0103": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N220"
+    ]
+   }
+  ],
+  "DUR-0104": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N220"
+    ]
+   }
+  ],
+  "DUR-0105": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N220"
+    ]
+   }
+  ],
+  "DUR-0106": [
+   {
+    "s": "all",
+    "drop": "layout",
+    "why": "A line of Arabic poetry, not a verse or a hadith, garbled in the PDF. Its translation is kept in the next block."
+   }
+  ],
+  "DUR-0107": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0108": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0109": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0110": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0111": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "The story of a writer whose hand was struck with illness. Al-Sakhawi (p.252) has it from an unnamed man of Basra, and no scholar authenticated it."
+   }
+  ],
+  "DUR-0112": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "The story of a writer whose hand was struck with illness. Al-Sakhawi (p.252) has it from an unnamed man of Basra, and no scholar authenticated it."
+   }
+  ],
+  "DUR-0113": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "The story of a writer whose hand was struck with illness. Al-Sakhawi (p.252) has it from an unnamed man of Basra, and no scholar authenticated it."
+   }
+  ],
+  "DUR-0114": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "The story of a writer whose hand was struck with illness. Al-Sakhawi (p.252) has it from an unnamed man of Basra, and no scholar authenticated it."
+   }
+  ],
+  "DUR-0115": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of an unnamed person, used to fix a reward. Al-Sakhawi (p.249) quotes a similar dream without authenticating it."
+   }
+  ],
+  "DUR-0116": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of an unnamed person, used to fix a reward. Al-Sakhawi (p.249) quotes a similar dream without authenticating it."
+   }
+  ],
+  "DUR-0117": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of an unnamed person, used to fix a reward. Al-Sakhawi (p.249) quotes a similar dream without authenticating it."
+   }
+  ],
+  "DUR-0118": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of an unnamed person, used to fix a reward. Al-Sakhawi (p.249) quotes a similar dream without authenticating it."
+   }
+  ],
+  "DUR-0119": [
+   {
+    "s": "1",
+    "drop": "saint_story",
+    "why": "The end of the dream."
+   },
+   {
+    "s": "2",
+    "drop": "depends_on_removed",
+    "why": "Explains the forty virtues of the removed dream."
+   }
+  ],
+  "DUR-0120": [
+   {
+    "s": "all",
+    "drop": "depends_on_removed",
+    "why": "Explains the forty virtues of the removed dream."
+   }
+  ],
+  "DUR-0121": [
+   {
+    "s": "all",
+    "drop": "depends_on_removed",
+    "why": "Explains the forty virtues of the removed dream."
+   }
+  ],
+  "DUR-0122": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0123": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0124": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0125": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0126": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0127": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0128": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "One sentence runs through DUR-0128 to DUR-0130. It joins a sound core (Allah commands durood in Qur'an 33:56, and scholars hold it to be obligatory at least once) to a date, Sha'ban 2 AH, that has no authentic source. Al-Sakhawi (p.42) gives 'the second year' as a statement without a reference and 'Sha'ban' as something said without a chain. Ibn al-Qayyim (Jala' al-Afham, book 6829 pid 307) says the verse is known to have come down after the marriage to Zaynab bint Jahsh, which is later."
+   }
+  ],
+  "DUR-0129": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "One sentence runs through DUR-0128 to DUR-0130. It joins a sound core (Allah commands durood in Qur'an 33:56, and scholars hold it to be obligatory at least once) to a date, Sha'ban 2 AH, that has no authentic source. Al-Sakhawi (p.42) gives 'the second year' as a statement without a reference and 'Sha'ban' as something said without a chain. Ibn al-Qayyim (Jala' al-Afham, book 6829 pid 307) says the verse is known to have come down after the marriage to Zaynab bint Jahsh, which is later."
+   }
+  ],
+  "DUR-0130": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "One sentence runs through DUR-0128 to DUR-0130. It joins a sound core (Allah commands durood in Qur'an 33:56, and scholars hold it to be obligatory at least once) to a date, Sha'ban 2 AH, that has no authentic source. Al-Sakhawi (p.42) gives 'the second year' as a statement without a reference and 'Sha'ban' as something said without a chain. Ibn al-Qayyim (Jala' al-Afham, book 6829 pid 307) says the verse is known to have come down after the marriage to Zaynab bint Jahsh, which is later."
+   }
+  ],
+  "DUR-0131": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0132": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0133": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0134": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0135": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0136": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0137": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0138": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0139": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0140": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "note": "'Light upon light' is a figure of speech here for 'much better', not a quotation of a hadith."
+   }
+  ],
+  "DUR-0141": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0142": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0143": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0144": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0145": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0146": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0147": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0148": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0149": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0150": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0151": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0152": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0153": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0154": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0155": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0156": [
+   {
+    "s": "all",
+    "drop": "layout",
+    "why": "A line of Arabic poetry, not a verse or a hadith, garbled in the PDF. Its translation is kept in the next block."
+   }
+  ],
+  "DUR-0157": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "DUR-0158": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0159": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0160": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "DUR-N221"
+    ],
+    "note": "Only introduces the report in the next sentence."
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "DUR-N221"
+    ]
+   }
+  ],
+  "DUR-0161": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0162": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream about Imam al-Shafi'i after his death. Al-Sakhawi (p.249-250) quotes several versions of it, none of them authenticated."
+   }
+  ],
+  "DUR-0163": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "The wording of durood given in the removed dream. It is Imam al-Shafi'i's own wording from his book al-Risala, not a hadith."
+   }
+  ],
+  "DUR-0164": [
+   {
+    "s": "all",
+    "drop": "depends_on_removed",
+    "why": "The translation of the durood given in the removed dream."
+   }
+  ],
+  "DUR-0165": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0166": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream on a sinking boat, told by a later saint. Al-Sakhawi (p.218) quotes it from al-Fakihani without authenticating it."
+   }
+  ],
+  "DUR-0167": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "The durood taught in the removed dream, not a hadith."
+   }
+  ],
+  "DUR-0168": [
+   {
+    "s": "all",
+    "drop": "depends_on_removed",
+    "why": "The translation of the durood taught in the removed dream."
+   }
+  ],
+  "DUR-0169": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0170": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later person, used as proof of a reward. No recognised scholar authenticated it."
+   }
+  ],
+  "DUR-0171": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0172": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A wonder told of an unnamed girl and a shaykh, without a source."
+   }
+  ],
+  "DUR-0173": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0174": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later person, used as proof of a reward. No recognised scholar authenticated it."
+   }
+  ],
+  "DUR-0175": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0176": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later person, used as proof of a reward. No recognised scholar authenticated it."
+   }
+  ],
+  "DUR-0177": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0178": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later person, used as proof of a reward. No recognised scholar authenticated it."
+   }
+  ],
+  "DUR-0179": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0180": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N222"
+    ]
+   }
+  ],
+  "DUR-0181": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0182": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later person, used as proof of a reward. No recognised scholar authenticated it."
+   }
+  ],
+  "DUR-0183": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0184": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later person, used as proof of a reward. No recognised scholar authenticated it."
+   }
+  ],
+  "DUR-0185": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0186": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later person, used as proof of a reward. No recognised scholar authenticated it."
+   }
+  ],
+  "DUR-0187": [
+   {
+    "s": "all",
+    "drop": "depends_on_removed",
+    "why": "The lesson drawn from the removed dream of the ugly figure. 'The best way of forgiveness' and 'the greatest medicine' rest on it."
+   }
+  ],
+  "DUR-0188": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0189": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N223"
+    ]
+   }
+  ],
+  "DUR-0190": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0191": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later person, used as proof of a reward. No recognised scholar authenticated it."
+   }
+  ],
+  "DUR-0192": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0193": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later person, used as proof of a reward. No recognised scholar authenticated it."
+   }
+  ],
+  "DUR-0194": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0195": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later person, used as proof of a reward. No recognised scholar authenticated it."
+   }
+  ],
+  "DUR-0196": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0197": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "DUR-N224"
+    ]
+   }
+  ],
+  "DUR-0198": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0199": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A story about an unnamed dying man, with a promise about the pangs of death that has no source."
+   }
+  ],
+  "DUR-0200": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "DUR-0201": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A dream of a later saint at the grave of the Prophet ﷺ. Al-Sakhawi (p.165) quotes it without authenticating it."
+   }
+  ]
+ }
+}

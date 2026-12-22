@@ -1,0 +1,1993 @@
+{
+ "batch": "QUR1",
+ "narrations": {
+  "QUR-N101": {
+   "title": "Ikrimah ibn Abi Jahl and the mushaf",
+   "source": {
+    "book": 2266,
+    "pid": 5419,
+    "ar": "كَانَ عِكْرِمَةُ بْنُ أَبِي جَهْلٍ يَأْخُذُ الْمُصْحَفَ فَيَضَعُهُ عَلَى وَجْهِهِ وَيَبْكِي وَيَقُولُ: «كَلَامُ رَبِّي كِتَابُ رَبِّي",
+    "en": "Ikrimah ibn Abi Jahl used to take the mushaf, place it on his face, weep and say: 'The speech of my Lord, the Book of my Lord.'",
+    "cite": "al-Hakim, al-Mustadrak 5062"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Mursal (broken chain)",
+     "norm": "weak",
+     "ref": {
+      "book": 2266,
+      "pid": 5419
+     },
+     "quote": "كَلَامُ رَبِّي كِتَابُ رَبِّي» ٥٠٦٢ - مرسل"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Isnad broken: Ibn Abi Mulaykah did not meet Ikrimah",
+     "norm": "weak",
+     "ref": {
+      "book": 21795,
+      "pid": 4658
+     },
+     "quote": "إسناده منقطع ابن أبي ملكية لم يدرك عكرمة"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The reported act is that he placed the mushaf on his face and wept. The book's version, that he fell unconscious whenever he opened it, was not found in any source in the library. No grading that accepts the report was seen."
+  },
+  "QUR-N102": {
+   "title": "Repeating one verse all night (Abu Dharr)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "1350"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1350"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1350"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1350"
+     }
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Sound isnad",
+     "norm": "sahih",
+     "ref": {
+      "book": 21550,
+      "pid": 923
+     },
+     "quote": "أخرجه النَّسَائِيّ وَابْن مَاجَه بِسَنَد صَحِيح"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 888
+     },
+     "quote": "٨٧٩ - صحيح"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 333,
+      "pid": 9748
+     },
+     "quote": "حسن؛ قدامة وجسرة صدوقان"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Sunan al-Nasa'i 1010",
+    "al-Hakim, al-Mustadrak 879"
+   ],
+   "fidelity": "matches",
+   "fidelity_note": "The book prints only \"v: 118\". The verse is Surah al-Ma'idah 5:118.",
+   "note": "Al-Albani calls a longer version of this story munkar (al-Da'ifah 6037, book 12762, pids 8853 to 8861), because of details that the book does not quote, and he doubts its narrator Jasrah. He separates the short text from it: he grades it hasan in Ibn Majah and sahih in Mishkat al-Masabih 1205, and in al-Da'ifah he says it may be sahih through a report of Abu Sa'id. 'A'ishah also reports that the Prophet stood a night in prayer with one verse (Sunan al-Tirmidhi 448, al-Albani: sahih isnad). Only the hadith of Abu Dharr names the verse."
+  },
+  "QUR-N103": {
+   "title": "The best of you learn and teach the Qur'an ('Uthman)",
+   "source": {
+    "coll": "bukhari",
+    "num": "5027"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "QUR-N104": {
+   "title": "Thinking another was given something better than the Qur'an",
+   "source": {
+    "book": 12872,
+    "pid": 288,
+    "ar": "وَمَنْ قَرَأَ الْقُرْآنَ فَرَأَى أَنَّ أَحَدًا أُعْطِيَ أَفْضَلَ مِمَّا أُعْطِيَ، فَقَدْ عَظَّمَ مَا صَغَّرَ اللَّهُ، وَصَغَّرَ مَا عَظَّمَ اللَّهُ",
+    "en": "Whoever recites the Qur'an and then thinks that anyone has been given something better than what he was given has magnified what Allah made small and belittled what Allah made great.",
+    "cite": "Muhammad ibn Nasr al-Marwazi, Qiyam al-Layl (abridged), p. 175"
+   },
+   "gradings": [
+    {
+     "who": "al-'Iraqi",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 881
+     },
+     "quote": "أخرجه الطَّبَرَانِيّ من حَدِيث عبد الله بن عمر بِسَنَد ضَعِيف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Very weak (the wording of Raja' al-Ghanawi)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 1663,
+      "pid": 5403
+     },
+     "quote": "فظن أن أحدا أعطي أفضل مما أعطي فقد غمط أعظم النعم (تخ هب) عن رجاء الغنوي مرسلا. _________ (ضعيف جدا"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "The book quotes the wording of a Successor, Sa'id ibn Sulaym (which it prints as \"Sa'eed ibn Salim\"), so it has no Companion in the chain. That wording was not found in the library. The same meaning comes through 'Abd Allah ibn 'Amr and Raja' al-Ghanawi, and every route found is graded weak or very weak. Al-'Iraqi also says of the routes through 'Abd Allah ibn 'Amr, Jabir and al-Bara' that all are weak (book 21550, pid 3880)."
+  },
+  "QUR-N105": {
+   "title": "The Qur'an and the knowledge of prophethood",
+   "source": {
+    "book": 2266,
+    "pid": 2079,
+    "ar": "مَنْ قَرَأَ الْقُرْآنَ فَقَدِ اسْتَدَرَجَ النُّبُوَّةَ بَيْنَ جَنْبَيْهِ غَيْرَ أَنَّهُ لَا يُوحَى إِلَيْهِ",
+    "en": "Whoever recites the Qur'an has gathered prophethood between his two sides, except that no revelation is sent to him.",
+    "cite": "al-Hakim, al-Mustadrak"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 428
+     },
+     "quote": "[ضعيف] وعن عبد الله بن عمروٍ ﵄؛ أن رسول الله ﷺ قال: \"من قرأ القرآن فقد استدرج النبوة بين جنبيه"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Agreed with al-Hakim that its isnad is sound, as reported by al-Albani, who disagrees",
+     "norm": "sahih",
+     "ref": {
+      "book": 12762,
+      "pid": 7036
+     },
+     "quote": "صحيح الإسناد\"! ووافقه الذهبي"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Ibn Hajar is quoted as saying that attributing it to the Prophet is a defect (book 1424, pid 1718). The source says \"between his two sides\", not \"in his forehead\" as the book has it."
+  },
+  "QUR-N106": {
+   "title": "Shade of the Throne for those who learnt the Qur'an when young",
+   "source": {
+    "book": 10660,
+    "pid": 852,
+    "ar": "سبعَةٌ يُظِلُهم اللهُ تحتَ ظِله يوم لا ظل إلاَّ ظِلُّه: إمامٌ مُقسِطٌ، ورجلٌ لَقِيَتْه امرأةٌ ذاتُ جمال ومَنْصب فعرضَتْ نَفْسَها عليه فقال: إنّي أخافُ الله ربَّ العالميْن، ورَجل قَلْبُه معلَّق بالمساجد، ورجل تعلَّم القُرْآن في صغَره فهُو يَتْلُوه في كِبرَه",
+    "en": "Seven will be shaded by Allah under His shade on the day when there is no shade but His: a just leader; a man whom a woman of beauty and rank met and offered herself to, and he said: 'I fear Allah, the Lord of the worlds'; a man whose heart is attached to the mosques; and a man who learnt the Qur'an when he was young and recites it when he is old.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 773"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Munkar with this wording",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 8468
+     },
+     "quote": "منكر بهذا السياق. أخرجه البيهقي في \" الشعب \""
+    }
+   ],
+   "verdict": "weak",
+   "note": "This is the nearest text found. It covers only the person who learnt the Qur'an in childhood. No source was found for shade being promised to those who teach the Qur'an to children. The well-known sound hadith of the seven (al-Bukhari and Muslim) does not mention either group."
+  },
+  "QUR-N107": {
+   "title": "Too busy with the Qur'an to ask (Abu Sa'id)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2926"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2926"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2926"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2926"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 2687
+     },
+     "quote": "حسن لغيره، وهذا إسناد ضعيف، عطية"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "In Da'if al-Targhib 860 al-Albani calls it very weak."
+  },
+  "QUR-N108": {
+   "title": "Two verses are better than two she-camels ('Uqbah ibn 'Amir)",
+   "source": {
+    "coll": "muslim",
+    "num": "1873"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source also mentions three verses being better than three she-camels, and says \"every day\". The book leaves these out."
+  },
+  "QUR-N109": {
+   "title": "The people of the Suffah were poor",
+   "source": {
+    "coll": "bukhari",
+    "num": "3581"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Supports the statement that the people of the Suffah were poor. The rest of the paragraph is the author's description."
+  },
+  "QUR-N110": {
+   "title": "The skilled reciter and the one who struggles ('A'ishah)",
+   "source": {
+    "coll": "muslim",
+    "num": "1862"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih al-Bukhari 4937"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"falters in it and finds it hard\". The words \"and has to work hard to learn it\" are the book's explanation, close to the wording of al-Bukhari 4937."
+  },
+  "QUR-N111": {
+   "title": "Those who long to memorise but cannot (Mu'adh ibn Jabal)",
+   "source": {
+    "book": 10660,
+    "pid": 1534,
+    "ar": "ومَن كان حريصًا عليه ولا يستطيعُه، ولا يدَعُه بعثه الله يوم القيامة مع أشراف أهله",
+    "en": "And whoever is eager for it, is not able to do it and does not give it up, Allah will raise him on the Day of Resurrection with the noblest of its people.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman (hadith before no. 1838)"
+   },
+   "gradings": [
+    {
+     "who": "Ibn Hajar",
+     "grade": "Weak: its narrator Suwayd ibn 'Abd al-'Aziz is weak in hadith",
+     "norm": "weak",
+     "ref": {
+      "book": 22804,
+      "pid": 4726
+     },
+     "quote": "هَذَا إِسْنَادٌ مُتَّصِلٌ لَكِنْ سُوَيْدُ بْنُ عَبْدِ الْعَزِيزِ ضَعِيفُ الْحَدِيثِ"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Rejected: its narrator Suwayd ibn 'Abd al-'Aziz is abandoned",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 2139
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ، وَفِيهِ سُوَيْدُ بْنُ عَبْدِ الْعَزِيزِ، وَهُوَ مَتْرُوكٌ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The book gives no source. This is the nearest text found. The first sentence of the paragraph, on the double reward, rests on the sound hadith of 'A'ishah and stays."
+  },
+  "QUR-N112": {
+   "title": "Envy only of two persons (Ibn 'Umar)",
+   "source": {
+    "coll": "bukhari",
+    "num": "7529"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 815a"
+   ],
+   "fidelity": "matches",
+   "fidelity_note": "The published translation renders hasad here as wishing to be like someone. This is the first of the two explanations given in the book."
+  },
+  "QUR-N113": {
+   "title": "Do not be jealous of one another",
+   "source": {
+    "coll": "bukhari",
+    "num": "6064"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "fidelity_note": "Supports the statement that jealousy is forbidden in the hadith."
+  },
+  "QUR-N114": {
+   "title": "The citron, the date, the basil and the colocynth (Abu Musa)",
+   "source": {
+    "coll": "bukhari",
+    "num": "5427"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 797a"
+   ],
+   "fidelity": "matches",
+   "fidelity_note": "The book gives the two hypocrites in the opposite order."
+  },
+  "QUR-N115": {
+   "title": "Honour and disgrace through the Qur'an ('Umar)",
+   "source": {
+    "coll": "muslim",
+    "num": "1897"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "fidelity_note": "The source has a longer story. The book gives only the Prophet's words that 'Umar quoted."
+  },
+  "QUR-N116": {
+   "title": "Angels pray for one reciter and curse another",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched Arabic (\"إن العبد ليفتتح سورة فتصلي عليه الملائكة حتى يفرغ منها\", \"رب تال للقرآن والقرآن يلعنه\") in all 87 works. No chain or grading found. The book gives it only as something \"some Ulama have mentioned\". It says what angels do, so it needs an authentic narration."
+  },
+  "QUR-N117": {
+   "title": "Three things under the Throne ('Abd al-Rahman ibn 'Awf)",
+   "source": {
+    "book": 12872,
+    "pid": 285,
+    "ar": "ثَلَاثَةٌ تَحْتَ الْعَرْشِ يَوْمَ الْقِيَامَةِ؛ الرَّحِمُ تُنَادِي: أَلَا مَنْ وَصَلَنِي فَوَصَلَهُ اللَّهُ وَمَنْ قَطَعَنِي قَطَعَهُ اللَّهُ، وَالْقُرْآنُ يُحَاجُّ النَّاسَ يَوْمَ الْقِيَامَةِ، وَالْأَمَانَةُ",
+    "en": "Three things will be beneath the Throne on the Day of Resurrection: kinship, which will call out: 'Whoever kept me, Allah has kept him, and whoever cut me off, Allah has cut him off'; the Qur'an, which will argue with people on the Day of Resurrection; and trust.",
+    "cite": "Muhammad ibn Nasr al-Marwazi, Qiyam al-Layl (abridged), p. 173"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 1975
+     },
+     "quote": "ضعيف أخرجه العقيلي في \" الضعفاء \" (ص ٣٦٦) وحميد بن زنجويه"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 2572
+     },
+     "quote": "عن عبد الرحمن بن عوف. _________ (ضعيف)"
+    }
+   ],
+   "verdict": "weak",
+   "also": [
+    "al-Baghawi, Sharh al-Sunnah 3433"
+   ],
+   "note": "Al-Albani also quotes al-'Uqayli: its isnad is not sound; kinship and trust are reported through other good chains in different wordings, but the part about the Qur'an is not preserved (book 12762, pid 1976)."
+  },
+  "QUR-N118": {
+   "title": "Recite and ascend ('Abd Allah ibn 'Amr)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2914"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2914"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2914"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2914"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1464"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Weak, of the added words \"recite in the slow manner as you had been reciting in the world\": 'Asim's narration from Zirr has weakness in it",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 36833
+     },
+     "quote": "ضعيف؛ رواية عاصم عن زر فيها ضعف"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih, but without those added words (Abu Sa'id or Abu Hurayrah)",
+     "norm": "supporting",
+     "ref": {
+      "book": 333,
+      "pid": 36832
+     },
+     "quote": "اقرأ وارقه (فإن) (^١) منزلك عند آخر آية تقرأها (^٢). _________ (^١) في [ك]: (قال). (^٢) صحيح"
+    }
+   ],
+   "verdict": "disputed",
+   "also": [
+    "Sunan Abi Dawud 1464"
+   ],
+   "note": "One objection decides this. Four scholars accept the hadith. Al-Shathri accepts most of it: he grades \"Recite and ascend, for your place is at the last verse you recite\" sahih by another route (book 333, pid 36832), and see Sunan Ibn Majah 3780 (al-Albani: sahih). But he singles out the words \"recite in the slow manner as you had been reciting in the world\" as an addition and grades it weak (pids 36833 and 36834). Those words were found in only two routes, and each has a critic: this one, through 'Asim from Zirr, and one from Abu Hurayrah through Sharik (al-Tabarani, al-Awsat), which al-Haythami weakens and whose chain al-Albani also calls weak, though he accepts the text (al-Sahihah 2829). The report of Buraydah says instead \"whether he recites fast or slowly\". The book's sentence contains the words and cannot be cut."
+  },
+  "QUR-N119": {
+   "title": "Remembering or forgetting the Qur'an in the Hereafter",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "The book cites only Mulla 'Ali al-Qari. Searched Arabic wording on remembering or forgetting the Qur'an in the Hereafter in all 87 works. No matching text or grading found."
+  },
+  "QUR-N120": {
+   "title": "One who dies while memorising is counted among the huffaz",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched \"من قرأ القرآن ومات قبل أن يستظهره أتاه ملك فعلمه في قبره\" and \"من مات وهو يتعلم القرآن بعثه الله مع الحفظة\" in all 87 works. No matching text or grading found. The nearest text is QUR-N111, which is weak."
+  },
+  "QUR-N121": {
+   "title": "Ten rewards for each letter (Ibn Mas'ud)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2910"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih gharib",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2910"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2910"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2910"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan isnad",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 2675
+     },
+     "quote": "إسناده حسن. الضحاك بن عثمان صدوق حسن الحديث"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Al-Bukhari said of this chain \"I do not know whether he preserved it or not\", which is a doubt and not a grading. Al-Albani quotes it, answers it and calls the isnad good (al-Sahihah 3327, book 9442, pids 5779 to 5781). The same text is also sound as Ibn Mas'ud's own words: al-Shathri grades it sahih (book 333, pid 36686). The chain he calls weak (pid 36688) is a different one, through 'Ata' ibn al-Sa'ib."
+  },
+  "QUR-N122": {
+   "title": "The letters of bismillah ('Awf ibn Malik)",
+   "source": {
+    "book": 10660,
+    "pid": 1528,
+    "ar": "مَن قرأ حرفَا من القرآن كتب الله له حسنة، لا أقول بسم الله، ولكن باء وسين وميم ولا أقول: الم ولكن الألف واللام والميم",
+    "en": "Whoever recites a letter of the Qur'an, Allah writes for him one good deed. I do not say 'bismillah', but ba', sin and mim; and I do not say 'alif lam mim', but alif, lam and mim.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman (hadith before no. 1831)"
+   },
+   "gradings": [
+    {
+     "who": "al-Haythami",
+     "grade": "Rejected: its narrator Musa ibn 'Ubaydah al-Rabadhi is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 2142
+     },
+     "quote": "وَفِيهِ مُوسَى بْنُ عُبَيْدَةَ الرَّبَذِيُّ وَهُوَ ضَعِيفٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Its narrator Musa ibn 'Ubaydah al-Rabadhi is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 9442,
+      "pid": 5780
+     },
+     "quote": "وخالفه موسى بن عبيدة فقال: حدثنا محمد بن كعب عن عوف بن مالك الأشجعي مرفوعاً به نحوه. أخرجه ابن أبي شيبة في \"المصنف \" (١٠/٤٦١/٩٩٨٢) ، والطبراني في \"المعجم الأوسط \" (١/٢١٣- ٢١٤) . وموسى هذا: هو الربذي؛ ضعيف"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Weak: Musa ibn 'Ubaydah is weak (the same hadith, without the words about bismillah)",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 36687
+     },
+     "quote": "ضعيف؛ موسى ضعيف"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Al-Bayhaqi himself says \"if its isnad is sound\". The sound hadith of Ibn Mas'ud (QUR-N121) proves the reward for each letter with the example of alif lam mim, not bismillah."
+  },
+  "QUR-N123": {
+   "title": "A crown for the parents, brighter than the sun (Mu'adh al-Juhani)",
+   "source": {
+    "coll": "abudawud",
+    "num": "1453"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1453"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1453"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1453"
+     }
+    }
+   ],
+   "verdict": "weak",
+   "note": "In Musnad Ahmad al-Arna'ut accepts another part of the longer report but expressly leaves out this part (book 25794, pid 11947). Al-Albani answers those who strengthen it with the report about the parents' garments: the garments are not the crown (al-Sahihah, book 9442, pid 5171)."
+  },
+  "QUR-N124": {
+   "title": "A crown of light for the reciter, fine clothing for the parents (Buraydah)",
+   "source": {
+    "book": 2266,
+    "pid": 2138,
+    "ar": "مَنْ قَرَأَ الْقُرْآنَ وَتَعَلَّمَهُ وَعَمِلَ بِهِ أُلْبِسَ يَوْمَ الْقِيَامَةِ تَاجًا مِنْ نُورٍ ضَوْءُهُ مِثْلُ ضَوْءِ الشَّمْسِ، وَيُكْسَى وَالِدَيْهِ حُلَّتَانِ لَا يَقُومُ بِهِمَا الدُّنْيَا فَيَقُولَانِ: بِمَا كُسِينَا؟ فَيُقَالُ: بِأَخْذِ وَلَدِكُمَا الْقُرْآنَ",
+    "en": "Whoever recites the Qur'an, learns it and acts upon it will be made to wear, on the Day of Resurrection, a crown of light whose brightness is like the light of the sun. His parents will be clothed in two garments which the whole world could not equal. They will say: 'Why have we been given this clothing?' It will be said: 'Because your child took up the Qur'an.'",
+    "cite": "al-Hakim, al-Mustadrak 2086"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 798
+     },
+     "quote": "[حسن لغيره] وعن بُريدة ﵁ قال: قال رسول الله ﷺ: \"من قرأَ القرآنَ وتعلَّمه وعملَ به؛ أُلبسَ والداه يومَ القيامةِ تاجاً من نورٍ"
+    },
+    {
+     "who": "Ibn Kathir",
+     "grade": "Hasan isnad",
+     "norm": "hasan",
+     "ref": {
+      "book": 8473,
+      "pid": 201
+     },
+     "quote": "وهذا إسناد حسن"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Hasan isnad",
+     "norm": "hasan",
+     "ref": {
+      "book": 22804,
+      "pid": 4708
+     },
+     "quote": "هَذَا إِسْنَادٌ (حَسَنٌ"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Hasan isnad",
+     "norm": "hasan",
+     "ref": {
+      "book": 21795,
+      "pid": 4710
+     },
+     "quote": "إسناده حسن من أجل بشير بن المهاجر"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Agreed with al-Hakim that it is sahih, as reported by al-Albani",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 4517
+     },
+     "quote": "من قرأ القرآن وتعلمه.. \" (١ / ٥٦٧ - ٥٦٨) وصححاه"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Weak, because Bashir ibn al-Muhajir is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 36821
+     },
+     "quote": "ضعيف؛ لضعف بشير بن المهاجر"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak isnad (Sunan Abi Dawud edition, on this very report in al-Hakim)",
+     "norm": "weak",
+     "ref": {
+      "book": 117359,
+      "pid": 1205
+     },
+     "quote": "وفي الباب عن عبد الله بن بريدة عن أبيه، عند الحاكم ١/ ٥٦٨، وإسناده ضعيف فيه بشير بن المهاجر"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad hasan when supported by other reports (Musnad Ahmad edition)",
+     "norm": "supporting",
+     "ref": {
+      "book": 25794,
+      "pid": 19089
+     },
+     "quote": "إسناده حسن في المتابعات والشواهد من أجل بشير بن المهاجر الغَنَوي"
+    }
+   ],
+   "verdict": "disputed",
+   "also": [
+    "Musnad Ahmad 22950",
+    "Sunan al-Darimi 3434"
+   ],
+   "note": "Many accept it, but al-Shathri rejects it and accepts it nowhere else that was found. Al-Arna'ut differs between his editions: weak in Sunan Abi Dawud, usable only with support in Musnad Ahmad, where he says that parts of the longer report are sound through other reports. The only other route found for the parents' garments is from Abu Hurayrah (al-Sahihah 2829). Al-Albani calls its chain weak and leans on this report of Buraydah to accept it, and al-Haythami weakens it. So no route was found that nobody rejects. In the print of Sahih al-Targhib 1434 the parents wear the crown; in both editions of the Mustadrak the reciter wears it, as in the book. The sound part is a crown for the reciter alone: Sunan al-Tirmidhi 2915 (al-Albani: hasan; al-Arna'ut: sahih)."
+  },
+  "QUR-N125": {
+   "title": "The Qur'an in a skin thrown into the fire ('Uqbah ibn 'Amir)",
+   "source": {
+    "book": 25794,
+    "pid": 13926,
+    "ar": "لَوْ أَنَّ الْقُرْآنَ فِي إِهَابٍ، ثُمَّ أُلْقِيَ فِي النَّارِ، مَا احْتَرَقَ",
+    "en": "If the Qur'an were in a skin and it was then thrown into the fire, it would not burn.",
+    "cite": "Musnad Ahmad 17409"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan isnad",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 6330
+     },
+     "quote": "وهذا إسناد حسن، رجاله ثقات؛ على ضعف في مشرح بن هاعان"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak isnad, with a second defect",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 13926
+     },
+     "quote": "إسناده ضعيف لسوء حفظ ابن لهيعة"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 21795,
+      "pid": 4615
+     },
+     "quote": "إسناده ضعيف لضعف ابن لهيعة"
+    }
+   ],
+   "verdict": "disputed",
+   "also": [
+    "Sunan al-Darimi 3353"
+   ]
+  },
+  "QUR-N126": {
+   "title": "The fire will not touch it",
+   "source": {
+    "book": 1733,
+    "pid": 7204,
+    "ar": "لَوْ كَانَ الْقُرْآنُ فِي إِهَابٍ، مَا مَسَّتْهُ النَّارُ",
+    "en": "If the Qur'an were in a skin, the fire would not touch it.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 5901"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Worthless isnad: a narrator was accused of forgery",
+     "norm": "very_weak",
+     "ref": {
+      "book": 25794,
+      "pid": 13895
+     },
+     "quote": "وإسناده تالف، فيه عبد الوهاب بن الضحاك، وقد اتهم بالوضع"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Weak isnad (the route of 'Ismah ibn Malik)",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 883
+     },
+     "quote": "من حَدِيث عصمَة بن مَالك بِإِسْنَاد ضَعِيف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan (the wording \"the fire would not consume it\", from 'Uqbah and 'Ismah)",
+     "norm": "hasan",
+     "ref": {
+      "book": 21659,
+      "pid": 9413
+     },
+     "quote": "[حكم الألباني] (حسن)"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "QUR-N127": {
+   "title": "Allah will not punish a heart that holds the Qur'an (saying of Abu Umamah)",
+   "source": {
+    "book": 21795,
+    "pid": 4624,
+    "ar": "اقْرَءُوا الْقُرْآنَ وَلَا تغُرَّنَّكُمْ هَذِهِ الْمَصَاحِفُ الْمُعَلَّقَةُ، فَإِنَّ اللَّهَ لَنْ يُعَذِّبَ قَلْبًا وَعَى الْقُرْآنَ",
+    "en": "Recite the Qur'an, and do not be deceived by these mushafs that hang on the walls, for Allah will not punish a heart that has taken in the Qur'an.",
+    "cite": "Sunan al-Darimi 3362"
+   },
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Sahih isnad",
+     "norm": "sahih",
+     "ref": {
+      "book": 21795,
+      "pid": 4624
+     },
+     "quote": "وَعَى الْقُرْآنَ» [تعليق المحقق] إسناده صحيح"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 333,
+      "pid": 36860
+     },
+     "quote": "حسن؛ سليمان بن شرحبيل صدوق"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The source says \"Recite the Qur'an, and do not be deceived by these hanging mushafs\". The book has \"Learn the Qur'an by heart\" and leaves out the warning about the mushafs. These are the Companion's own words, not the Prophet's.",
+   "note": "Sound only as the words of Abu Umamah. Al-Albani grades the version attributed to the Prophet very weak (al-Da'ifah 2865). Husayn Salim Asad and al-Shathri each criticise a second chain of the Companion's saying (book 21795, pid 4625, and book 333, pid 42841), but both accept the text through the chains cited here. The book calls it \"the hadith of Hadrat Abu Ummamah\" without saying whose words they are. The sentence is removed all the same, because it is used to prove the explanation of a removed hadith (QUR-N125)."
+  },
+  "QUR-N128": {
+   "title": "Interceding for ten of one's family ('Ali)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2905"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very Daif",
+     "norm": "very_weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2905"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Very Daif",
+     "norm": "very_weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "216"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2905"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Gharib; it does not have a sound isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 1363,
+      "pid": 2670
+     },
+     "quote": "هذا حديثٌ غريبٌ لا نعرفُه إلَّا من هذا الوجه. وليس له إسنادٌ صحيحٌ"
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "QUR-N129": {
+   "title": "The open and the tied bag of musk (Abu Hurayrah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2876"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2876"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "217"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2876"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 2651
+     },
+     "quote": "هذا حديثٌ حسنٌ"
+    }
+   ],
+   "verdict": "disputed",
+   "also": [
+    "Sunan Ibn Majah 217"
+   ]
+  },
+  "QUR-N130": {
+   "title": "A heart without the Qur'an is like a ruined house (Ibn 'Abbas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2913"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2913"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2913"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak isnad",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 1421
+     },
+     "quote": "إسناده ضعيف لضعف قابوس"
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2913"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Hasan isnad",
+     "norm": "hasan",
+     "ref": {
+      "book": 21795,
+      "pid": 4611
+     },
+     "quote": "كَالْبَيْتِ الْخَرِبِ» [تعليق المحقق] إسناده حسن"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Al-Arna'ut adds that al-Dhahabi weakened it because of Qabus. A similar sentence is reported as Ibn Mas'ud's own words (al-Darimi 3350), but the book quotes it as the Prophet's."
+  },
+  "QUR-N131": {
+   "title": "The house in which the Qur'an is recited (saying of Abu Hurayrah)",
+   "source": {
+    "book": 21795,
+    "pid": 4614,
+    "ar": "إِنَّ الْبَيْتَ لَيَتَّسِعُ عَلَى أَهْلِهِ وَتَحْضُرُهُ الْمَلَائِكَةُ وَتَهْجُرُهُ الشَّيَاطِينُ، وَيَكْثُرُ خَيْرُهُ أَنْ يُقْرَأَ فِيهِ الْقُرْآنُ، وَإِنَّ الْبَيْتَ لَيَضِيقُ عَلَى أَهْلِهِ وَتَهْجُرُهُ الْمَلَائِكَةُ، وَتَحْضُرُهُ الشَّيَاطِينُ، وَيَقِلُّ خَيْرُهُ أَنْ لَا يُقْرَأَ فِيهِ الْقُرْآنُ",
+    "en": "A house becomes spacious for its people, the angels attend it, the devils abandon it and its good increases, when the Qur'an is recited in it. And a house becomes cramped for its people, the angels abandon it, the devils attend it and its good grows less, when the Qur'an is not recited in it.",
+    "cite": "Sunan al-Darimi 3352"
+   },
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Sahih isnad, as the words of Abu Hurayrah",
+     "norm": "sahih",
+     "ref": {
+      "book": 21795,
+      "pid": 4614
+     },
+     "quote": "إسناده صحيح وهو موقوف على أبي هريرة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The source says the house \"becomes spacious for its people\". The book has \"its household members increase\". These are Abu Hurayrah's own words, as the book itself says, not a hadith of the Prophet.",
+   "note": "Al-Albani grades a version attributed to the Prophet weak (al-Da'ifah 4695). Al-Shathri calls a second chain of the Companion's saying, through Thabit, broken (book 333, pid 36798). Neither is the chain cited here."
+  },
+  "QUR-N132": {
+   "title": "The emptiest house (Ibn Mas'ud)",
+   "source": {
+    "book": 1424,
+    "pid": 1768,
+    "ar": "إِنَّ أصفَرَ البيوت بيتٌ ليس فيه من كتاب الله شيء",
+    "en": "The emptiest of houses is a house in which there is nothing of the Book of Allah.",
+    "cite": "al-Hakim, al-Mustadrak 2106"
+   },
+   "gradings": [
+    {
+     "who": "al-Daraqutni",
+     "grade": "Correct only as the words of Ibn Mas'ud, not of the Prophet (quoted by the editors of the Mustadrak)",
+     "norm": "weak",
+     "ref": {
+      "book": 1424,
+      "pid": 1768
+     },
+     "quote": "اختُلف في رفعه ووقفه، والصواب الوقف كما قال الدارقطني في \"العلل\""
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih as the words of Ibn Mas'ud: \"The house in which the Qur'an is not recited is like a ruined house with no one living in it\"",
+     "norm": "supporting",
+     "ref": {
+      "book": 333,
+      "pid": 36793
+     },
+     "quote": "كمثل البيت الخرب الذي لا عامر له (^٣). _________ (^١) في [جـ]: زيادة (وحفص). (^٢) في [أ]: (الأخوس). (^٣) صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi as the words of Ibn Mas'ud only",
+     "norm": "supporting",
+     "ref": {
+      "book": 171,
+      "pid": 802
+     },
+     "quote": "[حسن لغيره موقوف] وعن عبد الله بن مسعود"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Rejected because the book says the Prophet said it. Scholars accept the text only as Ibn Mas'ud's own words, and the sentence cannot be reworded. The editors of the Mustadrak think a Companion would not say this from his own opinion, but they too say the correct version stops at Ibn Mas'ud."
+  }
+ },
+ "blocks": {
+  "QUR-0001": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0002": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0003": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0004": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "QUR-N101"
+    ]
+   }
+  ],
+  "QUR-0005": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N101"
+    ]
+   }
+  ],
+  "QUR-0006": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0007": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0008": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0009": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0010": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0011": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0012": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0013": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0014": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0015": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0016": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0017": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0018": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0019": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0020": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0021": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0022": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0023": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0024": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0025": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0026": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0027": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0028": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N102"
+    ]
+   }
+  ],
+  "QUR-0029": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N102"
+    ]
+   }
+  ],
+  "QUR-0030": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N102"
+    ]
+   }
+  ],
+  "QUR-0031": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N102"
+    ]
+   }
+  ],
+  "QUR-0032": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0033": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0034": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0035": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0036": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0037": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0038": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N103"
+    ]
+   }
+  ],
+  "QUR-0039": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0040": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0041": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N104"
+    ]
+   }
+  ],
+  "QUR-0042": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0043": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N105"
+    ]
+   }
+  ],
+  "QUR-0044": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N106"
+    ]
+   }
+  ],
+  "QUR-0045": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0046": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N107"
+    ]
+   }
+  ],
+  "QUR-0047": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N107"
+    ]
+   }
+  ],
+  "QUR-0048": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0049": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N108"
+    ]
+   }
+  ],
+  "QUR-0050": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N109"
+    ]
+   }
+  ],
+  "QUR-0051": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N108"
+    ]
+   }
+  ],
+  "QUR-0052": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N108"
+    ]
+   }
+  ],
+  "QUR-0053": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N108"
+    ]
+   }
+  ],
+  "QUR-0054": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "Story of an unnamed Shaikh on Hajj, with no source. The reward of 100,000 prayers in the Haram is itself known from the hadith, but here it is only part of his reply."
+   }
+  ],
+  "QUR-0055": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N108"
+    ]
+   }
+  ],
+  "QUR-0056": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0057": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N110"
+    ]
+   }
+  ],
+  "QUR-0058": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N110"
+    ]
+   }
+  ],
+  "QUR-0059": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "QUR-N110"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "QUR-N111"
+    ]
+   }
+  ],
+  "QUR-0060": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0061": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N112"
+    ]
+   }
+  ],
+  "QUR-0062": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "QUR-N113"
+    ]
+   },
+   {
+    "s": "2-8",
+    "role": "commentary",
+    "needs": [
+     "QUR-N112"
+    ]
+   }
+  ],
+  "QUR-0063": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N112"
+    ]
+   }
+  ],
+  "QUR-0064": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0065": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N114"
+    ]
+   }
+  ],
+  "QUR-0066": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N114"
+    ]
+   }
+  ],
+  "QUR-0067": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0068": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N115"
+    ]
+   }
+  ],
+  "QUR-0069": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N115"
+    ]
+   }
+  ],
+  "QUR-0070": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "2:26",
+    "note": "Part of the verse. In the verse the words are \"He misleads many by it and guides many by it\", and \"it\" is the example that Allah gives. The name of Allah and \"this Qur-aan\" are the book's explanation. The verse continues: \"And He misleads not except the defiantly disobedient.\""
+   }
+  ],
+  "QUR-0071": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N116"
+    ]
+   }
+  ],
+  "QUR-0072": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0073": [
+   {
+    "s": "1",
+    "drop": "factual_error",
+    "why": "\"Beware!\" is not in the verse about liars (3:61). It belongs to 11:18, which speaks of the wrongdoers."
+   },
+   {
+    "s": "2",
+    "role": "verse",
+    "quran": "3:61",
+    "note": "The closing words of the verse: \"and invoke the curse of Allah upon the liars\"."
+   }
+  ],
+  "QUR-0074": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0075": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0076": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0077": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N117"
+    ]
+   }
+  ],
+  "QUR-0078": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N117"
+    ]
+   }
+  ],
+  "QUR-0079": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N117"
+    ]
+   }
+  ],
+  "QUR-0080": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N117"
+    ]
+   }
+  ],
+  "QUR-0081": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0082": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N118"
+    ]
+   }
+  ],
+  "QUR-0083": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "QUR-N119"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "QUR-N119"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "QUR-N118"
+    ]
+   }
+  ],
+  "QUR-0084": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "QUR-N120"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "QUR-N120"
+    ]
+   }
+  ],
+  "QUR-0085": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0086": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N121"
+    ]
+   }
+  ],
+  "QUR-0087": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N121"
+    ]
+   }
+  ],
+  "QUR-0088": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "6:160",
+    "note": "The first part of the verse."
+   }
+  ],
+  "QUR-0089": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "QUR-0090": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N122"
+    ]
+   }
+  ],
+  "QUR-0091": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0092": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N123"
+    ]
+   }
+  ],
+  "QUR-0093": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N123"
+    ]
+   }
+  ],
+  "QUR-0094": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N123"
+    ]
+   }
+  ],
+  "QUR-0095": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N124"
+    ]
+   }
+  ],
+  "QUR-0096": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0097": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N125"
+    ]
+   }
+  ],
+  "QUR-0098": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N125"
+    ]
+   }
+  ],
+  "QUR-0099": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "QUR-N125"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "QUR-N126"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "QUR-N125",
+     "QUR-N127"
+    ]
+   }
+  ],
+  "QUR-0100": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N125"
+    ]
+   }
+  ],
+  "QUR-0101": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0102": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N128"
+    ]
+   }
+  ],
+  "QUR-0103": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N128"
+    ]
+   }
+  ],
+  "QUR-0104": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0105": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N129"
+    ]
+   }
+  ],
+  "QUR-0106": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N129"
+    ]
+   }
+  ],
+  "QUR-0107": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "QUR-0108": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N130"
+    ]
+   }
+  ],
+  "QUR-0109": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "QUR-N130"
+    ]
+   }
+  ],
+  "QUR-0110": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N131"
+    ]
+   }
+  ],
+  "QUR-0111": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "QUR-N132"
+    ]
+   }
+  ]
+ }
+}

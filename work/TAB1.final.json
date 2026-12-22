@@ -1,0 +1,1460 @@
+{
+ "batch": "TAB1",
+ "narrations": {
+  "TAB-N101": {
+   "title": "Learning eloquence to win people over (Abu Hurayrah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "5006"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "5006"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "5006"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 117359,
+      "pid": 4243
+     },
+     "quote": "إسناده ضعيف. الضحاك بن شرحبيل ضعفه أحمد"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 58
+     },
+     "quote": "٨٧ - (٣) [ضعيف] وعن أبي هريرة قال: قال رسول الله ﷺ: \"من تعلم صَرف الكلامِ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Nobody was found who accepts it. al-Mundhiri also suspected a break in the chain (quoted by al-Arna'ut on the same page). No sound report with this wording was found."
+  },
+  "TAB-N102": {
+   "title": "The Prophet ﷺ reciting 20:132 in times of hardship (Abdullah ibn Salam)",
+   "source": {
+    "book": 28171,
+    "pid": 896,
+    "ar": "كَانَ النَّبِيُّ ﷺ «إِذَا نَزَلَ بِأَهْلِهِ الضِّيقُ أَمَرَهُمْ بِالصَّلَاةِ، ثُمَّ قَرَأَ: ﴿وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا﴾",
+    "en": "When hardship came upon his family, the Prophet ﷺ would tell them to pray, then he would recite: \"And enjoin prayer upon your family and be steadfast therein.\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 886"
+   },
+   "gradings": [
+    {
+     "who": "al-Bayhaqi (as reported by al-Zabidi)",
+     "grade": "Declared its chain sound",
+     "norm": "sahih",
+     "ref": {
+      "book": 38171,
+      "pid": 2265
+     },
+     "quote": "والبيهقي في الشعب وقد صحح البيهقي إسناده"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Broken chain (mursal)",
+     "norm": "weak",
+     "ref": {
+      "book": 10906,
+      "pid": 5537
+     },
+     "quote": "هَذَا مُرْسَلٌ، قَدِ انْقَطَع فِيْهِ مَا بَيْنَ مُحَمَّدٍ وَجَدِّ أَبِيْهِ عَبْدِ اللهِ"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Chain unlikely to be connected",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 4194
+     },
+     "quote": "إِنَّمَا ذكرُوا لَهُ رِوَايَته عَن أَبِيه عَن جده فيبعد سَمَاعه من جد أَبِيه"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its narrators are trustworthy",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 2046
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ فِي الْأَوْسَطِ، وَرِجَالُهُ ثِقَاتٌ"
+    }
+   ],
+   "verdict": "disputed",
+   "fidelity": "differs",
+   "fidelity_note": "The report is about the Prophet's ﷺ own family. The book says it happened whenever anyone complained of poverty, and adds the promise of abundant provision.",
+   "note": "A similar report from the Tabi'i Thabit (al-Bayhaqi, Shu'ab; Ibn Abi Hatim) is graded da'if by al-Albani in al-Silsilah al-Da'ifah 2760. The book's version, in which anyone who complained of poverty was given this advice, was not found at all."
+  },
+  "TAB-N103": {
+   "title": "The Muslims are the best of nations (Mu'awiyah ibn Haydah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3001"
+   },
+   "also": [
+    "Sunan Ibn Majah 4288"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3001"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3001"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3001"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "4288"
+     }
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "matches",
+   "fidelity_note": ""
+  },
+  "TAB-N104": {
+   "title": "All speech counts against a person except three kinds (Umm Habibah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2412"
+   },
+   "also": [
+    "Sunan Ibn Majah 3974"
+   ],
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 12520,
+      "pid": 7198
+     },
+     "quote": "[حكم حسين سليم أسد] : إسناده حسن"
+    },
+    {
+     "who": "'Abd al-Qadir al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 25800,
+      "pid": 9641
+     },
+     "quote": "رقم (٢٤١٤) في الزهد، باب رقم (٦٣) ، وهو حديث حسن"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2412"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2412"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3974"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 826
+     },
+     "quote": "١٧٢٠ - (٢٠) [ضعيف] وعن أُمِّ حبيبَةَ زوج النبيِّ ﷺ"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The weakness is an unknown narrator, Umm Salih (al-Albani, al-Da'ifah 1366). Copies of al-Tirmidhi differ on his own verdict: some print 'hasan gharib', others only 'gharib', so it is not counted here."
+  },
+  "TAB-N105": {
+   "title": "Making peace is better than fasting, prayer and charity (Abu al-Darda)",
+   "source": {
+    "coll": "abudawud",
+    "num": "4919"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 2509"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2509"
+     },
+     "quote": "هَذَا حَدِيثٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4919"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 23225
+     },
+     "quote": "(٤) إسناده صحيح، رجاله ثقات رجال الشيخين. عمرو بن مُرَّة"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4919"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "fidelity": "differs",
+   "fidelity_note": "The book's 'wipes out good deeds just as a razor removes hair' is an explanation. The source says only that spoiling relations is 'the shaver'.",
+   "note": "Zubair Ali Zai (Anwar al-Sahifah p. 172, quoted at en.tohed.com/hadith/abu-dawud/4919) says al-A'mash did not state that he heard it, and that the correct form is the Tabi'i Sa'id ibn al-Musayyab's own saying (Muwatta' Malik 1639). Every connected report found in which the Prophet ﷺ says this goes through the same chain of al-A'mash; Sa'id ibn al-Musayyab also reports it straight from the Prophet ﷺ with no Companion named (Ibn al-Mubarak, al-Zuhd 738), which is a broken chain. Versions that are Abu al-Darda's own words exist too (al-Adab al-Mufrad 412, whose chain al-Albani graded sahih; al-Arna'ut lists the others in book 25794 pid 23226), but the book quotes it as the Prophet's ﷺ words. What is sound without dispute is the ending: 'Beware of bad relations between people, for that is the shaver', from Abu Hurayrah (Jami' al-Tirmidhi 2508: al-Tirmidhi sahih, al-Albani and Zubair Ali Zai hasan, al-Arna'ut sahih li-ghayrihi). It does not say that making peace is better than prayer, fasting and charity, so it cannot support this passage."
+  },
+  "TAB-N106": {
+   "title": "Change evil with the hand, the tongue or the heart (Abu Sa'id al-Khudri)",
+   "source": {
+    "coll": "muslim",
+    "num": "177"
+   },
+   "also": [
+    "Sunan Abi Dawud 4340",
+    "Sunan Ibn Majah 4013"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'then with his heart'. The book explains this as thinking of it as a sin in his heart."
+  },
+  "TAB-N107": {
+   "title": "Whoever opposes evil by tongue or heart has done his duty (Abu Sa'id al-Khudri)",
+   "source": {
+    "coll": "nasai",
+    "num": "5009"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "5009"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "nasai",
+      "num": "5009"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book gives only the parts about the tongue and the heart. The source mentions the hand first."
+  },
+  "TAB-N108": {
+   "title": "Whoever strives against evil with his heart is a believer (Ibn Mas'ud)",
+   "source": {
+    "coll": "muslim",
+    "num": "179"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says that whoever strives against wrongdoers with his heart is a believer, and that beyond this there is not a mustard seed of faith. The book words this as 'the weakest form of Imaan'."
+  },
+  "TAB-N109": {
+   "title": "The people of the ship (al-Nu'man ibn Bashir)",
+   "source": {
+    "coll": "bukhari",
+    "num": "2493"
+   },
+   "also": [
+    "Sahih al-Bukhari 2686",
+    "Jami' al-Tirmidhi 2173"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says the people drew lots for their places, and that those below had to pass by those above to fetch water."
+  },
+  "TAB-N110": {
+   "title": "Destroyed even with righteous people among us (Zaynab bint Jahsh)",
+   "source": {
+    "coll": "bukhari",
+    "num": "3598"
+   },
+   "also": [
+    "Sahih al-Bukhari 7059",
+    "Sahih Muslim 2880a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "It was Zaynab bint Jahsh, the Prophet's ﷺ wife, who asked. The words in brackets, 'more than their good deeds', are the book's explanation of 'if evil increases'."
+  },
+  "TAB-N111": {
+   "title": "How the decline of Bani Israa-eel began (Ibn Mas'ud)",
+   "source": {
+    "coll": "abudawud",
+    "num": "4336"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 3047",
+    "Sunan Ibn Majah 4006"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3047"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4336"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4336"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak because it is broken",
+     "norm": "weak",
+     "ref": {
+      "book": 117359,
+      "pid": 3630
+     },
+     "quote": "إسناده ضعيف لانقطاعه. أبو عبيدة -وهو ابن عبد الله بن مسعود- لم يسمع من أبيه"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Abu 'Ubaydah did not hear from his father Ibn Mas'ud. The same story is reported from Abu Musa (al-Tabarani), but the only verdict found on it is al-Haythami's 'its narrators are those of the Sahih' (book 61 pid 2248), which is not a grading, and al-Arna'ut says Ibn Mas'ud's report stays weak whichever of its routes is taken (book 117359 pid 3632). The Qur'an itself (5:78-79) says that Bani Israa-eel were cursed and that they did not stop one another from wrong; only the story in the hadith is removed."
+  },
+  "TAB-N112": {
+   "title": "Command good or be cursed as they were cursed (Ibn Mas'ud)",
+   "source": {
+    "coll": "abudawud",
+    "num": "4337"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4337"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4337"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak because it is broken",
+     "norm": "weak",
+     "ref": {
+      "book": 117359,
+      "pid": 3631
+     },
+     "quote": "إسناده ضعيف لانقطاعه كسابقه، على اختلاف في هذا الطريق"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 5112
+     },
+     "quote": "لَيَضْرِبَنَّ اللَّهُ قُلُوبَ بَعْضِكُمْ بِبَعْضٍ، وَيَلْعَنَكُمْ كَمَا لَعَنَهُمْ» [حكم حسين سليم أسد] : إسناده ضعيف"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not authentic",
+     "norm": "weak",
+     "ref": {
+      "book": 7351,
+      "pid": 786
+     },
+     "quote": "عَلَى بَعْضٍ وَيَلْعَنُكُمْ كَمَا لَعَنَهُمْ\". قال المؤلف: \"هَذَا حَدِيثُ لا يَصِحُّ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "A second version of the previous hadith through the same broken chain. Abu Musa's version (al-Tabarani) has only al-Haythami's remark that its narrators are those of the Sahih, which is not a grading."
+  },
+  "TAB-N113": {
+   "title": "A hidden sin harms only the sinner, an open one harms everyone (Abu Hurayrah)",
+   "source": {
+    "book": 28171,
+    "pid": 5036,
+    "ar": "إِذَا خَفِيَتِ الْخَطِيئَةُ لَمْ تَضُرَّ إِلَّا صَاحِبَهَا، وَإِذَا ظَهَرَتْ فَلَمْ تُغَيَّرْ ضَرَّتِ الْعَامَّةَ",
+    "en": "When a sin is hidden it harms only the one who does it, and when it is open and is not changed it harms everyone.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat (Abu Hurayrah)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 2329
+     },
+     "quote": "إذا خفيت الخطيئة لم يضر إلا صاحبها، فإذا ظهرت فلم تغير ضرت العامة \". موضوع"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 1663,
+      "pid": 481
+     },
+     "quote": "وإذا ظهرت فلم تغير ضرت العامة (طس) عن أبي هريرة. _________ (موضوع)"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain contains an abandoned narrator",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 2247
+     },
+     "quote": "وَفِيهِ مَرْوَانُ بْنُ سَالِمٍ الْغِفَارِيُّ وَهُوَ مَتْرُوكٌ"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "al-Albani reports that al-Suyuti's al-Jami' al-Saghir carries the 'hasan' sign for it, and explains that these signs are unreliable; al-Munawi also rejected it. The wording is really a saying of the Tabi'i Bilal ibn Sa'd (Ibn al-Mubarak, al-Zuhd). A related hadith, 'Allah does not punish the many for the deeds of the few until...' (Musnad Ahmad 17720), is hasan li-ghayrihi to al-Arna'ut but da'if to al-Albani (al-Da'ifah 3110), and says nothing about hidden sins. What is sound is that Allah may soon punish everyone when people see wrong and do not change it (Abu Bakr, Sunan Abi Dawud 4338)."
+  },
+  "TAB-N114": {
+   "title": "Punishment before death for people who could stop a sin but do not (Jarir)",
+   "source": {
+    "coll": "abudawud",
+    "num": "4339"
+   },
+   "also": [
+    "Sunan Ibn Majah 4009 (shorter)",
+    "Musnad Ahmad 19230 (shorter)",
+    "Sahih Ibn Hibban 300 and 302"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 1207
+     },
+     "quote": "٢٣١٦ - (١٥) [حسن لغيره] وعن جرير بن عبد الله"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi, with a hasan chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 117359,
+      "pid": 3634
+     },
+     "quote": "صحيح لغيره، وهذا إسناد حسن من أجل ابنِ جرير"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4339"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'a punishment'; 'severe' is the book's word.",
+   "note": "The book quotes Jarir and cites al-Targhib, so this is the text that has to be judged. Zubair Ali Zai calls it weak because the status of 'Ubaydullah ibn Jarir is unknown, and adds that its supporting reports are weak too (quoted at en.tohed.com/hadith/abu-dawud/4339); he also grades Ibn Majah 4009 weak, though the older Darussalam edition prints hasan for it. 'Before their death' is found only in Jarir's report. The sound part is Abu Bakr's hadith: 'No people among whom sins are committed, and who are able to change them and do not, but Allah will soon punish them all' (Sunan Abi Dawud 4338; also al-Tirmidhi 2168 and Ibn Majah 4005), accepted by al-Tirmidhi, al-Albani, Zubair Ali Zai and al-Arna'ut. It does not say that the punishment comes before they die, and a sentence is never cut in the middle, so the whole sentence goes. The library's English for 4339 names Jabir ibn Abdullah by mistake; the Arabic has Jarir."
+  },
+  "TAB-N115": {
+   "title": "The kalimah protects as long as its rights are respected (Anas)",
+   "source": {
+    "book": 179,
+    "pid": 687,
+    "ar": "لا تَزالُ (لا إله إلا الله) تنْفعُ مَنْ قالَها، وتردُّ عنهمُ العذابَ والنِّقْمَةَ ما لَمْ يسْتَخِفُّوا بحقِّها",
+    "en": "\"La ilaha illallah\" continues to benefit those who say it, and to turn punishment and vengeance away from them, as long as they do not make light of its right.",
+    "cite": "al-Asbahani, al-Targhib (quoted in al-Mundhiri, al-Targhib; Da'if al-Targhib 1391)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if jiddan (very weak)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 179,
+      "pid": 687
+     },
+     "quote": "١٣٩١ - (٦) [ضعيف جداً] ورُوِيَ عن أنس بنِ مالكٍ"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "The original collection, al-Asbahani's al-Targhib, is not in the library. The question and answer about its rights are on the next page of the same book (pid 688). No scholar was found who accepts it."
+  },
+  "TAB-N116": {
+   "title": "Punishment reaches the righteous too, then they are raised by their intentions ('A'ishah)",
+   "source": {
+    "book": 641,
+    "pid": 14715,
+    "ar": "يَا عَائِشَةُ إِنَّ اللَّهَ إِذَا أَنْزَلَ سَطْوَتَهُ بِأَهْلِ نِقْمَتِهِ ـ وَفِيهِمُ الصَّالِحُونَ ـ فَيُصَابُونَ مَعَهُمْ ثُمَّ يُبعثون على نياتهم وأعمالهم",
+    "en": "\"O 'A'ishah, when Allah sends down His might upon those who deserve His punishment and the righteous are among them, they are struck along with them, and then they are raised according to their intentions and their deeds.\"",
+    "cite": "Sahih Ibn Hibban 7314"
+   },
+   "also": [
+    "Sahih al-Bukhari 2118 ('A'ishah, similar meaning)",
+    "Sahih al-Bukhari 7108 (Ibn Umar, same meaning)",
+    "Sahih Muslim 2884 ('A'ishah, similar meaning)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 14715
+     },
+     "quote": "صحيح لغيره ـ ((الصحيحة)) (١٦٢٢ و ٢٦٩٣)"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 10862
+     },
+     "quote": "حديث صحيح لغيره، رجاله ثقات رجال الصحيح غير عمرو بن عثمان الرقي"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 1205
+     },
+     "quote": "٢٣١٢ - (١١) [صحيح لغيره] وعن عائشة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Only the Prophet's ﷺ answer is quoted here. In the source it follows 'A'ishah's question: 'When Allah sends down His might upon the people of the earth and the righteous are among them, do they perish along with them?' The source says they are 'raised according to their intentions and their deeds'. The book words this as the pious being separated from the guilty."
+  },
+  "TAB-N117": {
+   "title": "'A'ishah hears the sermon from behind the wall",
+   "source": {
+    "book": 1729,
+    "pid": 531,
+    "ar": "دَخَلَ عَلَيَّ النَّبِيُّ ﷺ فَعَرَفْتُ فِي وَجْهِهِ أَنْ قَدْ حَضَرَهُ شَيْءٌ فَتَوَضَّأَ وَمَا كَلَّمَ أَحَدًا ثُمَّ خَرَجَ فَلَصِقْتُ بِالْحُجْرَةِ أَسْمَعُ مَا يَقُولُ فَقَعَدَ عَلَى الْمِنْبَرِ فَحَمِدَ اللَّهَ وَأَثْنَى عَلَيْهِ ثُمَّ قَالَ: \"يَا أَيُّهَا النَّاسُ إِنَّ اللَّهَ ﵎ يَقُولُ لَكُمْ مُرُوا بِالْمَعْرُوفِ وَانْهَوْا عَنِ الْمُنْكَرِ قَبْلَ أَنْ تَدْعُونِي فَلَا أُجِيبُكُمْ وَتَسْأَلُونِي فَلَا أُعْطِيكُمْ وَتَسْتَنْصِرُونِي فَلَا أنصركم",
+    "en": "The Prophet ﷺ came in to me and I saw in his face that something had come upon him. He made wudu and spoke to no one, then went out. I pressed against the chamber to hear what he would say. He sat on the minbar, praised and extolled Allah, then said: \"O people, Allah, blessed and exalted, says to you: Command good and forbid evil before you call upon Me and I do not answer you, and ask Me and I do not give you, and seek My help and I do not help you.\"",
+    "cite": "Sahih Ibn Hibban 290"
+   },
+   "also": [
+    "Musnad Ahmad 25255",
+    "Sunan Ibn Majah 4004 (short version)"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi, with a weak chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 21319
+     },
+     "quote": "حسن لغيره، وهذا إسناد ضعيف -على قلب في اسم أحد رواته"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 641,
+      "pid": 707
+     },
+     "quote": "ضعيف - ((التعليق الرغيب)) (٣/ ١٧٢)"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "4004"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "No support found for the added words about asking and seeking help",
+     "norm": "supporting",
+     "ref": {
+      "book": 171,
+      "pid": 1211
+     },
+     "quote": "ولما لم نجد لها شاهداً؛ فقد أوردته هنا ونبهت عليه"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "In Sahih al-Targhib 2325 al-Albani accepts the story and the opening words 'before you call and I do not answer you' (hasan li-ghayrihi), but says the rest, 'you ask Me and I do not give you, you seek My help and I do not help you', has no support. In his edition of Ibn Hibban he graded the whole report weak. Zubair Ali Zai graded even the short version in Ibn Majah 4004 weak (the older Darussalam edition prints hasan; where the two conflict he is counted as not accepting it). The book puts the sound and the unsupported parts in one sentence, and the story around them has only this chain, so the whole passage goes. The sound part survives in the hadith of Hudhayfah (TAB-N119)."
+  },
+  "TAB-N118": {
+   "title": "Command good or be ruled by a tyrant (Abu al-Darda)",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Nothing with a chain or a grading was found for this as a saying of Abu al-Darda. The same words are quoted from him without any chain in al-Tha'labi's commentary on 3:110 (tafsir.app/althalabi/3/110), a work that gives no grading. Nearby reports do not rescue it. 'Or Allah will give the worst of you power over you, then the best of you will pray and not be answered' (Abu Hurayrah and Umar) is weak according to al-'Iraqi (book 21550 pid 2302) and al-Albani (Da'if al-Jami' 4650, al-Da'ifah 4298). A saying of Hudhayfah with that meaning (Musnad Ahmad 23312) is hasan to al-Arna'ut but has an unknown narrator according to al-Shathri (book 333 pid 45615). 'Before you ask His forgiveness and He does not forgive you' (Ibn Umar) is weak according to al-Albani (Da'if al-Targhib 1390). None of them has the ruler who does not respect the old or show mercy to the young. The sound part, that duas will not be answered, is in the hadith of Hudhayfah (TAB-N119)."
+  },
+  "TAB-N119": {
+   "title": "Command good or your duas will not be answered (Hudhayfah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2169"
+   },
+   "also": [
+    "Musnad Ahmad 23301"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2169"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2169"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2169"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 19379
+     },
+     "quote": "حسن لغيره، وهذا إسناد ضعيف، عبد الله بن عبد الرحمن الأشهلي"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'a punishment from Him'. The word 'severe' is the book's."
+  },
+  "TAB-N120": {
+   "title": "When my followers give importance to the world (Abu Hurayrah)",
+   "source": {
+    "book": 21659,
+    "pid": 1610,
+    "ar": "إِذا عَظَّمَتْ أُمَّتِي الدَّنْيا نُزِعَتْ مِنْها هَيْبَةُ الإِسْلامِ وَإِذا تَرَكَتِ الأَمْرَ بالمَعْرُوفِ والنَّهْيَ عَنِ المنكر حرمت بركت الوَحْيِ وَإِذا تَسابَّتْ أُمَّتِي سَقَطَتْ مِنْ عَيْنِ الله",
+    "en": "When my nation gives great importance to this world, the awe of Islam is taken away from it; when it gives up commanding good and forbidding evil, it is deprived of the blessing of the revelation; and when my nation insult one another, they fall from the sight of Allah.",
+    "cite": "al-Hakim al-Tirmidhi, Nawadir al-Usul (quoted in al-Suyuti, al-Jami' al-Saghir)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 598
+     },
+     "quote": "وإذا تسابت أمتي سقطت من عين الله (الحكيم) عن أبي هريرة. _________ (ضعيف)"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 3509
+     },
+     "quote": "وإذا تركت أمتي الأمر بالمعروف والنهي عن المنكر حرمت بركة الوحي) . ضعيف"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Chain broken in two or more places (mu'dal)",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 926
+     },
+     "quote": "رَوَاهُ ابْن أبي الدُّنْيَا فِي كتاب الْأَمر بِالْمَعْرُوفِ معضلا من حَدِيث الْفضل بن عِيَاض"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The book credits this to 'Tirmazi'. It is not in Jami' al-Tirmidhi: the library attributes it to al-Hakim al-Tirmidhi, a different author."
+  },
+  "TAB-N121": {
+   "title": "Desires must follow what the Prophet ﷺ brought (Abdullah ibn 'Amr)",
+   "source": {
+    "coll": "nawawi",
+    "num": "41"
+   },
+   "gradings": [
+    {
+     "who": "al-Nawawi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nawawi",
+      "num": "41"
+     },
+     "quote": "حَدِيثٌ حَسَنٌ صَحِيحٌ، رَوَيْنَاهُ فِي كِتَابِ \"الْحُجَّةِ\" بِإِسْنَادٍ صَحِيحٍ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 8360,
+      "pid": 195
+     },
+     "quote": "١٦٧ -[٢٨] (سَنَده ضَعِيف) وَعَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو"
+    },
+    {
+     "who": "Ibn Rajab (quoted by the editors of al-Siyar)",
+     "grade": "Calling it sahih is very far-fetched",
+     "norm": "weak",
+     "ref": {
+      "book": 10906,
+      "pid": 11833
+     },
+     "quote": "تصحيح هذا الحديث بعيد جدا من وجوه"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The original collection, Kitab al-Hujjah, is not in the library. Ibn Rajab's objection is that Nu'aym ibn Hammad alone reports it and its chain is confused. The meaning is close to Qur'an 4:65."
+  },
+  "TAB-N122": {
+   "title": "O son of Adam, devote yourself to My worship (Abu Hurayrah)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "4107"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 2466"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "4107"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "4107"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "4107"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2466"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'I will fill your heart with contentment'. The book says 'free your heart from the worldly worries'. The number in 'a thousand worries' is the book's. Jami' al-Tirmidhi 2466 states plainly that these are words of the Prophet ﷺ."
+  },
+  "TAB-N123": {
+   "title": "Seeking refuge from trials, open and hidden (Zayd ibn Thabit)",
+   "source": {
+    "coll": "muslim",
+    "num": "7213"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the source the Prophet ﷺ tells the Companions to seek refuge with Allah from trials, open and hidden, and they say so. The book turns this into a dua. 'Tests of sins' stands for the Arabic fitan (trials)."
+  }
+ },
+ "blocks": {
+  "TAB-0001": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0002": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0003": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "41:33"
+   }
+  ],
+  "TAB-0004": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "41:33",
+    "note": "The verse says 'I am one of the Muslims', which the book gives as 'one of those who obeys Allah'."
+   }
+  ],
+  "TAB-0005": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0006": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "51:55"
+   }
+  ],
+  "TAB-0007": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "51:55",
+    "note": "The verse says: 'And remind, for the reminder benefits the believers.' 'O Nabi' and '(the Truth)' are the book's additions."
+   }
+  ],
+  "TAB-0008": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0009": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "TAB-N101"
+    ]
+   }
+  ],
+  "TAB-0010": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "20:132"
+   }
+  ],
+  "TAB-0011": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "20:132"
+   }
+  ],
+  "TAB-0012": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N102"
+    ]
+   }
+  ],
+  "TAB-0013": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0014": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0015": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "31:17"
+   }
+  ],
+  "TAB-0016": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "31:17",
+    "note": "The verse ends: 'that is one of the matters that need determination.' The words in brackets are the book's."
+   }
+  ],
+  "TAB-0017": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "3:104"
+   }
+  ],
+  "TAB-0018": [
+   {
+    "s": "1",
+    "role": "verse",
+    "quran": "3:104",
+    "note": "The book prints the reference as Aali Imraan 105. The correct verse is 3:104. 'O Muslims' is the book's addition, and the verse says these people are 'the successful', which the book gives as 'the people who will be saved'."
+   },
+   {
+    "s": "2",
+    "drop": "factual_error",
+    "why": "The printed reference (Aali Imraan: 105) is wrong. The verse is 3:104, and the correct reference is shown with the Arabic."
+   }
+  ],
+  "TAB-0019": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0020": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0021": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "3:110"
+   }
+  ],
+  "TAB-0022": [
+   {
+    "s": "1-2",
+    "role": "verse",
+    "quran": "3:110",
+    "note": "The book prints the reference as Aali Imraan 10. The correct verse is 3:110. 'O Muslims!' is the book's addition. The verse says 'raised up for mankind'; 'for the guidance of man' is the book's wording. The book translates only the first part of the verse."
+   },
+   {
+    "s": "3",
+    "drop": "factual_error",
+    "why": "The printed reference (Aali Imraan: 10) is wrong. The verse is 3:110, and the correct reference is shown with the Arabic."
+   }
+  ],
+  "TAB-0023": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "TAB-N103"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0024": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0025": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "4:114"
+   }
+  ],
+  "TAB-0026": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "4:114",
+    "note": "The verse says there is no good in much of their private talk, not in most groups of people. The words in brackets are the book's."
+   }
+  ],
+  "TAB-0027": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "4:114"
+   }
+  ],
+  "TAB-0028": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0029": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N104"
+    ]
+   }
+  ],
+  "TAB-0030": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N105"
+    ]
+   }
+  ],
+  "TAB-0031": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0032": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0033": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0034": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N106"
+    ]
+   }
+  ],
+  "TAB-0035": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "TAB-N107"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "TAB-N108"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary"
+   },
+   {
+    "s": "4-5",
+    "role": "commentary",
+    "needs": [
+     "TAB-N106"
+    ]
+   }
+  ],
+  "TAB-0036": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0037": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N109"
+    ]
+   }
+  ],
+  "TAB-0038": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N110"
+    ]
+   }
+  ],
+  "TAB-0039": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0040": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0041": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N111"
+    ]
+   }
+  ],
+  "TAB-0042": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "TAB-N112"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0043": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0044": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N113"
+    ]
+   }
+  ],
+  "TAB-0045": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0046": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0047": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N114"
+    ]
+   }
+  ],
+  "TAB-0048": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0049": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0050": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N115"
+    ]
+   }
+  ],
+  "TAB-0051": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3-4",
+    "role": "narration",
+    "needs": [
+     "TAB-N116"
+    ]
+   },
+   {
+    "s": "5-6",
+    "role": "commentary",
+    "needs": [
+     "TAB-N116"
+    ]
+   }
+  ],
+  "TAB-0052": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0053": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N117"
+    ]
+   }
+  ],
+  "TAB-0054": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N118"
+    ]
+   }
+  ],
+  "TAB-0055": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "47:7"
+   }
+  ],
+  "TAB-0056": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0057": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "3:160",
+    "note": "'O Believers!' is not part of this verse."
+   }
+  ],
+  "TAB-0058": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N119"
+    ]
+   }
+  ],
+  "TAB-0059": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0060": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N120"
+    ]
+   }
+  ],
+  "TAB-0061": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N121"
+    ]
+   }
+  ],
+  "TAB-0062": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N121"
+    ]
+   }
+  ],
+  "TAB-0063": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N122"
+    ]
+   }
+  ],
+  "TAB-0064": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2-3",
+    "drop": "unsourced",
+    "why": "States as a religious command that half of one's time must go to worship. No verse or authentic hadith for this was found, and the next sentence depends on it."
+   },
+   {
+    "s": "4-5",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0065": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N123"
+    ]
+   }
+  ]
+ }
+}

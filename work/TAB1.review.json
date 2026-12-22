@@ -1,0 +1,146 @@
+{
+ "batch": "TAB1",
+ "narrations": {
+  "TAB-N101": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 5006 read in full, with al-Arna'ut's footnote (book 117359 pid 4243), Da'if al-Targhib 87, Da'if al-Jami' 5529 and Jami' al-Usul 9416 ('its chain is weak'). Every grader found calls it weak. The book's 'fardh or nafl' is a known explanation of 'sarf and adl'."
+  },
+  "TAB-N102": {
+   "result": "confirmed",
+   "checked": "Read al-Tabarani's text, al-Dhahabi (Siyar), al-'Iraqi, al-Zabidi, al-Haythami, and al-Da'ifah 2760 on Thabit's version. al-Dhahabi says outright that the chain is broken. Searched in Arabic for a version where someone complained of poverty and was told to pray: none found."
+  },
+  "TAB-N103": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 3001 and Ibn Majah 4288 read in full; al-Tirmidhi, al-Albani, Zubair Ali Zai and al-Arna'ut all accept it. It says exactly what the book claims."
+  },
+  "TAB-N104": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 2412, Ibn Majah 3974, Da'if al-Targhib 1720, Da'if al-Jami' 4283, Abu Ya'la (Husayn Salim Asad: hasan) and Jami' al-Usul 9413 all read. Real disagreement, and no other route for the same meaning was found."
+  },
+  "TAB-N105": {
+   "result": "corrected",
+   "checked": "Looked for another chain in Abu Dawud 4919, al-Tirmidhi 2508-2510, al-Adab al-Mufrad 391 and 412, Ahmad 27508, Ibn Hibban 5092, Shu'ab al-Iman (book 10660 pid 6978), al-Silsilah al-Sahihah 1448 and 2639, Muwatta' 1639, Ibn al-Mubarak's al-Zuhd 738, and al-Arna'ut's list of the differing chains (book 25794 pid 23225-23226). Read Zubair Ali Zai's reasoning on the web page.",
+   "change": "Verdict (disputed) kept. The note now records the undisputed part (al-Tirmidhi 2508), the versions that are Abu al-Darda's own words, and that every connected report from the Prophet ﷺ depends on al-A'mash's chain."
+  },
+  "TAB-N106": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 49a read in full in Arabic: hand, tongue, heart, 'and that is the weakest of faith'. Same as the book."
+  },
+  "TAB-N107": {
+   "result": "confirmed",
+   "checked": "al-Nasa'i 5009 read in full. It has 'whoever cannot change it with his tongue and changes it with his heart has done his duty', the point the book reports. al-Albani and Zubair Ali Zai accept it; no weak grading found."
+  },
+  "TAB-N108": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 50a read in full. 'Whoever strives against them with his heart is a believer, and beyond that there is not a mustard seed of faith.'"
+  },
+  "TAB-N109": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 2493 and 2686 read in full. All the points in the book are there; only the drawing of lots is left out."
+  },
+  "TAB-N110": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3598 read in full. The question came from Zaynab, not the Companions in general, and 'more than their good deeds' is not in the source. Both points are already in the fidelity note."
+  },
+  "TAB-N111": {
+   "result": "corrected",
+   "checked": "Abu Dawud 4336, al-Tirmidhi 3047, Ibn Majah 4006, al-Arna'ut's footnotes (book 117359 pid 3630-3632), and Abu Musa's version in Majma' al-Zawa'id (book 61 pid 2248).",
+   "change": "Verdict (disputed) kept. The note now deals with Abu Musa's version, which the first agent had not mentioned."
+  },
+  "TAB-N112": {
+   "result": "corrected",
+   "checked": "Abu Dawud 4337 with al-Arna'ut's footnote, Abu Ya'la 5094 (book 12520 pid 5112), Ibn al-Jawzi's al-'Ilal al-Mutanahiyah 1316 (book 7351 pid 785-786).",
+   "change": "Verdict (weak) kept. Added two more scholars who reject this exact wording, 'or He will curse you as He cursed them': Husayn Salim Asad and Ibn al-Jawzi."
+  },
+  "TAB-N113": {
+   "result": "corrected",
+   "checked": "al-Da'ifah 1612, Da'if al-Jami' 480, Majma' al-Zawa'id (book 61 pid 2247), Bilal ibn Sa'd's saying in Ibn al-Mubarak's al-Zuhd (book 13028 pid 1379), and Ahmad 17720 against al-Da'ifah 3110. No sound hadith found for 'a hidden sin harms only the sinner'.",
+   "change": "Verdict kept. The note pointed to TAB-N114 as the sound report, which has now been removed; it now points to Abu Bakr's hadith itself."
+  },
+  "TAB-N114": {
+   "result": "overturned",
+   "checked": "Abu Dawud 4338 and 4339 in Arabic, Ibn Majah 4005 and 4009, al-Tirmidhi 2168 and 3057, Ibn Hibban 300/302 in both editions, five versions in al-Tabarani, Ahmad 19192 and 19230 with al-Arna'ut's footnotes, Sahih al-Targhib 2316-2317, and Zubair Ali Zai's reasoning on the web page. Searched for 'before they die' in any other report: none.",
+   "change": "accepted -> disputed. The first agent accepted Jarir's text on the strength of Abu Bakr's hadith, which has no 'before their death'. Zubair Ali Zai rejects Jarir's report and its supporting reports, so the source is now Jarir's own text and TAB-0047 is removed."
+  },
+  "TAB-N115": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 1391 read with the question and answer on the next page (book 179 pid 687-688). Searched for another route: only a different wording about preferring worldly gain (Abu Ya'la 4034), which al-'Iraqi calls weak (book 21550 pid 1656). Nobody found accepts the book's text."
+  },
+  "TAB-N116": {
+   "result": "confirmed",
+   "checked": "Sahih Ibn Hibban 7314 read in both editions with 'A'ishah's question, plus al-Silsilah al-Sahihah 1622 and 2693, Sahih al-Bukhari 2118 and 7108. al-Albani calls this chain weak because of 'Amr al-Raqqi but the text sahih, and al-Bukhari 7108 says the same thing. Translation is faithful."
+  },
+  "TAB-N117": {
+   "result": "corrected",
+   "checked": "Ibn Hibban 290 in both editions, Ahmad 25255, Ibn Majah 4004 with al-Arna'ut's footnote (book 98138 pid 2773), Sahih al-Targhib 2325 with its footnote, al-Bayhaqi's al-Sunan al-Kubra (book 7861 pid 22952), al-Tabarani's al-Awsat, and al-Matalib al-'Aliyah 3289 (Ibn Hajar did not know one of its narrators). All are the same report through 'Urwah. A different version in Abu Ya'la 4914 has a chain Husayn Salim Asad calls ruined.",
+   "change": "Verdict (disputed) kept. The note said al-Albani accepted only the opening words; in fact he accepts the story as well there and rejects only the ending. Also explained the conflicting grades printed for Zubair Ali Zai."
+  },
+  "TAB-N118": {
+   "result": "corrected",
+   "checked": "Searched the library with four different Arabic phrasings and the web twice; found the exact wording quoted without a chain in al-Tha'labi's tafsir and checked that page. Read al-Da'ifah 4298, Da'if al-Jami' 4650, Da'if al-Targhib 1390, Ahmad 23312 and Ibn Abi Shaybah 40004 with al-Shathri's footnote.",
+   "change": "Verdict (not found) kept. The note now names where the wording is quoted and gives the grade of each related report, including Hudhayfah's saying, which the first agent had missed."
+  },
+  "TAB-N119": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 2169 in Arabic and Ahmad 23301 with al-Arna'ut's footnote (book 25794 pid 19379), Sahih al-Targhib 2313, Sahih al-Jami' 7070. al-Arna'ut calls the chain weak but the text hasan li-ghayrihi, so nobody rejects it. 'Severe' is the book's word, as noted."
+  },
+  "TAB-N120": {
+   "result": "confirmed",
+   "checked": "Da'if al-Jami' 597, al-Da'ifah 2578 and 6924 (a similar report from Jabir, graded munkar), al-'Iraqi (book 21550 pid 926), al-Zabidi. No acceptance found. Not in Jami' al-Tirmidhi: the source is al-Hakim al-Tirmidhi, as the note says."
+  },
+  "TAB-N121": {
+   "result": "confirmed",
+   "checked": "al-Nawawi's Forty 41, Mishkat 167 with al-Albani's 'its chain is weak', and Ibn Rajab's objection as quoted in Siyar vol. 20 p. 137. Searched for another chain: none found."
+  },
+  "TAB-N122": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 4107 and al-Tirmidhi 2466 read in Arabic. All four scholars accept it. Ibn Majah has 'I will fill your heart with preoccupation', closest to the book. 'A thousand' is not in the source, as noted."
+  },
+  "TAB-N123": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 2867 read in full: 'Seek refuge with Allah from trials, open and hidden', and the Companions' reply. The book's dua carries the same request."
+  }
+ },
+ "blocks": [
+  {
+   "id": "TAB-0018",
+   "change": "Verse note extended.",
+   "why": "'O Muslims' is not in the verse and 'saved' stands for 'successful'. Reference 3:104 checked: 3:105 is a different verse."
+  },
+  {
+   "id": "TAB-0022",
+   "change": "Verse note extended.",
+   "why": "'O Muslims!' is not in the verse."
+  },
+  {
+   "id": "TAB-0035",
+   "change": "Sentences 4-5 now need TAB-N106.",
+   "why": "They speak of 'this Hadith' and its three levels (force, tongue, heart), so they depend on it."
+  },
+  {
+   "id": "TAB-0040",
+   "change": "Heading 'Hadith No -3' restored instead of dropped by hand.",
+   "why": "The build script labels a numbered heading whose hadith was removed as 'Commentary only (its hadith was removed)'. Dropping the heading by hand would print the commentary under the Part 2 title with no such label, and would treat this heading differently from 'Hadith No -4'."
+  },
+  {
+   "id": "TAB-0047",
+   "change": "Now removed, because TAB-N114 is disputed.",
+   "why": "Zubair Ali Zai grades Jarir's report weak, and 'before their death' has no other source."
+  },
+  {
+   "id": "TAB-0048",
+   "change": "No change: kept as commentary.",
+   "why": "With TAB-0047 gone, 'you have now clearly seen the cause of our fall' still refers to TAB-0039, which names the neglect of Tabligh as the main cause. The other two sentences stand on their own."
+  },
+  {
+   "id": "TAB-0014",
+   "change": "No change: kept as commentary.",
+   "why": "It repeats the idea of the removed TAB-0012 (provision for those who pray), but rests it on the verse. Ibn Kathir explains 20:132 the same way: 'when you establish the prayer, provision comes to you from where you do not expect' (book 8473 pid 2736)."
+  },
+  {
+   "id": "TAB-0042",
+   "change": "No change: sentence 2 kept.",
+   "why": "The reason it gives for the curse on Bani Israa-eel is in the Qur'an (5:78-79), so it does not depend on the removed hadith."
+  }
+ ]
+}

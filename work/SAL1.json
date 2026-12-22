@@ -1,0 +1,4418 @@
+{
+ "batch": "SAL1",
+ "narrations": {
+  "SAL-N101": {
+   "title": "Islam is built on five",
+   "source": {
+    "coll": "muslim",
+    "num": "113"
+   },
+   "also": [
+    "Sahih al-Bukhari 8"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says Islam is \"built upon five\" and calls the Prophet, peace be upon him, \"His servant and messenger\". The picture of a tent in the explanation is not in this narration."
+  },
+  "SAL-N102": {
+   "title": "The dearest deed to Allah is prayer at its time (Ibn Mas'ud)",
+   "source": {
+    "coll": "bukhari",
+    "num": "527"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"prayer at its proper time\". In one place the book has only \"Salaah\"; in the list of short hadiths it has the full wording."
+  },
+  "SAL-N103": {
+   "title": "Prayer is the best thing ever prescribed",
+   "source": {
+    "book": 28171,
+    "pid": 246,
+    "ar": "الصَّلَاةُ خَيْرُ مَوْضُوعٍ، فَمَنِ اسْتَطَاعَ أَنْ يَسْتَكْثِرَ فَلْيَسْتَكْثِرَ",
+    "en": "Prayer is the best thing prescribed; whoever is able to do much of it, let him do much.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 243"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 21659,
+      "pid": 7317
+     },
+     "quote": "الصلاة خير موضوع فمن استطاع أن يستكثر فليستكثر (طس) عن أبي هريرة. [حكم الألباني] (حسن)"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Rejects the hasan grading as a clear mistake; the narrator is accused",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 18469
+     },
+     "quote": "وتحسين الشيخ ناصر الدين الألباني ﵀ هذا الحديث في \"تخريج الترغيب\" ١/ ١٤٥ خطأ مبين، لأنه لا يتقوى هذا الإسناد التالف"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "A weak narrator in the chain",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 579
+     },
+     "quote": "رواه الطبراني في الأوسط، وفيه عبد المنعم بن بشير وهو ضعيف"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "SAL-N104": {
+   "title": "Sins fall like leaves (Abu Dharr)",
+   "source": {
+    "book": 25794,
+    "pid": 17771,
+    "ar": "فَأَخَذَ بِغُصْنَيْنِ مِنْ شَجَرَةٍ، قَالَ: فَجَعَلَ ذَلِكَ الْوَرَقُ يَتَهَافَتُ، قَالَ: فَقَالَ: \" يَا أَبَا ذَرٍّ \" قُلْتُ: لَبَّيْكَ يَا رَسُولَ اللهِ. قَالَ: \" إِنَّ الْعَبْدَ الْمُسْلِمَ لَيُصَلِّي الصَّلَاةَ يُرِيدُ بِهَا وَجْهَ اللهِ، فَتَهَافَتُ عَنْهُ ذُنُوبُهُ كَمَا يَتَهَافَتُ هَذَا الْوَرَقُ عَنْ هَذِهِ الشَّجَرَةِ",
+    "en": "[Abu Dharr narrated that the Prophet, peace be upon him, came out in winter when the leaves were falling.] He took hold of two branches of a tree and the leaves began to fall. He said, \"O Abu Dharr.\" I said, \"At your service, Messenger of Allah.\" He said, \"When a Muslim servant prays seeking by it the face of Allah, his sins fall from him as these leaves fall from this tree.\"",
+    "cite": "Musnad Ahmad 21556"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 17771
+     },
+     "quote": "حسن لغيره، وهذا إسناد ضعيف لجهالة مزاحم بن معاوية"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 274
+     },
+     "quote": "٣٨٤ - (٢) [حسن لغيره] وعن أبي ذر"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The source says winter (الشتاء), the book says autumn; the source says two branches, the book says one.",
+   "note": "The opening words of the report (he came out in winter while leaves were falling) are at the foot of the previous page, 25794/17770."
+  },
+  "SAL-N105": {
+   "title": "Sins fall like leaves after wudu and the five prayers (Salman)",
+   "source": {
+    "book": 25794,
+    "pid": 19720,
+    "ar": "كُنْتُ مَعَ سَلْمَانَ الْفَارِسِيِّ تَحْتَ شَجَرَةٍ، وَأَخَذَ مِنْهَا غُصْنًا يَابِسًا، فَهَزَّهُ حَتَّى تَحَاتَّ وَرَقُهُ، ثُمَّ قَالَ: يَا أَبَا عُثْمَانَ، أَلَا تَسْأَلُنِي لِمَ أَفْعَلُ هَذَا؟ قُلْتُ: وَلِمَ تَفْعَلُهُ؟ فَقَالَ: هَكَذَا فَعَلَ بِي رَسُولُ اللهِ ﷺ وَأَنَا مَعَهُ تَحْتَ شَجَرَةٍ، فَأَخَذَ مِنْهَا غُصْنًا يَابِسًا فَهَزَّهُ حَتَّى تَحَاتَّ وَرَقُهُ، فَقَالَ: \" يَا سَلْمَانُ: أَلَا تَسْأَلُنِي لِمَ أَفْعَلُ هَذَا؟ \" قُلْتُ: وَلِمَ تَفْعَلُهُ؟ قَالَ: \" إِنَّ الْمُسْلِمَ إِذَا تَوَضَّأَ فَأَحْسَنَ الْوُضُوءَ، ثُمَّ صَلَّى الصَّلَوَاتِ الْخَمْسَ، تَحَاتَّتْ خَطَايَاهُ كَمَا يَتَحَاتُّ هَذَا الْوَرَقُ. وَقَالَ: ﴿وَأَقِمِ الصَّلَاةَ طَرَفَيِ النَّهَارِ وَزُلَفًا مِنَ اللَّيْلِ إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ ذَلِكَ ذِكْرَى لِلذَّاكِرِينَ",
+    "en": "[Abu 'Uthman said:] I was with Salman al-Farisi under a tree. He took a dry branch of it and shook it until its leaves fell. Then he said, \"Abu 'Uthman, will you not ask me why I do this?\" I said, \"Why do you do it?\" He said, \"This is what the Messenger of Allah, peace be upon him, did with me when I was with him under a tree. He took a dry branch of it and shook it until its leaves fell, then said, 'Salman, will you not ask me why I do this?' I said, 'Why do you do it?' He said, 'When a Muslim performs wudu and does it well, then prays the five prayers, his sins fall away as these leaves fall away.' And he recited: 'Establish prayer at the two ends of the day and in the early hours of the night. Good deeds remove bad deeds. That is a reminder for those who remember.'\" (11:114)",
+    "cite": "Musnad Ahmad 23707"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 19720
+     },
+     "quote": "حسن لغيره، وهذا إسناد ضعيف لضعف علي بن زيد"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 265
+     },
+     "quote": "٣٦٣ - (١٤) [حسن لغيره] وعن أبي عثمان"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "matches"
+  },
+  "SAL-N106": {
+   "title": "Prayer with miswak is seventy times better",
+   "source": {
+    "book": 12981,
+    "pid": 9478,
+    "ar": "فضل الصلاة بالسواك على الصلاة بغير سواك سبعين ضعفا",
+    "en": "The superiority of prayer with the siwak over prayer without the siwak is seventyfold.",
+    "cite": "Musnad al-Bazzar 18/145"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 8399
+     },
+     "quote": "فضل الصلاة بالسواك على الصلاة بغير سواك سبعون ضعفا (حم ك) عن عائشة. [حكم الألباني] (ضعيف)"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hadith da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 22048
+     },
+     "quote": "حديث ضعيف، وهذا إسناد منقطع، محمد بن إسحاق، لم يسمع هذا الحديث من الزهري"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Agreed with al-Hakim's sahih (as reported by al-Arna'ut)",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 22048
+     },
+     "quote": "وقال الحاكم: صحيح على شرط مسلم، ووافقه الذهبي"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The two recent editors reject al-Hakim's and al-Dhahabi's grading because Ibn Ishaq did not hear this hadith from al-Zuhri."
+  },
+  "SAL-N107": {
+   "title": "\"I have urged you much about the siwak\"",
+   "source": {
+    "coll": "bukhari",
+    "num": "888"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "The Arabic is أكثرت عليكم في السواك, \"I have spoken to you much about the siwak\"."
+  },
+  "SAL-N108": {
+   "title": "The siwak purifies the mouth and pleases the Lord",
+   "source": {
+    "coll": "nasai",
+    "num": "5"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "5"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "5"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says the siwak \"purifies the mouth and pleases the Lord\". The book spells out \"purifies\" as cleansing, sweetening and stopping bad smell."
+  },
+  "SAL-N109": {
+   "title": "The list of ten benefits of the siwak (angels, gums, eyesight, phlegm)",
+   "source": {
+    "book": 10660,
+    "pid": 1990,
+    "ar": "عليكم بالسواك، فإنه مطهرة للفم، مرضاة للرب، مفرحة للملائكة، يزيد في الحسنات، وهو من السنة، ويجلو البصر، ويذهب الحفر، ويشد اللثة، ويذهب البلغم، ويطيب الفم",
+    "en": "Keep to the siwak, for it purifies the mouth, pleases the Lord, gladdens the angels, increases good deeds, is part of the Sunnah, clears the eyesight, removes tooth decay, strengthens the gums, removes phlegm and sweetens the mouth.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 2521"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 8433
+     },
+     "quote": "يرضي الرب ويزيد في الحسنات ويصحح المعدة (أبو الشيخ في الثواب أبو نعيم في كتاب السواك) عن ابن عباس. [حكم الألباني] (ضعيف)"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if (the version of Anas, with the devil, the gums, the bile and the eyesight)",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 5357
+     },
+     "quote": "ويقطع البلغم، ويطفىء المرة، ويجلو البصر، ويوافق السنة) . ضعيف"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Purifying the mouth and pleasing the Lord are sound on their own (SAL-N108). The blow to the devil, the love of the angels, the gums, the eyesight, the bile and the phlegm come only from the weak lists."
+  },
+  "SAL-N110": {
+   "title": "The limbs of wudu will shine and he will recognise his ummah",
+   "source": {
+    "coll": "muslim",
+    "num": "583"
+   },
+   "also": [
+    "Sahih Muslim 247a",
+    "Sahih al-Bukhari 136"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source speaks of shining faces, hands and feet at the Pool (Hawd) on the Day of Judgement; the book words it as \"glitter on the Day of Qiyaamah\"."
+  },
+  "SAL-N111": {
+   "title": "The river at the door (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "528"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N112": {
+   "title": "The flowing river at the door (Jabir)",
+   "source": {
+    "coll": "muslim",
+    "num": "1523"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N113": {
+   "title": "The worker who passes five rivers (Abu Sa'id)",
+   "source": {
+    "book": 28171,
+    "pid": 201,
+    "ar": "الصَّلَوَاتُ الْخَمْسُ كَفَّارَةُ مَا بَيْنَها» . وَقَالَ رَسُولُ اللَّهِ ﷺ: «أَرَأَيْتُمْ لَوْ أَنَّ رَجُلًا كَانَ لَهُ مُعْتَمَلٌ، بَيْنَ مَنْزِلِهِ ومُعْتَمَلِهِ خَمْسَةُ أَنْهَارٍ، إِذَا انْطَلَقَ إِلَى مُعْتَمَلِهِ عَمِلَ مَا شَاءَ اللَّهُ، وَأَصَابَهُ الْوَسَخُ أَوِ الْعَرَقُ، فَكُلَّمَا مَرَّ بِنَهَرٍ اغْتَسَلَ، مَا كَانَ ذَلِكَ يُبْقِي مِنْ دَرَنِهِ، وَكَذَلِكَ الصَّلَوَاتُ، كُلَّمَا عَمِلَ خَطِيئَةً أَوْ مَا شَاءَ اللَّهُ، ثُمَّ صَلَّى وَدَعَا وَاسْتَغْفَرَ غُفِرَ لَهُ مَا كَانَ فِيهِ",
+    "en": "\"The five prayers are an expiation for what is between them.\" And the Messenger of Allah, peace be upon him, said: \"Consider a man who has a workplace, and between his home and his workplace are five rivers. When he goes to his workplace he works as Allah wills and dirt or sweat gets on him; then every time he passes a river he bathes. That would leave none of his dirt. The prayers are like that: whenever he commits a sin, or what Allah wills, then prays and supplicates and asks forgiveness, he is forgiven what was in it.\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 198"
+   },
+   "also": [
+    "al-Tabarani, al-Mu'jam al-Kabir, vol. 6, p. 37"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 261
+     },
+     "quote": "٣٥٥ - (٦) [صحيح لغيره] وعن أبي سعيد الخدري"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book calls the workplace a factory and adds \"taubah\" (repentance) next to istighfar. The meaning is the same."
+  },
+  "SAL-N114": {
+   "title": "Intending the night prayer but sleeping through it",
+   "source": {
+    "coll": "nasai",
+    "num": "1787"
+   },
+   "also": [
+    "Sunan Ibn Majah 1344"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "1787"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "1787"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"what he intended is written for him, and his sleep is a charity to him from his Lord\"; the book says he \"receives the full reward for Tahajjud\"."
+  },
+  "SAL-N115": {
+   "title": "Whenever a matter distressed him he prayed (Hudhayfah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "1319"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1319"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1319"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 117359,
+      "pid": 1106
+     },
+     "quote": "إسناده ضعيف، لجهالة محمد بن عبد الله"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "His prayer through the night before Badr is a separate report (Musnad Ahmad 1023) but it does not support the general wording \"whenever\" that the book quotes."
+  },
+  "SAL-N116": {
+   "title": "He went into the mosque whenever a strong wind blew (Abu al-Darda')",
+   "source": {
+    "book": 61,
+    "pid": 541,
+    "ar": "كَانَ رَسُولُ اللَّهِ ﷺ إِذَا كَانَتْ لَيْلَةُ رِيحٍ شَدِيدَةٍ كَانَ مَفْزَعُهُ إِلَى الْمَسْجِدِ حَتَّى تَسْكُنَ الرِّيحُ، وَإِذَا حَدَثَ فِي السَّمَاءِ حَدَثٌ مِنْ خُسُوفِ شَمْسٍ أَوْ قَمَرٍ كَانَ مَفْزَعُهُ إِلَى الصَّلَاةِ حَتَّى تَنْجَلِيَ",
+    "en": "When there was a night of strong wind, the Messenger of Allah, peace be upon him, would take refuge in the mosque until the wind calmed; and when something happened in the sky, an eclipse of the sun or the moon, he would take refuge in prayer until it cleared.",
+    "cite": "Majma' al-Zawa'id 3277, from al-Tabarani, al-Kabir"
+   },
+   "gradings": [
+    {
+     "who": "al-Haythami",
+     "grade": "He could not identify the narrator from Abu al-Darda'; no grade given",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 541
+     },
+     "quote": "رواه الطبراني في الكبير من رواية زياد بن صخر عن أبي الدرداء ولم أجد من ترجمه"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "No scholar's sahih or hasan grading was found. Searched the Arabic wording across the library, including al-Albani's collections."
+  },
+  "SAL-N117": {
+   "title": "Hastening to prayer at an eclipse",
+   "source": {
+    "coll": "bukhari",
+    "num": "1047"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "In the sound report the Prophet, peace be upon him, himself prayed at the eclipse of the sun, and he told people to hasten to prayer whenever they see the sun or the moon eclipsed. The book makes both his own practice; al-Albani graded the report that he prayed at a lunar eclipse as irregular (shadh) or munkar.",
+   "note": "al-Albani on the lunar wording: al-Ta'liqat al-Hisan (641/5751), شاذ أو منكر بذكر القمر."
+  },
+  "SAL-N118": {
+   "title": "Earlier prophets turned to prayer in distress (Suhayb)",
+   "source": {
+    "book": 25794,
+    "pid": 15475,
+    "ar": "وَكَانُوا يَفْزَعُونَ إِذَا فَزِعُوا إِلَى الصَّلَاةِ",
+    "en": "[Within the story of an earlier prophet:] \"And when they were in distress they used to turn to prayer.\"",
+    "cite": "Musnad Ahmad 18937"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad sahih on the conditions of Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 15475
+     },
+     "quote": "إسناده صحيح على شرط مسلم، سليمان بن المغيرة"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Isnad sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 6181
+     },
+     "quote": "وهذا إسناد صحيح، رجاله كلهم ثقات رجال مسلم"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the source this is a remark inside the story of one earlier prophet: \"they used to turn to prayer when in distress\". The book states it as a general report about all the prophets."
+  },
+  "SAL-N119": {
+   "title": "Ibn 'Abbas prays on hearing of a death in his family",
+   "source": {
+    "book": 13087,
+    "pid": 230,
+    "ar": "نُعِيَ إِلَى ابْنِ عَبَّاسٍ ابْنٌ لَهُ وَهُوَ فِي سَفَرٍ فَقَالَ: إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، ثُمَّ نَزَلَ فَصَلَّى رَكْعَتَيْنِ، ثُمَّ قَالَ: فَعَلْنَا مَا أَمَرَ اللَّهُ بِهِ، وَتَلَا هَذِهِ الْآيَةَ ﴿وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+    "en": "Ibn 'Abbas was told of the death of a son of his while he was on a journey. He said, \"To Allah we belong and to Him we return,\" then he dismounted, prayed two rak'ahs and said, \"We have done what Allah commanded,\" and he recited this verse: \"Seek help in patience and prayer.\" (2:45)",
+    "cite": "Ibn Nasr al-Marwazi, Ta'zim Qadr al-Salah 201"
+   },
+   "also": [
+    "al-Hakim, al-Mustadrak 3104",
+    "Tafsir al-Tabari 1/260"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih report; the other chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 1424,
+      "pid": 2539
+     },
+     "quote": "خبر صحيح، وهذا إسناد فيه لين من أجل خالد بن صفوان"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih (agreeing with al-Hakim)",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 3180
+     },
+     "quote": "٣٠٦٧ - صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The sound reports agree on the journey, the news of a death, the two rak'ahs, \"Inna lillah\" and the verse. In this route the one who died is his son and he says \"Inna lillah\" before praying, not after. The camel and the long sitting come from the other sound route, which names his brother Qutham.",
+   "note": "Second route (his brother Qutham, he made the camel kneel and sat long in the two rak'ahs): quoted from al-Tabari in Tafsir Ibn Kathir 8473/302. al-Arna'ut's edition of al-Mustadrak calls its chain sahih on the same page as the grading quoted here (1424/2539)."
+  },
+  "SAL-N120": {
+   "title": "They hurried to the mosque when the wind blew hard (Anas)",
+   "source": {
+    "coll": "abudawud",
+    "num": "1196"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1196"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1196"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1196"
+     }
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "SAL-N121": {
+   "title": "He told his family to pray when they were in need ('Abdullah b. Salam)",
+   "source": {
+    "book": 28171,
+    "pid": 896,
+    "ar": "كَانَ النَّبِيُّ ﷺ «إِذَا نَزَلَ بِأَهْلِهِ الضِّيقُ أَمَرَهُمْ بِالصَّلَاةِ، ثُمَّ قَرَأَ: ﴿وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا",
+    "en": "When hardship came upon his family the Prophet, peace be upon him, would tell them to pray; then he recited: \"Command your family to pray, and be constant in it.\" (20:132)",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 886"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Mursal, a break in the chain",
+     "norm": "weak",
+     "ref": {
+      "book": 10906,
+      "pid": 5537
+     },
+     "quote": "هذا مرسل، قد انقطع فيه ما بين محمد وجد أبيه"
+    },
+    {
+     "who": "al-Bayhaqi",
+     "grade": "Isnad sahih (as reported by al-Zabidi)",
+     "norm": "sahih",
+     "ref": {
+      "book": 38171,
+      "pid": 2265
+     },
+     "quote": "وقد صحح البيهقي إسناده"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-'Iraqi also doubted that the narrator heard it (21550/4194: فيبعد سماعه من جد أبيه)."
+  },
+  "SAL-N122": {
+   "title": "The prayer of need (salat al-hajah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "479"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very Daif",
+     "norm": "very_weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "479"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "479"
+     }
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "SAL-N123": {
+   "title": "Saying of Wahb b. Munabbih: seek your needs through prayer",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched the Arabic (الحوائج، الكرب العظام، مفزعه إلى الصلاة، وهب بن منبه) in all 87 works of the library and on the web. No report with a grading was found."
+  },
+  "SAL-N124": {
+   "title": "Give your homes a share of your prayer",
+   "source": {
+    "coll": "muslim",
+    "num": "1822"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says that whoever prays in the mosque should give his home a share of his prayer, for Allah puts good in his home through it. The book says \"quite frequently\" and \"Grace and Mercy\".",
+   "note": "A different wording, أكثر الصلاة في بيتك, is graded fabricated by al-Albani (21659/3018); it is not used here."
+  },
+  "SAL-N125": {
+   "title": "The sins of the limbs are forgiven that day (Abu Umamah)",
+   "source": {
+    "book": 25794,
+    "pid": 18454,
+    "ar": "مَنْ تَوَضَّأَ، فَأَسْبَغَ الْوُضُوءَ: غَسَلَ (١) يَدَيْهِ، وَوَجْهَهُ، وَمَسَحَ عَلَى رَأْسِهِ وَأُذُنَيْهِ، ثُمَّ قَامَ إِلَى الصَّلَاةِ الْمَفْرُوضَةِ، غَفَرَ اللهُ لَهُ فِي ذَلِكَ الْيَوْمِ مَا مَشَتْ إِلَيْهِ رِجْلُهُ، وَقَبَضَتْ عَلَيْهِ يَدَاهُ، وَسَمِعَتْ إِلَيْهِ أُذُنَاهُ، وَنَظَرَتْ إِلَيْهِ عَيْنَاهُ، وَحَدَّثَ بِهِ نَفْسَهُ مِنْ سُوءٍ \". قَالَ: وَاللهِ لَقَدْ سَمِعْتُهُ مِنْ نَبِيِّ اللهِ ﷺ مَا لَا أُحْصِيهِ",
+    "en": "\"Whoever performs wudu and does it fully, washing his hands and face and wiping his head and ears, then stands for the obligatory prayer, Allah forgives him that day what his feet walked to, his hands grasped, his ears listened to, his eyes looked at, and the evil his soul whispered to him.\" He said: By Allah, I heard it from the Prophet of Allah, peace be upon him, more times than I can count.",
+    "cite": "Musnad Ahmad 22272"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih through its routes and supports",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 18454
+     },
+     "quote": "صحيح بطرقه وشواهده، وهذا إسناد ضعيف لجهالة أبي مسلم الثعلبي"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 115
+     },
+     "quote": "٢٠٩ - (١) [ضعيف] وعن أبي مسلم الثعلبي"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Munkar with the words \"that day\" and the whispering of the soul",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 10426
+     },
+     "quote": "منكر بذكر: (اليوم، وتحديث النفس)"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "SAL-N126": {
+   "title": "\"Do not be deceived\" ('Uthman)",
+   "source": {
+    "coll": "bukhari",
+    "num": "6433"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source is short: after promising forgiveness for wudu and prayer he said \"Do not be deceived\" (لا تغتروا). The book spells out what the deception is."
+  },
+  "SAL-N127": {
+   "title": "Two men accepted Islam; the one who died later entered Paradise first",
+   "source": {
+    "book": 25794,
+    "pid": 6761,
+    "ar": "قَالَ طَلْحَةُ بْنُ عُبَيْدِ اللهِ: فَأُرِيتُ الْجَنَّةَ، فَرَأَيْتُ الْمُؤَخَّرَ مِنْهُمَا أُدْخِلَ قَبْلَ الشَّهِيدِ، فَتَعَجَّبْتُ لِذَلِكَ، فَأَصْبَحْتُ، فَذَكَرْتُ ذَلِكَ لِلنَّبِيِّ ﷺ، أَوْ ذُكِرَ (١) ذَلِكَ لِرَسُولِ اللهِ ﷺ، فَقَالَ رَسُولُ اللهِ ﷺ: \" أَلَيْسَ قَدْ صَامَ بَعْدَهُ رَمَضَانَ وَصَلَّى سِتَّةَ آلَافِ رَكْعَةٍ - أَوْ كَذَا وَكَذَا رَكْعَةً - صَلَاةَ السَّنَةِ",
+    "en": "[Two men of Bali, a clan of Quda'ah, accepted Islam with the Prophet, peace be upon him. One was martyred and the other lived a year longer.] Talhah b. 'Ubaydullah said: I was shown Paradise and I saw that the one who died later was admitted before the martyr. I was amazed at that. In the morning I mentioned it to the Prophet, or it was mentioned to him, and he said: \"Did he not fast Ramadan after him, and pray six thousand rak'ahs, or so many rak'ahs, the prayer of the year?\"",
+    "cite": "Musnad Ahmad 8399"
+   },
+   "also": [
+    "al-Haythami, Majma' al-Zawa'id 17553 (isnad hasan)"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 6761
+     },
+     "quote": "إسناده حسن. وانظر ما بعده"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 270
+     },
+     "quote": "٣٧٢ - (٢٣) [حسن صحيح] وعن أبي هريرة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"six thousand rak'ahs, or so many\"; the book says \"more than six thousand ... or more\".",
+   "note": "The report begins at the foot of the previous page, 25794/6760. Zubair Ali Zai graded only Talhah's own chain weak (Sunan Ibn Majah 3925, where the Darussalam edition has sahih); this source is the separate chain of Abu Hurayrah."
+  },
+  "SAL-N128": {
+   "title": "The comfort of my eyes was placed in prayer",
+   "source": {
+    "coll": "nasai",
+    "num": "3939"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "3939"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "nasai",
+      "num": "3939"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"the comfort of my eyes was placed in prayer\". The book says he was \"often heard\" saying it, which the source does not state."
+  },
+  "SAL-N129": {
+   "title": "\"Put out the fire you have lit\" (Ibn Mas'ud)",
+   "source": {
+    "book": 1733,
+    "pid": 12257,
+    "ar": "يُبْعَثُ مُنَادٍ عِنْدَ حَضْرَةِ كُلِّ صَلَاةٍ فَيَقُولُ: يَا بَنِي آدَمَ، قُومُوا فَأَطْفِئُوا عَنْكُمْ مَا أَوْقَدْتُمْ عَلَى أَنْفُسِكُمْ، فَيَقُومُونَ فَيَتَطَهَّرُونَ وَتَسْقُطُ خَطَايَاهُمْ مِنْ أَعْيُنِهِمْ، وَيُصَلُّونَ فَيُغْفَرُ لَهُمْ مَا بَيْنَهُمَا، ثُمَّ يُوقِدُونَ فِيمَا بَيْنَ ذَلِكَ، فَإِذَا كَانَ عِنْدَ صَلَاةِ الْأُولَى نَادَى: يَا بَنِي آدَمَ، قُومُوا فَأَطْفِئُوا مَا أَوْقَدْتُمْ عَلَى أَنْفُسِكُمْ، فَيَقُومُونَ فَيَتَطَهَّرُونَ وَيُصَلُّونَ فَيُغْفَرُ لَهُمْ مَا بَيْنَهُمَا، فَإِذَا حَضَرَتِ الْعَصْرُ فَمِثْلُ ذَلِكَ، فَإِذَا حَضَرَتِ الْمَغْرِبُ فَمِثْلُ ذَلِكَ، فَإِذَا حَضَرَتِ الْعَتَمَةُ فَمِثْلُ ذَلِكَ، فَيَنَامُونَ وَقَدْ غُفِرَ لَهُمْ \"، ثُمَّ قَالَ رَسُولُ اللهِ ﷺ: «فَمُدْلِجٌ فِي خَيْرٍ، وَمُدْلِجٌ فِي شَرٍّ",
+    "en": "\"A caller is sent at the time of every prayer, and he says: Children of Adam, get up and put out the fire you have lit against yourselves. So they get up and purify themselves, and their sins fall from their eyes, and they pray and what was between the two is forgiven them. Then they light fires between that; and when it is the first prayer [Zuhr] he calls: Children of Adam, get up and put out what you have lit against yourselves. So they get up, purify themselves and pray, and what is between the two is forgiven them. When 'Asr comes it is the same, when Maghrib comes it is the same, and when 'Isha comes it is the same. Then they sleep, having been forgiven.\" Then the Messenger of Allah, peace be upon him, said: \"Then one goes through the night in good, and another goes through the night in evil.\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 10252"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 263
+     },
+     "quote": "(١٠) [حسن] وروي عن عبد الله بن مسعود"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 3588
+     },
+     "quote": "والإسناد الأول حسن"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"a caller\", the book says \"an Angel\". The source also begins with the dawn prayer.",
+   "note": "al-Haythami (61/294) weakened the chain because he took the narrator Aban to be Aban b. Abi 'Ayyash. al-Albani shows on 9442/3588 that the chain itself names Aban al-'Attar, who is trustworthy, and calls al-Haythami's remark a serious slip. al-Haythami's remark is therefore not counted as a dissent. The acceptance rests on al-Albani alone."
+  },
+  "SAL-N130": {
+   "title": "After 'Isha people are of three kinds (saying of Salman)",
+   "source": {
+    "book": 1733,
+    "pid": 7421,
+    "ar": "فَإِذَا صَلَّى النَّاسُ الْعِشَاءَ صَدَرُوا عَلَى ثَلَاثِ مَنَازِلَ: مِنْهُمْ مَنْ عَلَيْهِ وَلَا لَهُ، وَمِنْهُمْ مَنْ لَهُ وَلَا عَلَيْهِ، وَمِنْهُمْ مَنْ لَا لَهُ وَلَا عَلَيْهِ، فَرَجُلٌ اغْتَنَمَ ظُلْمَةَ اللَّيْلِ فِي غَفْلَةِ النَّاسِ، فَرَكِبَ رَأْسُهُ فِي الْمَعَاصِي، فَذَلِكَ عَلَيْهِ وَلَا لَهُ، وَمَنْ لَهُ وَلَا عَلَيْهِ فَرَجُلٌ اغْتَنَمَ ظُلْمَةَ اللَّيْلِ وَغَفْلَةَ النَّاسِ، فَقَامَ يُصَلِّي فَذَلِكَ لَهُ وَلَا عَلَيْهِ، وَمِنْهُمْ مَنْ لَا لَهُ وَلَا عَلَيْهِ فَرَجُلٌ صَلَّى ثُمَّ نَامَ، فَذَلِكَ لَا لَهُ وَلَا عَلَيْهِ",
+    "en": "When people have prayed 'Isha they part into three groups: one has it against him and not for him, one has it for him and not against him, and one has it neither for him nor against him. A man who takes advantage of the darkness of the night while people are heedless and plunges into sins: that is against him and not for him. The one who has it for him and not against him is a man who takes advantage of the darkness of the night and people's heedlessness and stands to pray: that is for him and not against him. And of them is one who has it neither for him nor against him, a man who prays and then sleeps: that is neither for him nor against him.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 6051"
+   },
+   "also": [
+    "'Abd al-Razzaq, al-Musannaf 4874"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi, as Salman's own words",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 400
+     },
+     "quote": "٦٣٣ - (٢١) [صحيح لغيره موقوف] وعن طارق بن شهاب"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The order of the three groups differs and the book is more expansive. The meaning is the same.",
+   "note": "This is a saying of the Companion Salman, not of the Prophet, and the book presents it that way."
+  },
+  "SAL-N131": {
+   "title": "\"I have made a covenant\" (Abu Qatadah, hadith qudsi)",
+   "source": {
+    "coll": "abudawud",
+    "num": "430"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "430"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "430"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "430"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-Albani himself later held that it is sound only as the Prophet's own words, not as a hadith qudsi (9442/6546: والحديث إنما يصح من قوله ﷺ، وليس حديثا قدسيا). The sound version is SAL-N132."
+  },
+  "SAL-N132": {
+   "title": "Allah's covenant for those who keep the five prayers ('Ubadah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "425"
+   },
+   "also": [
+    "Sunan Abi Dawud 1420",
+    "Sunan al-Nasa'i 461"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "425"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "425"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "425"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "This source promises forgiveness to whoever does the wudu well, prays on time and completes the bowing and humility. The promise of entry into Paradise, which the book has, is in the other version of the same hadith (Abu Dawud 1420, al-Nasa'i 461)."
+  },
+  "SAL-N133": {
+   "title": "The trader at Khaybar and two rak'ahs after prayer",
+   "source": {
+    "coll": "abudawud",
+    "num": "2785"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2785"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2785"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2785"
+     }
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N134": {
+   "title": "His last words: the prayer, and those whom your right hands possess",
+   "source": {
+    "coll": "abudawud",
+    "num": "5156"
+   },
+   "also": [
+    "Sunan Ibn Majah 2698",
+    "Sunan Ibn Majah 1625",
+    "Sunan Ibn Majah 2697"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "5156"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih Lighairihi",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "5156"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "url": "https://islamicurdubooks.com/hadith/ad.php?bsc_id=7289"
+     },
+     "quote": "قال الشيخ زبير على زئي: إسناده حسن"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "This source is the report of 'Ali. The book names Umm Salamah: her report (Sunan Ibn Majah 1625) says the same and adds that he kept saying it until his tongue could hardly utter it. al-Albani and al-Arna'ut accept her report as well; Zubair Ali Zai graded her chain weak.",
+   "note": "For the reviewer: Zubair Ali Zai graded the chains of Umm Salamah (Ibn Majah 1625) and Anas (Ibn Majah 2697) weak, and the older Darussalam edition gives Da'if for 'Ali's chain in Ibn Majah 2698 while the later list gives Sahih for the same number. For Abu Dawud 5156 he gives isnad hasan and answers the objection to the chain. The rule for \"Isnaad Daif where the same meaning is sound by another route\" was applied."
+  },
+  "SAL-N135": {
+   "title": "The expedition to Najd and those who sit until sunrise ('Umar)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3561"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3561"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3561"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Gharib, and he names a weak narrator",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3561"
+     },
+     "quote": "وهو ضعيف في الحديث"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The book quotes 'Umar's wording (Najd, sitting until sunrise). A sound report of Abu Hurayrah tells the same story without Najd and without the sitting: \"A man who performs wudu well at home, goes to the mosque and prays the dawn prayer there, then follows it with the Duha prayer\" (Abu Ya'la 6559, 12520/6584, isnad sahih according to Husayn Salim Asad; al-Albani sahih, 641/5156)."
+  },
+  "SAL-N137": {
+   "title": "\"Fear Allah concerning the prayer\"",
+   "source": {
+    "book": 9442,
+    "pid": 1467,
+    "ar": "اتقوا الله في الصلاة وما ملكت أيمانكم",
+    "en": "Fear Allah concerning the prayer and those whom your right hands possess.",
+    "cite": "al-Khatib, Tarikh Baghdad 10/169, quoted in al-Silsilah al-Sahihah 868"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 1467
+     },
+     "quote": "لكن الحديث صحيح، فإن له شاهدا من حديث أنس"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 105
+     },
+     "quote": "إتقوا الله في الصلاة وما ملكت أيمانكم (خط) عن أم سلمة. [حكم الألباني] (صحيح)"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "In the source he says this during his last illness and keeps repeating it. Where the book says that he \"would often say\" it and that \"many ahaadith\" report it, the source does not go that far.",
+   "note": "The same report as SAL-N134 with the wording the book quotes. The original book, Tarikh Baghdad, is not in the library."
+  },
+  "SAL-N141": {
+   "title": "Forty, no. 1: the first thing made obligatory and the first asked about",
+   "source": {
+    "book": 10495,
+    "pid": 1764,
+    "ar": "أول ما افترض الله على أمتي الصلوات الخمس، وأول ما يرفع من أعمالهم الصلوات الخمس، وأول ما يسألون عنه الصلوات الخمس",
+    "en": "The first thing Allah made obligatory on my ummah was the five prayers, the first of their deeds to be raised up is the five prayers, and the first thing they will be asked about is the five prayers.",
+    "cite": "Abu Nu'aym, Hilyat al-Awliya' 5/233"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 4513
+     },
+     "quote": "وأول ما يسألون عنه الصلوات الخمس) . ضعيف"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The second half, that prayer is the first deed a servant is asked about, is sound on its own (Sunan al-Nasa'i 3991, Sunan Ibn Majah 1426), but the book has both claims in one sentence."
+  },
+  "SAL-N142": {
+   "title": "Forty, no. 2: \"Fear Allah in the matter of prayer\", three times",
+   "source": {
+    "book": 21659,
+    "pid": 1131,
+    "ar": "اتَّقُوا الله فِي الصَّلَاةِ اتَّقُوا الله فِي الصلاة اتقوا الله في الصلاة اتقوا الله فِيما مَلَكَتْ أيمانُكُمْ اتَّقوا الله فِيما مَلَكَتْ أيمانُكُمْ اتّقُوا الله فِي الضَّعِيفَيْنِ: المَرْأةِ الأرْمَلَةِ والصبي اليتيم",
+    "en": "Fear Allah concerning the prayer, fear Allah concerning the prayer, fear Allah concerning the prayer; fear Allah concerning those whom your right hands possess, fear Allah concerning those whom your right hands possess; fear Allah concerning the two weak ones: the widow and the orphan child.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman, quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 1131
+     },
+     "quote": "المرأة الأرملة والصبي اليتيم (هب) عن أنس. [حكم الألباني] (ضعيف)"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Very da'if",
+     "norm": "very_weak",
+     "ref": {
+      "book": 12762,
+      "pid": 4335
+     },
+     "quote": "والصبي اليتيم، اتقوا الله في الصلاة) . ضعيف جدا"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "Said once, the sentence is sound (SAL-N137), so the first sentence of the item stays and only the threefold repetition goes."
+  },
+  "SAL-N144": {
+   "title": "Forty, no. 4: prayer is the mark of Islam",
+   "source": {
+    "book": 13087,
+    "pid": 392,
+    "ar": "الْإِيمَانُ الصَّلَاةُ، فَمَنْ فَرَّغَ لَهَا قَلْبَهُ، وَحَافَظَ عَلَيْهَا بِحَدِّهَا وَوَقْتِهَا وَسُنَّتِهَا، فَهُوَ مُؤْمِنٌ",
+    "en": "Faith is prayer. Whoever frees his heart for it and keeps to it with its limits, its times and its sunnahs is a believer.",
+    "cite": "Ibn Nasr al-Marwazi, Ta'zim Qadr al-Salah 337"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 8162
+     },
+     "quote": "علم الإسلام الصلاة فمن فرغ لها قلبه وحافظ عليها بحدها ووقتها وسننها فهو مؤمن (خط ابن النجار) عن أبي سعيد ﵁. [حكم الألباني] (ضعيف)"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 5160
+     },
+     "quote": "وحاذ عليها بحدها ووقتها وسننها فهو مؤمن) . ضعيف"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N145": {
+   "title": "Forty, no. 5: nothing better than prayer, or the angels would have been given it",
+   "source": {
+    "book": 21550,
+    "pid": 388,
+    "ar": "مَا افْترض الله عَلَى خلقه بعد التَّوْحِيد شَيْئا أحب إِلَيْهِ من الصَّلَاة وَلَو كَانَ شَيْء أحب إِلَيْهِ مِنْهَا لتعبد بِهِ مَلَائكَته فَمنهمْ رَاكِع وَمِنْهُم ساجد وَمِنْهُم قَائِم وقاعد",
+    "en": "After belief in His oneness Allah has not made obligatory on His creation anything dearer to Him than prayer. If anything were dearer to Him, His angels would have worshipped Him by it, for among them are some who bow, some who prostrate, some who stand and some who sit.",
+    "cite": "al-Ghazali, Ihya', quoted by al-'Iraqi, al-Mughni"
+   },
+   "gradings": [
+    {
+     "who": "al-'Iraqi",
+     "grade": "\"I did not find it like this\"",
+     "norm": "supporting",
+     "ref": {
+      "book": 21550,
+      "pid": 388
+     },
+     "quote": "لم أجده هكذا وآخر الحديث عند الطبراني من حديث جابر"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "No collection with a chain and no sahih or hasan grading was found."
+  },
+  "SAL-N146": {
+   "title": "Prayer is the pillar of the religion",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2616"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2616"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2616"
+     },
+     "quote": "هذا حديث حسن صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"the head of the matter is Islam, its pillar is the prayer, and its peak is jihad\".",
+   "note": "The short wording الصلاة عماد الدين is weak as a separate report (al-Albani, 21659/8005); the meaning is sound through this hadith."
+  },
+  "SAL-N147": {
+   "title": "Forty, no. 7: prayer blackens the devil's face",
+   "source": {
+    "book": 21659,
+    "pid": 7999,
+    "ar": "الصَّلَاة تُسَوِّدُ وَجْهَ الشَّيْطَانِ وَالصَّدَقَةُ تَكْسِرُ ظَهْرَهُ وَالتَّحَابُّ فِي الله وَالتَّوَدُّدُ فِي الْعَمَلِ يَقْطَعُ دابره فإذا فعلتم ذلك تَبَاعَدَ مِنْكُمْ كَمَطْلَعِ الشَّمسِ مِنْ مَغْرِبِهَا",
+    "en": "Prayer blackens the face of the devil, charity breaks his back, and love for the sake of Allah and affection in doing good cut off his root. When you do that he moves as far from you as the place of the sun's rising is from its setting.",
+    "cite": "al-Daylami, quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very da'if",
+     "norm": "very_weak",
+     "ref": {
+      "book": 21659,
+      "pid": 7999
+     },
+     "quote": "تباعد منكم كمطلع الشمس من مغربها (فر) عن ابن عمر. [حكم الألباني] (ضعيف جدا)"
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "SAL-N148": {
+   "title": "Forty, no. 8: prayer is the light of the believer",
+   "source": {
+    "book": 21659,
+    "pid": 8014,
+    "ar": "الصلاة نور المؤمن",
+    "en": "Prayer is the light of the believer.",
+    "cite": "al-Quda'i and Ibn 'Asakir, quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very da'if",
+     "norm": "very_weak",
+     "ref": {
+      "book": 21659,
+      "pid": 8014
+     },
+     "quote": "الصلاة نور المؤمن (القضاعي ابن عساكر) عن أنس. [حكم الألباني] (ضعيف جدا)"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "Sahih Muslim 223 has \"prayer is a light\" without \"of the believer\". The book quotes the longer wording, which is graded very weak, and the addition cannot be cut out of the sentence."
+  },
+  "SAL-N149": {
+   "title": "Forty, no. 9: prayer is the best jihad",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched أفضل الجهاد الصلاة / الصلاة أفضل الجهاد. Nothing with a grading was found."
+  },
+  "SAL-N150": {
+   "title": "Forty, no. 10: Allah keeps forgiving a person while he prays",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "No report with this wording was found. The nearest sound hadith says something else: Allah turns His Face to a person who begins to pray until he finishes (al-Albani hasan, 21659/2494; Sunan Ibn Majah 1023)."
+  },
+  "SAL-N151": {
+   "title": "Forty, no. 11: calamity is turned away from those who fill the mosques",
+   "source": {
+    "book": 21659,
+    "pid": 1606,
+    "ar": "إِذا عاهَةٌ مِنَ السَّماءِ أُنْزِلَتْ صُرِفَتْ عَنْ عمار المساجد",
+    "en": "When a calamity is sent down from the sky it is turned away from those who frequent the mosques.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman, quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 1606
+     },
+     "quote": "إذا عاهة من السماء أنزلت صرفت عن عمار المساجد (هب) عن أنس. [حكم الألباني] (ضعيف)"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 3469
+     },
+     "quote": "صرفت عن عمار المساجد (ابن عساكر) عن أنس. [حكم الألباني] (ضعيف)"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N152": {
+   "title": "The Fire is forbidden to consume the places of prostration",
+   "source": {
+    "coll": "bukhari",
+    "num": "7437"
+   },
+   "also": [
+    "Sahih Muslim 182a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says the Fire consumes the son of Adam except \"the mark of prostration\", which Allah has forbidden the Fire to consume. The book words it as the parts of the body that touch the ground in sajdah."
+  },
+  "SAL-N155": {
+   "title": "Forty, no. 15: the state Allah loves most is prostration with the face in the dust",
+   "source": {
+    "book": 21659,
+    "pid": 11950,
+    "ar": "مَا مِنْ حَالَةٍ يَكُونُ عَلَيْهَا الْعَبْدُ أَحَبَّ إِلَى الله تَعَالَى مِنْ أَنْ يَرَاهُ سَاجِداً يغفر وَجْهَهُ فِي التُّرَابِ",
+    "en": "There is no state in which a servant can be that is dearer to Allah than His seeing him in prostration, rubbing his face in the dust.",
+    "cite": "al-Tabarani, al-Awsat (from Hudhayfah), quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 11950
+     },
+     "quote": "يغفر وجهه في التراب (حم هق) عن حذيفة. [حكم الألباني] (ضعيف)"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 118
+     },
+     "quote": "٢١٥ - (١) [ضعيف] وعن حذيفة"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The sound report on this subject is no. 16 in the same list (SAL-N156)."
+  },
+  "SAL-N156": {
+   "title": "The servant is nearest to his Lord in prostration",
+   "source": {
+    "coll": "muslim",
+    "num": "1083"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N157": {
+   "title": "Forty, no. 17: prayer is the key to Paradise",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "4"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 12044
+     },
+     "quote": "مفتاح الجنة الصلاة ومفتاح الصلاة الطهور (حم هب) عن جابر. [حكم الألباني] (ضعيف)"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "4"
+     }
+    }
+   ],
+   "verdict": "weak",
+   "note": "The dataset lists \"Sahih\" for al-Albani at Tirmidhi 4, against his explicit ruling in Da'if al-Jami' quoted here. Either way the hadith is rejected. Only its second half, that purification is the key to prayer, is sound."
+  },
+  "SAL-N158": {
+   "title": "Forty, no. 18: the gates of Paradise open when a person stands in prayer",
+   "source": {
+    "book": 1733,
+    "pid": 9888,
+    "ar": "إِنَّ الْعَبْدَ إِذَا قَامَ فِي الصَّلَاةِ، فُتِحَتْ لَهُ أَبْوَابُ الْجَنَّةِ، وَكُشِفَتْ لَهُ الْحُجُبُ بَيْنَهُ وَبَيْنَ رَبِّهِ، وَاسْتَقْبَلَتْهُ الْحُورُ الْعِينُ، مَا لَمْ يَمْتَخِطْ أَوْ يَتَنَخَّعْ",
+    "en": "When a servant stands in prayer the gates of Paradise are opened for him, the veils between him and his Lord are lifted, and the houris face him, so long as he does not blow his nose or clear his throat.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 7980"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Munkar",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 10447
+     },
+     "quote": "واستقبلته الحور العين، ما لم يمتخط أو يتنخع) . منكر"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 105
+     },
+     "quote": "١٩٠ - (٢) [ضعيف] وعن أبي أمامة"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N159": {
+   "title": "Forty, no. 19: the one who prays knocks at the door",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "No chain from the Prophet, peace be upon him, was found. The words are authentic only as a saying of the Companion Ibn Mas'ud: \"As long as you are in prayer you are knocking at the door of the King, and whoever keeps knocking at the King's door will soon have it opened to him\" (Ibn Abi Shaybah 8577, 333/9732, graded sahih by Sa'd al-Shathri). The book lists it among the sayings of the Prophet, so it is removed here."
+  },
+  "SAL-N160": {
+   "title": "Forty, no. 20: prayer in the religion is like the head on the body",
+   "source": {
+    "book": 28171,
+    "pid": 2368,
+    "ar": "لَا إِيمَانَ لِمَنْ لَا أَمَانَةَ لَهُ، وَلَا صَلَاةَ لِمَنْ لَا طُهُورَ لَهُ، وَلَا دِينَ لِمَنْ لَا صَلَاةَ لَهُ، إِنَّمَا مَوْضِعُ الصَّلَاةِ مِنَ الدِّينِ كَمَوْضِعِ الرَّأْسِ مِنَ الْجَسَدِ",
+    "en": "He has no faith who has no trustworthiness, he has no prayer who has no purity, and he has no religion who has no prayer. The place of prayer in the religion is like the place of the head on the body.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 2292"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 117
+     },
+     "quote": "٢١٣ - (٥) [ضعيف] وعن ابن عمر"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N161": {
+   "title": "Forty, no. 21: prayer is the light of the heart",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched الصلاة نور القلب / فمن شاء فلينور قلبه. No report with a grading was found."
+  },
+  "SAL-N162": {
+   "title": "Wudu, two or four rak'ahs, then asking forgiveness",
+   "source": {
+    "book": 25794,
+    "pid": 23256,
+    "ar": "مَنْ تَوَضَّأَ، فَأَحْسَنَ وُضُوءَهُ (٢)، ثُمَّ قَامَ، فَصَلَّى رَكْعَتَيْنِ، أَوْ أَرْبَعًا - شَكَّ سَهْلٌ - يُحْسِنُ فِيهِمَا الذِّكْرَ (٣) وَالْخُشُوعَ، ثُمَّ اسْتَغْفَرَ اللهَ ﷿، غَفَرَ لَهُ",
+    "en": "Whoever performs wudu and does it well, then stands and prays two rak'ahs, or four [the narrator Sahl was unsure], and does well in them in remembrance and humility, then asks Allah the Mighty and Majestic for forgiveness, he is forgiven.",
+    "cite": "Musnad Ahmad 27546"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 23256
+     },
+     "quote": "إسناده حسن على وهم في تسمية أحد رواته"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 208
+     },
+     "quote": "٢٣٠ - (٥) [حسن] وعن أبي الدرداء"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "A word is missing in the printed book: \"and then make to Allah\" should read \"and then make istighfar (ask forgiveness) to Allah\". \"Fardh or nafl\" is not in this source; it is in al-Tabarani's version of the same hadith.",
+   "note": "al-Tabarani's version (\"obligatory or not obligatory\") is quoted in al-Silsilah al-Sahihah, 9442/5988, where al-Albani calls the chain sahih."
+  },
+  "SAL-N163": {
+   "title": "Forty, no. 23: the piece of land where Allah is remembered in prayer",
+   "source": {
+    "book": 12520,
+    "pid": 4136,
+    "ar": "مَا مِنْ بُقْعَةٍ يُذْكَرُ اللَّهُ عَلَيْهَا بِصَلَاةٍ أَوْ بِذِكْرٍ إِلَّا اسْتَبْشَرَتْ بِذَلِكَ إِلَى مُنْتَهَاهَا مِنْ سَبْعِ أَرَضِينَ، وَفَخَرَتْ عَلَى مَا حَوْلَهَا مِنَ الْبِقَاعِ",
+    "en": "There is no piece of ground on which Allah is remembered by a prayer or by dhikr but it rejoices at that down to its end in the seventh earth, and it prides itself over the pieces of ground around it.",
+    "cite": "Musnad Abi Ya'la 4110"
+   },
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Isnad da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 4136
+     },
+     "quote": "[حكم حسين سليم أسد] : إسناده ضعيف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 122
+     },
+     "quote": "٢٢٤ - (١) [ضعيف] وروي عن أنس بن مالك"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N164": {
+   "title": "Forty, no. 24: two rak'ahs and what is asked for, sooner or later",
+   "source": {
+    "book": 25794,
+    "pid": 23214,
+    "ar": "مَنْ تَوَضَّأَ، فَأَسْبَغَ (٣) الْوُضُوءَ، ثُمَّ صَلَّى رَكْعَتَيْنِ يُتِمُّهُمَا (٤)، أَعْطَاهُ اللهُ مَا سَأَلَ (٥) مُعَجَّلًا، أَوْ مُؤَخَّرًا",
+    "en": "Whoever performs wudu and does it fully, then prays two rak'ahs and completes them, Allah gives him what he asked for, sooner or later.",
+    "cite": "Musnad Ahmad 27497"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 23214
+     },
+     "quote": "إسناده ضعيف، ميمون أبو محمد المرائي التميمي ذكره الذهبي"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Isnad da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 9442,
+      "pid": 5993
+     },
+     "quote": "وهذا إسناد ضعيف، رجاله ثقات، غير ميمون أبي محمد المرائي"
+    },
+    {
+     "who": "al-Suyuti",
+     "grade": "Isnad hasan (as reported by al-Albani, who calls it a mistake)",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 5993
+     },
+     "quote": "يتبين لك خطأ السيوطي في تحسينه لإسناده في \"اللآلىء \""
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "SAL-N165": {
+   "title": "Forty, no. 25: two rak'ahs in seclusion earn release from the Fire",
+   "source": {
+    "book": 21659,
+    "pid": 12439,
+    "ar": "مَنْ صَلَّى رَكْعَتَيْنِ فِي خَلَاءٍ لَا يَرَاهُ إِلَاّ الله وَالمَلَائِكَةُ كُتِبَ لَهُ بَرَاءَةٌ مِنَ النار",
+    "en": "Whoever prays two rak'ahs in seclusion where none but Allah and the angels see him, freedom from the Fire is written for him.",
+    "cite": "Ibn 'Asakir, quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu' (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 21659,
+      "pid": 12439
+     },
+     "quote": "كتب له براءة من النار (ابن عساكر) عن جابر. [حكم الألباني] (موضوع)"
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "SAL-N166": {
+   "title": "Forty, no. 26: an accepted supplication after each obligatory prayer",
+   "source": {
+    "book": 1733,
+    "pid": 18608,
+    "ar": "مَنْ صَلَّى صَلَاةَ فَرِيضَةٍ فَلَهُ دَعْوَةٌ مُسْتَجَابَةٌ",
+    "en": "Whoever prays an obligatory prayer has an answered supplication.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 18/647"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 12441
+     },
+     "quote": "ومن ختم القرآن فله دعوة مستجابة (طب) عن العرباض. [حكم الألباني] (ضعيف)"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "A weak narrator in the chain",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 2151
+     },
+     "quote": "رواه الطبراني، وفيه عبد الحميد بن سليمان وهو ضعيف"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N167": {
+   "title": "Paradise is due and the Fire forbidden for keeping the prayers properly",
+   "source": {
+    "book": 25794,
+    "pid": 14861,
+    "ar": "مَنْ حَافَظَ عَلَى الصَّلَوَاتِ الْخَمْسِ: رُكُوعِهِنَّ، وَسُجُودِهِنَّ، وَوُضُوئِهِنَّ، وَمَوَاقِيتِهِنَّ، وَعَلِمَ أَنَّهُنَّ حَقٌّ مِنْ عِنْدِ اللهِ، دَخَلَ الْجَنَّةَ \" أَوْ قَالَ: \" وَجَبَتْ لَهُ الْجَنَّةُ",
+    "en": "Whoever keeps the five prayers, their bowing, their prostration, their wudu and their times, and knows that they are a duty from Allah, will enter Paradise; or he said: Paradise is due to him.",
+    "cite": "Musnad Ahmad 18345"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih through its supports",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 14861
+     },
+     "quote": "صحيح بشواهده، وهذا إسناد ضعيف لانقطاعه، قتادة لم يدرك حنظلة"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 273
+     },
+     "quote": "٣٨١ - (٣٢) [حسن لغيره] وعن حنظلة الكاتب"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The words \"forbidden to the Fire\" are in the next report of the same hadith, Musnad Ahmad 18346 (25794/14862)."
+  },
+  "SAL-N168": {
+   "title": "Forty, no. 28: the devil fears the believer while he keeps his prayers",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched لا يزال الشيطان ذعرا من المؤمن ما حافظ على الصلوات. No sahih or hasan grading was found."
+  },
+  "SAL-N169": {
+   "title": "The best deed is prayer at the start of its time",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "170"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "170"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "170"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "al-Tirmidhi criticised a narrator in this chain. al-Arna'ut calls the hadith sahih li-ghayrihi (25794/22791)."
+  },
+  "SAL-N170": {
+   "title": "Forty, no. 30: prayer is the offering of the pious",
+   "source": {
+    "book": 21659,
+    "pid": 8010,
+    "ar": "الصَّلَاةُ قُرْبَانُ كُلِّ تَقِيَ",
+    "en": "Prayer is the offering of every pious person.",
+    "cite": "al-Quda'i, quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 8010
+     },
+     "quote": "الصلاة قربان كل تقي (القضاعي) عن علي. [حكم الألباني] (ضعيف)"
+    }
+   ],
+   "verdict": "weak",
+   "note": "\"Prayer is an offering\" without \"of the pious\" is sound (Musnad Ahmad 15284, 25794/11541; al-Albani sahih, 171/516). The book quotes the longer wording, which is graded weak, and the addition cannot be cut out of the sentence."
+  },
+  "SAL-N171": {
+   "title": "Forty, no. 31: the deed dearest to Allah is prayer early in its time",
+   "source": {
+    "book": 25794,
+    "pid": 22791,
+    "ar": "أَحَبَّ الْعَمَلِ إِلَى اللهِ ﷿ تَعْجِيلُ الصَّلَاةِ لِأَوَّلِ وَقْتِهَا",
+    "en": "The dearest deed to Allah, the Mighty and Majestic, is hastening the prayer at the start of its time.",
+    "cite": "Musnad Ahmad 27105"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 22791
+     },
+     "quote": "صحيح لغيره، وهذا إسناد ضعيف كما بينا ذلك في الرواية (٢٧١٠٣)"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "This wording is da'if; \"the best of deeds\" is sound",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 2580
+     },
+     "quote": "صحيح لغيره بهذا اللفظ، وأما اللفظ الأول فضعيف"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The meaning survives in nos. 14 and 29 of the same list (SAL-N102 and SAL-N169)."
+  },
+  "SAL-N172": {
+   "title": "Forty, no. 32: the banner of faith and the banner of the devil in the morning",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "2234"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very Daif",
+     "norm": "very_weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "2234"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Very Daif",
+     "norm": "very_weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "2234"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "2234"
+     }
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "SAL-N173": {
+   "title": "Forty, nos. 33 and 34: four rak'ahs before Zuhr equal the prayer before dawn",
+   "source": {
+    "book": 333,
+    "pid": 6925,
+    "ar": "أربع ركعات قبل الظهر يعدلن بصلاة السحر",
+    "en": "Four rak'ahs before Zuhr are equal to the prayer before dawn.",
+    "cite": "Ibn Abi Shaybah, al-Musannaf 6072 (from Abu Salih, a Successor)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 21659,
+      "pid": 884
+     },
+     "quote": "أربع ركعات قبل الظهر يعدلن بصلاة السحر (ش) عن أبي صالح مرسلا. [حكم الألباني] (حسن)"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif ('Umar's version)",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3128"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad da'if ('Umar's version)",
+     "norm": "weak",
+     "ref": {
+      "book": 1363,
+      "pid": 2855
+     },
+     "quote": "إسناده ضعيف، لضعف علي بن عاصم ويحيى البكاء"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-Albani graded 'Umar's version (Tirmidhi 3128) weak too and reached hasan only by joining it to the report of the Successor Abu Salih, which Sa'd al-Shathri calls mursal (333/6925)."
+  },
+  "SAL-N175": {
+   "title": "Forty, no. 35: mercy faces the one who stands in prayer",
+   "source": {
+    "coll": "abudawud",
+    "num": "945"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "945"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "945"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "945"
+     }
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "SAL-N176": {
+   "title": "Forty, no. 36: prayer in the middle of the night, and few do it",
+   "source": {
+    "book": 8361,
+    "pid": 2051,
+    "ar": "أَيُّ صَلَاةِ اللَّيْلِ أَفْضَلَ؟ فَقَالَ: سَأَلْتُ رَسُولَ اللهِ ﷺ فَقَالَ: «نِصْفُ اللَّيْلِ وَقَلِيلٌ فَاعِلُهُ",
+    "en": "[Abu Muslim said: I asked Abu Dharr,] \"Which prayer of the night is best?\" He said: I asked the Messenger of Allah, peace be upon him, and he said, \"The middle of the night, and few are those who do it.\"",
+    "cite": "al-Nasa'i, al-Sunan al-Kubra 1310"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 17770
+     },
+     "quote": "صحيح لغيره، وهذا إسناد ضعيف، المهاجر أبو خالد"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 2947
+     },
+     "quote": "أفضل الصلاة نصف الليل وقليل فاعله (هب) عن أبي ذر. [حكم الألباني] (ضعيف)"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "SAL-N177": {
+   "title": "Forty, no. 37: \"Live as long as you wish, you will die\" (Jibril)",
+   "source": {
+    "book": 28171,
+    "pid": 4536,
+    "ar": "جَاءَ جِبْرِيلُ إِلَى النَّبِيِّ ﷺ، فَقَالَ: «يَا مُحَمَّدُ، عِشْ مَا شِئْتَ فَإِنَّكَ مَيِّتٌ، وَاعْمَلْ مَا شِئْتَ فَإِنَّكَ مَجْزِيٌّ بِهِ، وَأَحْبِبْ مَنْ شِئْتَ فَإِنَّكَ مُفَارِقُهُ، وَاعْلَمْ أَنَّ شَرَفَ الْمُؤْمِنِ قِيَامُ اللَّيْلِ، وَعِزِّهُ اسْتِغْنَاؤُهُ عَنِ النَّاسِ",
+    "en": "Jibril came to the Prophet, peace be upon him, and said: \"Muhammad, live as long as you wish, for you will die; do what you wish, for you will be repaid for it; love whom you wish, for you will part from him. And know that the honour of the believer is standing in prayer at night, and his dignity is to be free of need of people.\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 4278"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 21659,
+      "pid": 73
+     },
+     "quote": "وعزه استغناؤه عن الناس (الشيرازي في الألقاب ك هب) عن سهل بن سعد (هب) عن جابر (حل) عن علي. [حكم الألباني] (حسن)"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 3281
+     },
+     "quote": "رواه الطبراني في الأوسط، وإسناده حسن"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not authentic from the Messenger of Allah",
+     "norm": "weak",
+     "ref": {
+      "book": 882,
+      "pid": 529
+     },
+     "quote": "هذا حديث لا يصح عن رسول الله ﷺ"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Da'if (as reported by al-Shawkani)",
+     "norm": "weak",
+     "ref": {
+      "book": 2671,
+      "pid": 35
+     },
+     "quote": "فالصواب: أن الحديث ضعيف لا كما جزم به الحاكم من كونه صحيحا"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "A close case: al-Albani, al-Haythami and al-'Iraqi accept it, Ibn al-Jawzi and Ibn Hajar do not."
+  },
+  "SAL-N178": {
+   "title": "Forty, no. 38: two rak'ahs deep in the night are better than the world",
+   "source": {
+    "book": 12872,
+    "pid": 117,
+    "ar": "لَرَكْعَتَيْنِ يَرْكَعُهُمَا ابْنُ آدَمَ فِي جَوْفِ اللَّيْلِ الْآخِرِ خَيْرٌ لَهُ مِنَ الدُّنْيَا وَمَا فِيهَا، وَلَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي لَفَرَضْتُهُمَا عَلَيْهِمْ",
+    "en": "Two rak'ahs that the son of Adam prays in the last part of the night are better for him than the world and all that is in it. Were it not that I would be making it hard for my ummah, I would have made them obligatory on them.",
+    "cite": "Ibn Nasr al-Marwazi, Qiyam al-Layl (abridged) p. 95, from Hassan b. 'Atiyyah (mursal)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 4887
+     },
+     "quote": "ولولا أن أشق على أمتي لفرضتهما عليهم) . ضعيف"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "The connected version is not authentic",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 1306
+     },
+     "quote": "ووصله أبو منور الديلمي في مسند الفردوس من حديث ابن عمر ولا يصح"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N179": {
+   "title": "Forty, no. 39: keep to the night prayer, the way of the righteous before you",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3549"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih, without the words about illness",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 7528
+     },
+     "quote": "[حكم الألباني] (صحيح) انظر حديث رقم: ٤٠٧٩ في صحيح الجامع وما بين قوسين ضعيف عند الألباني"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad da'if, and he quotes Abu Hatim that it is munkar",
+     "norm": "weak",
+     "ref": {
+      "book": 1363,
+      "pid": 3199
+     },
+     "quote": "إسناده ضعيف، عبد الله بن صالح"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if (Darussalam)",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3549"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-Arna'ut's edition of al-Mustadrak repeats the verdict on the best chain, that of Abu Umamah (1424/967: وإلا فهو ضعيف كما سلف). The words about the health of the body are weak even according to al-Albani."
+  },
+  "SAL-N180": {
+   "title": "Four rak'ahs at the start of the day",
+   "source": {
+    "coll": "abudawud",
+    "num": "1289"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 475",
+    "Musnad Ahmad 22470"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1289"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1289"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N181": {
+   "title": "The reward for memorising forty hadiths",
+   "source": {
+    "book": 21659,
+    "pid": 12336,
+    "ar": "من حفظ على أمتي أربعين حديثا من سُنَّتِي أَدْخَلْتُهُ يَوْمَ الْقِيَامَةِ فِي شَفَاعَتِي",
+    "en": "Whoever memorises for my ummah forty hadiths of my Sunnah, I will admit him to my intercession on the Day of Resurrection.",
+    "cite": "Ibn al-Najjar, quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 12336
+     },
+     "quote": "أدخلته يوم القيامة في شفاعتي (ابن النجار) عن أبي سعيد. [حكم الألباني] (ضعيف)"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "All its routes are weak (quoting al-Daraqutni)",
+     "norm": "weak",
+     "ref": {
+      "book": 7351,
+      "pid": 121
+     },
+     "quote": "قال الدارقطني: كل طرق هذا الحديث ضعاف ولا يثبت منها شيء"
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Albani graded another wording of it fabricated (21659/12335). The sentence would also be wrong now, since the list no longer has forty items."
+  },
+  "SAL-N182": {
+   "title": "His feet swelled from standing at night",
+   "source": {
+    "coll": "bukhari",
+    "num": "4836"
+   },
+   "also": [
+    "Sahih al-Bukhari 1130",
+    "Sahih Muslim 2819a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N183": {
+   "title": "He prayed for long at night, standing ('A'ishah)",
+   "source": {
+    "coll": "muslim",
+    "num": "1702"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says he \"prayed for a long time at night standing, and for a long time sitting\". The book says \"most of the night standing\"."
+  },
+  "SAL-N184": {
+   "title": "A Companion follows him in prayer through al-Baqarah, Al 'Imran and al-Ma'idah",
+   "source": {
+    "book": 84,
+    "pid": 982,
+    "ar": "أَنَّهُ مَرَّ بِالنَّبِيِّ ﷺ لَيْلَةً وَهُوَ يُصَلِّي فِي الْمَسْجِدِ فِي الْمَدِينَةِ، قَالَ: فَقُمْتُ أُصَلِّي وَرَاءَهُ، يُخَيَّلُ إِلَيَّ أَنَّهُ لَا يَعْلَمُ، فَاسْتَفْتَحَ سُورَةَ الْبَقَرَةِ فَقُلْتُ: إِذَا جَاءَ مِائَةَ آيَةٍ رَكَعَ، فَجَاءَهَا فَلَمْ يَرْكَعْ، فَقُلْتُ: إِذَا جَاءَ مِائَتَي آيَةٍ رَكَعَ، فَجَاءَهَا فَلَمْ يَرْكَعْ، فَقُلْتُ: إِذَا (^٤) خَتَمَهَا رَكَعَ، فَخَتَمَ فَلَمْ يَرْكَعْ، فَلَمَّا خَتَمَ قَالَ: \"اللَّهُمَّ لَكَ الْحَمْدُ، اللَّهُمَّ لَكَ الْحَمْدُ\"، وِتْرًا، ثُمَّ افْتَتَحَ آلَ عِمْرَانَ فَقُلْتُ: إِنْ خَتَمَهَا رَكَعَ، فَخَتَمَهَا وَلَمْ يَرْكَعْ، وَقَالَ: \"اللَهُمَّ لَكَ الْحَمْدُ\"، ثَلَاثَ مَرَّاتٍ، ثُمَّ افْتَتَحَ سُورَةَ الْمَائِدَةِ فَقُلْتُ: إِذَا خَتَمَ رَكَعَ، فَخَتَمَهَا فَرَكَعَ، فَسَمِعْتُهُ يَقُولُ: \"سُبْحَانَ رَبِّيَ الْعَظِيمِ\"، وَيُرَجِّعُ شَفَتَيْهِ *، فَأَعْلَمُ أَنَّهُ يَقُولُ غَيْرَ ذَلِكَ، ثُمَّ سَجَدَ، فَسَمِعْتُهُ يَقُولُ: \"سُبْحَانَ رَبِّيَ الْأَعْلَى\"، وَيُرَجِّعُ شَفَتَيْهِ، فَأَعْلَمُ أَنَّهُ يَقُولُ غَيْرَ ذَلِكَ، فَلَا أَفْهَمُ غَيْرَهُ، ثُمَّ افْتَتَحَ سُورَةَ الْأَنْعَامِ فَتَرَكْتُهُ وَذَهَبْتُ",
+    "en": "[Hudhayfah reported] that he passed by the Prophet, peace be upon him, one night while he was praying in the mosque in Madinah. He said: I stood to pray behind him, thinking he did not know. He began Surat al-Baqarah and I thought: when he reaches a hundred verses he will bow; he reached them and did not bow. I thought: when he reaches two hundred verses he will bow; he reached them and did not bow. I thought: when he finishes it he will bow; he finished it and did not bow. When he finished it he said, \"O Allah, to You is the praise,\" an odd number of times. Then he began Al 'Imran and I thought: if he finishes it he will bow; he finished it and did not bow, and said, \"O Allah, to You is the praise,\" three times. Then he began Surat al-Ma'idah and I thought: when he finishes he will bow. He finished it and bowed, and I heard him say, \"Glory be to my Lord the Mighty,\" moving his lips, so I knew he was saying something else besides. Then he prostrated and I heard him say, \"Glory be to my Lord the Most High,\" moving his lips, so I knew he was saying something else besides but I could not make it out. Then he began Surat al-An'am, and I left him and went.",
+    "cite": "'Abd al-Razzaq, al-Musannaf 2938"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "This is exactly the story in the book, but no grading of this version was found. The sound report of Hudhayfah is different: in one rak'ah he recited al-Baqarah, then al-Nisa', then Al 'Imran, and the story has no leaving of the prayer (Sahih Muslim 772). A second version (Sunan Abi Dawud 874) spreads the surahs over four rak'ahs."
+  },
+  "SAL-N185": {
+   "title": "\"Three things are dear to me\", with the replies of the four Caliphs, Jibril and Allah",
+   "source": {
+    "book": 9576,
+    "pid": 409,
+    "ar": "لما قال: \"حبب إلي من دنياكم النساء, والطيب، وجعلت قرة عيني في الصلاة\" قال أبو بكر: وأنا يا رسول الله, حبب إلي من الدنيا النظر إلى وجهك، وجمع المال للإنفاق عليك، والتوسل بقرابتك إليك",
+    "en": "When he, peace be upon him, said, \"Women and perfume were made dear to me of your world, and the comfort of my eyes was placed in prayer,\" Abu Bakr said, \"And to me, Messenger of Allah, of the world, looking at your face, gathering wealth to spend on you, and seeking nearness to you through kinship with you.\"",
+    "cite": "Quoted without a chain in al-'Ajluni, Kashf al-Khafa', from al-Mawahib"
+   },
+   "gradings": [
+    {
+     "who": "al-Sakhawi",
+     "grade": "The word \"three\" is found in none of the routes",
+     "norm": "no_basis",
+     "ref": {
+      "book": 23177,
+      "pid": 266
+     },
+     "quote": "وأما ما استقر في هذا الحديث من زيادة ثلاث، فلم أقف عليها إلا في موضعين من الإحياء"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "It occurs in none of its routes, and it spoils the meaning",
+     "norm": "no_basis",
+     "ref": {
+      "book": 38171,
+      "pid": 945
+     },
+     "quote": "وقال الحافظ ابن حجر في تخريج الكشاف لم تقع في شيء من طرقه وهي تفسد المعنى"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "Only the core is sound: \"Women and perfume were made dear to me of this world, and the comfort of my eyes was placed in prayer\" (Sunan al-Nasa'i 3939, SAL-N128), without \"three\". The replies of the Caliphs, Jibril and Allah have no chain in any book we could search, and the versions that circulate contradict each other (9576/409 and 9576/410)."
+  },
+  "SAL-N186": {
+   "title": "Between a man and shirk and disbelief is abandoning the prayer",
+   "source": {
+    "coll": "muslim",
+    "num": "247"
+   },
+   "also": [
+    "Sahih Muslim 82a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says that between a man and shirk and disbelief is the abandoning of prayer. The book words it as \"to leave salaah is to be joined with Kufr and Shirk\", and in the list of forty (no. 3) as \"Salaah comes between man and Shirk\"."
+  },
+  "SAL-N187": {
+   "title": "Between disbelief and faith is abandoning the prayer",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2618"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2618"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih (Darussalam)",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2618"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book adds the word \"only\"."
+  },
+  "SAL-N188": {
+   "title": "Hurry with prayer on a cloudy day, for leaving prayer is disbelief",
+   "source": {
+    "book": 1729,
+    "pid": 2165,
+    "ar": "بَكِّرُوا بِالصَّلَاةِ فِي يَوْمِ الْغَيْمِ فَإِنَّهُ مَنْ تَرَكَ الصَّلَاةَ فَقَدْ كفر",
+    "en": "Pray early on a cloudy day, for whoever abandons the prayer has disbelieved.",
+    "cite": "Sahih Ibn Hibban 1463"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hadith sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 2165
+     },
+     "quote": "حديث صحيح. إسحاق بن إبراهيم"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 161
+     },
+     "quote": "٣٠٦ - (٧) [ضعيف] وعن بريدة"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih without the sentence about hurrying, which is a Companion's own words",
+     "norm": "supporting",
+     "ref": {
+      "book": 641,
+      "pid": 3058
+     },
+     "quote": "صحيح؛ دون جملة التكبير؛ فهي موقوفة"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The sound wording is in Sahih al-Bukhari 553: Buraydah himself said \"Pray 'Asr early\" on a cloudy day and then quoted the Prophet, \"Whoever leaves the 'Asr prayer, his deeds are lost.\""
+  },
+  "SAL-N189": {
+   "title": "Seven instructions ('Ubadah b. al-Samit)",
+   "source": {
+    "book": 13087,
+    "pid": 1005,
+    "ar": "لَا تُشْرِكُوا بِاللَّهِ شَيْئًا وَإِنْ قُطِّعْتُمْ، أَوْ حُرِّقْتُمْ، أَوْ صُلِّبْتُمْ، وَلَا تَتْرُكُوا الصَّلَاةَ مُتَعَمِّدِينَ فَمَنْ تَرَكَهَا مُتَعَمِّدًا فَقَدْ خَرَجَ مِنَ الْمِلَّةِ، وَلَا تَقْرَبُوا الْخَمْرَ فَإِنَّهَا رَأْسُ الْخَطَايَا",
+    "en": "Do not associate anything with Allah even if you are cut to pieces, burned or crucified. Do not abandon prayer deliberately, for whoever abandons it deliberately has left the religion. Do not go near wine, for it is the head of sins.",
+    "cite": "Ibn Nasr al-Marwazi, Ta'zim Qadr al-Salah 920"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 159
+     },
+     "quote": "٣٠٠ - (١) [ضعيف] وعن عبادة بن الصامت"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Two chains with no harm in them",
+     "norm": "supporting",
+     "ref": {
+      "book": 179,
+      "pid": 159
+     },
+     "quote": "بإسنادين لا بأس بهما"
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Albani answers al-Mundhiri on the same page: there is one chain, with an unknown narrator, and nothing supports \"has left the religion\". The sound report on this subject is Abu al-Darda's (Sunan Ibn Majah 4034), with a different wording."
+  },
+  "SAL-N190": {
+   "title": "Ten instructions (Mu'adh b. Jabal)",
+   "source": {
+    "book": 25794,
+    "pid": 18241,
+    "ar": "لَا تُشْرِكْ بِاللهِ شَيْئًا وَإِنْ قُتِلْتَ وَحُرِّقْتَ، وَلَا تَعُقَّنَّ وَالِدَيْكَ وَإِنْ أَمَرَاكَ أَنْ تَخْرُجَ مِنْ أَهْلِكَ وَمَالِكَ، وَلَا تَتْرُكَنَّ صَلَاةً مَكْتُوبَةً مُتَعَمِّدًا، فَإِنَّ مَنْ تَرَكَ صَلَاةً مَكْتُوبَةً مُتَعَمِّدًا، فَقَدْ بَرِئَتْ مِنْهُ ذِمَّةُ اللهِ، وَلَا تَشْرَبَنَّ خَمْرًا فَإِنَّهُ رَأْسُ كُلِّ فَاحِشَةٍ",
+    "en": "[The Messenger of Allah, peace be upon him, instructed me in ten things. He said:] \"Do not associate anything with Allah even if you are killed and burned. Do not disobey your parents even if they order you to leave your family and your wealth. Do not leave an obligatory prayer deliberately, for whoever leaves an obligatory prayer deliberately, Allah's protection is withdrawn from him. Do not drink wine, for it is the head of every indecency.\" [Then: beware of disobedience, do not flee from the battle, stay where people are dying of disease, spend on your family, discipline them, and make them fear Allah.]",
+    "cite": "Musnad Ahmad 22075"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 1293
+     },
+     "quote": "٢٥١٦ - (١٥) [صحيح] وعن معاذ بن جبل"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 365
+     },
+     "quote": "٥٧٠ - (٨) [حسن لغيره] وعنه قال: أوصاني رسول الله ﷺ بعشر كلمات"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad da'if, broken chain",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 18242
+     },
+     "quote": "إسناده ضعيف لانقطاعه، عبد الرحمن بن جبير بن نفير لم يدرك معاذا"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "A close case. al-Arna'ut lists supporting hadiths for most of the ten points but does not call the text itself sound. The core (no shirk even if cut or burned, no deliberate leaving of prayer, no wine) is accepted by everyone from Abu al-Darda', Sunan Ibn Majah 4034."
+  },
+  "SAL-N191": {
+   "title": "Tell your children to pray at seven",
+   "source": {
+    "coll": "abudawud",
+    "num": "495"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "495"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "495"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"beat them for it when they are ten\"; the book says \"punish him\". The source does not say that he repeated it \"very often\", and it adds \"and separate them in their beds\"."
+  },
+  "SAL-N192": {
+   "title": "Guard your children's prayer (saying of Ibn Mas'ud)",
+   "source": {
+    "book": 1733,
+    "pid": 11186,
+    "ar": "حَافِظُوا عَلَى أَبْنَائِكُمْ فِي الصَّلَاةِ، وَعَوِّدُوهُمُ الْخَيْرَ فَإِنَّ الْخَيْرَ عَادَةٌ",
+    "en": "Watch over your children in prayer, and accustom them to good, for good is a habit.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 9155"
+   },
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih (for the first half only, from another chain)",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 4050
+     },
+     "quote": "(^٤) سقط من: [أ]. (^٥) صحيح."
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "A weak narrator in the chain",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 290
+     },
+     "quote": "رواه الطبراني في الكبير، وفيه أبو نعيم ضرار بن صرد، وهو ضعيف"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "A saying of a Companion. Only \"watch over your children in prayer\" has a sahih grading (Ibn Abi Shaybah 3534). No grading was found that accepts \"and accustom them to good\". al-Haythami may have confused two narrators called Abu Nu'aym, but no scholar was found saying so."
+  },
+  "SAL-N193": {
+   "title": "Disciplining a child is better than giving a sa' in charity",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "1951"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1951"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1951"
+     }
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N194": {
+   "title": "No gift from a father is better than good manners",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "1952"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1952"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1952"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 13204
+     },
+     "quote": "إسناده ضعيف، وهو مكرر (١٥٤٠٣/ ٢)"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N195": {
+   "title": "Missing a prayer is like losing family and wealth (Nawfal)",
+   "source": {
+    "book": 25794,
+    "pid": 19658,
+    "ar": "مَنْ فَاتَتْهُ الصَّلَاةُ فَكَأَنَّمَا وُتِرَ أَهْلَهُ وَمَالَهُ",
+    "en": "Whoever misses the prayer, it is as if he had been robbed of his family and his wealth.",
+    "cite": "Musnad Ahmad 23642"
+   },
+   "also": [
+    "Sahih al-Bukhari 3602",
+    "Sunan al-Nasa'i 478-480"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hadith sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 19658
+     },
+     "quote": "حديث صحيح، رجاله ثقات رجال الشيخين"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 368
+     },
+     "quote": "٥٧٧ - (١٥) [صحيح] وعن نوفل بن معاوية"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book says \"one salaah\". In Sahih al-Bukhari 3602 the wording is \"among the prayers there is a prayer which, if one misses it...\", and Ibn 'Umar's report names it as the 'Asr prayer."
+  },
+  "SAL-N196": {
+   "title": "Combining two prayers without an excuse is a major sin (Ibn 'Abbas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "188"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very Daif",
+     "norm": "very_weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "188"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if (Darussalam)",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "188"
+     }
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "SAL-N197": {
+   "title": "Three things not to be delayed ('Ali)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "171"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "171"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1075"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Isnad da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 1363,
+      "pid": 1225
+     },
+     "quote": "إسناده ضعيف، وهو مكرر (١٧٠)"
+    }
+   ],
+   "verdict": "disputed"
+  }
+ },
+ "blocks": {
+  "SAL-0001": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0002": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0003": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0004": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N101"
+    ]
+   }
+  ],
+  "SAL-0005": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N101"
+    ]
+   }
+  ],
+  "SAL-0006": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "SAL-N101"
+    ]
+   },
+   {
+    "s": "3-6",
+    "role": "narration",
+    "needs": [
+     "SAL-N102"
+    ]
+   }
+  ],
+  "SAL-0007": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "SAL-N102"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAL-N103"
+    ]
+   }
+  ],
+  "SAL-0008": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N103"
+    ]
+   }
+  ],
+  "SAL-0009": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0010": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N104"
+    ]
+   }
+  ],
+  "SAL-0011": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N104"
+    ]
+   }
+  ],
+  "SAL-0012": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "SAL-0013": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0014": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N105"
+    ]
+   }
+  ],
+  "SAL-0015": [
+   {
+    "s": "all",
+    "role": "verse",
+    "needs": [
+     "SAL-N105"
+    ],
+    "quran": "11:114"
+   }
+  ],
+  "SAL-0016": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N105"
+    ]
+   }
+  ],
+  "SAL-0017": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "SAL-N105"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary"
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAL-N106"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "SAL-N107"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "narration",
+    "needs": [
+     "SAL-N108"
+    ]
+   }
+  ],
+  "SAL-0018": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N108"
+    ]
+   }
+  ],
+  "SAL-0019": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N108"
+    ]
+   }
+  ],
+  "SAL-0020": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N109"
+    ]
+   }
+  ],
+  "SAL-0021": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N109"
+    ]
+   }
+  ],
+  "SAL-0022": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N109"
+    ]
+   }
+  ],
+  "SAL-0023": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N109"
+    ]
+   }
+  ],
+  "SAL-0024": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N107"
+    ]
+   },
+   {
+    "s": "2-3",
+    "drop": "unsourced",
+    "why": "The count of seventy virtues and the promise of dying with the Kalimah are unseen rewards given without any source."
+   },
+   {
+    "s": "4",
+    "role": "commentary"
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "SAL-N110"
+    ]
+   }
+  ],
+  "SAL-0025": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0026": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N111"
+    ]
+   }
+  ],
+  "SAL-0027": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0028": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N112"
+    ]
+   }
+  ],
+  "SAL-0029": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "SAL-N112"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAL-N113"
+    ]
+   }
+  ],
+  "SAL-0030": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N113"
+    ]
+   }
+  ],
+  "SAL-0031": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "SAL-N111"
+    ]
+   },
+   {
+    "s": "2-7",
+    "role": "commentary"
+   },
+   {
+    "s": "8",
+    "role": "narration",
+    "needs": [
+     "SAL-N114"
+    ]
+   },
+   {
+    "s": "9",
+    "role": "commentary",
+    "needs": [
+     "SAL-N114"
+    ]
+   }
+  ],
+  "SAL-0032": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0033": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N115"
+    ]
+   }
+  ],
+  "SAL-0034": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "SAL-N115"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "commentary",
+    "needs": [
+     "SAL-N115"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "SAL-N116"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "narration",
+    "needs": [
+     "SAL-N117"
+    ]
+   },
+   {
+    "s": "7",
+    "role": "narration",
+    "needs": [
+     "SAL-N118"
+    ]
+   }
+  ],
+  "SAL-0035": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N119"
+    ]
+   }
+  ],
+  "SAL-0036": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N120"
+    ]
+   }
+  ],
+  "SAL-0037": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N121"
+    ]
+   }
+  ],
+  "SAL-0038": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "20:132"
+   }
+  ],
+  "SAL-0039": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N122"
+    ]
+   }
+  ],
+  "SAL-0040": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N123"
+    ]
+   }
+  ],
+  "SAL-0041": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "Story of a porter in Kufah, told with \"it is said\", without a source, a chain or any scholar's authentication."
+   }
+  ],
+  "SAL-0042": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "Story of a porter in Kufah, told with \"it is said\", without a source, a chain or any scholar's authentication."
+   }
+  ],
+  "SAL-0043": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "Story of a porter in Kufah, told with \"it is said\", without a source, a chain or any scholar's authentication."
+   }
+  ],
+  "SAL-0044": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "Story of a porter in Kufah, told with \"it is said\", without a source, a chain or any scholar's authentication."
+   }
+  ],
+  "SAL-0045": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "SAL-0046": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N124"
+    ]
+   }
+  ],
+  "SAL-0047": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0048": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N125"
+    ]
+   }
+  ],
+  "SAL-0049": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N126"
+    ]
+   },
+   {
+    "s": "2-5",
+    "role": "commentary",
+    "needs": [
+     "SAL-N126"
+    ]
+   }
+  ],
+  "SAL-0050": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0051": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N127"
+    ]
+   }
+  ],
+  "SAL-0052": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAL-N128"
+    ]
+   },
+   {
+    "s": "3-4",
+    "role": "commentary",
+    "needs": [
+     "SAL-N128"
+    ]
+   }
+  ],
+  "SAL-0053": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0054": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N129"
+    ]
+   }
+  ],
+  "SAL-0055": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N130"
+    ]
+   }
+  ],
+  "SAL-0056": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0057": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N131"
+    ]
+   }
+  ],
+  "SAL-0058": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N132"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary",
+    "needs": [
+     "SAL-N132"
+    ]
+   }
+  ],
+  "SAL-0059": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0060": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N133"
+    ]
+   }
+  ],
+  "SAL-0061": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "SAL-N133"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAL-N128",
+     "SAL-N134"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAL-N134"
+    ]
+   },
+   {
+    "s": "5-7",
+    "role": "narration",
+    "needs": [
+     "SAL-N135"
+    ]
+   }
+  ],
+  "SAL-0062": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "Exact unseen rewards (light in the grave, crossing the Sirat, shade of the Throne) on the word of a later shaykh, without a verse or an authentic narration."
+   }
+  ],
+  "SAL-0063": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "SAL-0064": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N141"
+    ]
+   }
+  ],
+  "SAL-0065": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N141"
+    ]
+   }
+  ],
+  "SAL-0066": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N141"
+    ]
+   }
+  ],
+  "SAL-0067": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "SAL-N137"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAL-N142"
+    ]
+   }
+  ],
+  "SAL-0068": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N142"
+    ]
+   }
+  ],
+  "SAL-0069": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N142"
+    ]
+   }
+  ],
+  "SAL-0070": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N186"
+    ]
+   }
+  ],
+  "SAL-0071": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N186"
+    ]
+   }
+  ],
+  "SAL-0072": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N144"
+    ]
+   }
+  ],
+  "SAL-0073": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N144"
+    ]
+   }
+  ],
+  "SAL-0074": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N144"
+    ]
+   }
+  ],
+  "SAL-0075": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N144"
+    ]
+   }
+  ],
+  "SAL-0076": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N145"
+    ]
+   }
+  ],
+  "SAL-0077": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N145"
+    ]
+   }
+  ],
+  "SAL-0078": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N145"
+    ]
+   }
+  ],
+  "SAL-0079": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N145"
+    ]
+   }
+  ],
+  "SAL-0080": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N145"
+    ]
+   }
+  ],
+  "SAL-0081": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N146"
+    ]
+   }
+  ],
+  "SAL-0082": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N147"
+    ]
+   }
+  ],
+  "SAL-0083": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N148"
+    ]
+   }
+  ],
+  "SAL-0084": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N149"
+    ]
+   }
+  ],
+  "SAL-0085": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N150"
+    ]
+   }
+  ],
+  "SAL-0086": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N150"
+    ]
+   }
+  ],
+  "SAL-0087": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N151"
+    ]
+   }
+  ],
+  "SAL-0088": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N151"
+    ]
+   }
+  ],
+  "SAL-0089": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N152"
+    ]
+   }
+  ],
+  "SAL-0090": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N152"
+    ]
+   }
+  ],
+  "SAL-0091": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N152"
+    ]
+   }
+  ],
+  "SAL-0092": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N152"
+    ]
+   }
+  ],
+  "SAL-0093": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N152"
+    ]
+   }
+  ],
+  "SAL-0094": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N152"
+    ]
+   }
+  ],
+  "SAL-0095": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N102"
+    ]
+   }
+  ],
+  "SAL-0096": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N102"
+    ]
+   }
+  ],
+  "SAL-0097": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N155"
+    ]
+   }
+  ],
+  "SAL-0098": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N155"
+    ]
+   }
+  ],
+  "SAL-0099": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N155"
+    ]
+   }
+  ],
+  "SAL-0100": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N156"
+    ]
+   }
+  ],
+  "SAL-0101": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N157"
+    ]
+   }
+  ],
+  "SAL-0102": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N158"
+    ]
+   }
+  ],
+  "SAL-0103": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N158"
+    ]
+   }
+  ],
+  "SAL-0104": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N158"
+    ]
+   }
+  ],
+  "SAL-0105": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N158"
+    ]
+   }
+  ],
+  "SAL-0106": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N159"
+    ]
+   }
+  ],
+  "SAL-0107": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N159"
+    ]
+   }
+  ],
+  "SAL-0108": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N159"
+    ]
+   }
+  ],
+  "SAL-0109": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N160"
+    ]
+   }
+  ],
+  "SAL-0110": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N160"
+    ]
+   }
+  ],
+  "SAL-0111": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N161"
+    ]
+   }
+  ],
+  "SAL-0112": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N161"
+    ]
+   }
+  ],
+  "SAL-0113": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N162"
+    ]
+   }
+  ],
+  "SAL-0114": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N162"
+    ]
+   }
+  ],
+  "SAL-0115": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N162"
+    ]
+   }
+  ],
+  "SAL-0116": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N162"
+    ]
+   }
+  ],
+  "SAL-0117": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N163"
+    ]
+   }
+  ],
+  "SAL-0118": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N163"
+    ]
+   }
+  ],
+  "SAL-0119": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N164"
+    ]
+   }
+  ],
+  "SAL-0120": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N164"
+    ]
+   }
+  ],
+  "SAL-0121": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N164"
+    ]
+   }
+  ],
+  "SAL-0122": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N164"
+    ]
+   }
+  ],
+  "SAL-0123": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N165"
+    ]
+   }
+  ],
+  "SAL-0124": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N165"
+    ]
+   }
+  ],
+  "SAL-0125": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N165"
+    ]
+   }
+  ],
+  "SAL-0126": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N165"
+    ]
+   }
+  ],
+  "SAL-0127": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N166"
+    ]
+   }
+  ],
+  "SAL-0128": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N166"
+    ]
+   }
+  ],
+  "SAL-0129": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N167"
+    ]
+   }
+  ],
+  "SAL-0130": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N167"
+    ]
+   }
+  ],
+  "SAL-0131": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N167"
+    ]
+   }
+  ],
+  "SAL-0132": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N168"
+    ]
+   }
+  ],
+  "SAL-0133": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N168"
+    ]
+   }
+  ],
+  "SAL-0134": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N168"
+    ]
+   }
+  ],
+  "SAL-0135": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N168"
+    ]
+   }
+  ],
+  "SAL-0136": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N169"
+    ]
+   }
+  ],
+  "SAL-0137": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N170"
+    ]
+   }
+  ],
+  "SAL-0138": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N171"
+    ]
+   }
+  ],
+  "SAL-0139": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N171"
+    ]
+   }
+  ],
+  "SAL-0140": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N172"
+    ]
+   }
+  ],
+  "SAL-0141": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N172"
+    ]
+   }
+  ],
+  "SAL-0142": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N172"
+    ]
+   }
+  ],
+  "SAL-0143": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N172"
+    ]
+   }
+  ],
+  "SAL-0144": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N173"
+    ]
+   }
+  ],
+  "SAL-0145": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N173"
+    ]
+   }
+  ],
+  "SAL-0146": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N173"
+    ]
+   }
+  ],
+  "SAL-0147": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N173"
+    ]
+   }
+  ],
+  "SAL-0148": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N175"
+    ]
+   }
+  ],
+  "SAL-0149": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N175"
+    ]
+   }
+  ],
+  "SAL-0150": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N176"
+    ]
+   }
+  ],
+  "SAL-0151": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N176"
+    ]
+   }
+  ],
+  "SAL-0152": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N177"
+    ]
+   }
+  ],
+  "SAL-0153": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N177"
+    ]
+   }
+  ],
+  "SAL-0154": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N177"
+    ]
+   }
+  ],
+  "SAL-0155": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N177"
+    ]
+   }
+  ],
+  "SAL-0156": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N177"
+    ]
+   }
+  ],
+  "SAL-0157": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N177"
+    ]
+   }
+  ],
+  "SAL-0158": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N177"
+    ]
+   }
+  ],
+  "SAL-0159": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N178"
+    ]
+   }
+  ],
+  "SAL-0160": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N178"
+    ]
+   }
+  ],
+  "SAL-0161": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N178"
+    ]
+   }
+  ],
+  "SAL-0162": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N179"
+    ]
+   }
+  ],
+  "SAL-0163": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N179"
+    ]
+   }
+  ],
+  "SAL-0164": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N179"
+    ]
+   }
+  ],
+  "SAL-0165": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N179"
+    ]
+   }
+  ],
+  "SAL-0166": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N180"
+    ]
+   }
+  ],
+  "SAL-0167": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N180"
+    ]
+   }
+  ],
+  "SAL-0168": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N180"
+    ]
+   }
+  ],
+  "SAL-0169": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "SAL-N181"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAL-N128",
+     "SAL-N183"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAL-N137"
+    ]
+   }
+  ],
+  "SAL-0170": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N184"
+    ]
+   }
+  ],
+  "SAL-0171": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "SAL-N184"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAL-N182"
+    ]
+   }
+  ],
+  "SAL-0172": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N185"
+    ]
+   }
+  ],
+  "SAL-0173": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0174": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "SAL-0175": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0176": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N186",
+     "SAL-N187"
+    ]
+   }
+  ],
+  "SAL-0177": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N188"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary",
+    "needs": [
+     "SAL-N188"
+    ]
+   }
+  ],
+  "SAL-0178": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0179": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N189"
+    ]
+   }
+  ],
+  "SAL-0180": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0181": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N190"
+    ]
+   }
+  ],
+  "SAL-0182": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N191"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAL-N192"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAL-N193"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAL-N194"
+    ]
+   }
+  ],
+  "SAL-0183": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0184": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N195"
+    ]
+   }
+  ],
+  "SAL-0185": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N195"
+    ]
+   }
+  ],
+  "SAL-0186": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "SAL-N196",
+     "SAL-N197"
+    ],
+    "note": "The hadiths under this heading are removed; so the heading goes with them."
+   }
+  ],
+  "SAL-0187": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N196"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "SAL-N197"
+    ]
+   }
+  ],
+  "SAL-0188": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N196"
+    ],
+    "note": "Explains the rejected hadith on joining two prayers and repeats its claim about major sins."
+   }
+  ]
+ }
+}

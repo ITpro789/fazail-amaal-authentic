@@ -1,0 +1,1864 @@
+{
+ "batch": "TAB2",
+ "narrations": {
+  "TAB-N201": {
+   "title": "Lips cut with scissors of fire on the Night Journey (Anas)",
+   "source": {
+    "book": 1729,
+    "pid": 168,
+    "ar": "رَأَيْتُ لَيْلَةَ أُسْرِيَ بِي رِجَالًا تُقْرَضُ شِفَاهُهُمْ بِمَقَارِضَ مِنْ نَارٍ فَقُلْتُ مَنْ هَؤُلَاءِ يَا جِبْرِيلُ فَقَالَ الْخُطَبَاءُ مِنْ أُمَّتِكَ يَأْمُرُونَ النَّاسَ بِالْبِرِّ وَيَنْسَوْنَ أَنْفُسَهُمْ وَهُمْ يَتْلُونَ الْكِتَابَ أَفَلَا يعقلون",
+    "en": "On the night I was taken on the Night Journey I saw men whose lips were being cut with scissors of fire. I said: \"Who are these, O Jibril?\" He said: \"The preachers from your ummah who tell people to do good and forget themselves, although they recite the Book. Do they not understand?\"",
+    "cite": "Sahih Ibn Hibban 53"
+   },
+   "also": [
+    "Musnad Ahmad 12211",
+    "Musnad Ahmad 13515"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 1213
+     },
+     "quote": "٢٣٢٧ - (٢) [صحيح] وعن أنس بن مالك"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 243
+     },
+     "quote": "حسن صحيح - ((الصحيحة)) (٢٩١)"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih through its several chains",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 169
+     },
+     "quote": "فالحديث صحيح بهذه المتابعات"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 12520,
+      "pid": 4193
+     },
+     "quote": "[حكم حسين سليم أسد] : الحديث صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source calls them the preachers (khutaba) of the ummah who tell others to do good and forget themselves. The book says 'carrying out Tabligh'.",
+   "note": "Shaykh al-Shathri (Ibn Abi Shaybah 39336) calls a different chain of this hadith weak because of 'Ali ibn Zayd, and the copy of al-Mishkat with al-Albani's grades marks the hadith weak (4801 and 5149). al-Albani accepts it in al-Silsilah al-Sahihah 291, Sahih al-Targhib 2327 and his notes on Ibn Hibban, where he lists four chains from Anas. The chain cited here is through Malik ibn Dinar, not 'Ali ibn Zayd."
+  },
+  "TAB-N202": {
+   "title": "People of Jannah asking their teachers in the Fire (al-Walid ibn 'Uqbah)",
+   "source": {
+    "book": 1733,
+    "pid": 22478,
+    "ar": "إِنَّ أُنَاسًا مِنْ أَهْلِ الْجَنَّةِ يَنْطَلِقُونَ إِلَى أُنَاسٍ مِنْ أَهْلِ النَّارِ، فَيَقُولُونَ: بِمَ دَخَلْتُمُ النَّارَ فَوَاللهِ مَا دَخَلْنَا الْجَنَّةَ إِلَّا بِمَا تَعَلَّمْنَا مِنْكُمْ؟ فَيَقُولُونَ، إِنَّا كُنَّا نَقُولُ وَلَا نَفْعَلُ",
+    "en": "Some of the people of Jannah will go to some of the people of the Fire and say: \"Why did you enter the Fire? By Allah, we entered Jannah only because of what we learned from you.\" They will say: \"We used to say it but not do it.\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 22/150 no. 405"
+   },
+   "also": [
+    "al-Tabarani, al-Mu'jam al-Awsat 99"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 179,
+      "pid": 66
+     },
+     "quote": "١٠١ - (٣) [ضعيف جداً] ورُوي عن الوليد بن عُقبةَ"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "In it is Abu Bakr al-Dahiri, who is very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 61,
+      "pid": 180
+     },
+     "quote": "وَفِيهِ أَبُو بَكْرٍ عَبْدُ اللَّهِ بْنُ حَكِيمٍ الدَّاهِرِيُّ، وَهُوَ ضَعِيفٌ جِدًّا"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "al-Albani repeats 'very weak' in al-Silsilah al-Da'ifah 1268. There is a sound hadith on the same theme in al-Bukhari 3267 and Muslim 2989 (Usamah ibn Zayd): the people of the Fire gather round a man who told them to do good but did not do it himself. It does not mention the people of Jannah, so it does not support this sentence."
+  },
+  "TAB-N203": {
+   "title": "The four questions on the Day of Qiyamah (Mu'adh ibn Jabal)",
+   "source": {
+    "book": 1733,
+    "pid": 20662,
+    "ar": "لَا تَزُولُ قَدِمَا عَبْدٍ يَوْمَ الْقِيَامَةِ حَتَّى يُسْأَلَ عَنْ أَرْبَعِ خِصَالٍ: عَنْ عُمُرُهِ فِيمَا أَفْنَاهُ؟ وَعَنْ شَبَابِهِ فِيمَا أَبْلَاهُ؟ وَعَنْ مَالِهِ مِنْ أَيْنَ اكْتَسَبَهُ وَفِيمَا أَنْفَقَهُ؟ وَعَنْ عَلِمهِ مَاذَا عَمِلَ فِيهِ؟",
+    "en": "The feet of a servant will not move on the Day of Resurrection until he is asked about four things: about his life and how he spent it, about his youth and how he used it up, about his wealth, where he earned it and on what he spent it, and about his knowledge and what he did with it.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 20/60 no. 111"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 2417 (Abu Barzah)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 1762
+     },
+     "quote": "٣٥٩٣ - (٢) [صحيح لغيره] وعن معاذ بن جبلٍ"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 1762
+     },
+     "quote": "رواه البزار، والطبراني بإسناد صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "fidelity_note": "",
+   "note": "Abu Barzah's report of the same questions (al-Tirmidhi 2417) is graded hasan sahih by al-Tirmidhi and sahih by al-Albani and Husayn Salim Asad (al-Darimi 554), but Zubair Ali Zai calls it weak, so Mu'adh's report is cited instead. Mu'adh's report has four questions and mentions youth, as the book does. Shaykh al-Shathri (Ibn Abi Shaybah 37421) and Husayn Salim Asad (al-Darimi 556) call another chain weak, in which Layth gives these words as Mu'adh's own."
+  },
+  "TAB-N204": {
+   "title": "'What did you do about what you knew?' (words of Abu al-Darda)",
+   "source": {
+    "book": 13087,
+    "pid": 947,
+    "ar": "إِنَّمَا أَخْشَى مِنْ رَبِّي أَنْ يَدْعُونِيَ يَوْمَ الْقِيَامَةِ عَلَى رُؤُسِ الْخَلَائِقِ فَيَقُولُ: يَا عُوَيْمِرُ فَأَقُولُ: لَبَّيْكَ رَبِّي، فَيَقُولُ: مَا عَمِلْتَ فِيمَا عَلِمْتَ؟",
+    "en": "What I fear from my Lord is that He will call me on the Day of Resurrection in front of all creation and say: \"O 'Uwaymir!\" and I will say: \"At Your service, my Lord,\" and He will say: \"What did you do about what you knew?\"",
+    "cite": "Muhammad ibn Nasr al-Marwazi, Ta'zim Qadr al-Salah 849"
+   },
+   "also": [
+    "al-Bayhaqi, Shu'ab al-Iman 1711",
+    "Ibn al-Mubarak, al-Zuhd 39"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi (as the words of Abu al-Darda)",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 160
+     },
+     "quote": "١٢٩ - (٧) [صحيح لغيره موقوف] وعن لقمان"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "fidelity_note": "",
+   "note": "These are the words of Abu al-Darda himself, as the book says. al-Albani accepts them because several chains support each other. Shaykh al-Shathri (Ibn Abi Shaybah 37321 and 38790) says two of the other chains, from Humayd ibn Hilal and from Qatadah, are broken; he does not discuss the one cited here. A longer version given as the words of the Prophet ﷺ is weak (al-Silsilah al-Da'ifah 4157). The same question about knowledge is in TAB-N203."
+  },
+  "TAB-N205": {
+   "title": "Knowledge is of two kinds (al-Hasan al-Basri; Jabir)",
+   "source": {
+    "book": 13028,
+    "pid": 1195,
+    "ar": "الْعِلْمُ عِلْمَانِ: عِلْمٌ فِي الْقَلْبِ، فَذَلِكَ الْعِلْمُ النَّافِعُ، وَعِلْمٌ عَلَى اللِّسَانِ، فَذَلِكَ حُجَّةُ اللَّهِ عَلَى خَلْقِهِ",
+    "en": "Knowledge is of two kinds: knowledge in the heart, and that is the useful knowledge; and knowledge on the tongue, and that is the proof of Allah against His creation.",
+    "cite": "Ibn al-Mubarak, al-Zuhd 1161 (from al-Hasan, without naming a Companion)"
+   },
+   "gradings": [
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan chain (Jabir's version in al-Khatib's Tarikh)",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 50
+     },
+     "quote": "رواه الحافظ أبو بكر الخطيب في \"تاريخه\" بإسناد حسن"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Good chain (Jabir's version)",
+     "norm": "hasan",
+     "ref": {
+      "book": 21550,
+      "pid": 146
+     },
+     "quote": "من رِوَايَة الْحسن عَن جَابر بِإِسْنَاد جيد"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 49
+     },
+     "quote": "٦٨ - (٢٥) [ضعيف] وعن جابر قال"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Munkar as a saying of the Prophet ﷺ",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 5268
+     },
+     "quote": "منكر مرفوعاً"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not authentic",
+     "norm": "weak",
+     "ref": {
+      "book": 7351,
+      "pid": 72
+     },
+     "quote": "هَذَا حَدِيثٌ لا يَصِحُّ وَفِي الطَّرِيقِ الأَوَّلِ"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "It is authentic as the saying of al-Hasan al-Basri himself (Husayn Salim Asad on al-Darimi 376), but the book gives it as a hadith of the Prophet ﷺ."
+  },
+  "TAB-N206": {
+   "title": "Whoever hides the faults of a Muslim (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "6853"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 1425"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "fidelity_note": "The book quotes two parts of a longer hadith."
+  },
+  "TAB-N207": {
+   "title": "Whoever hides or exposes his brother's faults (Ibn 'Abbas)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "2546"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "2546"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi (this chain is weak)",
+     "norm": "hasan",
+     "ref": {
+      "book": 98138,
+      "pid": 1799
+     },
+     "quote": "حسن لغيره، وهذا إسناد ضعيف لضعف محمَّد بن عثمان"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "2546"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The first half is sound: 'Whoever covers a Muslim, Allah will cover him on the Day of Resurrection' (al-Bukhari 2442, Muslim 2580). For the second half, Abu Dawud 4880 and al-Tirmidhi 2032 have a sound hadith that Allah will disgrace in his own home whoever searches out the faults of Muslims. That speaks of searching for faults, not of telling others about them, so it was not treated as the same statement."
+  },
+  "TAB-N208": {
+   "title": "Whoever abandons a Muslim who is being disgraced (Jabir and Abu Talhah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "4884"
+   },
+   "gradings": [
+    {
+     "who": "al-Haythami",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 2246
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ فِي الْأَوْسَطِ، وَإِسْنَادُهُ حَسَنٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 10826
+     },
+     "quote": "إِلَّا نَصَرَهُ اللَّهُ فِي مَوْطِنٍ يُحِبُّ فِيهِ نُصْرَتَهُ) .\nضعيف."
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 12830
+     },
+     "quote": "إسناده ضعيف لجهالة يحيى بن سُلَيْم بن زيد"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4884"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-Albani had called it hasan in Sahih al-Jami' 5690; al-Silsilah al-Da'ifah 6871 is his later verdict. That a Muslim must not abandon another Muslim is sound: Sahih Muslim 2564 (TAB-N209)."
+  },
+  "TAB-N209": {
+   "title": "The blood, property and honour of a Muslim are sacred (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "6541"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "fidelity_note": "The book gives only the point about honour, from a longer hadith: 'All of a Muslim is sacred to another Muslim: his blood, his property and his honour.'"
+  },
+  "TAB-N210": {
+   "title": "Allah looks at your hearts and deeds (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "6543"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "fidelity_note": "'The sincerity of' is the book's explanation in brackets."
+  },
+  "TAB-N211": {
+   "title": "'What is Iman?' 'Sincerity' (Abu Firas)",
+   "source": {
+    "book": 10660,
+    "pid": 4523,
+    "ar": "نادى رجل فقال: يا رسول الله ما الإيمان؟ قال: \"الإخلاص\"",
+    "en": "A man called out: \"O Messenger of Allah, what is Iman?\" He said: \"Sincerity.\"",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 6441"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 101
+     },
+     "quote": "٣ - (٣) [صحيح] وعن أبي فراس"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Mursal (no Companion in the chain)",
+     "norm": "weak",
+     "ref": {
+      "book": 171,
+      "pid": 101
+     },
+     "quote": "رواه البيهقي، وهو مرسل"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The disagreement is about one point. al-Mundhiri took Abu Firas al-Aslami to be a Tabi'i, which leaves the chain broken. al-Albani answers in his footnote that Abu Firas is listed among the Companions without dispute and that the chain is therefore sahih. No other report with these words was found. The well-known answer to 'What is Iman?' in the hadith of Jibril (al-Bukhari 50, Muslim 8) is different."
+  },
+  "TAB-N212": {
+   "title": "'Be sincere in your religion' (Mu'adh, on leaving for Yemen)",
+   "source": {
+    "book": 2266,
+    "pid": 8699,
+    "ar": "أَخْلِصْ دِينَكَ يَكْفِكَ الْعَمَلُ الْقَلِيلُ",
+    "en": "Make your religion sincere, and a little work will be enough for you.",
+    "cite": "al-Hakim, al-Mustadrak 7844"
+   },
+   "gradings": [
+    {
+     "who": "al-Hakim",
+     "grade": "Sahih chain",
+     "norm": "supporting",
+     "ref": {
+      "book": 2266,
+      "pid": 8699
+     },
+     "quote": "هَذَا حَدِيثٌ صَحِيحُ الْإِسْنَادِ وَلَمْ يُخَرِّجَاهُ"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Not sahih",
+     "norm": "weak",
+     "ref": {
+      "book": 2266,
+      "pid": 8699
+     },
+     "quote": "٧٨٤٤ - غير صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 17
+     },
+     "quote": "٢ - (٢) [ضعيف] وعن معاذِ بن جبلٍ"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Broken chain",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 4388
+     },
+     "quote": "من حَدِيث معَاذ وَإِسْنَاده مُنْقَطع"
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Hakim alone is not enough, and al-Dhahabi corrects him on the same page. That the Prophet ﷺ sent Mu'adh to Yemen is authentic, but here it only introduces this saying."
+  },
+  "TAB-N213": {
+   "title": "Allah accepts only what is purely for Him (al-Dahhak ibn Qays)",
+   "source": {
+    "book": 10480,
+    "pid": 4163,
+    "ar": "إِنَّ اللهَ تَعَالَى يَقُولُ: «أَنَا خَيْرُ شَرِيكٍ، مَنْ أَشْرَكَ بِي فَهُوَ لِشَرِيكِي، يَا أَيُّهَا النَّاسُ أَخْلِصُوا أَعْمَالَكُمْ لِلهِ، فَإِنَّ اللهَ لَا يَقْبَلُ مِنَ الْعَمَلِ إِلَّا مَا خَلَصَ",
+    "en": "Allah, the Exalted, says: \"I am the best of partners. Whoever associates a partner with Me, it belongs to My partner.\" O people, make your deeds sincere for Allah, for Allah accepts no deed except what is pure.",
+    "cite": "Diya' al-Din al-Maqdisi, al-Ahadith al-Mukhtarah 8/90 no. 92"
+   },
+   "also": [
+    "Sunan al-Nasa'i 3140 (Abu Umamah)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 102
+     },
+     "quote": "٧ - (٧) [صحيح لغيره] وعن الضحاك بن قيس"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 4152
+     },
+     "quote": "وهذا إسناد صحيح، رجاله ثقات رجال"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "No harm in its chain",
+     "norm": "supporting",
+     "ref": {
+      "book": 171,
+      "pid": 103
+     },
+     "quote": "رواه البزار بإسناد لا بأس به، والبيهقي"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "fidelity_note": "",
+   "note": "al-Mundhiri adds that scholars differ on whether al-Dahhak was a Companion. The same words come from Abu Umamah in al-Nasa'i 3140, which al-Albani calls hasan sahih and al-'Iraqi hasan, but the grades published for Zubair Ali Zai conflict (weak and hasan), so that report is not the one cited. al-Albani says he moved al-Dahhak's hadith here from Da'if al-Targhib after finding a stronger chain (al-Silsilah al-Sahihah 2764). Shaykh al-Shathri (Ibn Abi Shaybah 37528) calls it sahih as al-Dahhak's own words."
+  },
+  "TAB-N214": {
+   "title": "'I am the most self-sufficient of partners' (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "7475"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source ends: 'I leave him and his partnership.' The words in brackets, 'do not help him at all' and 'Then I have no value for his actions' are the book's explanation."
+  },
+  "TAB-N215": {
+   "title": "'Let him seek his reward from the other' (Abu Sa'id ibn Abi Fadalah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3154"
+   },
+   "also": [
+    "Sunan Ibn Majah 4203",
+    "Sahih Ibn Hibban 404"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3154"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 117
+     },
+     "quote": "٣٣ - (١٢) [حسن] وعن أبي سعيد بن أبي فَضالة"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 1729,
+      "pid": 722
+     },
+     "quote": "إسناده حسن، زياد بن ميناء"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3154"
+     }
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "matches",
+   "fidelity_note": "The source says Allah is 'the most free of need of all partners'."
+  },
+  "TAB-N216": {
+   "title": "Whoever prays, fasts or gives charity to be seen (Shaddad ibn Aws)",
+   "source": {
+    "book": 25794,
+    "pid": 13663,
+    "ar": "مَنْ صَلَّى يُرَائِي فَقَدْ أَشْرَكَ، وَمَنْ صَامَ يُرَائِي فَقَدْ أَشْرَكَ، وَمَنْ تَصَدَّقَ يُرَائِي فَقَدْ أَشْرَكَ",
+    "en": "Whoever prays to be seen has committed shirk, whoever fasts to be seen has committed shirk, and whoever gives charity to be seen has committed shirk.",
+    "cite": "Musnad Ahmad 17140"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 24
+     },
+     "quote": "١٩ - (١٢) [ضعيف] وعن شَدًاد بنِ أوسٍ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 13663
+     },
+     "quote": "إسناده ضعيف لضعف شهر بن حوشب"
+    }
+   ],
+   "verdict": "weak",
+   "note": "That showing off is a lesser form of shirk is sound: 'What I fear most for you is the lesser shirk ... showing off' (Musnad Ahmad 23630, from Mahmud ibn Labid; al-Albani, Sahih al-Targhib 32: sahih). This wording about prayer, fasting and charity was found only through Shahr ibn Hawshab."
+  },
+  "TAB-N217": {
+   "title": "The first to be judged: a martyr, a scholar and a rich man (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "4923"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says they are dragged on their faces and thrown into the Fire, and that the third man was given every kind of wealth. The book shortens the dialogue."
+  },
+  "TAB-N218": {
+   "title": "Neither believe nor deny the People of the Book (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "4485"
+   },
+   "also": [
+    "Sahih al-Bukhari 7362",
+    "Sahih al-Bukhari 7542"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the source the People of the Book read the Torah in Hebrew and explained it in Arabic to the Muslims. The book says they translated their books into Arabic and read those out."
+  },
+  "TAB-N219": {
+   "title": "Honouring three people is part of honouring Allah (Abu Musa al-Ash'ari)",
+   "source": {
+    "coll": "abudawud",
+    "num": "4843"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 21659,
+      "pid": 3962
+     },
+     "quote": "[حكم الألباني] (حسن) انظر حديث رقم: ٢١٩٩ في صحيح الجامع"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 117359,
+      "pid": 4101
+     },
+     "quote": "إسناده حسن. أبو كنانة القرشي روى عنه ثلاثة"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4843"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Unknown narrator (the same chain, as the words of Abu Musa)",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 39886
+     },
+     "quote": "مجهول؛ لجهالة أبي كنانة"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-Arna'ut also reports that al-Dhahabi, Ibn Hajar and al-'Iraqi call it hasan. Those who reject it do so because Abu Kinanah is unknown, and the versions found from Abu Musa come through him. The reports from other Companions are all called weak by al-Arna'ut on the next page. The hadith says 'one who carries the Qur'an', not 'one who teaches' it."
+  },
+  "TAB-N220": {
+   "title": "Not of my ummah: he who does not honour our elders and scholars ('Ubadah ibn al-Samit)",
+   "source": {
+    "book": 25794,
+    "pid": 18921,
+    "ar": "لَيْسَ مِنْ أُمَّتِي مَنْ لَمْ يُجِلَّ كَبِيرَنَا، وَيَرْحَمْ صَغِيرَنَا، وَيَعْرِفْ لِعَالِمِنَا",
+    "en": "He is not of my ummah who does not honour our elders, show mercy to our young, and recognise what is due to our scholar.",
+    "cite": "Musnad Ahmad 22755"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 149
+     },
+     "quote": "١٠١ - (٥) [حسن] وعن عبادة"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 2343
+     },
+     "quote": "رَوَاهُ أَحْمَدُ وَالطَّبَرَانِيُّ، وَإِسْنَادُهُ حَسَنٌ"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 149
+     },
+     "quote": "رواه أحمد بإسناد حسن"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi except the words about the scholar, which are not established",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 18921
+     },
+     "quote": "صحيح لغيره دون قوله: \"ويعرف لعالمنا\""
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The first two parts are sound without dispute: 'He is not one of us who does not show mercy to our young and recognise the right of our elders' (Abu Dawud 4943, al-Tirmidhi 1920). The dispute is only about respect for the scholar, which is the point of this chapter and cannot be cut out of the sentence. al-Arna'ut says the chain is broken because Abu Qabil did not hear from 'Ubadah. In an earlier volume of the Musnad he had called it hasan; his note on this hadith and on al-Tirmidhi replace that."
+  },
+  "TAB-N221": {
+   "title": "Only a hypocrite belittles these three (Abu Umamah)",
+   "source": {
+    "book": 1733,
+    "pid": 9680,
+    "ar": "ثَلَاثَةٌ لَا يَسْتَخِفُّ بِحَقِّهِمْ إِلَّا مُنَافِقٌ: ذُو الشَّيْبَةِ فِي الْإِسْلَامِ، وَذُو الْعِلْمِ، وَإِمَامٌ مُقْسِطٌ",
+    "en": "There are three whose right only a hypocrite belittles: one who has grown grey in Islam, one who has knowledge, and a just ruler.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 7819"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 56
+     },
+     "quote": "٨٣ - (٤) [ضعيف] وعن أبي أمامةَ"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Two weak narrators in its chain",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 122
+     },
+     "quote": "مِنْ رِوَايَةِ عُبَيْدِ اللَّهِ بْنِ زَحْرٍ عَنْ عَلِيِّ بْنِ يَزِيدَ، وَكِلَاهُمَا ضَعِيفٌ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Jabir's version is weak too (Da'if al-Jami' 2600), al-Silsilah al-Da'ifah 3249 calls another one munkar, and Shaykh al-Shathri calls the version from the Companion 'Ammar broken and weak (Ibn Abi Shaybah 23317)."
+  },
+  "TAB-N222": {
+   "title": "'I fear only three things for my ummah' (Abu Malik al-Ash'ari)",
+   "source": {
+    "book": 1733,
+    "pid": 4122,
+    "ar": "لَا أَخَافُ عَلَى أُمَّتِي إِلَّا ثَلَاثَ خِلَالٍ: أَنْ يُكْثَرَ لَهُمْ مِنَ الْمَالِ فَيَتَحَاسَدُوا فَيَقْتَتِلُوا، وَأَنْ يُفْتَحَ لَهُمُ الْكُتُبُ يَأْخُذُ الْمُؤْمِنُ يَبْتَغِي تَأْوِيلَهُ، وَلَيْسَ يَعْلَمُ تَأْوِيلَهُ إِلَّا اللهُ، وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ كُلٌّ مِنْ عِنْدِ رَبَّنَا، وَمَا يَذَّكَّرُ إِلَّا أُولُو الْأَلْبَابِ، وَأَنْ يَرَوْا ذَا عِلْمِهِمْ فَيُضَيِّعُوهُ وَلَا يُبَالُونَ عَلَيْهِ",
+    "en": "I fear only three things for my ummah: that wealth will become plentiful for them, so they envy and fight one another; that the Book will be opened to them and the believer will take it up seeking its interpretation, while none knows its interpretation except Allah, and those firm in knowledge say: \"We believe in it, all of it is from our Lord,\" and only people of understanding take heed; and that they will see one who has knowledge and neglect him and not care about him.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 3442"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 57
+     },
+     "quote": "٨٤ - (٥) [ضعيف] ورُوي عن أبي مالك الأشعريّ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 7980
+     },
+     "quote": "ضعيف. أخرجه الطبرانى فى \" الكبير \""
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Haythami notes that Muhammad ibn Isma'il did not hear from his father, which breaks the chain, and Ibn Kathir calls it 'very strange' (on Qur'an 3:7). The first fear by itself is sound: that worldly wealth will be spread out and people will compete for it (al-Bukhari 3158, Muslim 2961)."
+  },
+  "TAB-N223": {
+   "title": "'Keep to the gatherings of the people of remembrance' (Abu Razin)",
+   "source": {
+    "book": 10660,
+    "pid": 5814,
+    "ar": "ألا أدلّك على ملاك هذا الأمر تصيب به خير الدنيا والآخرة؟ عليك بمجالس أهل الذكر",
+    "en": "Shall I not point you to the foundation of this matter, by which you will gain the good of this world and the next? Keep to the gatherings of the people of remembrance.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 8608"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak (the same report of Abu Razin through 'Ata' al-Khurasani)",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 4904
+     },
+     "quote": "وهذا إسناد ضعيف من الطريقين؛ لأن مدارهما على عطاء الخراساني"
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Albani grades the later part of this report, about visiting a brother for the sake of Allah, which comes through the same two narrators, 'Uthman ibn 'Ata' and his father. The copy of al-Mishkat with his grades (5025) leaves this wording ungraded, and nobody was found who accepts it. The editor of Shu'ab al-Iman also calls the chain weak. The virtue of gatherings of remembrance is sound: Sahih Muslim 2700 (TAB-N229)."
+  },
+  "TAB-N224": {
+   "title": "All my ummah will enter Jannah except those who refuse (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "7280"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'whoever obeys me' and 'whoever disobeys me has refused'. The book says 'follow' and 'deny'."
+  },
+  "TAB-N225": {
+   "title": "Desires must follow what the Prophet ﷺ brought ('Abdullah ibn 'Amr)",
+   "source": {
+    "coll": "nawawi",
+    "num": "41"
+   },
+   "gradings": [
+    {
+     "who": "al-Nawawi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nawawi",
+      "num": "41"
+     },
+     "quote": "حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 8360,
+      "pid": 195
+     },
+     "quote": "١٦٧ -[٢٨] (سَنَده ضَعِيف) وَعَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو"
+    },
+    {
+     "who": "Ibn Rajab (quoted by the editors of al-Siyar)",
+     "grade": "Calling it sahih is very far-fetched",
+     "norm": "weak",
+     "ref": {
+      "book": 10906,
+      "pid": 11833
+     },
+     "quote": "تصحيح هذا الحديث بعيد جدا من وجوه"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The original collection, Kitab al-Hujjah, is not in the library. Ibn Rajab's objections are that Nu'aym ibn Hammad alone reports it, that its chain is reported in conflicting ways, and that one narrator may not have heard from 'Abdullah ibn 'Amr. The meaning is close to Qur'an 4:65. The same hadith appears in batch TAB1 as TAB-N121."
+  },
+  "TAB-N226": {
+   "title": "The gardens of Jannah are the gatherings of knowledge (Ibn 'Abbas)",
+   "source": {
+    "book": 1733,
+    "pid": 13202,
+    "ar": "إِذَا مَرَرْتُمْ بِرِيَاضِ الْجَنَّةِ، فَارْتَعُوا» قِيلَ: يَا رَسُولَ اللهِ، وَمَا رِيَاضُ الْجَنَّةِ قَالَ: «مَجَالِسُ الْعِلْمِ",
+    "en": "\"When you pass by the gardens of Jannah, graze in them.\" It was said: \"O Messenger of Allah, what are the gardens of Jannah?\" He said: \"The gatherings of knowledge.\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 11158"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 55
+     },
+     "quote": "٧٧ - (١) [ضعيف] عن ابن عباسٍ"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "An unnamed narrator in its chain",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 121
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ فِي الْكَبِيرِ، وَفِيهِ رَجُلٌ لَمْ يُسَمَّ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Anas has a similar report in which the answer is 'the circles of remembrance' (al-Tirmidhi 3510). al-Tirmidhi and al-Albani call it hasan, Zubair Ali Zai weak, so it is disputed as well, and its answer is different."
+  },
+  "TAB-N227": {
+   "title": "Luqman's advice to sit with the scholars (Abu Umamah)",
+   "source": {
+    "book": 1733,
+    "pid": 9672,
+    "ar": "إِنَّ لُقْمَانَ قَالَ لِابْنِهِ: يَا بُنَيَّ عَلَيْكَ بِمَجَالِسِ الْعُلَمَاءِ، وَاسْتَمِعْ كَلَامَ الْحُكَمَاءِ، فَإِنَّ اللهَ يُحْيِي الْقَلْبَ الْمَيِّتَ بِنُورِ الْحِكْمَةِ كَمَا يُحْيِي الْأَرْضَ الْمَيْتَةَ بِوَابِلِ الْمَطَرِ",
+    "en": "Luqman said to his son: \"O my son, keep to the gatherings of the scholars and listen to the words of the wise, for Allah gives life to the dead heart with the light of wisdom, as He gives life to the dead earth with heavy rain.\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 7810"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 55
+     },
+     "quote": "[ضعيف] وعن أبي أمامة قال: قال رسول الله ﷺ: \"إن لقمانَ قال لابنهِ"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Two weak narrators in its chain, not to be relied on",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 120
+     },
+     "quote": "وَفِيهِ عُبَيْدُ اللَّهِ بْنُ زَحْرٍ عَنْ عَلِيِّ بْنِ يَزِيدَ، وَكِلَاهُمَا ضَعِيفٌ لَا يُحْتَجُّ بِهِ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Imam Malik mentions the advice as something that reached him about Luqman, without a chain and without attributing it to the Prophet ﷺ (Muwatta', book 28107 page 4087). 'Only the wise understand Deen' is not in the source."
+  },
+  "TAB-N228": {
+   "title": "The best companion to sit with (Ibn 'Abbas)",
+   "source": {
+    "book": 12520,
+    "pid": 2490,
+    "ar": "قِيلَ: يَا رَسُولَ اللَّهِ \" أَيُّ جُلَسَائِنَا خَيْرٌ؟ قَالَ: «مَنْ ذَكَّرَكُمُ اللَّهَ رُؤْيَتُهُ، وَزَادَ فِي عِلْمِكُمْ مَنْطِقُهُ، وَذَكَّرَكُمْ بِالْآخِرَةِ عَمَلُهُ",
+    "en": "It was said: \"O Messenger of Allah, who are the best people for us to sit with?\" He said: \"One whose sight reminds you of Allah, whose speech increases your knowledge, and whose deeds remind you of the Hereafter.\"",
+    "cite": "Musnad Abi Ya'la 2437"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 55
+     },
+     "quote": "٧٩ - (٣) [ضعيف] وعن ابن عباس"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is soft (weak)",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 2490
+     },
+     "quote": "[حكم حسين سليم أسد] : إسناده لين"
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Albani repeats the grade in al-Silsilah al-Da'ifah 2830, because of Mubarak ibn Hassan. Nobody was found who accepts it."
+  },
+  "TAB-N229": {
+   "title": "Angels, mercy and peace on those who remember Allah (Abu Hurayrah and Abu Sa'id)",
+   "source": {
+    "coll": "muslim",
+    "num": "6855"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source also says that tranquillity descends on them. It says Allah mentions them 'to those who are with Him'; the book explains this as the angels."
+  },
+  "TAB-N230": {
+   "title": "'Rise, you are forgiven' (Suhayl ibn Hanzalah)",
+   "source": {
+    "book": 1733,
+    "pid": 7399,
+    "ar": "مَا جَلَسَ قَوْمٌ مَجْلِسًا يَذْكُرُونَ اللهَ ﷿ فِيهِ، فَيَقُومُونَ حَتَّى يُقَالَ لَهُمْ قُومُوا، قَدْ غَفَرَ اللهُ لَكُمْ ذُنُوبَكُمْ، وبُدِّلَتْ سَيِّئَاتُكُمْ حَسَنَاتٍ",
+    "en": "No people sit in a gathering remembering Allah, the Mighty and Majestic, and then rise, but it is said to them: \"Rise, Allah has forgiven you your sins, and your bad deeds have been changed into good deeds.\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 6039"
+   },
+   "also": [
+    "Musannaf Ibn Abi Shaybah 31451 (ed. al-Shathri)",
+    "Musnad Ahmad 12453 (Anas)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 839
+     },
+     "quote": "١٥٠٦ - (٥) [صحيح لغيره] ورواه الطبراني عن سهل بن الحنظلية"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 36078
+     },
+     "quote": "صحيح؛ أخرجه أحمد في الزهد ص ٢٠٥، والطبراني في المعجم الكبير (٦٠٣٩)"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "'Sincerely' comes from Anas's report (Musnad Ahmad 12453): 'seeking only His Face'. The source says 'it is said to them'; Ibn Abi Shaybah's version has 'a caller calls from the sky'. Neither says that the caller is an angel.",
+   "note": "al-Albani names the narrator Sahl ibn al-Hanzaliyyah. Anas's report is closest to the book's wording. al-Arna'ut (Musnad Ahmad 12453) and al-Albani (Sahih al-Targhib 1504) accept it, but al-'Iraqi calls its chain weak in his notes on the Ihya'. The report cited here comes from another narrator, and no scholar was found who rejects it."
+  },
+  "TAB-N231": {
+   "title": "A gathering without remembrance of Allah or blessings on the Prophet ﷺ (Abu Hurayrah)",
+   "source": {
+    "book": 25794,
+    "pid": 7781,
+    "ar": "مَا قَعَدَ قَوْمٌ مَقْعَدًا لَا يَذْكُرُونَ فِيهِ اللهَ ﷿، وَيُصَلُّونَ عَلَى النَّبِيِّ، إِلَّا كَانَ عَلَيْهِمْ حَسْرَةً يَوْمَ الْقِيَامَةِ، وَإِنْ دَخَلُوا الْجَنَّةَ، لِلثَّوَابِ",
+    "en": "No people sit in a gathering in which they do not remember Allah, the Mighty and Majestic, and send blessings on the Prophet, but it will be a regret for them on the Day of Resurrection, because of the reward they missed, even if they enter Jannah.",
+    "cite": "Musnad Ahmad 9965"
+   },
+   "also": [
+    "Sahih Ibn Hibban 591",
+    "Jami' al-Tirmidhi 3380"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain by the standard of al-Bukhari and Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 7781
+     },
+     "quote": "إسناده صحيح على شرط الشيخين. الأعمش: هو سليمان بن مهران"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 1320
+     },
+     "quote": "صحيح ـ ((الصحيحة)) ـ أيضاً ـ"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 844
+     },
+     "quote": "رواه أحمد بإسناد صحيح، وابن حبان"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source speaks of one gathering in which this is left out, and of blessings (salah) on the Prophet ﷺ. The book says 'salaams' and 'disappointed' for 'regret'.",
+   "note": "al-Tirmidhi 3380 has a similar hadith by another chain, for which the grades published for Zubair Ali Zai conflict (weak and sahih), so the stronger chain is cited."
+  },
+  "TAB-N232": {
+   "title": "Abu Hurayrah calls the market to the inheritance of the Prophet ﷺ",
+   "source": {
+    "book": 28171,
+    "pid": 1446,
+    "ar": "يَا أَهْلَ السُّوقِ، مَا أَعْجَزَكُمْ» قَالُوا: وَمَا ذَاكَ يَا أَبَا هُرَيْرَةَ؟ قَالَ: «ذَاكَ مِيرَاثُ رَسُولِ اللَّهِ ﷺ يُقْسَمُ، وَأَنْتُمْ هَاهُنَا لَا تَذْهَبُونَ فَتَأَخُذُونَ نَصِيبَكُمْ مِنْهُ",
+    "en": "\"O people of the market, how helpless you are!\" They said: \"What is it, O Abu Hurayrah?\" He said: \"There is the inheritance of the Messenger of Allah ﷺ being shared out, and you are here. Will you not go and take your share of it?\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 1429"
+   },
+   "gradings": [
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 141
+     },
+     "quote": "رواه الطبراني في \"الأوسط\" بإسناد حسن"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 119
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ فِي الْأَوْسَطِ، وَإِسْنَادُهُ حَسَنٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan (as a report about Abu Hurayrah)",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 141
+     },
+     "quote": "٨٣ - (١٧) [حسن موقوف] وعن أبي هريرة"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Its chain has an unknown narrator or a break",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 961
+     },
+     "quote": "بِإِسْنَاد فِيهِ جَهَالَة أَو انْقِطَاع"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-'Iraqi names al-Mu'jam al-Saghir as the source, but the story was not found there, only in al-Mu'jam al-Awsat, so he seems to mean this chain. Also, in al-Awsat the people in the masjid were praying, reciting the Qur'an and discussing what is lawful and unlawful. The book's 'zikr of Allah' is only in the version quoted in al-Ghazali's Ihya', which is the one al-'Iraqi criticises."
+  },
+  "TAB-N233": {
+   "title": "Praise to Allah for people the Prophet ﷺ was ordered to stay with (Abu Sa'id al-Khudri)",
+   "source": {
+    "coll": "abudawud",
+    "num": "3666"
+   },
+   "also": [
+    "al-Tabarani, from 'Abd al-Rahman ibn Sahl (Majma' al-Zawa'id 10998)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3666"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3666"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 117359,
+      "pid": 3088
+     },
+     "quote": "إسناده ضعيف لجهالة العلاء بن بشير"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "The narrators of the version from 'Abd al-Rahman ibn Sahl are those of the Sahih",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 2000
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ، وَرِجَالُهُ رِجَالُ الصَّحِيحِ، وَقَدْ ذَكَرَ الطَّبَرَانِيُّ عَبْدَ الرَّحْمَنِ فِي الصَّحَابَةِ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The order itself is in the Qur'an (18:28), quoted just before. Only the statement that the Prophet ﷺ thanked Allah for such people lacks an accepted report. al-Haythami's remark is about the narrators, not a grade. A version from Ibn 'Abbas is weak as well (Da'if al-Targhib 917)."
+  }
+ },
+ "blocks": {
+  "TAB-0066": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0067": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "TAB-N201"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "TAB-N202"
+    ]
+   }
+  ],
+  "TAB-0068": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N202"
+    ]
+   }
+  ],
+  "TAB-0069": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0070": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "2:44"
+   }
+  ],
+  "TAB-0071": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "TAB-N203"
+    ]
+   }
+  ],
+  "TAB-0072": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N203"
+    ]
+   }
+  ],
+  "TAB-0073": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N204"
+    ]
+   }
+  ],
+  "TAB-0074": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N205"
+    ]
+   }
+  ],
+  "TAB-0075": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "TAB-N203"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0076": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0077": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0078": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N206"
+    ]
+   }
+  ],
+  "TAB-0079": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N207"
+    ]
+   }
+  ],
+  "TAB-0080": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "TAB-N206"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "TAB-N208"
+    ]
+   }
+  ],
+  "TAB-0081": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "TAB-N209"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0082": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2-3",
+    "drop": "saint_story",
+    "why": "Story of a preacher and the Khalifah al-Ma'mun, with no source given. It is about a later king, not the Prophet ﷺ or the Companions, and no scholar was found who authenticated it. The verse it leads to is kept."
+   }
+  ],
+  "TAB-0083": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "20:44",
+    "note": "Allah said this to Musa and Harun when He sent them to Pharaoh (20:43-44). The verse says: 'so that perhaps he may take heed or fear.' 'Turn to the Right Path' is the book's wording."
+   }
+  ],
+  "TAB-0084": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0085": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0086": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "drop": "unsourced",
+    "why": "States as a fact that a deed without sincerity has no reward in this world or in the Hereafter. No verse or authentic hadith was found for 'in this world', and Qur'an 11:15 says that those who want this world are repaid for their deeds in it. The sound point, that Allah accepts only sincere deeds, is in the hadiths that follow."
+   }
+  ],
+  "TAB-0087": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N210"
+    ]
+   }
+  ],
+  "TAB-0088": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N211"
+    ]
+   }
+  ],
+  "TAB-0089": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "TAB-N212"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "TAB-N213"
+    ]
+   }
+  ],
+  "TAB-0090": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "TAB-N214"
+    ]
+   }
+  ],
+  "TAB-0091": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N214"
+    ]
+   }
+  ],
+  "TAB-0092": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N215"
+    ]
+   }
+  ],
+  "TAB-0093": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "TAB-N216"
+    ]
+   }
+  ],
+  "TAB-0094": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N216"
+    ]
+   }
+  ],
+  "TAB-0095": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "TAB-N216"
+    ]
+   }
+  ],
+  "TAB-0096": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "TAB-N217"
+    ]
+   }
+  ],
+  "TAB-0097": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N217"
+    ]
+   }
+  ],
+  "TAB-0098": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0099": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0100": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0101": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0102": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0103": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0104": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "17:36",
+    "note": "The verse says: 'Do not follow what you have no knowledge of. The hearing, the sight and the heart, about all of these one will be questioned.'"
+   }
+  ],
+  "TAB-0105": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0106": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "TAB-N218"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "TAB-N218"
+    ]
+   },
+   {
+    "s": "3-6",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0107": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "TAB-N219"
+    ]
+   }
+  ],
+  "TAB-0108": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N219"
+    ]
+   }
+  ],
+  "TAB-0109": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "TAB-N220"
+    ]
+   }
+  ],
+  "TAB-0110": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N220"
+    ]
+   }
+  ],
+  "TAB-0111": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N221"
+    ]
+   }
+  ],
+  "TAB-0112": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "TAB-N222"
+    ]
+   }
+  ],
+  "TAB-0113": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N222"
+    ]
+   }
+  ],
+  "TAB-0114": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0115": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0116": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "TAB-0117": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "TAB-N223"
+    ]
+   }
+  ],
+  "TAB-0118": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N223"
+    ]
+   }
+  ],
+  "TAB-0119": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0120": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "3:31",
+    "note": "The verse begins 'Say'. 'O Nabi' and '(really)' are the book's additions."
+   }
+  ],
+  "TAB-0121": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0122": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N224"
+    ]
+   }
+  ],
+  "TAB-0123": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N225"
+    ]
+   }
+  ],
+  "TAB-0124": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0125": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0126": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "Promises as a certainty that whoever keeps the company of the pious will be saved from Jahannam. No verse or authentic hadith was found for such a promise. The nearest sound text, 'their companion is not left wretched' (al-Bukhari 6408), is about sitting in a gathering where Allah is remembered."
+   }
+  ],
+  "TAB-0127": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "TAB-N226"
+    ]
+   }
+  ],
+  "TAB-0128": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N226"
+    ]
+   }
+  ],
+  "TAB-0129": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N227"
+    ]
+   }
+  ],
+  "TAB-0130": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N228"
+    ]
+   }
+  ],
+  "TAB-0131": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0132": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "TAB-N229"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "TAB-N229"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "TAB-N230"
+    ]
+   }
+  ],
+  "TAB-0133": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N231"
+    ]
+   }
+  ],
+  "TAB-0134": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "TAB-N232"
+    ]
+   }
+  ],
+  "TAB-0135": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0136": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "18:28",
+    "note": "'O Messenger!' and '(of Islam)' are the book's additions. The verse says 'seeking His Face' and ends: 'and whose affair is gone beyond bounds.'"
+   }
+  ],
+  "TAB-0137": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "TAB-N233"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0138": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0139": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0140": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0141": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0142": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0143": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "TAB-0144": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ]
+ }
+}

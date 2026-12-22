@@ -1,0 +1,437 @@
+{
+ "batch": "SAL1",
+ "narrations": {
+  "SAL-N101": {
+   "result": "confirmed",
+   "checked": "Muslim 113 (dataset) and Bukhari 8 read in full in the library (Arabic and published English) against the book's sentence; the note about the tent is right."
+  },
+  "SAL-N102": {
+   "result": "confirmed",
+   "checked": "Bukhari 527 read in full in the library (Arabic and published English) against the book's sentence; covers SAL-0006 and no. 14 of the list."
+  },
+  "SAL-N103": {
+   "result": "confirmed",
+   "checked": "al-Albani (21659/7317, 171/277), al-Arna'ut (25794/18469), al-Haythami (61/579) and the Abu Dharr version (641/853, very weak). Real disagreement."
+  },
+  "SAL-N104": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 21556 with al-Arna'ut (25794/17771), Sahih al-Targhib (171/274), Mishkat (8360/669). Searched al-Shathri: no entry. No dissent."
+  },
+  "SAL-N105": {
+   "result": "overturned",
+   "checked": "Musnad Ahmad 23707 with al-Arna'ut's footnote (25794/19720), Sahih al-Targhib 363 (171/265), and al-Shathri's footnote on Ibn Abi Shaybah 52 (333/154), which the first agent had not looked at.",
+   "change": "hasan -> disputed: al-Shathri graded this same hadith weak because of 'Ali b. Zayd. SAL-0014, 0015, 0016 and SAL-0017 sentences 1-2 go with it."
+  },
+  "SAL-N106": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad with al-Arna'ut's long footnote (25794/22048), Da'if al-Targhib 148 (179/87), al-Sakhawi (23177/392), al-'Ajluni (9576/578)."
+  },
+  "SAL-N107": {
+   "result": "confirmed",
+   "checked": "Bukhari 888 read in the library; matches \"encouraged very strongly\"."
+  },
+  "SAL-N108": {
+   "result": "corrected",
+   "checked": "al-Nasa'i 5 and al-Shathri's footnote on Ibn Abi Shaybah (333/2109).",
+   "change": "Verdict kept; note added that al-Shathri's weak grading is about another chain."
+  },
+  "SAL-N109": {
+   "result": "confirmed",
+   "checked": "The lists of siwak benefits in Shu'ab al-Iman (10660/1990), 21659/8433 and 12762/5357. Only the first two items are sound (SAL-N108)."
+  },
+  "SAL-N110": {
+   "result": "confirmed",
+   "checked": "Muslim 583 (dataset; 247a) read in full in the library (Arabic and published English) against the book's sentence; shining limbs and the recognition are both in it."
+  },
+  "SAL-N111": {
+   "result": "confirmed",
+   "checked": "The river hadith of Abu Hurayrah in Bukhari and Muslim (also 171/260) read in full in the library (Arabic and published English) against the book's sentence; matches."
+  },
+  "SAL-N112": {
+   "result": "confirmed",
+   "checked": "Jabir's river hadith in Muslim read in full in the library (Arabic and published English) against the book's sentence; matches."
+  },
+  "SAL-N113": {
+   "result": "confirmed",
+   "checked": "al-Tabarani's text (28171/201), Sahih al-Targhib 355 (171/261, 'sahih li-ghayrihi'), al-Haythami (61/293). Searched al-Shathri: no entry. English compared with the Arabic."
+  },
+  "SAL-N114": {
+   "result": "confirmed",
+   "checked": "al-Nasa'i 1787, Ibn Majah 1344 with al-Arna'ut's footnote (98138/938: 'hadith hasan', the Companion's-words version is stronger but has the same force), 171/384, 22592/526, al-'Iraqi (21550/1256). No listed grader rejects it."
+  },
+  "SAL-N115": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 1319 with its gradings and al-Arna'ut (117359/1106). Two dissents, no other route found."
+  },
+  "SAL-N116": {
+   "result": "confirmed",
+   "checked": "Searched the wording across the library: only al-Haythami (61/541) has it, and he could not identify a narrator. No grading."
+  },
+  "SAL-N117": {
+   "result": "confirmed",
+   "checked": "Looked at on its merits as asked. Bukhari 1047 read in full in the library (Arabic and published English) against the book's sentence; he prayed at the solar eclipse and ordered prayer for both. The lunar part is a wrong detail inside a sound sentence, and the note says so."
+  },
+  "SAL-N118": {
+   "result": "corrected",
+   "checked": "al-Silsilah al-Sahihah 3466 (9442/6181), Musnad Ahmad 18937 with al-Arna'ut's footnote (25794/15475), Ibn Abi Shaybah with al-Shathri's footnote (333/36113).",
+   "change": "Source changed to the short version of the same hadith, which names the prophets as the book does; al-Shathri's sahih added; fidelity note rewritten."
+  },
+  "SAL-N119": {
+   "result": "corrected",
+   "checked": "Ta'zim Qadr al-Salah 201 (13087/230), al-Hakim 3104 with al-Arna'ut's footnote (1424/2539) and al-Dhahabi (2266/3180); English compared with the Arabic. Looked at on its merits as asked: sound by two routes.",
+   "change": "Verdict kept. The second route was moved out of the note into SAL-N198, and SAL-0035 now rests on both."
+  },
+  "SAL-N120": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 1196 with its gradings: al-Albani weak, al-Arna'ut and Zubair Ali Zai hasan. Disputed."
+  },
+  "SAL-N121": {
+   "result": "confirmed",
+   "checked": "al-Tabarani (28171/896), al-Dhahabi (10906/5537, mursal), al-'Iraqi (21550/4194), al-Zabidi (38171/2265), al-Haythami (61/2046, only 'its narrators are trustworthy') and Thabit's mursal version (12762/3740, weak)."
+  },
+  "SAL-N122": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 479 with its gradings; no scholar found accepting it."
+  },
+  "SAL-N123": {
+   "result": "confirmed",
+   "checked": "Searched again with other words (needs, great distress, refuge in prayer, Wahb): nothing."
+  },
+  "SAL-N124": {
+   "result": "confirmed",
+   "checked": "Muslim 778 read in full in the library (Arabic and published English) against the book's sentence; the good that Allah puts in the house is the book's 'Grace and Mercy'. The fabricated variant (21659/3018) is not the one used."
+  },
+  "SAL-N125": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 22272 with al-Arna'ut (25794/18454), Da'if al-Targhib 209 (179/115), al-Da'ifah (12762/10426), al-Haythami (61/295). al-Albani rejects exactly the words the book has ('that day', the heart)."
+  },
+  "SAL-N126": {
+   "result": "confirmed",
+   "checked": "Bukhari's hadith of 'Uthman ('do not be deluded') read in full in the library (Arabic and published English) against the book's sentence; matches the warning."
+  },
+  "SAL-N127": {
+   "result": "confirmed",
+   "checked": "Looked at on its merits as asked. Musnad Ahmad (25794/6761, isnad hasan), 171/270, 9442/3704 and Ibn Majah 3925. Zubair Ali Zai's weak grading is on Talhah's own chain, not on Abu Hurayrah's report cited here."
+  },
+  "SAL-N128": {
+   "result": "confirmed",
+   "checked": "al-Nasa'i 3939, 21659/5435 (sahih), Husayn Salim Asad (12520/3549, isnad hasan), al-Dhahabi (2266/2769). No dissent."
+  },
+  "SAL-N129": {
+   "result": "confirmed",
+   "checked": "Looked at on its merits as asked. al-Tabarani 10252 (1733/12257: the chain itself says 'Aban, meaning al-'Attar'), 171/263, 9442/3588, al-Haythami (61/294: he lists opinions on another Aban and gives no verdict). No dissent; the acceptance rests on al-Albani alone. The angel is in Anas's version, on which al-Albani's own books differ (171/262 against 12762/4150), so it is not cited."
+  },
+  "SAL-N130": {
+   "result": "confirmed",
+   "checked": "al-Tabarani 6051 (1733/7421), Sahih al-Targhib 633 (171/400-401), al-Haythami (61/295, 'its narrators have been declared reliable'). English compared with the Arabic."
+  },
+  "SAL-N131": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 430 with its gradings and al-Albani's later remark (9442/6546)."
+  },
+  "SAL-N132": {
+   "result": "corrected",
+   "checked": "Abu Dawud 425 and 1420, al-Nasa'i 461 with their gradings; al-Shathri (333/8005, 333/44642).",
+   "change": "Verdict kept; note added on al-Shathri's remark about the other route, which is the one with \"entry into Paradise\"."
+  },
+  "SAL-N133": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 2785: weak according to al-Albani, al-Arna'ut and Zubair Ali Zai."
+  },
+  "SAL-N134": {
+   "result": "corrected",
+   "checked": "Looked at on its merits as asked. Abu Dawud 5156, Ibn Majah 1625, 2697 and 2698; al-Arna'ut (98138/1923, 117359/4354), Husayn Salim Asad on Abu Ya'la 596, 2977 and 3026, al-Albani (641/13308, 22592/2477). The web page with Zubair Ali Zai's grading of Abu Dawud 5156 was opened and does say \"isnad hasan\".",
+   "change": "Accepted verdict kept and made firmer: Husayn Salim Asad's grading added, so the verdict no longer leans on a web page; note rewritten."
+  },
+  "SAL-N135": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 3561 (weak by all) and the sound Abu Hurayrah version (12520/6584, 641/5156), which lacks what the book quotes."
+  },
+  "SAL-N137": {
+   "result": "confirmed",
+   "checked": "9442/1467, 21659/105, 171/1192, and Umm Salamah's and 'Ali's versions. No scholar found rejecting it. Splitting it from the threefold version is right."
+  },
+  "SAL-N141": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/4513) and the parallel from Anas (179/116 weak, 12520/4150 isnad weak). The sound half cannot be cut out of the sentence."
+  },
+  "SAL-N142": {
+   "result": "confirmed",
+   "checked": "21659/1131 and 12762/4335. No grading was found that accepts the threefold wording."
+  },
+  "SAL-N144": {
+   "result": "confirmed",
+   "checked": "21659/8162 and 12762/5160, both weak; al-Sakhawi (23177/397) lists the routes without accepting any."
+  },
+  "SAL-N145": {
+   "result": "corrected",
+   "checked": "al-'Iraqi (21550/388) and al-Zabidi (38171/323); searched the wording and the angel motif across the library. No chain with a grading for this text.",
+   "change": "Verdict (not_found) kept; one clause of the English corrected (Allah would have had the angels worship by it)."
+  },
+  "SAL-N146": {
+   "result": "corrected",
+   "checked": "Tirmidhi 2616 in full, al-Arna'ut's footnotes (1363/2452, 25794/18194), al-Albani (22592/460), the weak variants (21659/6822, 12762/7592) and al-Shathri (333/37162).",
+   "change": "Verdict kept; al-Arna'ut's and Zubair Ali Zai's gradings added, and a note on al-Shathri's remark about another route."
+  },
+  "SAL-N147": {
+   "result": "confirmed",
+   "checked": "21659/7999, very weak; no other route found."
+  },
+  "SAL-N148": {
+   "result": "confirmed",
+   "checked": "21659/8014, 12762/2384, Husayn Salim Asad (12520/3676, isnad very weak), al-Arna'ut on Ibn Majah 4210 (98138/2929, isnad very weak)."
+  },
+  "SAL-N149": {
+   "result": "confirmed",
+   "checked": "Searched the wording in both orders: only hadiths on other meanings of 'best jihad' come up."
+  },
+  "SAL-N150": {
+   "result": "confirmed",
+   "checked": "Searched for forgiveness that lasts as long as the prayer: nothing. The nearest sound hadith speaks of Allah facing the person."
+  },
+  "SAL-N151": {
+   "result": "confirmed",
+   "checked": "21659/1606, 21659/3469, 12762/2601 (weak) and 12762/11171 (munkar)."
+  },
+  "SAL-N152": {
+   "result": "confirmed",
+   "checked": "Bukhari's hadith on the marks of prostration read in full in the library (Arabic and published English) against the book's sentence; covers nos. 12 and 13."
+  },
+  "SAL-N155": {
+   "result": "confirmed",
+   "checked": "21659/11950 and 179/118, weak. No. 16 carries the sound report."
+  },
+  "SAL-N156": {
+   "result": "confirmed",
+   "checked": "Muslim 482 read in full in the library (Arabic and published English) against the book's sentence; matches no. 16."
+  },
+  "SAL-N157": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 4, 21659/12044, Mishkat (8360/331) and al-Arna'ut on Musnad Ahmad (25794/11145): weak in all of them."
+  },
+  "SAL-N158": {
+   "result": "confirmed",
+   "checked": "al-Tabarani 7980, 12762/10447 (munkar), 179/105 (weak)."
+  },
+  "SAL-N159": {
+   "result": "confirmed",
+   "checked": "Ibn Abi Shaybah 8577 with al-Shathri (333/9732, sahih), 'Abd al-Razzaq, al-Tabarani and al-Haythami (61/587): always Ibn Mas'ud's words. The book gives it as the Prophet's, so it stays out under the rule on Companion sayings."
+  },
+  "SAL-N160": {
+   "result": "confirmed",
+   "checked": "al-Tabarani (28171/2368) and 179/117, weak."
+  },
+  "SAL-N161": {
+   "result": "confirmed",
+   "checked": "Searched the wording: only 'a man's prayer in his house is light, so light up your houses' comes up, which is a different hadith."
+  },
+  "SAL-N162": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 27546 with al-Arna'ut (25794/23256, isnad hasan), 171/208, 171/279, 9442/5986. Searched al-Shathri: no entry. No dissent."
+  },
+  "SAL-N163": {
+   "result": "confirmed",
+   "checked": "12520/4136, 179/122, 1663/5117, and the Ibn 'Abbas version in al-Tabarani (1733/13535), for which no grading was found."
+  },
+  "SAL-N164": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 27497 with al-Arna'ut (25794/23214) and al-Albani (9442/5993)."
+  },
+  "SAL-N165": {
+   "result": "confirmed",
+   "checked": "21659/12439 (fabricated), 12762/1946, al-Zabidi (38171/2364)."
+  },
+  "SAL-N166": {
+   "result": "confirmed",
+   "checked": "21659/12441 and al-Haythami (61/2151); searched the book's own wording ('for everyone who prays'): nothing better."
+  },
+  "SAL-N167": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 18345 and 18346 with al-Arna'ut (25794/14861-14862) and Sahih al-Targhib 381 (171/273), which has Paradise and the Fire together. No dissent. English compared with the Arabic."
+  },
+  "SAL-N168": {
+   "result": "confirmed",
+   "checked": "Searched the wording across the library: no report with a grading."
+  },
+  "SAL-N169": {
+   "result": "overturned",
+   "checked": "Tirmidhi 170, Abu Dawud 426, al-Arna'ut on both routes (1363/407, 1363/411, 1424/651, 1729/2196), al-Albani (641/3091), Ibn Hajar's al-Talkhis (21601/247) and al-Shathri on Ibn Abi Shaybah 3252 (333/3738).",
+   "change": "sahih -> disputed: al-Tirmidhi and al-Shathri weaken Umm Farwah's chain, and al-Nawawi weakens the wording \"at the start of its time\" itself. SAL-0136 (no. 29) goes; no. 14, \"at the correct time\", stays."
+  },
+  "SAL-N170": {
+   "result": "confirmed",
+   "checked": "21659/8010, weak; 'prayer is an offering' without 'of the pious' is sound (171/516)."
+  },
+  "SAL-N171": {
+   "result": "corrected",
+   "checked": "Musnad Ahmad 27105 with al-Arna'ut (25794/22791) and al-Albani's al-Da'ifah (12762/2580), plus the gradings listed at SAL-N169.",
+   "change": "Verdict (disputed) kept; the note no longer says that the meaning survives in no. 29."
+  },
+  "SAL-N172": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 2234 with its gradings: weak or very weak according to all."
+  },
+  "SAL-N173": {
+   "result": "confirmed",
+   "checked": "21659/884, 9442/2104, 1363/2855, 333/6925 ('mursal'), Tirmidhi 3128. al-Albani's hasan rests on a mursal report joined to a chain that he and two others call weak."
+  },
+  "SAL-N175": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 945 with its gradings: al-Albani weak, the others hasan."
+  },
+  "SAL-N176": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad (25794/17770) and 21659/2947. Muslim 1163 supports only the first half of the sentence."
+  },
+  "SAL-N177": {
+   "result": "confirmed",
+   "checked": "21659/73, 61/3281, 882/529, 2671/35. Real disagreement."
+  },
+  "SAL-N178": {
+   "result": "confirmed",
+   "checked": "12762/4887, 21659/6882, al-'Iraqi (21550/1306): weak."
+  },
+  "SAL-N179": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 3549, 1363/3199, 171/396, 21659/7528, 179/181, 12762/7429. Disputed, and the words on bodily health are weak according to al-Albani too."
+  },
+  "SAL-N180": {
+   "result": "corrected",
+   "checked": "Abu Dawud 1289, Tirmidhi 475 and Musnad Ahmad 22469-22475 with al-Arna'ut's footnotes (25794/18642-18648), Ibn Hibban (1729/3771), al-Albani (171/419, 21659/7791). No dissent found, and nothing in al-Shathri.",
+   "change": "Verdict kept; al-Arna'ut's grading added."
+  },
+  "SAL-N181": {
+   "result": "confirmed",
+   "checked": "21659/12335 and 12336, 12762/680, 6083 and 10135, 7351/121: weak or fabricated."
+  },
+  "SAL-N182": {
+   "result": "confirmed",
+   "checked": "Bukhari 4836 read in full in the library (Arabic and published English) against the book's sentence; swollen feet from standing at night."
+  },
+  "SAL-N183": {
+   "result": "confirmed",
+   "checked": "Muslim 1702 (dataset) read in full in the library (Arabic and published English) against the book's sentence; the note on 'most of the night' is right."
+  },
+  "SAL-N184": {
+   "result": "confirmed",
+   "checked": "Looked at on its merits as asked. 'Abd al-Razzaq 2938 (84/982), and searched the story in Muslim 772, al-Nasa'i (8361/2145), al-Bayhaqi (7861/2901) and al-Shathri. Only 'Abd al-Razzaq has al-Ma'idah, al-An'am and the leaving, and no scholar was found grading it."
+  },
+  "SAL-N185": {
+   "result": "confirmed",
+   "checked": "al-Sakhawi (23177/266), al-Zabidi quoting Ibn Hajar (38171/945), al-'Ajluni (9576/409-410). No chain for the replies."
+  },
+  "SAL-N186": {
+   "result": "confirmed",
+   "checked": "Jabir's hadith in Muslim read in full in the library (Arabic and published English) against the book's sentence; supports SAL-0176 and no. 3."
+  },
+  "SAL-N187": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 2618 and al-Shathri on the same hadith (333/37253, sahih). No dissent."
+  },
+  "SAL-N188": {
+   "result": "confirmed",
+   "checked": "Ibn Hibban with al-Arna'ut (1729/2165), 179/161, 641/3058 and Bukhari 553."
+  },
+  "SAL-N189": {
+   "result": "confirmed",
+   "checked": "179/159 with al-Mundhiri's and al-Albani's remarks; Ta'zim Qadr al-Salah 920."
+  },
+  "SAL-N190": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 22075 with al-Arna'ut's whole footnote (25794/18241-18242: he goes through the supports and accepts no complete version), 171/365, 171/1293. Disputed."
+  },
+  "SAL-N191": {
+   "result": "overturned",
+   "checked": "Abu Dawud 494 and 495 and Tirmidhi 407 with their gradings; al-Shathri on Ibn Abi Shaybah 3518 and 3519 (333/4034, 333/4035) and the rest of that chapter; al-Bazzar's third route with al-Haythami (61/289), Ibn Hajar (21601/316-317) and al-Albani (21659/7473).",
+   "change": "sahih -> disputed: al-Shathri graded both main routes weak and the third route is criticised by al-Haythami. SAL-0182 sentence 1 goes. This is the best known hadith lost in this batch and the loss rests on al-Shathri alone, so the owner may want to decide on it."
+  },
+  "SAL-N192": {
+   "result": "overturned",
+   "checked": "Ibn Abi Shaybah 3534 and 37291 with al-Shathri's footnotes (333/4050, 333/42658), al-Tabarani 8755, 9155 and 9156, al-Bayhaqi (7861/5765-5766), al-Haythami (61/290 and 61/431).",
+   "change": "disputed -> sahih, now cited from Ibn Abi Shaybah. The first agent wrote that no grading was found for the second half; al-Shathri grades it sahih in the book of asceticism (SAL-N199). al-Haythami's remark is about a different chain."
+  },
+  "SAL-N193": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 1951 with its gradings: weak."
+  },
+  "SAL-N194": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 1952 and al-Arna'ut (25794/13204): weak."
+  },
+  "SAL-N195": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 23642 with al-Arna'ut (25794/19658, hadith sahih), Ibn Hibban (1729/2175), 171/368, al-Shathri (333/3992, sahih for the wording 'among the prayers there is a prayer'). The note on 'one salaah' is right."
+  },
+  "SAL-N196": {
+   "result": "corrected",
+   "checked": "Tirmidhi 188 with the gradings, al-Arna'ut on al-Hakim (1424/860), and the Companion versions in Ibn Abi Shaybah with al-Shathri (333/9616, 333/9617).",
+   "change": "Verdict (very weak) kept; note added that the versions from 'Umar and Abu Musa do not help."
+  },
+  "SAL-N197": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 171 and 1075 with al-Tirmidhi's remark that the chain is not connected, 1363/1225, 682/221, 1663/2558."
+  },
+  "SAL-N198": {
+   "result": "added",
+   "checked": "Tafsir Ibn Kathir (8473/302), Shu'ab al-Iman (10660/6170) and al-Arna'ut's footnote on al-Hakim 3104 (1424/2539), all read.",
+   "change": "New entry: the second sound route of the story in SAL-0035. The first agent described it only in a note, although it is the only source for two details the book gives."
+  },
+  "SAL-N199": {
+   "result": "added",
+   "checked": "Ibn Abi Shaybah 37291 with al-Shathri's footnote (333/42658), and the parallels in 'Abd al-Razzaq, al-Tabarani and al-Bayhaqi.",
+   "change": "New entry for the second half of Ibn Mas'ud's saying (\"and bring good habits in them\"), needed by SAL-0182 sentence 2 together with SAL-N192."
+  }
+ },
+ "blocks": [
+  {
+   "id": "SAL-0035",
+   "change": "Now needs SAL-N198 as well as SAL-N119.",
+   "why": "The camel and the long sitting come only from the second route."
+  },
+  {
+   "id": "SAL-0182",
+   "change": "Sentence 2 (Ibn Mas'ud) is kept, on SAL-N192 and SAL-N199. Sentence 1 (prayer at seven) is removed through SAL-N191.",
+   "why": "See the two narrations."
+  },
+  {
+   "id": "SAL-0014",
+   "change": "Removed through SAL-N105.",
+   "why": "al-Shathri's dissent."
+  },
+  {
+   "id": "SAL-0015",
+   "change": "The verse 11:114 is removed with SAL-N105.",
+   "why": "It is quoted inside the hadith as the Prophet's recitation, and cannot stand without it."
+  },
+  {
+   "id": "SAL-0016",
+   "change": "Removed through SAL-N105.",
+   "why": "Explains the removed hadith."
+  },
+  {
+   "id": "SAL-0017",
+   "change": "Sentences 1-2 are removed through SAL-N105; sentences 3, 5 and 6 stay.",
+   "why": "The siwak rests on SAL-N107 and SAL-N108. The remainder opens with \"For example\" but is still understood."
+  },
+  {
+   "id": "SAL-0136",
+   "change": "Removed through SAL-N169.",
+   "why": "No. 29 of the list is now disputed."
+  },
+  {
+   "id": "SAL-0005",
+   "change": "No change; looked at because sentence 1 says the Prophet compared Islam to a tent.",
+   "why": "The hadith's image is a structure 'built upon five', and the tent is the author's explanation of it. The note on SAL-N101 tells the reader so."
+  },
+  {
+   "id": "SAL-0038",
+   "change": "No change; the verse 20:132 stays although SAL-0037 before it goes.",
+   "why": "It reads correctly on its own, and the reference is right."
+  },
+  {
+   "id": "SAL-0171",
+   "change": "No change; sentence 3 stays without sentences 1-2.",
+   "why": "'Because of this' now follows on from his long standing at night in SAL-0169, which is what SAL-N182 says."
+  }
+ ]
+}

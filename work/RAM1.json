@@ -1,0 +1,3022 @@
+{
+ "batch": "RAM1",
+ "narrations": {
+  "RAM-N101": {
+   "title": "The sermon on the last day of Sha'ban (Salman al-Farisi)",
+   "source": {
+    "book": 1446,
+    "pid": 3115,
+    "ar": "أَيُّهَا النَّاسُ قَدْ أَظَلَّكُمْ شَهْرٌ عَظِيمٌ، شَهْرٌ مُبَارَكٌ، شَهْرٌ فِيهِ لَيْلَةٌ خَيْرٌ مِنْ أَلْفِ شَهْرٍ",
+    "en": "O people, a great month has cast its shadow over you, a blessed month, a month in which there is a night better than a thousand months. (Opening of the sermon.)",
+    "cite": "Sahih Ibn Khuzaymah 1887"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Munkar (rejected)",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 1219
+     },
+     "quote": "منكر. رواه المحاملي في \" الأمالي"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Munkar (rejected)",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 294
+     },
+     "quote": "٥٨٩ - (٦) [منكر] وعن سلمان"
+    },
+    {
+     "who": "al-A'zami",
+     "grade": "Its chain is weak; 'Ali ibn Zayd ibn Jud'an is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 1446,
+      "pid": 3115
+     },
+     "quote": "قال الأعظمي: إسناده ضعيف علي بن زيد بن جدعان ضعيف"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The book says \"Reported by Ibn Khuzaimah in his Saheeh\", which sounds like an authentication. It is not: Ibn Khuzaymah put it under a heading that says \"if the report is authentic\" (إن صح الخبر), because of 'Ali ibn Zayd ibn Jud'an. al-Albani also quotes Abu Hatim calling it a munkar hadith (book 12762, page id 1220). The separate short report that Ramadan's first part is mercy, its middle forgiveness and its end freedom from the Fire is graded munkar as well (al-Silsilah al-Da'ifah 1569). Some single points of the sermon are supported by other reports: Ramadan is called the month of patience (RAM-N109), and a night in it is better than a thousand months (Qur'an 97:3). That feeding a fasting person earns the same reward is accepted by most scholars but disputed (RAM-N113). No sound report was found for the reward of seventy fard, the three parts, the four things or the drink from the Prophet's ﷺ basin."
+  },
+  "RAM-N102": {
+   "title": "\"I have made its night prayer a Sunnah for you\" ('Abd al-Rahman ibn 'Awf)",
+   "source": {
+    "coll": "nasai",
+    "num": "2210"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "nasai",
+      "num": "2210"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "nasai",
+      "num": "2210"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak; al-Nadr ibn Shayban",
+     "norm": "weak",
+     "ref": {
+      "book": 98138,
+      "pid": 925
+     },
+     "quote": "إسناده ضعيف، النضر بن شيبان"
+    }
+   ],
+   "verdict": "weak",
+   "note": "This is the wording the book's sentence refers to (\"I have made it Sunnah\"). al-Bukhari said it is not authentic, as al-Arna'ut quotes on the same page. The sound report is Abu Hurayrah's: whoever prays the nights of Ramadan with faith and hope of reward is forgiven his past sins (al-Bukhari 37)."
+  },
+  "RAM-N103": {
+   "title": "\"There is no prayer for the mosque's neighbour except in the mosque\"",
+   "source": {
+    "book": 333,
+    "pid": 4019,
+    "ar": "لا صلاة لجار المسجد إلا في المسجد",
+    "en": "There is no prayer for the mosque's neighbour except in the mosque. (Reported here as the words of 'Ali.)",
+    "cite": "Musannaf Ibn Abi Shaybah 3506"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 6216
+     },
+     "quote": "لا صلاة لجار المسجد إلا في المسجد (قط) عن جابر وعن أبي هريرة. _________ (ضعيف)"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Two weak chains, from Jabir and Abu Hurayrah",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 421
+     },
+     "quote": "أخرجه الدَّارَقُطْنِيّ من حَدِيث جَابر وَأبي هُرَيْرَة بِإِسْنَادَيْنِ ضعيفين"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "'Ali's own saying: unknown narrator",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 4019
+     },
+     "quote": "مجهول؛ لجهالة والد أبي حيان"
+    }
+   ],
+   "verdict": "weak",
+   "note": "A sound report on praying in congregation when the call is heard is Muslim 653, about the blind man."
+  },
+  "RAM-N104": {
+   "title": "The earlier divine books were sent down in Ramadan (Wathilah ibn al-Asqa')",
+   "source": {
+    "book": 25794,
+    "pid": 13490,
+    "ar": "أُنْزِلَتْ صُحُفُ إِبْرَاهِيمَ ﵇ فِي أَوَّلِ لَيْلَةٍ مِنْ رَمَضَانَ، وَأُنْزِلَتِ التَّوْرَاةُ لِسِتٍّ مَضَيْنَ مِنْ رَمَضَانَ، وَالْإِنْجِيلُ لِثَلَاثَ عَشْرَةَ خَلَتْ مِنْ رَمَضَانَ، وَأُنْزِلَ الْفُرْقَانُ (١) لِأَرْبَعٍ وَعِشْرِينَ خَلَتْ مِنْ رَمَضَانَ",
+    "en": "The scriptures of Ibrahim were sent down on the first night of Ramadan, the Torah when six nights of Ramadan had passed, the Injil when thirteen had passed, and the Furqan when twenty-four nights of Ramadan had passed.",
+    "cite": "Musnad Ahmad 16984"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 2298
+     },
+     "quote": "وهذا إسناد حسن، رجاله ثقات، وفي القطان كلام يسير"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hadith da'if; only 'Imran al-Qattan reports it",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 13490
+     },
+     "quote": "حديث ضعيف، تفرَّد به عمران القطان"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The two scholars differ over one narrator, 'Imran al-Qattan. That the Qur'an itself was sent down in Ramadan is in the Qur'an (2:185)."
+  },
+  "RAM-N105": {
+   "title": "The Qur'an came down as a whole to the lowest heaven in Ramadan (Ibn 'Abbas)",
+   "source": {
+    "book": 333,
+    "pid": 36994,
+    "ar": "نزل القرآن جملة من السماء العليا إلى سماء الدنيا في رمضان، فكان اللَّه إذا أراد أن يحدث شيئًا أحدثه",
+    "en": "The Qur'an came down all at once from the highest heaven to the lowest heaven in Ramadan; then, whenever Allah willed to bring something about, He brought it about.",
+    "cite": "Musannaf Ibn Abi Shaybah 32189"
+   },
+   "also": [
+    "al-Hakim, al-Mustadrak 2879",
+    "al-Hakim, al-Mustadrak 2881"
+   ],
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 36994
+     },
+     "quote": "صحيح؛ داود هو ابن أبي هند"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih (parallel wording: on Laylat al-Qadr, then sent down over twenty years)",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 2991
+     },
+     "quote": "٢٨٧٩ - صحيح"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih (parallel wording: separated from the Dhikr and placed in Bayt al-'Izzah in the lowest heaven)",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 2993
+     },
+     "quote": "٢٨٨١ - صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "This is the saying of Ibn 'Abbas, not a hadith of the Prophet ﷺ. It says \"from the highest heaven\" and does not name the Preserved Tablet. The parallel wording graded by al-Dhahabi gives twenty years for the gradual revelation; the book's twenty-three years rests on al-Bukhari 3851 (thirteen in Makkah and ten in Madinah)."
+  },
+  "RAM-N106": {
+   "title": "Revelation lasted thirteen years in Makkah and ten in Madinah (Ibn 'Abbas)",
+   "source": {
+    "coll": "bukhari",
+    "num": "3851"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Supports only the figure of twenty-three years in the book's sentence."
+  },
+  "RAM-N107": {
+   "title": "The Qur'an was reviewed with the Prophet ﷺ once every year (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "4998"
+   },
+   "also": [
+    "Sahih al-Bukhari 3220"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the last year of his life it was reviewed twice. That this took place in Ramadan with Jibril is stated in al-Bukhari 1902 and 3220."
+  },
+  "RAM-N108": {
+   "title": "The Prophet ﷺ recited the Qur'an to Jibril every night of Ramadan (Ibn 'Abbas)",
+   "source": {
+    "coll": "bukhari",
+    "num": "1902"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N109": {
+   "title": "Ramadan is called the month of patience (Abu Hurayrah)",
+   "source": {
+    "coll": "nasai",
+    "num": "2408"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "2408"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "2408"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The narration names Ramadan \"the month of patience\"; the advice built on it is the author's own."
+  },
+  "RAM-N110": {
+   "title": "The Ansari and his wife who gave their food to a guest and went hungry (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "3798"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book makes a general statement about the Companions; this is one authentic example, and the verse revealed about it (59:9) praises the Ansar for it."
+  },
+  "RAM-N111": {
+   "title": "Three wounded men at Yarmuk who each passed the water on (Abu Jahm ibn Hudhayfah)",
+   "source": {
+    "book": 13028,
+    "pid": 542,
+    "ar": "انْطَلَقْتُ يَوْمَ الْيَرْمُوكِ أَطْلُبُ ابْنَ عَمِّي، وَمَعِي شَنَّةٌ مِنْ مَاءٍ",
+    "en": "On the day of Yarmuk I set out looking for my cousin, and with me was a skin of water. (Opening of the story.)",
+    "cite": "Ibn al-Mubarak, al-Zuhd 525"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "The story is found in Ibn al-Mubarak's al-Zuhd and in al-Bayhaqi's Shu'ab al-Iman (book 10660, page id 2411), but no recognised scholar was found who graded it. The chain says \"Ibn Sabit, or someone else\", so the narrator who heard it is not certain. The modern editor of the Shu'ab writes only \"its narrators are trustworthy\", which is not a grading under the rulebook. Ibn Hajar mentions the story in al-Isabah without grading it. If a grading by a recognised scholar is found, this one could be restored."
+  },
+  "RAM-N112": {
+   "title": "Whoever feeds the hungry, clothes the naked and shelters the traveller is saved from the terrors of the Day of Judgement",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched the hadith collections and the scholars' books for the Arabic of feeding the hungry, clothing the naked and sheltering the traveller or stranger together with the terrors of the Day of Resurrection. No narration with this wording was found."
+  },
+  "RAM-N113": {
+   "title": "Whoever gives a fasting person food to break his fast has the same reward (Zayd ibn Khalid)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "807"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "807"
+     },
+     "quote": "هذا حديث حسن صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "807"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "807"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan through its supports; the chain itself is broken",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 13560
+     },
+     "quote": "دون قوله: \"من فطّر صائماً \" فحسن بشواهده، وهذا إسناد ضعيف لانقطاعه"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Broken and weak; 'Ata' does not narrate from Zayd",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 23655
+     },
+     "quote": "منقطع ضعيف؛ ابن أبي ليلى ضعيف، وعطاء لا يروي عن زيد"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "One of the strongest candidates for restoring in this batch (with RAM-N121 and RAM-N138). Only al-Shathri rejects it. His first reason, Ibn Abi Layla, touches only the chain in Ibn Abi Shaybah, but his second, that 'Ata' did not hear from Zayd ibn Khalid, touches the accepted chains from Zayd too, and he lists al-Tirmidhi among its sources. al-Arna'ut agrees about the break and accepts the text because of two supports: Abu Hurayrah's own saying (Musannaf 'Abd al-Razzaq 8153; numbered 7906 in the edition he cites) and the weak report of Salman (book 25794, page id 13561). Husayn Salim Asad also calls the chain sahih (al-Darimi, book 21795, page id 2164)."
+  },
+  "RAM-N114": {
+   "title": "Feeding a fasting person from lawful earnings: the angels' prayers and Jibril's handshake (Salman)",
+   "source": {
+    "book": 12981,
+    "pid": 2986,
+    "ar": "مَنْ فَطَّرَ صَائِمًا عَلَى طَعَامٍ وَشَرَابٍ مِنْ حَلَالٍ صَلَّتْ عَلَيْهِ الْمَلَائِكَةُ فِي سَاعَاتِ شَهْرِ رَمَضَانَ وَصَافَحَهُ جِبْرِيلُ ﷺ لَيْلَةَ الْقَدْرِ وَسَلَّمَ عَلَيْهِ، َمَنْ صَافَحَهُ جِبْرِيلُ لَيْلَةَ الْقَدْرِ رُزِقَ دُمُوعًا وَرِقَّةً",
+    "en": "Whoever gives a fasting person food and drink from what is lawful to break his fast, the angels pray for him during the hours of Ramadan, and Jibril shakes his hand on Laylat al-Qadr and greets him; whoever Jibril shakes hands with on Laylat al-Qadr is given tears and a soft heart.",
+    "cite": "Musnad al-Bazzar 2501"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if jiddan (very weak)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 179,
+      "pid": 326
+     },
+     "quote": "٦٥٤ - (١) [ضعيف جداً] ورُوي عن سلمان"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "Its chains go through 'Ali ibn Zayd ibn Jud'an and narrators weaker than him. al-Albani quotes Ibn Hibban that it has no basis (book 179, page id 295)."
+  },
+  "RAM-N115": {
+   "title": "The best remembrance is La ilaha illallah (Jabir)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "3800"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 3383"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3800"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3800"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3800"
+     }
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "matches"
+  },
+  "RAM-N116": {
+   "title": "Musa asks for a special remembrance (Abu Sa'id al-Khudri)",
+   "source": {
+    "book": 2266,
+    "pid": 1971,
+    "ar": "يَا رَبِّ عَلِّمْنِي شَيْئًا أَذْكُرُكَ بِهِ وَأَدْعُوكَ بِهِ، قَالَ: يَا مُوسَى قُلْ: لَا إِلَهَ إِلَّا اللَّهُ",
+    "en": "O Lord, teach me something by which I may remember You and call upon You. He said: O Musa, say: La ilaha illallah. (Opening of the narration.)",
+    "cite": "al-Hakim, al-Mustadrak 1936"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 458
+     },
+     "quote": "٩٢٣ - (٢) [ضعيف] وعن أبي سعيد الخدريِّ"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 1406
+     },
+     "quote": "[حكم حسين سليم أسد] : إسناده ضعيف"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak; Darraj from Abu al-Haytham",
+     "norm": "weak",
+     "ref": {
+      "book": 1729,
+      "pid": 9132
+     },
+     "quote": "إسناده ضعيف، دراج أبو السمح في روايته عن أبي الهيثم ضعف"
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Hakim called the chain sahih, but he is not accepted alone. The meaning that La ilaha illallah outweighs the seven heavens and earths is sound in another report: Nuh's advice to his son (Musnad Ahmad 6583, in al-Albani's al-Silsilah al-Sahihah 134). That report has nothing about Musa."
+  },
+  "RAM-N117": {
+   "title": "Glad tidings for the one who finds much istighfar in his record ('Abdullah ibn Busr)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "3818"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3818"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3818"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3818"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book only says that many rewards are reported; this is one of them."
+  },
+  "RAM-N118": {
+   "title": "The best way of asking forgiveness, and its reward (Shaddad ibn Aws)",
+   "source": {
+    "coll": "bukhari",
+    "num": "6306"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book only says that many rewards are reported; this is one of them."
+  },
+  "RAM-N119": {
+   "title": "Whoever keeps to istighfar is given a way out of every hardship (Ibn 'Abbas)",
+   "source": {
+    "coll": "abudawud",
+    "num": "1518"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1518"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1518"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1518"
+     }
+    }
+   ],
+   "verdict": "weak",
+   "note": "The Qur'an promises rain, wealth and children to those who ask forgiveness (71:10-12), and a way out and unexpected provision to those who fear Allah (65:2-3)."
+  },
+  "RAM-N120": {
+   "title": "Every son of Adam sins, and the best of sinners are those who repent (Anas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2499"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2499"
+     }
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 12520,
+      "pid": 2966
+     },
+     "quote": "[حكم حسين سليم أسد] : إسناده حسن"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan, if Allah wills",
+     "norm": "hasan",
+     "ref": {
+      "book": 98138,
+      "pid": 2955
+     },
+     "quote": "حسن إن شاء الله، رجاله ثقات"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2499"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Da'if, because of 'Ali ibn Mas'adah",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 42287
+     },
+     "quote": "ضعيف؛ لحمال علي بن مسعدة"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Three modern scholars accept it and two reject it. al-Tirmidhi called it gharib, and al-Arna'ut records that al-Dhahabi and al-'Iraqi also weakened it because of 'Ali ibn Mas'adah. A sound report near in meaning, not in wording, is Muslim 2749: if you did not sin, Allah would bring a people who sin and ask His forgiveness, and He would forgive them."
+  },
+  "RAM-N121": {
+   "title": "A sin leaves a black spot on the heart (Abu Hurayrah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3334"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3334"
+     },
+     "quote": "هذا حديث حسن صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3334"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 1729,
+      "pid": 1384
+     },
+     "quote": "إسناده حسن من أجل محمد بن عجلان"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if (the Darussalam edition prints Hasan)",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3334"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "One of the strongest candidates for restoring in this batch. al-Tirmidhi, al-Albani and al-Arna'ut accept it, and al-Dhahabi agreed with al-Hakim's grading as al-Arna'ut reports. The only dissent is Zubair Ali Zai, whose own two published gradings conflict; under the rulebook such a conflict counts as not accepting. The first half, that a black spot is marked on the heart with each sin, is sound as a saying of Ibn Mas'ud (Musannaf Ibn Abi Shaybah, book 333, page id 37171, graded sahih by al-Shathri), but it has nothing about forgiveness cleaning the heart, and no undisputed route for that part was found."
+  },
+  "RAM-N122": {
+   "title": "Five things given to this Ummah in Ramadan (Abu Hurayrah)",
+   "source": {
+    "book": 25794,
+    "pid": 6386,
+    "ar": "أُعْطِيَتْ أُمَّتِي خَمْسَ خِصَالٍ فِي رَمَضَانَ، لَمْ تُعْطَهَا (٢) أُمَّةٌ قَبْلَهُمْ: خُلُوفُ فَمِ الصَّائِمِ أَطْيَبُ عِنْدَ اللهِ مِنْ رِيحِ الْمِسْكِ، وَتَسْتَغْفِرُ لَهُمُ الْمَلَائِكَةُ حَتَّى يُفْطِرُوا",
+    "en": "My Ummah has been given five things in Ramadan that no Ummah before them was given: the smell of the fasting person's mouth is better with Allah than the scent of musk, and the angels ask forgiveness for them until they break their fast. (First part of the narration.)",
+    "cite": "Musnad Ahmad 7917"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 25794,
+      "pid": 6386
+     },
+     "quote": "إسناده ضعيف جداً، هشام بن أبي هشام"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if jiddan (very weak)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 179,
+      "pid": 292
+     },
+     "quote": "٥٨٦ - (٣) [ضعيف جداً] وروي عن أبي هريرة"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "A weak narrator in the chain",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 800
+     },
+     "quote": "وَفِيهِ هِشَامُ بْنُ زِيَادٍ أَبُو الْمِقْدَامِ، وَهُوَ ضَعِيفٌ"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "Two of the five are sound from other reports: the smell of the fasting person's mouth (RAM-N123) and the chaining of the devils (RAM-N127). The fish asking forgiveness, the daily adorning of Paradise and the forgiveness on the last night are not."
+  },
+  "RAM-N123": {
+   "title": "The smell of a fasting person's mouth, and \"fasting is for Me and I reward it\" (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "1904"
+   },
+   "also": [
+    "Sahih Muslim 1151",
+    "Sahih al-Bukhari 5927"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N124": {
+   "title": "\"Everything has a door, and the door of worship is fasting\" (Damrah ibn Habib)",
+   "source": {
+    "book": 13028,
+    "pid": 1448,
+    "ar": "إِنَّ لِكُلِّ شَيْءٍ بَابًا، وَإِنَّ بَابَ الْعِبَادَةِ الصِّيَامُ",
+    "en": "Everything has a door, and the door of worship is fasting.",
+    "cite": "Ibn al-Mubarak, al-Zuhd 1423"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if; a weak chain that also stops at a Tabi'i",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 3695
+     },
+     "quote": "إسناد ضعيف مرسل؛ ضمرة بن حبيب تابعي ثقة"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 4684
+     },
+     "quote": "باب العبادة الصيام (أبو الشيخ) عن أبي الدرداء. _________ (ضعيف)"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "A weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 38171,
+      "pid": 599
+     },
+     "quote": "بسند ضعيف"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "RAM-N125": {
+   "title": "When Allah loves a servant, the people of heaven and earth come to love him (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "6705"
+   },
+   "also": [
+    "Sahih al-Bukhari 3209",
+    "Sahih al-Bukhari 6040"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"in the heaven\", not \"the first heaven\", and \"the people of heaven\" (the angels) where the book says \"all the creations of the heavens\"."
+  },
+  "RAM-N126": {
+   "title": "Paradise is adorned for Ramadan from the start of the year (Ibn 'Umar)",
+   "source": {
+    "book": 28171,
+    "pid": 7115,
+    "ar": "إِنَّ الْجَنَّةَ تَزَخْرَفَتْ لِرَمَضَانَ مِنْ رَأْسِ الْحَوْلِ إِلَى الْحَوْلِ",
+    "en": "Paradise is adorned for Ramadan from the beginning of the year until the next.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 6800"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Munkar (rejected)",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 1957
+     },
+     "quote": "وتقر أعينهم بنا \". منكر أخرجه الطبراني في \" المعجم الأوسط"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Longer versions of the same report are worse: al-A'zami calls the one in Sahih Ibn Khuzaymah 1886 weak, \"rather, fabricated\" (book 1446, page id 3113), Ibn al-Jawzi put it among the fabricated hadith, and al-Albani grades Ibn 'Abbas's version fabricated (Da'if al-Targhib 594)."
+  },
+  "RAM-N127": {
+   "title": "The devils are chained when Ramadan comes (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "3277"
+   },
+   "also": [
+    "Sahih al-Bukhari 1899",
+    "Sahih Muslim 1079"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N128": {
+   "title": "Every rebellious devil is chained, and a caller calls every night (a Companion, reported by 'Arfajah)",
+   "source": {
+    "coll": "nasai",
+    "num": "2108"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Isnad sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "2108"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hadith sahih; this chain is hasan",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 15299
+     },
+     "quote": "حديث صحيح، وهذا إسناد حسن من أجل عرفجة"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "nasai",
+      "num": "2108"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The narration says every rebellious (marid) devil is chained, which fits the author's opinion that it is the worst ones.",
+   "note": "al-Shathri calls the chain in Musannaf Ibn Abi Shaybah 9112 weak, because Ibn Fudayl heard it from 'Ata' ibn al-Sa'ib after 'Ata's memory failed. The chain cited here is through Shu'bah, so the objection is about a different route."
+  },
+  "RAM-N129": {
+   "title": "Three times Ameen on the steps of the pulpit (Ka'b ibn 'Ujrah)",
+   "source": {
+    "book": 2266,
+    "pid": 8081,
+    "ar": "احْضَرُوا الْمِنْبَرَ» فَحَضَرْنَا فَلَمَّا ارْتَقَى دَرَجَةً قَالَ: «آمِينَ» ، فَلَمَّا ارْتَقَى الدَّرَجَةَ الثَّانِيَةَ قَالَ: «آمِينَ» فَلَمَّا ارْتَقَى الدَّرَجَةَ الثَّالِثَةَ قَالَ: «آمِينَ» ، فَلَمَّا نَزَلَ قُلْنَا: يَا رَسُولَ اللَّهِ لَقَدْ سَمِعْنَا مِنْكَ الْيَوْمَ شَيْئًا مَا كُنَّا نَسْمَعُهُ قَالَ: \" إِنَّ جِبْرِيلَ ﵊ عَرَضَ لِي فَقَالَ: بُعْدًا لِمَنْ أَدْرَكَ رَمَضَانَ فَلَمْ يَغْفَرْ لَهُ قُلْتُ: آمِينَ، فَلَمَّا رَقِيتُ الثَّانِيَةَ قَالَ: بُعْدًا لِمَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيْكَ قُلْتُ: آمِينَ، فَلَمَّا رَقِيتُ الثَّالِثَةَ قَالَ: بُعْدًا لِمَنْ أَدْرَكَ أَبَوَاهُ الْكِبَرَ عِنْدَهُ أَوْ أَحَدُهُمَا فَلَمْ يُدْخِلَاهُ الْجَنَّةَ قُلْتُ: آمِينَ",
+    "en": "\"Come to the pulpit.\" So we came. When he went up a step he said, \"Ameen\"; when he went up the second step he said, \"Ameen\"; and when he went up the third step he said, \"Ameen\". When he came down we said: \"O Messenger of Allah, today we heard from you something we did not use to hear.\" He said: \"Jibril, peace be upon him, appeared to me and said: 'May he be far removed, the one who reached Ramadan and was not forgiven.' I said: 'Ameen.' When I went up the second he said: 'May he be far removed, the one in whose presence you were mentioned and who did not send blessings on you.' I said: 'Ameen.' When I went up the third he said: 'May he be far removed, the one whose parents, or one of them, reached old age with him and they did not bring him into Paradise.' I said: 'Ameen.'\"",
+    "cite": "al-Hakim, al-Mustadrak 7256"
+   },
+   "also": [
+    "Musnad Ahmad 7451, from Abu Hurayrah, similar in meaning"
+   ],
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 8081
+     },
+     "quote": "٧٢٥٦ - صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 580
+     },
+     "quote": "٩٩٥ - (٤) [صحيح لغيره] وعن كعب بن عُجرة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The words in brackets are the book's explanations. The source says \"blessings\" (salah); the book adds \"and Salaam\"."
+  },
+  "RAM-N130": {
+   "title": "Whoever sends blessings on the Prophet ﷺ once, Allah blesses him ten times (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "912"
+   },
+   "also": [
+    "Sunan Abi Dawud 1530"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N131": {
+   "title": "Allah and His angels bless the one who sends blessings on the Prophet ﷺ (Anas)",
+   "source": {
+    "book": 171,
+    "pid": 921,
+    "ar": "أتاني جبريلُ آنِفاً عن ربه ﷿ فقال: ما على الأرض من مسلم يُصلِّي عليك مرَّة واحدةً؛ إلا صلَّيْت أنا وملائكتي عليه عشراً",
+    "en": "Jibril came to me just now from his Lord, Mighty and Majestic, and said: \"No Muslim on the earth sends blessings on you once except that I and My angels send blessings on him ten times.\"",
+    "cite": "al-Tabarani, in al-Albani, Sahih al-Targhib 1662"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 921
+     },
+     "quote": "١٦٦٢ - (٧) [حسن لغيره] وعن أنسٍ"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The angels' \"blessings\" (salah) on a person means their prayer for him, as the book says.",
+   "note": "Taken from Sahih al-Targhib because al-Albani could not find it in al-Tabarani's printed works. He relies on al-Sakhawi, who said there is no harm in its chain as a support. Ibn al-Qayyim calls this chain weak but fit to support others (book 18124, page id 141), which agrees with \"hasan because of other reports\"."
+  },
+  "RAM-N132": {
+   "title": "A blessing on the Prophet ﷺ is rewarded with a qirat like Uhud ('Ali)",
+   "source": {
+    "book": 84,
+    "pid": 315,
+    "ar": "وَمَنْ صَلَّى عَلَيَّ صَلَاةَ كَتَبَ اللَّهُ لَهُ قِيرَاطًا",
+    "en": "And whoever sends a blessing on me, Allah writes for him a qirat. (Part of a longer narration; the qirat is then compared to Uhud.)",
+    "cite": "Musannaf 'Abd al-Razzaq 153"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 5615
+     },
+     "quote": "من صلى علي صلاة كتب الله له قيراطا والقيراط مثل أحد (عب) عن علي. _________ (ضعيف)"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The book's sentence also says that all sins are forgiven and that the Prophet ﷺ will ask for that person's forgiveness. What is sound is that ten sins are removed (Musnad Ahmad 13754, graded sahih by al-Arna'ut)."
+  },
+  "RAM-N133": {
+   "title": "The father is the best door of Paradise (Abu al-Darda')",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "1900"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1900"
+     },
+     "quote": "وهذا حديث صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1900"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 23260
+     },
+     "quote": "إسناده حسن من أجل عطاء بن السَّائب، وسماعُ سفيان بنِ عُيينة منه قبل الاختلاط"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1900"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "al-Shathri calls the chain in Musannaf Ibn Abi Shaybah 27041 weak, because Ibn Fudayl heard it from 'Ata' ibn al-Sa'ib after 'Ata's memory failed. The chain cited here is through Sufyan ibn 'Uyaynah, who heard from him before that, as al-Arna'ut says, so the objection is about a different route."
+  },
+  "RAM-N134": {
+   "title": "\"They are your Paradise and your Fire\": the rights of parents (Abu Umamah)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "3662"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3662"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3662"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3662"
+     }
+    }
+   ],
+   "verdict": "weak"
+  },
+  "RAM-N135": {
+   "title": "A loving look at one's parents is rewarded with an accepted Hajj (Ibn 'Abbas)",
+   "source": {
+    "book": 10660,
+    "pid": 5166,
+    "ar": "ما من ولد بار ينظر إلى والديه نظرة رحمة إلا كتب الله له بكل نظرة حجة مبرورة",
+    "en": "No dutiful child looks at his parents with a look of mercy except that Allah writes for him, for every look, an accepted Hajj.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 7472"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu' (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 9386
+     },
+     "quote": "(ما من ولد بار ينظر نظرة رحمة؛ إلا كان له بكل نظرة حجة مبرورة، قالوا: وإن نظر كل يوم مائة مرة؟ قال: نعم، الله أكبر وأطيب) . موضوع"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Munkar (rejected)",
+     "norm": "weak",
+     "ref": {
+      "book": 10906,
+      "pid": 11904
+     },
+     "quote": "هَذَا مُنْكَرٌ. وَفِيْهَا مَاتَ"
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "RAM-N136": {
+   "title": "Allah does not forgive that partners are joined to Him, and forgives what is less than that for whom He wills (Ibn 'Umar)",
+   "source": {
+    "book": 12520,
+    "pid": 5830,
+    "ar": "كُنَّا نُمْسِكُ عَنِ الِاسْتِغْفَارِ، لِأَهْلِ الْكَبَائِرِ حَتَّى سَمِعْنَا رَسُولَ اللَّهِ ﷺ يَقُولُ: \" ﴿إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَلِكَ لِمَنْ يَشَاءُ﴾ [النساء: ٤٨] قَالَ: إِنِّي ادَّخَرْتُ دَعْوَتِي شَفَاعَةً لِأَهْلِ الْكَبَائِرِ مِنْ أُمَّتِي",
+    "en": "We used to refrain from asking forgiveness for those who committed major sins, until we heard the Messenger of Allah ﷺ say: \"Allah does not forgive that partners are joined to Him, and He forgives what is less than that for whom He wills\" [al-Nisa' 48]. He said: \"I have kept my supplication as an intercession for those of my Ummah who committed major sins.\"",
+    "cite": "Musnad Abi Ya'la 5813"
+   },
+   "also": [
+    "Qur'an 4:48",
+    "Sahih Muslim 2687, similar in meaning"
+   ],
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 12520,
+      "pid": 5830
+     },
+     "quote": "[حكم حسين سليم أسد] : إسناده حسن"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "matches",
+   "note": "The book joins this and the next sentence as one hadith. The single report that puts the two together (all sins may be delayed except disobedience to parents) is graded weak by al-Albani (Da'if al-Targhib, book 179, page id 727), so each sentence is supported here by its own sound report."
+  },
+  "RAM-N137": {
+   "title": "Two sins are punished early, in this world: oppression and disobedience to parents (Anas)",
+   "source": {
+    "book": 2266,
+    "pid": 8181,
+    "ar": "وَبَابَانِ مُعَجَّلَانِ عُقُوبَتُهُمَا فِي الدُّنْيَا الْبَغْيُ وَالْعُقُوقُ",
+    "en": "And two doors of sin whose punishment is hastened in this world: oppression, and disobedience to parents.",
+    "cite": "al-Hakim, al-Mustadrak 7350"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 8181
+     },
+     "quote": "٧٣٥٠ - صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 5121
+     },
+     "quote": "[حكم الألباني] (صحيح) انظر حديث رقم: ٢٨١٠"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source also names oppression. The book's words \"before death\" are its own explanation of \"in this world\".",
+   "note": "The version with \"before death\" (al-Hakim, from Abu Bakrah) is graded weak by al-Albani; see the note under RAM-N136."
+  },
+  "RAM-N138": {
+   "title": "Stay with your mother, for Paradise is under her feet (Jahimah)",
+   "source": {
+    "coll": "nasai",
+    "num": "3104"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "3104"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "3104"
+     }
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 2594
+     },
+     "quote": "٢٥٠٢ - صحيح"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan (Musnad Ahmad 15538)",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 11843
+     },
+     "quote": "إسناده حسن، محمد بن طلحة بن عبد الله"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Mudtarib: its chain is reported in conflicting ways",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 30958
+     },
+     "quote": "مضطرب، محمد بن طلحة"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "A strong candidate for restoring: four scholars accept it and one rejects it. al-Sakhawi also mentions the objection that its chains conflict (book 23177, page id 261). A sound report near in meaning, without the words about Paradise, is al-Bukhari 3004: a man asked leave to go on jihad, the Prophet ﷺ asked if his parents were alive, and told him to strive in serving them."
+  },
+  "RAM-N139": {
+   "title": "The Lord's pleasure is in the father's pleasure ('Abdullah ibn 'Amr)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "1899"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1899"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1899"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "al-Tirmidhi thought it more correct as the words of the Companion 'Abdullah ibn 'Amr than as a saying of the Prophet ﷺ. That is a difference over who said it, not a rejection; the scholars listed accept it as the Prophet's ﷺ words."
+  },
+  "RAM-N140": {
+   "title": "Three deeds that continue after death, one being a righteous child who prays for him (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "4223"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The narration speaks of any righteous child praying for a parent. It does not mention a child who had failed to respect the parents; that link is the author's."
+  },
+  "RAM-N141": {
+   "title": "A man is raised in Paradise because his child asked forgiveness for him (Abu Hurayrah)",
+   "source": {
+    "book": 98138,
+    "pid": 2541,
+    "ar": "إِنَّ الرَّجُلَ لَتُرْفَعُ دَرَجَتُهُ فِي الْجَنَّةِ فَيَقُولُ: أَنَّى هَذَا؟ فَيُقَالُ: بِاسْتِغْفَارِ وَلَدِكَ لَكَ",
+    "en": "A man's rank will be raised in Paradise, and he will say, \"How did I get this?\" It will be said: \"Through your child's asking forgiveness for you.\"",
+    "cite": "Sunan Ibn Majah 3660 (second part)"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 98138,
+      "pid": 2541
+     },
+     "quote": "إسناده حسن. وهو في \"مصنف ابن أبي شيبة"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 2323
+     },
+     "quote": "وهذا إسناد حسن، وأما قول البوصيري"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih (Musannaf Ibn Abi Shaybah 31724)",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 36414
+     },
+     "quote": "صحيح؛ عاصم ثقة في غير شقيق وزر على الصحيح"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3660"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The narration speaks of a child asking forgiveness for a parent in general. It does not mention a child who had failed to respect the parents; that link is the author's.",
+   "note": "The dataset shows al-Albani's grade for Ibn Majah 3660 as da'if. That grade is for the whole number, whose first half is about the weight of a qintar; he graded this second half hasan in al-Silsilah al-Sahihah 1598."
+  },
+  "RAM-N142": {
+   "title": "An undutiful child who keeps praying for his dead parents is recorded as dutiful (Anas)",
+   "source": {
+    "book": 10660,
+    "pid": 5200,
+    "ar": "إنّ العبد ليموت والداه أو أحدهما وإنه لهما لعاقّ فلا يزال يدعو لهما، ويستغفر لهما حتّى يكتبه الله بارّا",
+    "en": "A servant's parents, or one of them, may die while he is undutiful to them; then he keeps praying for them and asking forgiveness for them until Allah records him as dutiful.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 7524"
+   },
+   "gradings": [
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "A hadith with no basis",
+     "norm": "fabricated",
+     "ref": {
+      "book": 882,
+      "pid": 813
+     },
+     "quote": "هَذَا حَدِيث لَا أَصْلَ لَهُ، وَالْمُتَّهَم بِهِ لَاحق"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu' (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 8360,
+      "pid": 5861
+     },
+     "quote": "٤٩٤٢ - (مَوْضُوع) وَعَنْ أَنَسٍ"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "al-'Iraqi says that Ibn Abi al-Dunya reports it through a sound chain from the Tabi'i Ibn Sirin (book 38171, page id 2560), but such a report does not reach the Prophet ﷺ and is not accepted by itself."
+  },
+  "RAM-N143": {
+   "title": "The best goodness is keeping ties with those the father loved (Ibn 'Umar)",
+   "source": {
+    "coll": "muslim",
+    "num": "6513"
+   },
+   "also": [
+    "Sahih Muslim 2552c"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source does not say \"after the death\" in this wording; the next narration in Muslim, from the same Companion, has \"after he has gone\"."
+  },
+  "RAM-N144": {
+   "title": "\"Ramadan has come to you, a month of blessing\": Allah looks at your competing ('Ubadah ibn al-Samit)",
+   "source": {
+    "book": 61,
+    "pid": 802,
+    "ar": "أَتَاكُمْ رَمَضَانُ، شَهْرُ بَرَكَةٍ يُغْنِيكُمُ اللَّهُ فِيهِ، فَيُنْزِلُ الرَّحْمَةَ وَيَحُطُّ الْخَطَايَا، وَيَسْتَجِيبُ فِيهِ الدُّعَاءَ، يَنْظُرُ اللَّهُ إِلَى تَنَافُسِكُمْ، وَيُبَاهِي بِكُمْ مَلَائِكَتَهُ، فَأَرُوا اللَّهَ مِنْ أَنْفُسِكُمْ خَيْرًا، فَإِنَّ الشَّقِيَّ مَنْ حُرِمَ فِيهِ رَحْمَةَ اللَّهِ",
+    "en": "Ramadan has come to you, a month of blessing in which Allah enriches you; He sends down mercy, removes sins and answers supplication in it. Allah looks at your competing and boasts of you to His angels, so show Allah good from yourselves, for the wretched one is he who is deprived in it of the mercy of Allah.",
+    "cite": "al-Tabarani, in al-Haythami, Majma' al-Zawa'id 4783"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu' (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 297
+     },
+     "quote": "٥٩٢ - (٩) [موضوع] وعن عبادة بن الصامت"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "al-Haythami and al-Mundhiri wrote that they did not know the narrator Muhammad ibn Qays. al-Albani identified him as Muhammad ibn Sa'id al-Shami, a known liar (book 179, page id 298)."
+  },
+  "RAM-N145": {
+   "title": "Every day and night of Ramadan people are freed, and every Muslim has an answered supplication (Abu Sa'id)",
+   "source": {
+    "book": 171,
+    "pid": 583,
+    "ar": "إنَّ لله ﵎ عتقاء في كل يوم وليلة -يعني في رمضان-، وإنَّ لكلِّ مسلمٍ في كلّ يومٍ وليلةٍ دعوةً مستجابةً",
+    "en": "Allah, Blessed and Exalted, frees people in every day and night (meaning in Ramadan), and every Muslim has in every day and night an answered supplication.",
+    "cite": "al-Bazzar, in al-Albani, Sahih al-Targhib 1002"
+   },
+   "also": [
+    "Musnad Ahmad 7450"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 583
+     },
+     "quote": "١٠٠٢ - (١١) [صحيح لغيره] وروي عن أبي سعيد الخدري"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih (Musnad Ahmad 7450, from Abu Hurayrah or Abu Sa'id)",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 5996
+     },
+     "quote": "إسناده صحيح على شرط الشيخين. والشك في صحابي الحديث لا يضر"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"an answered supplication\" where the book says \"at least one dua\". \"From Jahannam\" is understood in the word \"frees\".",
+   "note": "al-Arna'ut calls al-Bazzar's own chain weak because of Aban ibn Abi 'Ayyash (book 25794, page id 5997), but he accepts the text through Musnad Ahmad 7450. Ahmad's wording does not name Ramadan; Ibn Hajar, quoted on the same page, says that Ramadan is meant."
+  },
+  "RAM-N146": {
+   "title": "The fasting person's supplication is answered (Abu Hurayrah)",
+   "source": {
+    "book": 13016,
+    "pid": 1424,
+    "ar": "ثَلَاثُ دَعَوَاتٍ مُسْتَجَابَاتٌ: دَعْوَةُ الصَّائِمِ، وَدَعْوَةُ الْمَظْلُومِ، وَدَعْوَةُ الْمُسَافِرِ",
+    "en": "Three supplications are answered: the supplication of the fasting person, the supplication of the wronged, and the supplication of the traveller.",
+    "cite": "al-Tabarani, al-Du'a' 1313"
+   },
+   "also": [
+    "al-Bayhaqi, al-Sunan al-Kubra 6392, from Anas"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 5341
+     },
+     "quote": "ثلاثُ دَعَواتٍ مُسْتَجاباتٌ: دَعْوَةُ الصَّائِمِ وَدَعْوَةُ المُظْلُومِ ودَعْوَةُ المُسافِرِ (عق هَب) عَن أبي هُرَيْرَة. [حكم الألباني] (صحيح) انظر حديث رقم: ٣٠٣٠"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "A sahih chain, all its narrators trustworthy",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 2601
+     },
+     "quote": "وهذا سند صحيح رجاله كلهم ثقات"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan as a supporting report (Anas's wording: the parent, the fasting person, the traveller)",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 6057
+     },
+     "quote": "وأسانيد هذه الأحاديث الثلاثة حسنة في الشواهد"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Hasan (the wording \"The fasting person's supplication is not turned back\", Musannaf Ibn Abi Shaybah 9147)",
+     "norm": "hasan",
+     "ref": {
+      "book": 333,
+      "pid": 10388
+     },
+     "quote": "حسن؛ أخرجه أحمد (٩٧٤٣)، والترمذي (٣٥٩٨)"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book speaks of \"many\" such hadith; this one and the wording of Anas (al-Bayhaqi, al-Sunan al-Kubra 6392) are the ones graded sound without dispute.",
+   "note": "al-Dhahabi remarked on the chain of Anas that it has something strange in it and that he does not know one narrator; al-Albani quotes this and answers it with the chain of Abu Hurayrah, which is the one cited here (book 9442, page id 2600). The narrator Abu Ja'far is identified differently by al-Albani and al-Arna'ut, who therefore accepts the text through its supports and not through this chain alone."
+  },
+  "RAM-N147": {
+   "title": "The supplication at the time of breaking the fast is not turned back, and the du'a of 'Abdullah ibn 'Amr",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "1753"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1753"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1753"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 22592,
+      "pid": 1125
+     },
+     "quote": "إن للصائم عند فطرة دعوة لا ترد \" (ص ٢٢١) . * ضعيف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1753"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The hadith and the du'a of 'Abdullah ibn 'Amr come through one chain in the same report, so the difference covers both. al-Albani rejects it because of the narrator Ishaq ibn 'Ubaydullah. The general report that the fasting person's supplication is answered is kept (RAM-N146)."
+  },
+  "RAM-N148": {
+   "title": "\"O Allah, for You I have fasted\": the well-known du'a at iftar (Mu'adh ibn Zuhrah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "2358"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2358"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2358"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2358"
+     }
+    }
+   ],
+   "verdict": "weak",
+   "note": "The sources have only \"O Allah, for You I have fasted and with Your provision I have broken my fast\", from a Tabi'i. The words \"and in You I believe\" were not found in any source, and a version with \"and on You I rely\" is graded very munkar (al-Silsilah al-Da'ifah 6996). A copy of Mishkat 1994 prints al-Albani's grade as hasan, but his detailed study in Irwa' al-Ghalil (book 22592, page id 1122) and his other books say weak. The du'a at iftar that is graded hasan is \"The thirst has gone, the veins are moistened and the reward is confirmed, if Allah wills\" (Sunan Abi Dawud 2357)."
+  },
+  "RAM-N149": {
+   "title": "\"Yaa waasi al-fadl, forgive me\" at iftar",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "These words were not found in any collection. The nearest are \"O You whose forgiveness is vast, forgive me\", reported of the Prophet ﷺ at his first morsel in Hilyat al-Awliya' (book 10495, page id 812) and of Ibn 'Umar at iftar in Shu'ab al-Iman (book 10660, page id 2676). No grading of either was found."
+  },
+  "RAM-N150": {
+   "title": "Three whose supplication is not turned back: the fasting person, the just ruler and the wronged (Abu Hurayrah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3598"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3598"
+     },
+     "quote": "هذا حديث حسن"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3598"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih through its chains and supports",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 6501
+     },
+     "quote": "حديث صحيح بطرقه وشواهده"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 291
+     },
+     "quote": "٥٨٣ - (١٢) [ضعيف] وعن أبي هريرة"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "A close case and a candidate for restoring. al-Albani rejects this wording because Abu Mudillah is unknown, but he accepts each of its parts in other reports: the fasting person (RAM-N146), the just ruler (al-Silsilah al-Sahihah 1211) and the wronged person whose supplication is carried on the clouds with the oath \"I shall help you, even if after a time\" (Sahih wa Da'if al-Jami', book 21659, page id 117). Because he saw those reports and still rejected this one, it is treated as disputed."
+  },
+  "RAM-N151": {
+   "title": "The Prophet's ﷺ colour changed when Ramadan came ('A'ishah)",
+   "source": {
+    "book": 10660,
+    "pid": 2503,
+    "ar": "كان رسول الله ﷺ إذا دخل رمضان تغير لونه، وكثرت صلاته، وابتهل في الدعاء وأشفق منه",
+    "en": "When Ramadan came, the colour of the Messenger of Allah ﷺ would change, his prayer would increase, he would implore in supplication and be fearful of it.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 3353"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Munkar (rejected)",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 10278
+     },
+     "quote": "منكر. أخرجه البيهقي في \" الشعب"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 4370
+     },
+     "quote": "تغير لونه وكثرت صلاته وابتهل في الدعاء وأشفق لونه (هب) عن عائشة. _________ (ضعيف)"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "RAM-N152": {
+   "title": "The Prophet ﷺ did not come to his bed until Ramadan had passed ('A'ishah)",
+   "source": {
+    "book": 1446,
+    "pid": 3652,
+    "ar": "كَانَ رَسُولُ اللَّهِ ﷺ إِذَا دَخَلَ رَمَضَانَ شَدَّ مِئْزَرَهُ، ثُمَّ لَمْ يَأْتِ فِرَاشَهُ حَتَّى يَنْسَلِخَ",
+    "en": "When Ramadan came, the Messenger of Allah ﷺ would tighten his waist-wrapper, and then would not come to his bed until it had passed.",
+    "cite": "Sahih Ibn Khuzaymah 2216"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 3214
+     },
+     "quote": "ضعيف أخرجه البيهقي في \" الشعب"
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Albani adds that the first half is sound with other words: when the last ten nights came he would tighten his waist-wrapper, stay awake the night and wake his family (al-Bukhari 2024)."
+  },
+  "RAM-N153": {
+   "title": "The angels who carry the Throne are told to say Ameen to the du'a of those who fast",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched for the carriers of the Throne together with Ramadan, those who fast, supplication and Ameen. No such narration was found in the collections or the scholars' books."
+  },
+  "RAM-N154": {
+   "title": "No Muslim makes du'a without being given one of three things (Abu Sa'id al-Khudri)",
+   "source": {
+    "book": 2266,
+    "pid": 1850,
+    "ar": "مَا مِنْ مُسْلِمٍ يَدْعُو اللَّهَ بِدَعْوَةٍ لَيْسَ فِيهَا مَأْثَمٌ، وَلَا قَطِيعَةُ رَحِمٍ إِلَّا أَعْطَاهُ إِحْدَى ثَلَاثٍ: إِمَّا أَنْ يَسْتَجِيبَ لَهُ دَعْوَتَهُ، أَوْ يَصْرِفَ عَنْهُ مِنَ السُّوءِ مِثْلَهَا، أَوْ يَدَّخِرَ لَهُ مِنَ الْأَجْرِ مِثْلَهَا \". قَالُوا: يَا رَسُولَ اللَّهِ، إِذًا نُكْثِرُ. قَالَ: «اللَّهُ أَكْثَرُ",
+    "en": "\"No Muslim calls upon Allah with a supplication in which there is no sin and no cutting of family ties except that He gives him one of three things: either He answers his supplication, or He turns away from him an equal evil, or He stores up for him an equal reward.\" They said: \"O Messenger of Allah, then we shall make much of it.\" He said: \"Allah has more.\"",
+    "cite": "al-Hakim, al-Mustadrak 1816"
+   },
+   "also": [
+    "Musnad Ahmad 11133",
+    "Musannaf Ibn Abi Shaybah 31128"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 907
+     },
+     "quote": "١٦٣٣ - (٩) [حسن صحيح] وعن أبي سعيد الخدري"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "A good (jayyid) chain (Musnad Ahmad 11133)",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 8532
+     },
+     "quote": "إسناده جيد كسابقه"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Hasan (Musannaf Ibn Abi Shaybah)",
+     "norm": "hasan",
+     "ref": {
+      "book": 333,
+      "pid": 35709
+     },
+     "quote": "حسن؛ علي بن علي صدوق"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N155": {
+   "title": "On the Day of Judgement Allah recounts to the believer his supplications (Jabir)",
+   "source": {
+    "book": 2266,
+    "pid": 1853,
+    "ar": "يَدْعُو اللَّهُ بِالْمُؤْمِنِ يَوْمَ الْقِيَامَةِ حَتَّى يُوقِفَهُ بَيْنَ يَدَيْهِ فَيَقُولُ: عَبْدِي إِنِّي أَمَرْتُكَ أَنْ تَدْعُونَي وَوَعَدْتُكَ أَنْ أَسْتَجِيبَ لَكَ",
+    "en": "Allah will call the believer on the Day of Resurrection until He makes him stand before Him, and He will say: \"My servant, I commanded you to call upon Me and promised to answer you.\" (Opening of the narration.)",
+    "cite": "al-Hakim, al-Mustadrak 1819"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 1249
+     },
+     "quote": "ضعيف. أخرجه الحاكم"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 501
+     },
+     "quote": "١٠٠٩ - (٢) [ضعيف] وعن جابر بن عبد الله"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The sound report on the same subject, that a supplication is answered, exchanged for protection or stored for the Hereafter, is kept (RAM-N154)."
+  },
+  "RAM-N156": {
+   "title": "The one who remembers Allah in Ramadan is forgiven ('Umar)",
+   "source": {
+    "book": 28171,
+    "pid": 7673,
+    "ar": "ذَاكِرُ اللَّهِ فِي رَمَضَانَ مَغْفُورٌ لَهُ، وسائلُ اللَّهِ فِيهِ لَا يَخِيبُ",
+    "en": "The one who remembers Allah in Ramadan is forgiven, and the one who asks Allah in it is not disappointed.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 7341"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu' (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 4857
+     },
+     "quote": "موضوع رواه الطبراني في \"الأوسط"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu' (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 1663,
+      "pid": 3031
+     },
+     "quote": "ذاكر الله في رمضان مغفور له وسائل الله فيه لا يخيب (طس هب) عن عمر. _________ (موضوع)"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "In Da'if al-Targhib (book 179, page id 304) al-Albani wrote \"weak\"; the fuller study in al-Silsilah al-Da'ifah 3621 is followed here."
+  },
+  "RAM-N157": {
+   "title": "The angel's nightly calls in Ramadan (Ibn Mas'ud)",
+   "source": {
+    "book": 10660,
+    "pid": 2491,
+    "ar": "إذا كان أوّلُ ليلة من شهر رمضان فُتِحت أبوابُ الجنان فلم يُغْلَق منها بابٌ واحدٌ الشهرَ كلّه",
+    "en": "When it is the first night of the month of Ramadan the gates of the gardens are opened, and not one gate of them is closed for the whole month. (Opening of the narration.)",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 3334"
+   },
+   "gradings": [
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan; no harm in it as a support",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 303
+     },
+     "quote": "وهو حديث حسن، لا بأس به في المتابعات"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 303
+     },
+     "quote": "٥٩٩ - (١٦) [ضعيف] وعن عبد الله بن مسعود"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "It has rejected (munkar) additions",
+     "norm": "weak",
+     "ref": {
+      "book": 10660,
+      "pid": 2491
+     },
+     "quote": "فيه زيادات منكرة"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The core of the first sentence is sound from another Companion: \"A caller calls every night: O seeker of good, come; O seeker of evil, hold back\" (Sunan al-Nasa'i 2108, RAM-N128). The book gives it from Ibn Mas'ud with the added words \"and open your eyes\", which are only in this report, so the sentence goes as a whole. The calls \"Is there anyone asking forgiveness?\" are sound for the last third of every night (al-Bukhari 1145), not as a special call of Ramadan."
+  },
+  "RAM-N158": {
+   "title": "Unlawful food and the supplication that is not answered (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "2346"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source describes a traveller, dishevelled and dusty, who calls \"O Lord, O Lord\", and adds that he was nourished with what is unlawful."
+  }
+ },
+ "blocks": {
+  "RAM-0001": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0002": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0003": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0004": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0005": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0006": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0007": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0008": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0009": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0010": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0011": [
+   {
+    "s": "all",
+    "drop": "layout",
+    "why": "A leftover label for the commentary on the removed sermon."
+   }
+  ],
+  "RAM-0012": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0013": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0014": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N102"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0015": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0016": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0017": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0018": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0019": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N103"
+    ]
+   },
+   {
+    "s": "2",
+    "drop": "unsourced",
+    "why": "States that a prayer has no reward, which is an unseen matter and needs an authentic narration. The sound narration says that prayer in congregation is twenty-seven times better than prayer alone (al-Bukhari 645), so praying alone still has a reward."
+   }
+  ],
+  "RAM-0020": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0021": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0022": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0023": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0024": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N104"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N105",
+     "RAM-N106"
+    ]
+   }
+  ],
+  "RAM-0025": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "drop": "unsourced",
+    "why": "A general claim about people of the past, with no report named. Only ungraded reports about single persons were found."
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "RAM-N107",
+     "RAM-N108"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "RAM-N108"
+    ]
+   }
+  ],
+  "RAM-0026": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0027": [
+   {
+    "s": "1-4",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0028": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   },
+   {
+    "s": "2-6",
+    "role": "commentary",
+    "needs": [
+     "RAM-N109"
+    ]
+   }
+  ],
+  "RAM-0029": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0030": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   },
+   {
+    "s": "2-4",
+    "role": "commentary"
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "RAM-N110"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0031": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N111"
+    ]
+   }
+  ],
+  "RAM-0032": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N111"
+    ]
+   },
+   {
+    "s": "3-4",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0033": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N112"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N113"
+    ]
+   },
+   {
+    "s": "3-4",
+    "role": "narration",
+    "needs": [
+     "RAM-N114"
+    ]
+   }
+  ],
+  "RAM-0034": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A deed of the later scholar Hammad ibn Salamah, taken from Ruh al-Bayan without a chain. The reports found about feeding fifty people in Ramadan are about another man, Hammad ibn Abi Sulayman, and are ungraded."
+   }
+  ],
+  "RAM-0035": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0036": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "14:7",
+    "note": "The book quotes one phrase from the middle of this verse."
+   }
+  ],
+  "RAM-0037": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0038": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0039": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0040": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N115"
+    ]
+   },
+   {
+    "s": "3-6",
+    "role": "narration",
+    "needs": [
+     "RAM-N116"
+    ]
+   }
+  ],
+  "RAM-0041": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N117",
+     "RAM-N118"
+    ]
+   },
+   {
+    "s": "3-4",
+    "role": "narration",
+    "needs": [
+     "RAM-N119"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "RAM-N120"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "narration",
+    "needs": [
+     "RAM-N121"
+    ]
+   }
+  ],
+  "RAM-0042": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N101"
+    ]
+   }
+  ],
+  "RAM-0043": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0044": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "RAM-N122"
+    ]
+   }
+  ],
+  "RAM-0045": [
+   {
+    "s": "1-8",
+    "role": "narration",
+    "needs": [
+     "RAM-N122"
+    ]
+   },
+   {
+    "s": "9-10",
+    "role": "commentary",
+    "needs": [
+     "RAM-N122"
+    ]
+   }
+  ],
+  "RAM-0046": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N123"
+    ]
+   }
+  ],
+  "RAM-0047": [
+   {
+    "s": "1",
+    "drop": "unsourced",
+    "why": "The words about fasting are sound (al-Bukhari 1904, shown just before), but the sentence says a hadith also states that the reward of every other deed is brought by the angels. No narration with that was found, and a sentence cannot be cut in the middle."
+   },
+   {
+    "s": "2",
+    "drop": "unsourced",
+    "why": "\"I Myself become his reward\" is another way of reading the Arabic verb (ujza bihi); no narration or authenticated transmission of it was found."
+   },
+   {
+    "s": "3",
+    "drop": "depends_on_removed",
+    "why": "Explains the reading in the sentence before it."
+   }
+  ],
+  "RAM-0048": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N124"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary",
+    "needs": [
+     "RAM-N124"
+    ]
+   }
+  ],
+  "RAM-0049": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N122"
+    ]
+   }
+  ],
+  "RAM-0050": [
+   {
+    "s": "1-4",
+    "role": "narration",
+    "needs": [
+     "RAM-N125"
+    ]
+   },
+   {
+    "s": "5-6",
+    "role": "commentary",
+    "needs": [
+     "RAM-N122"
+    ]
+   }
+  ],
+  "RAM-0051": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N122"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N126"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "RAM-N126"
+    ]
+   }
+  ],
+  "RAM-0052": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N127"
+    ]
+   },
+   {
+    "s": "2-6",
+    "role": "commentary",
+    "needs": [
+     "RAM-N127"
+    ]
+   }
+  ],
+  "RAM-0053": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N127"
+    ]
+   }
+  ],
+  "RAM-0054": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N128"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0055": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N122"
+    ]
+   }
+  ],
+  "RAM-0056": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0057": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N129"
+    ]
+   }
+  ],
+  "RAM-0058": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N129"
+    ]
+   }
+  ],
+  "RAM-0059": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N129"
+    ]
+   }
+  ],
+  "RAM-0060": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N129"
+    ]
+   }
+  ],
+  "RAM-0061": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N129"
+    ]
+   }
+  ],
+  "RAM-0062": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N129"
+    ]
+   }
+  ],
+  "RAM-0063": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N130",
+     "RAM-N131"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N132"
+    ]
+   }
+  ],
+  "RAM-0064": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "A list of promised rewards for durood with no narration named. The ones looked up (seeing one's place in Paradise before death, removal of poverty) are graded weak or very weak."
+   }
+  ],
+  "RAM-0065": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N129"
+    ]
+   },
+   {
+    "s": "2-5",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0066": [
+   {
+    "s": "1",
+    "drop": "unsourced",
+    "why": "Says \"in a Hadeeth it is said\" but names none, and none with this wording was found."
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "RAM-N133"
+    ]
+   }
+  ],
+  "RAM-0067": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "RAM-N134"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N135"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "RAM-N136"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "RAM-N137"
+    ]
+   }
+  ],
+  "RAM-0068": [
+   {
+    "s": "1-4",
+    "role": "narration",
+    "needs": [
+     "RAM-N138"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "RAM-N139"
+    ]
+   }
+  ],
+  "RAM-0069": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N140",
+     "RAM-N141"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N142"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "RAM-N143"
+    ]
+   }
+  ],
+  "RAM-0070": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0071": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N144"
+    ]
+   }
+  ],
+  "RAM-0072": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N144"
+    ]
+   },
+   {
+    "s": "2-3",
+    "drop": "saint_story",
+    "why": "The author's account of the recitation in his own household, told to illustrate the removed narration."
+   },
+   {
+    "s": "4",
+    "drop": "incoherent_remainder",
+    "why": "\"Their\" actions refers to the removed account of the household."
+   }
+  ],
+  "RAM-0073": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0074": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N145"
+    ]
+   }
+  ],
+  "RAM-0075": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N146"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N147"
+    ]
+   }
+  ],
+  "RAM-0076": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N148"
+    ]
+   }
+  ],
+  "RAM-0077": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N148"
+    ]
+   }
+  ],
+  "RAM-0078": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N148"
+    ]
+   }
+  ],
+  "RAM-0079": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N148"
+    ]
+   }
+  ],
+  "RAM-0080": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N147"
+    ]
+   }
+  ],
+  "RAM-0081": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N147"
+    ]
+   }
+  ],
+  "RAM-0082": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N147"
+    ]
+   }
+  ],
+  "RAM-0083": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N147"
+    ]
+   }
+  ],
+  "RAM-0084": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N149"
+    ]
+   }
+  ],
+  "RAM-0085": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N149"
+    ]
+   }
+  ],
+  "RAM-0086": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N149"
+    ]
+   }
+  ],
+  "RAM-0087": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N149"
+    ]
+   }
+  ],
+  "RAM-0088": [
+   {
+    "s": "1",
+    "drop": "incoherent_remainder",
+    "why": "\"Many other duas\" refers to the du'as before it, which were removed."
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N147"
+    ]
+   }
+  ],
+  "RAM-0089": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "RAM-N150"
+    ]
+   }
+  ],
+  "RAM-0090": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N150"
+    ]
+   }
+  ],
+  "RAM-0091": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N151"
+    ]
+   }
+  ],
+  "RAM-0092": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N152",
+     "RAM-N153"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N146"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "RAM-N146"
+    ]
+   }
+  ],
+  "RAM-0093": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0094": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N154"
+    ]
+   }
+  ],
+  "RAM-0095": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N155"
+    ]
+   }
+  ],
+  "RAM-0096": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N155"
+    ]
+   }
+  ],
+  "RAM-0097": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0098": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N156"
+    ]
+   },
+   {
+    "s": "2-6",
+    "role": "narration",
+    "needs": [
+     "RAM-N157"
+    ]
+   }
+  ],
+  "RAM-0099": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3-4",
+    "role": "commentary",
+    "needs": [
+     "RAM-N158"
+    ]
+   }
+  ],
+  "RAM-0100": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N158"
+    ]
+   }
+  ],
+  "RAM-0101": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "A story about people of Kufa and al-Hajjaj with no source named. No report of it was found."
+   }
+  ],
+  "RAM-0102": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ]
+ }
+}

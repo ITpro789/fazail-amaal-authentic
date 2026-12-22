@@ -1,0 +1,3266 @@
+{
+ "batch": "SAL2",
+ "narrations": {
+  "SAL-N201": {
+   "title": "Prayer is a light, a proof and a rescue; the one who neglects it is with Pharaoh, Haman and Ubayy",
+   "source": {
+    "book": 21795,
+    "pid": 3826,
+    "ar": "أَنَّهُ ذَكَرَ الصَّلَاةَ يَوْمًا فَقَالَ: «مَنْ حَافَظَ عَلَيْهَا، كَانَتْ لَهُ نُورًا، وَبُرْهَانًا، وَنَجَاةً مِنَ النَّارِ يَوْمَ الْقِيَامَةِ، وَمَنْ لَمْ يُحَافِظْ عَلَيْهَا، لَمْ تَكُنْ لَهُ نُورًا، وَلَا نَجَاةً، وَلَا بُرْهَانًا، وَكَانَ يَوْمَ الْقِيَامَةِ مَعَ قَارُونَ وَفِرْعَوْنَ وَهَامَانَ، وَأُبَيِّ بْنِ خَلَفٍ",
+    "en": "He mentioned the prayer one day and said: \"Whoever keeps it up, it will be a light, a proof and a rescue from the Fire for him on the Day of Resurrection. Whoever does not keep it up, it will be no light, no rescue and no proof for him, and on the Day of Resurrection he will be with Qarun, Pharaoh, Haman and Ubayy b. Khalaf.\"",
+    "cite": "Sunan al-Darimi 2763 ('Abdullah b. 'Amr)"
+   },
+   "also": [
+    "Musnad Ahmad 6576",
+    "Sahih Ibn Hibban 1467"
+   ],
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Chain sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21795,
+      "pid": 3826
+     },
+     "quote": "تعليق المحقق] إسناده صحيح"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Chain hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 5032
+     },
+     "quote": "إسناده حسن، عيسى بن هلال"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 162
+     },
+     "quote": "٣١٢ - (١٣) [ضعيف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 641,
+      "pid": 3066
+     },
+     "quote": "ضعيف ـ ((التعليق الرغيب"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Al-Albani rejects the hadith because of its narrator 'Isa b. Hilal, whom the other two scholars accept. No other sound route was found for the same meaning."
+  },
+  "SAL-N202": {
+   "title": "Ubayy b. Khalaf attacks the Prophet at Uhud and dies of a slight wound",
+   "source": {
+    "book": 2266,
+    "pid": 3384,
+    "ar": "أَقْبَلَ أُبَيُّ بْنُ خَلَفٍ يَوْمَ أُحُدٍ إِلَى النَّبِيِّ ﷺ يُرِيدُهُ، فَاعْتَرَضَ رِجَالٌ مِنَ الْمُؤْمِنِينَ، \" فَأَمَرَهُمْ رَسُولُ اللَّهِ ﷺ فَخَلَّوْا سَبِيلَهُ، فَاسْتَقْبَلَهُ مُصْعَبُ بْنُ عُمَيْرٍ أَخُو بَنِي عَبْدِ الدَّارِ وَرَأَى رَسُولُ اللَّهِ ﷺ تُرْقُوَةَ أُبَيٍّ مِنٍ فُرْجَةٍ بَيْنَ سَابِغَةِ الدِّرْعِ وَالْبَيْضَةِ، فَطَعَنَهُ بِحَرْبَتِهِ فَسَقَطَ أُبَيٌّ عَنْ فَرَسِهِ، وَلَمْ يَخْرُجْ مِنْ طَعْنَتِهِ دَمٌ، فَكَسَرَ ضِلَعًا مِنْ أَضْلَاعِهِ، فَأَتَاهُ أَصْحَابُهُ وَهُوَ يَخُورُ خُوَارَ الثَّوْرِ، فَقَالُوا لَهُ: مَا أَعْجَزَكَ إِنَّمَا هُوَ خَدْشٌ فَذَكَرَ لَهُمْ قَوْلَ رَسُولِ اللَّهِ ﷺ: «بَلْ أَنَا أَقْتُلُ أُبَيًّا» ثُمَّ قَالَ: وَالَّذِي نَفْسِي بِيَدِهِ لَوْ كَانَ هَذَا الَّذِي بِي بِأَهْلِ ذِي الْمَجَازِ لَمَاتُوا أَجْمَعِينَ. فَمَاتَ أُبَيٌّ إِلَى النَّارِ، فَسُحْقًا لِأَصْحَابِ السَّعِيرِ قَبْلَ أَنْ يَقْدَمَ مَكَّةَ فَأَنْزَلَ اللَّهُ ﴿وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَكِنَّ اللَّهَ رَمَى",
+    "en": "Ubayy b. Khalaf came towards the Prophet (peace be upon him) on the day of Uhud, seeking him. Some of the believers stood in his way, but the Messenger of Allah ordered them to let him through. Mus'ab b. 'Umayr of Banu 'Abd al-Dar met him, and the Messenger of Allah saw Ubayy's collarbone through a gap between the coat of mail and the helmet, and he stabbed him with his spear. Ubayy fell from his horse. No blood came out of the wound, but it broke one of his ribs. His companions came to him while he was bellowing like a bull and said, \"How feeble you are! It is only a scratch.\" He told them that the Messenger of Allah had said, \"No, I shall kill Ubayy.\" Then he said, \"By the One in whose hand my soul is, if what I have were in the people of Dhu al-Majaz, they would all die.\" Ubayy died, to the Fire (away with the people of the Blaze!), before he reached Makkah, and Allah revealed: \"You did not throw when you threw, but Allah threw\" [8:17].",
+    "cite": "al-Hakim, al-Mustadrak 3263"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "On the conditions of al-Bukhari and Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 3384
+     },
+     "quote": "٣٢٦٣ - على شرط البخاري ومسلم"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The source supports only the outline: he came for the Prophet at Uhud, the Companions were told to let him through, a light wound felled him, he bellowed like a bull, and he died before reaching Makkah. It does not mention the horse he fed in Makkah, \"I stand no chance of surviving\", Abu Sufyan, Lat and 'Uzza, or \"had he only spat at me\".",
+   "note": "Al-Albani calls the reports of this story from 'Urwa and Sa'id b. al-Musayyib mursal (note in Fiqh al-Sirah, book 23659 page id 250), but he was speaking of versions without Sa'id's father. The book tells the story only to explain why Ubayy is named in the removed Hadith 6, and most of its details have no connected chain, so the passage goes even though this shorter report is accepted."
+  },
+  "SAL-N203": {
+   "title": "Five favours for the one who prays and fifteen punishments for the one who neglects prayer",
+   "source": {
+    "book": 1432,
+    "pid": 531,
+    "ar": "مَنْ تَهَاوَنَ بِصَلاتِهِ عَاقَبَهُ اللَّهُ بِخَمْسَ عَشْرَةَ خَصْلَةً سِتَّةٌ مِنْهَا فِي الدُّنْيَا وَثَلاثَةٌ مِنْهَا عِنْدَ الْمَوْتِ وَثَلاثَةٌ مِنْهَا فِي قَبْرِهِ وَثَلاثَةٌ مِنْهَا تُصِيبُهُ يَوْمَ الْقِيَامَةِ",
+    "en": "Whoever takes his prayer lightly, Allah punishes him with fifteen things: six in this world, three at death, three in his grave, and three that reach him on the Day of Resurrection ...",
+    "cite": "Ibn 'Arraq, Tanzih al-Shari'ah 2/113 no. 94 (a collection of fabricated hadith), quoting Ibn al-Najjar"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Batil (false)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 1432,
+      "pid": 532
+     },
+     "quote": "قَالَ فِي الْمِيزَان حَدِيث بَاطِل رَكبه مُحَمَّد بن عَليّ بن الْعَبَّاس"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Plainly false",
+     "norm": "fabricated",
+     "ref": {
+      "book": 1432,
+      "pid": 532
+     },
+     "quote": "وَقَالَ فِي اللِّسَان هُوَ ظَاهر الْبطلَان من أَحَادِيث الطرقية"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "The page then lists the same punishments as the book. The five favours and the lines written on the forehead belong to the same popular report. No separate source for them was found."
+  },
+  "SAL-N204": {
+   "title": "The dream of the man whose head was crushed for leaving the Qur'an and sleeping through prayer",
+   "source": {
+    "coll": "bukhari",
+    "num": "7047"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the source cited the man takes the Qur'an and then rejects it, and sleeps through the obligatory prayers. \"Failed to practise upon it\" is the wording of Sahih al-Bukhari 1386: he slept without it at night and did not act on it by day. That he asked straight after Fajr is in Sahih Muslim (SAL-N205).",
+   "also": [
+    "Sahih al-Bukhari 1386"
+   ]
+  },
+  "SAL-N205": {
+   "title": "After Fajr he asked whether anyone had seen a dream",
+   "source": {
+    "coll": "muslim",
+    "num": "5937"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N206": {
+   "title": "The night journey: people whose heads were crushed because they were too heavy for prayer",
+   "source": {
+    "book": 61,
+    "pid": 62,
+    "ar": "ثُمَّ أَتَى عَلَى قَوْمٍ تُرْضَخُ رُءُوسُهُمْ بِالصَّخْرِ، كُلَّمَا رُضِخَتْ عَادَتْ كَمَا كَانَتْ، وَلَا يُفَتَّرُ عَنْهُمْ مِنْ ذَلِكَ شَيْءٌ. قَالَ: يَا جِبْرِيلُ، مَنْ هَؤُلَاءِ؟ قَالَ: هَؤُلَاءِ الَّذِينَ تَثَاقَلَتْ رُءُوسُهُمْ عَنِ الصَّلَاةِ",
+    "en": "Then he came to people whose heads were being smashed with rocks. Each time they were smashed they became as they had been, and they were given no respite from that. He said, \"Jibril, who are these?\" He said, \"These are the ones whose heads were too heavy for the prayer.\"",
+    "cite": "al-Bazzar, quoted in Majma' al-Zawa'id 235 (Abu Hurayrah)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 163
+     },
+     "quote": "٣١٥ - (١٦) [ضعيف] وقد روى البزار"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Al-Albani points to the weak memory of the narrator Abu Ja'far al-Razi and says, citing Ibn Kathir, that some of the wording is very strange. The sound report of the crushed head is the dream in al-Bukhari (SAL-N204)."
+  },
+  "SAL-N207": {
+   "title": "I hold back punishment when I see those who fill My houses and ask forgiveness before dawn (Anas)",
+   "source": {
+    "book": 21659,
+    "pid": 3674,
+    "ar": "إنّ الله تَعَالَى يَقولُ: إنِّي لأَهُمُّ بأَهْلِ الأَرْضِ عذَاباً فَإِذا نَظَرْتُ إِلَى عُمّارِ بُيُوتِي والمُتحابينَ فِيَّ والمُسْتَغْفِرِينَ بالأَسْحارِ صَرَفْتُ عذَابِي عَنْهُمْ",
+    "en": "Allah the Exalted says: I am about to punish the people of the earth, but when I look at those who keep My houses alive, those who love one another for My sake, and those who seek forgiveness before dawn, I turn My punishment away from them.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman, quoted in al-Jami' al-Saghir"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if jiddan (very weak)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 21659,
+      "pid": 3674
+     },
+     "quote": "ضعيف جدا) انظر حديث رقم: ١٧٥١ في ضعيف الجامع"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if jiddan (very weak)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 12762,
+      "pid": 11194
+     },
+     "quote": "ضعيف جداً.\nأخرجه ابن عدي في \" الكامل"
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "SAL-N208": {
+   "title": "\"Let the mosque be your home ... the mosque is the home of every God-fearing person\" (Abu al-Darda' to Salman)",
+   "source": {
+    "book": 84,
+    "pid": 5084,
+    "ar": "لِيَكُنِ الْمَسْجِدُ بَيْتَك، فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ ﷺ: يَقُولُ: \"إِنَّ الْمَسْجِدَ بَيْتُ كُلِّ تَقِيٍّ",
+    "en": "\"... let the mosque be your home, for I heard the Messenger of Allah (peace be upon him) say: The mosque is the home of every God-fearing person.\"",
+    "cite": "'Abd al-Razzaq, al-Musannaf 21096"
+   },
+   "also": [
+    "al-Tabarani, al-Kabir 6143 (Salman to Abu al-Darda')",
+    "Musnad al-Bazzar 6/505"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 250
+     },
+     "quote": "٣٣٠ - (٥) [حسن لغيره] عن أبي الدرداء"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Reaches the level of hasan by its routes",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 1276
+     },
+     "quote": "وارتقى إلى درجة الحسن"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Agrees that the chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 113
+     },
+     "quote": "إسناده حسن\".\nوهو كما قال رحمه الله تعالى"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Unknown narrator (Ibn Abi Shaybah's own chain, not the one cited here)",
+     "norm": "supporting",
+     "ref": {
+      "book": 333,
+      "pid": 42702
+     },
+     "quote": "مجهول؛ أخرجه هناد في الزهد (٩٥١"
+    }
+   ],
+   "verdict": "hasan",
+   "note": "Every route has a break or a weak narrator. Al-Albani accepts this one sentence because the routes support each other, and al-Mundhiri agreed that the chain is hasan. Al-Shathri's remark is about Ibn Abi Shaybah's chain, in which an unnamed man reports from Muhammad b. Wasi' that Abu al-Darda' said this to his son. He says nothing against the text. What al-Daraqutni and Ibn al-Jawzi criticised is the promise that follows it (SAL-N209, book 7351 page id 414), which stays removed.",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"let the mosque be your home\" and \"the mosque is the home of every God-fearing person\". The book says \"spend most of your time in the masjid\" and \"the masjid is the place of the pious\". In some versions it is Salman who writes to Abu al-Darda'."
+  },
+  "SAL-N209": {
+   "title": "Allah guarantees comfort and passage over the Sirat to the one whose home is the mosque",
+   "source": {
+    "book": 84,
+    "pid": 5084,
+    "ar": "وَقَدْ ضَمِنَ اللَّهُ لِمَنْ كَانَتِ الْمَسَاجِدُ بُيُوتَهُمْ بِالرَّوْحِ وَالرَّحْمَةِ، وَالْجَوَازِ عَلَى الصِّرَاطِ إِلَى رِضْوَانِ اللَّهِ",
+    "en": "\"... and Allah has guaranteed comfort, mercy and passage over the Sirat to the pleasure of Allah for those whose homes are the mosques.\"",
+    "cite": "'Abd al-Razzaq, al-Musannaf 21096 (Abu al-Darda')"
+   },
+   "gradings": [
+    {
+     "who": "al-Mundhiri",
+     "grade": "Agrees that the chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 113
+     },
+     "quote": "إسناده حسن\".\nوهو كما قال رحمه الله تعالى"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 113
+     },
+     "quote": "٢٠٧ - (٥) [ضعيف] عن أبي الدرداء"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 10451
+     },
+     "quote": "أن الحديث ضعيف؛ لجهالة الواسطة بين محمد بن واسع"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Al-Albani strengthens only the opening sentence (SAL-N208) and rejects this part."
+  },
+  "SAL-N210": {
+   "title": "Glad tidings of honour and power for this ummah, but no share for one who works for this world (Ubayy b. Ka'b)",
+   "source": {
+    "book": 641,
+    "pid": 942,
+    "ar": "بَشِّرْ هَذِهِ الْأُمَّةَ بِالنَّصْرِ وَالسَّنَاءِ وَالتَّمْكِينِ فَمَنْ عَمِلَ مِنْهُمْ عَمَلَ الْآخِرَةِ لِلدُّنْيَا لم يكن له في الآخرة نصيب",
+    "en": "Give this ummah glad tidings of victory, honour and power. But whoever among them does a deed of the Hereafter for the sake of this world will have no share in the Hereafter.",
+    "cite": "Sahih Ibn Hibban 405"
+   },
+   "also": [
+    "Musnad Ahmad 21220"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 114
+     },
+     "quote": "٢٣ - (٢) [صحيح] وعن أبي بنِ كعبٍ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Strong chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 17475
+     },
+     "quote": "إسناده قوي. سفيان: هو ابن سعيد الثوري الكوفي"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 8717
+     },
+     "quote": "٧٨٦٢ - صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book says \"those who use Islam for the dunya\". The source says \"whoever does a deed of the Hereafter for the sake of this world\"."
+  },
+  "SAL-N211": {
+   "title": "Long list: prayer is Allah's pleasure, the love of the angels, a light, a weapon and a key to Paradise",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched the whole library in Arabic for the distinctive phrases (pleasure of the Lord, love of the angels, way of the prophets, light of knowledge, root of faith, answer to supplication, weapon against enemies, reply to Munkar and Nakir). No chain and no grading was found."
+  },
+  "SAL-N212": {
+   "title": "The footsteps of Bilal in Paradise",
+   "source": {
+    "coll": "bukhari",
+    "num": "1149"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In al-Bukhari the Prophet asked him for his most hopeful deed, because he had heard his footsteps in front of him in Paradise. Bilal said he prayed whatever was written for him after every wudu, by night or day. The question in the book is closer to al-Tirmidhi's version (SAL-N243)."
+  },
+  "SAL-N243": {
+   "title": "\"By what have you gone ahead of me to Paradise?\" (Bilal's wudu)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3689"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3689"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Chain hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3689"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih hadith; this chain is hasan when supported",
+     "norm": "sahih",
+     "ref": {
+      "book": 1363,
+      "pid": 3313
+     },
+     "quote": "حديث صحيح، وهذا إسناد حسن في المتابعات والشواهد"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"by what have you gone ahead of me to Paradise?\"; the book says \"follow me\". The source says that Bilal made wudu whenever it broke and felt he owed Allah two rak'ahs, and that he prayed two rak'ahs after every adhan. \"As many rakaats as I can\" is closer to al-Bukhari's version (SAL-N212)."
+  },
+  "SAL-N213": {
+   "title": "\"Shall we be destroyed while the righteous are among us?\" - \"Yes, when evil becomes plentiful\"",
+   "source": {
+    "coll": "bukhari",
+    "num": "3598"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In al-Bukhari it is Zaynab bint Jahsh who asks. The question is about being destroyed, and the answer is \"when evil becomes plentiful\", not \"if evil actions overtake good actions\".",
+   "note": "That a punishment reaches everyone in a place, as the book goes on to say, is also in Sahih al-Bukhari 7108."
+  },
+  "SAL-N214": {
+   "title": "One huqb in Hell for a missed prayer, and the length of a huqb",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched for the Arabic of the prayer missed until its time passed with huqb, eighty years and 360 days. No hadith about a missed prayer was found. The length of a huqb (eighty-odd years of 360 days) is in a different report from Ibn 'Umar, about anyone who leaves the Fire. Al-Albani includes it in al-Silsilah al-Da'ifah (book 12762 page id 7496), and al-Haythami calls its narrator very weak."
+  },
+  "SAL-N215": {
+   "title": "The name of the one who leaves a prayer is written on the gate of the Fire",
+   "source": {
+    "book": 10495,
+    "pid": 2561,
+    "ar": "من ترك صلاة متعمدا كتب اسمه على باب النار فيمن يدخلها",
+    "en": "Whoever leaves a prayer on purpose, his name is written on the gate of the Fire among those who will enter it.",
+    "cite": "Abu Nu'aym, Hilyat al-Awliya' 7/254 (Abu Sa'id)"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Abu Nu'aym says only Salih reported it from Isma'il b. Yahya. No scholar's grading of the text was found in the library, so it cannot be accepted."
+  },
+  "SAL-N216": {
+   "title": "\"Do not make any of us wretched and destitute\" - the one who leaves prayer",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched for the Arabic of \"O Allah, do not leave among us anyone wretched or deprived\" and \"do you know who the wretched, deprived one is?\". No chain and no grading was found."
+  },
+  "SAL-N217": {
+   "title": "Allah will not care about the one who leaves prayer on purpose",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched for the Arabic of Allah not looking at or caring about the one who neglects prayer. No matching hadith and no grading was found."
+  },
+  "SAL-N218": {
+   "title": "Ten people receive extra punishment, among them the one who leaves prayer",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched for ten people punished, hands chained and angels striking face and back, and Paradise and Hell addressing the one who leaves prayer. No chain and no grading was found."
+  },
+  "SAL-N219": {
+   "title": "The valley of Lamlam and the Pit of Grief for those who neglect prayer",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "A different report about a valley called Lamlam is in Ibn al-Mubarak's al-Zuhd (book 13028 page id 2044), without mention of prayer. The Pit of Grief is reported for reciters who show off, not for neglecting prayer, and al-Albani graded those reports weak and very weak (book 179 page id 1025). Nothing was found for either place as a punishment for leaving prayer."
+  },
+  "SAL-N220": {
+   "title": "No share in Islam without prayer, and no prayer without wudu (Abu Hurayrah)",
+   "source": {
+    "book": 61,
+    "pid": 287,
+    "ar": "لَا سَهْمَ فِي الْإِسْلَامِ لِمَنْ لَا صَلَاةَ لَهُ، وَلَا صَلَاةَ لِمَنْ لَا وُضُوءَ لَهُ",
+    "en": "There is no share in Islam for the one who has no prayer, and there is no prayer for the one who has no wudu.",
+    "cite": "al-Bazzar, quoted in Majma' al-Zawa'id 1612"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if jiddan (very weak)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 179,
+      "pid": 159
+     },
+     "quote": "٣٠١ - (٢) [ضعيف جداً] ورُوي عن أبي هريرةَ"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its narrator is weak by consensus",
+     "norm": "weak",
+     "ref": {
+      "book": 61,
+      "pid": 287
+     },
+     "quote": "وَفِيهِ عَبْدُ اللَّهِ بْنُ سَعِيدِ بْنِ أَبِي سَعِيدٍ، وَقَدْ أَجْمَعُوا عَلَى ضَعْفِهِ"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "'Umar said the first half himself, and that report is sound (SAL-N223). The book quotes it here as words of the Prophet."
+  },
+  "SAL-N221": {
+   "title": "The place of prayer in the religion is like the head on the body (Ibn 'Umar)",
+   "source": {
+    "book": 28171,
+    "pid": 2368,
+    "ar": "لَا إِيمَانَ لِمَنْ لَا أَمَانَةَ لَهُ، وَلَا صَلَاةَ لِمَنْ لَا طُهُورَ لَهُ، وَلَا دِينَ لِمَنْ لَا صَلَاةَ لَهُ، إِنَّمَا مَوْضِعُ الصَّلَاةِ مِنَ الدِّينِ كَمَوْضِعِ الرَّأْسِ مِنَ الْجَسَدِ",
+    "en": "He has no faith who has no trustworthiness, he has no prayer who has no purity, and he has no religion who has no prayer. The place of prayer in the religion is like the place of the head on the body.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 2292"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 117
+     },
+     "quote": "٢١٣ - (٥) [ضعيف] وعن ابن عمر"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 14331
+     },
+     "quote": "لَا إِيمَانَ لِمَنْ لَا أَمَانَةَ لَهُ وَلَا صَلَاةَ لِمَنْ لَا طُهُورَ لَهُ وَلَا دِينَ لِمَنْ لَا صَلَاةَ لَهُ وَمَوْضِعُ الصَّلَاةِ مِنَ الدِّينِ كَمَوْضِعِ الرَّأْسِ مِنَ الجَسَدِ\n(طس) عَن ابن عمر.\n\n[حكم الألباني]\n(ضعيف) انظر حديث رقم: ٦١٧٨ في ضعيف الجامع"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N222": {
+   "title": "Ibn 'Abbas refuses eye treatment that would stop him praying",
+   "source": {
+    "book": 179,
+    "pid": 160,
+    "ar": "لما قامَ بَصَري، قيل: نُداويك وتَدَعُ الصلاةَ أياماً؟\nقال: لا. إن رسولَ الله ﷺ قال:\n\"من ترك الصلاةَ؛ لقي اللهَ وهو عليه غضبان",
+    "en": "When my sight failed, I was told, \"We will treat you, but you must leave the prayer for some days.\" He said, \"No. The Messenger of Allah (peace be upon him) said: Whoever leaves the prayer will meet Allah while He is angry with him.\"",
+    "cite": "al-Bazzar and al-Tabarani, al-Kabir, quoted in al-Targhib"
+   },
+   "gradings": [
+    {
+     "who": "al-Mundhiri",
+     "grade": "Chain hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 160
+     },
+     "quote": "رواه البزار والطبراني في \"الكبير\"، وإسناده حسن"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 160
+     },
+     "quote": "٣٠٣ - (٤) [ضعيف] وعن ابن عباس"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 6057
+     },
+     "quote": "من ترك الصلاة؛ لقي الله وهو عليه غضبان) .\nضعيف"
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "SAL-N223": {
+   "title": "'Umar, wounded and unconscious, wakes for prayer: \"no share in Islam for one who leaves prayer\"",
+   "source": {
+    "book": 9944,
+    "pid": 41873,
+    "ar": "دَخَلْتُ أَنَا وَابْنُ عَبَّاسٍ عَلَى عُمَرَ بَعْدَمَا طُعِنَ وَقَدْ أُغْمِيَ عَلَيْهِ , فَقُلْنَا: لَا يَنْتَبِهُ لِشَيْءٍ أَفْرَغَ لَهُ مِنَ الصَّلَاةِ , فَقُلْنَا: الصَّلَاةُ يَا أَمِيرَ الْمُؤْمِنِينَ , فَانْتَبَهَ وَقَالَ: «وَلَا حَظَّ فِي الْإِسْلَامِ لِامْرِئٍ تَرَكَ الصَّلَاةَ , فَصَلَّى وَجُرْحُهُ لَيَثْعَبُ دَمًا",
+    "en": "Al-Miswar b. Makhramah said: Ibn 'Abbas and I went in to 'Umar after he had been stabbed, when he had fainted. We said, \"Nothing will rouse him better than the prayer,\" so we said, \"The prayer, Commander of the Believers!\" He woke and said, \"There is no share in Islam for a man who leaves the prayer.\" Then he prayed while his wound was pouring blood.",
+    "cite": "Ibn Abi Shaybah, al-Musannaf 37067 (39850 in al-Shathri's edition)"
+   },
+   "also": [
+    "Muwatta' Malik 82"
+   ],
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 45456
+     },
+     "quote": "صحيح؛ أخرجه مالك في الموطأ"
+    },
+    {
+     "who": "Salim al-Hilali",
+     "grade": "Sahih, a statement of 'Umar",
+     "norm": "sahih",
+     "ref": {
+      "coll": "malik",
+      "num": "82"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 22592,
+      "pid": 218
+     },
+     "quote": "صحيح.\nأخرجه مالك (١/٣٩/٥١) عن هشام بن عروة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book says he \"often\" remained unconscious. The source mentions one fainting."
+  },
+  "SAL-N224": {
+   "title": "The stabbing and death of 'Umar",
+   "source": {
+    "coll": "bukhari",
+    "num": "3700"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Al-Bukhari's long report says that a non-Arab unbeliever stabbed him while he was leading Fajr and that he died of the wounds. It does not use the words \"heavy bleeding\"; the flow of blood is in SAL-N223."
+  },
+  "SAL-N225": {
+   "title": "The Prophet gives 'Ali a servant who prays and forbids striking him",
+   "source": {
+    "book": 10660,
+    "pid": 2002,
+    "ar": "جاء علي إلى النبي ﷺ فقال: يا نبى الله، ادفع إلينا خادمًا. قال: \"اذهب فإن في البيت ثلاثة، فخذ أحد الثلاثة\" فقال: يا نبي الله، اختر لي. قال: \"اختر لنفسك\" قال يا نبي الله اختر لي. قال: \"اختر لنفسك\" قال: يا رسول الله، اختر لي. قال: \"اذهب، فإن في البيت ثلاثة، منهم غلام قد صلى فخذه، ولا تضربه فإنا قد نهينا عن ضرب أهل الصلاة",
+    "en": "'Ali came to the Prophet (peace be upon him) and said, \"Prophet of Allah, give us a servant.\" He said, \"Go, there are three in the house. Take one of the three.\" He said, \"Prophet of Allah, choose for me.\" He said, \"Choose for yourself.\" ... He said, \"Go. There are three in the house, and among them is a boy who has prayed. Take him, and do not strike him, for we have been forbidden to strike those who pray.\"",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 4/293 (Abu Umamah)"
+   },
+   "also": [
+    "Musnad Ahmad 22154 and 22227",
+    "al-Bukhari, al-Adab al-Mufrad 163",
+    "al-Tabarani, al-Kabir 8100",
+    "Musnad Abi Ya'la 3383 (Anas, shorter)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan (this wording)",
+     "norm": "hasan",
+     "ref": {
+      "book": 21659,
+      "pid": 862
+     },
+     "quote": "(حسن) انظر حديث رقم: ٨٦٠ في صحيح الجامع"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Chain hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 2102
+     },
+     "quote": "وهذا إسناد حسن"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Chain hasan when supported by other reports",
+     "norm": "supporting",
+     "ref": {
+      "book": 117359,
+      "pid": 4178
+     },
+     "quote": "وإسناده حسن في المتابعات والشواهد"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its narrator Abu Ghalib is trustworthy, though some called him weak",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 1207
+     },
+     "quote": "وَهُوَ ثِقَةٌ، وَقَدْ ضُعِّفَ"
+    }
+   ],
+   "verdict": "hasan",
+   "note": "In his notes on the Musnad (book 25794 page ids 18325 and 18410) al-Arna'ut called the chain weak because of Abu Ghalib al-Basri, but said that he is usable in support, and listed supporting reports: Anas's version in Abu Ya'la 3383, and a report whose chain he calls sahih. In his later edition of Abu Dawud he calls the chain of this hadith hasan when supported. Husayn Salim Asad graded the chain of Anas's version hasan (book 12520 page id 3402).",
+   "fidelity": "minor",
+   "fidelity_note": "The source says one of the three was \"a boy who has prayed\". The book says \"a certain man\" who \"is particular about his salaah\"."
+  },
+  "SAL-N226": {
+   "title": "Prayer in congregation is twenty-seven times better",
+   "source": {
+    "coll": "bukhari",
+    "num": "645"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N227": {
+   "title": "The mosques have pegs: people whose companions are the angels",
+   "source": {
+    "book": 9442,
+    "pid": 5998,
+    "ar": "إنّ للمساجدِ أوتاداً، الملائكةُ جلساؤُهم، إن غابُوا يفتقدُونهم، وإن مرضُوا عادُوهم، وإن كانُوا في حاجة أعانُوهم. وقال: جليسُ المسجدِ على ثلاثِ خصالٍ: أخٍ مستفادٍ، أو كلمةِ حكمةٍ، أو رحمةٍ مُنتَظرةٍ",
+    "en": "The mosques have pegs. The angels are their companions. If they are absent the angels miss them, if they are ill the angels visit them, and if they are in need the angels help them.",
+    "cite": "Musnad Ahmad 9424 (Abu Hurayrah), quoted in al-Albani, al-Sahihah 3401"
+   },
+   "also": [
+    "al-Hakim, al-Mustadrak 3507 (as the words of 'Abdullah b. Salam)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 249
+     },
+     "quote": "٣٢٩ - (٤) [حسن صحيح] وعن أبي هريرة"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Chain da'if, because of Ibn Lahi'ah",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 7436
+     },
+     "quote": "إسناده ضعيف، ابن لهيعة -وهو عبد الله- سيئ الحفظ"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "On the conditions of al-Bukhari and Muslim, as the words of 'Abdullah b. Salam",
+     "norm": "supporting",
+     "ref": {
+      "book": 2266,
+      "pid": 3645
+     },
+     "quote": "٣٥٠٧ - على شرط البخاري ومسلم"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The book calls this a hadith. As words of the Prophet it is found only in Musnad Ahmad 9424, through Ibn Lahi'ah. Al-Albani accepts it, and al-Arna'ut calls the chain weak and cites only a mursal report beside it. As the words of the Companion 'Abdullah b. Salam it is sound, but the book does not name him."
+  },
+  "SAL-N228": {
+   "title": "Prayer in congregation is twenty-five times better, with a reward for every step",
+   "source": {
+    "coll": "bukhari",
+    "num": "647"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says each step raises him a degree and removes a sin. It says the angels pray for him while he stays in his place of prayer."
+  },
+  "SAL-N229": {
+   "title": "Banu Salimah told to stay where they lived, for their steps are recorded",
+   "source": {
+    "coll": "muslim",
+    "num": "1519"
+   },
+   "also": [
+    "Sahih al-Bukhari 655",
+    "Sahih Muslim 664 (\"for every step you have a degree\")"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"your footsteps are recorded\". The book explains this as a means of reward."
+  },
+  "SAL-N230": {
+   "title": "Leaving home in wudu for the prayer is like leaving for Hajj in ihram",
+   "source": {
+    "coll": "abudawud",
+    "num": "558"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "558"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Chain hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "558"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Chain sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 117359,
+      "pid": 547
+     },
+     "quote": "٢) إسناده صحيح. أبو توبة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says his reward is like the reward of the pilgrim in ihram."
+  },
+  "SAL-N231": {
+   "title": "The Amin of the angels and forgiveness of past sins",
+   "source": {
+    "coll": "bukhari",
+    "num": "780"
+   },
+   "also": [
+    "Sahih al-Bukhari 782 and 6402",
+    "Sahih Muslim 410"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says: \"When the imam says Amin, say Amin, for whoever's Amin coincides with the Amin of the angels, his past sins are forgiven.\" That the angels also say Amin at that time is in Sahih al-Bukhari 6402."
+  },
+  "SAL-N232": {
+   "title": "A prayer done badly is folded up like a worn-out cloth and thrown in the person's face",
+   "source": {
+    "book": 21659,
+    "pid": 1314,
+    "ar": "إِذا أحْسَنَ الرَّجُلُ الصَّلاةَ فأتَمَّ رُكوعَها وسُجُودَها قالَتِ الصَّلاةُ: حَفِظَكَ الله كَمَا حَفِظْتَنِي فَتُرْفَعُ وَإِذا أساءَ الصَّلاةَ فَلَمْ يُتِمَّ رُكوعَها وسُجُودَها قالَتِ الصَّلاةُ: ضَيَّعَكَ الله كَمَا ضَيَّعْتَنِي فَتُلَفُّ كَمَا يُلَفُّ الثَّوبُ الخَلَقُ فَيُضْرَبُ بِها وَجْهُهُ",
+    "en": "When a man prays well and completes its bowing and prostration, the prayer says, \"May Allah guard you as you guarded me,\" and it is raised up. When he prays badly and does not complete its bowing and prostration, the prayer says, \"May Allah neglect you as you neglected me,\" and it is folded up as a worn-out cloth is folded, and his face is struck with it.",
+    "cite": "al-Tayalisi, quoted in al-Jami' al-Saghir ('Ubadah b. al-Samit)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 1314
+     },
+     "quote": "ضعيف) انظر حديث رقم: ٣٠١ في ضعيف الجامع"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Weak chain (version from Anas)",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 398
+     },
+     "quote": "الطَّبَرَانِيّ فِي الْأَوْسَط من حَدِيث أنس بِسَنَد ضَعِيف"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N233": {
+   "title": "Whoever wants to meet Allah as a Muslim should keep these prayers where the call is given (Ibn Mas'ud)",
+   "source": {
+    "coll": "muslim",
+    "num": "1488"
+   },
+   "also": [
+    "Sahih Muslim 654a (no one stayed away but a known hypocrite or a sick man)"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "\"Even the munaafiq dared not miss the Jamaat\" is the book's explanation. Ibn Mas'ud said that no one stayed away except a hypocrite whose hypocrisy was well known, or a sick man, which means that other hypocrites came. \"A non-muslim pretending to be a muslim\" is also an explanation. The source adds that each step raises him a degree."
+  },
+  "SAL-N234": {
+   "title": "The Prophet's last illness: he goes out to prayer held up by al-'Abbas and 'Ali",
+   "source": {
+    "coll": "bukhari",
+    "num": "687"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the source he asked for water and washed himself (ghusl) each time he fainted; the book says wudu. \"Another sahaabi\" was 'Ali. When he felt better he went out for Zuhr between two men and prayed sitting beside Abu Bakr, who followed his prayer while the people followed Abu Bakr.",
+   "also": [
+    "Sahih al-Bukhari 664 (his feet dragging on the ground)"
+   ]
+  },
+  "SAL-N235": {
+   "title": "Worship Allah as if you see Him, and attend 'Isha and Fajr even crawling (Abu al-Darda')",
+   "source": {
+    "book": 10660,
+    "pid": 6677,
+    "ar": "اعبد الله كأنك تراه، فإن كنت لا تراه فإنه يراك، واعدد نفسك في الموتى، واياك ودعوة المظلوم؛ فإنها مستجابة ومن استطاع منكم أن يشهد الصلاتين العشاء والصبح ولو حبوا فليفعل",
+    "en": "Worship Allah as if you see Him, for if you do not see Him, He sees you. Count yourself among the dead. Beware of the supplication of the wronged, for it is answered. And whoever of you is able to attend the two prayers, 'Isha and Subh, even crawling, let him do so.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 13/128"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 294
+     },
+     "quote": "٤١٨ - (٤) [حسن لغيره] وعن رجل من النّخَع"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 21659,
+      "pid": 1918
+     },
+     "quote": "حسن) انظر حديث رقم: ١٠٣٨ في صحيح الجامع"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "Sahih, but for the unnamed narrator",
+     "norm": "supporting",
+     "ref": {
+      "book": 22804,
+      "pid": 4221
+     },
+     "quote": "صَحِيحٌ لَوْلَا الْمُبْهَمُ"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The book leaves out \"for if you do not see Him, He sees you\". In the source Abu al-Darda' says he heard this from the Prophet; it does not say it was said to him. The source says \"beware of the supplication of the wronged, for it is answered\".",
+   "note": "Only al-Albani graded the whole text. The chain has an unnamed man from al-Nakha', which is why Ibn Hajar did not call it sahih outright, and al-Haythami did not know the man either (book 61 page id 370). Each part is supported elsewhere: worshipping Allah as if you see Him (Sahih Muslim 8), the supplication of the wronged (Sahih al-Bukhari 1496), 'Isha and Fajr even crawling (Sahih al-Bukhari 657), and \"count yourself among the dead\", which al-Arna'ut graded hasan li-ghayrihi from Ibn 'Umar (book 25794 page id 3738). Al-Shathri graded the last part sahih as a saying of Abu al-Darda' himself (book 333 page id 3885).",
+   "also": [
+    "Musaddad, quoted in Ibn Hajar, al-Matalib al-'Aliyah 3130"
+   ]
+  },
+  "SAL-N236": {
+   "title": "No prayer is heavier on the hypocrites than Fajr and 'Isha",
+   "source": {
+    "coll": "bukhari",
+    "num": "657"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N237": {
+   "title": "Forty days with the first takbir: freedom from the Fire and from hypocrisy (Anas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "241"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "241"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "241"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak hadith",
+     "norm": "weak",
+     "ref": {
+      "book": 1363,
+      "pid": 489
+     },
+     "quote": "حديث ضعيف، وهذا إسناد رجاله موثقون"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Al-Tirmidhi says it is reported as Anas's own words, and al-Arna'ut cites al-Daraqutni as calling it weak. Ibn al-Jawzi lists it in al-'Ilal al-Mutanahiyah (book 7351 page id 438). No route that these scholars accept was found."
+  },
+  "SAL-N238": {
+   "title": "One who does wudu, goes to the mosque and finds the prayer over gets the same reward",
+   "source": {
+    "coll": "abudawud",
+    "num": "564"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "564"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "564"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Chain hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "564"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says that this takes nothing away from the reward of those who prayed. The book says he does not receive less than they do."
+  },
+  "SAL-N239": {
+   "title": "Two praying together are better than four praying separately (Qubath b. Ashyam)",
+   "source": {
+    "book": 1733,
+    "pid": 19102,
+    "ar": "صَلَاةُ الرَّجُلَيْنِ يَؤُمُّ أَحَدُهُمَا صَاحِبَهُ أَزْكَى عِنْدَ اللهِ مِنْ صَلَاةِ أَرْبَعَةٍ تَتْرَى، وَصَلَاةُ أَرْبَعَةٍ يَؤُمُّهُمْ أَحَدُهُمْ أَزْكَى عِنْدُ اللهَ مِنْ صَلَاةِ ثَمَانِيَةٍ تَتْرَى، وَصَلَاةُ ثَمَانِيَةٍ يَؤُمُّهُمْ أَحَدُهُمْ أَزْكَى عِنْدَ اللهِ مِنْ صَلَاةِ مِائَةٍ تَتْرَى",
+    "en": "The prayer of two men, one leading the other, is purer with Allah than the prayer of four one after another. The prayer of four with one leading them is purer with Allah than the prayer of eight one after another. The prayer of eight with one leading them is purer with Allah than the prayer of a hundred one after another.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 19/73"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 290
+     },
+     "quote": "٤١٢ - (٢) [حسن لغيره] وعن قباث"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Acceptable chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 290
+     },
+     "quote": "رواه البزار والطبراني بإسناد لا بأس به"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Chain da'if (unknown narrator)",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 17521
+     },
+     "quote": "وإسناده ضعيف لجهالة عبد الرحمن بن زياد اللَّيثي"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Al-Albani accepts it on the strength of the hadith of Ubayy b. Ka'b (SAL-N240). That hadith supports the general meaning, that a larger congregation is better, but not these numbers. Al-Arna'ut calls the only chain weak, and Ibn Hajar says it is questionable (book 21601 page id 557). The general meaning stays in the app through SAL-N240."
+  },
+  "SAL-N240": {
+   "title": "The larger the congregation, the dearer it is to Allah (Ubayy b. Ka'b)",
+   "source": {
+    "coll": "abudawud",
+    "num": "554"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "554"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "554"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "554"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N241": {
+   "title": "Allah is pleased with three: a row in prayer, a man praying at night and a man fighting",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "200"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "200"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "200"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "200"
+     }
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N242": {
+   "title": "Glad tidings of perfect light for those who walk to the mosques in darkness",
+   "source": {
+    "book": 2266,
+    "pid": 763,
+    "ar": "بَشِّرِ الْمَشَّائِينَ فِي الظُّلَمِ إِلَى الْمَسَاجِدِ بِالنُّورِ التَّامِّ يَوْمَ الْقِيَامَةِ",
+    "en": "Give glad tidings to those who walk to the mosques in darkness: perfect light on the Day of Resurrection.",
+    "cite": "al-Hakim, al-Mustadrak 768 (Sahl b. Sa'd)"
+   },
+   "also": [
+    "Sunan Abi Dawud 561 (Buraydah)",
+    "Jami' al-Tirmidhi 223",
+    "Sunan Ibn Majah 780 and 781",
+    "Sahih Ibn Khuzaymah 1498 and 1499",
+    "al-Tabarani, al-Kabir 5800"
+   ],
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "On the conditions of al-Bukhari and Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 763
+     },
+     "quote": "٧٦٨ - على شرطهما"
+    },
+    {
+     "who": "al-A'zami",
+     "grade": "Chain sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 1446,
+      "pid": 2429
+     },
+     "quote": "إسناده صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "780"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "780"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Chain hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "780"
+     }
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Unknown narrators, about the chain from Buraydah",
+     "norm": "supporting",
+     "ref": {
+      "book": 7351,
+      "pid": 411
+     },
+     "quote": "قلت فِيهِ مجاهيل"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Ibn al-Jawzi (book 7351 page ids 410-413) collected the versions from several Companions and criticised each chain. For Sahl b. Sa'd's he mentioned only the narrator Zuhayr b. Muhammad. In the chain cited here Abu Ghassan al-Madani reports it together with Zuhayr, and Ibn al-Jawzi did not discuss that. Al-Dhahabi and al-A'zami call the chain sahih, and al-Albani and Zubair Ali Zai also graded Buraydah's version sahih (Abu Dawud 561)."
+  },
+  "SAL-N244": {
+   "title": "Thrones of light for those who go to the mosque in darkness",
+   "source": {
+    "book": 61,
+    "pid": 361,
+    "ar": "بَشِّرِ الْمُدْلِجِينَ إِلَى الْمَسَاجِدِ فِي الظُّلَمِ بِمَنَابِرَ مِنْ نُورٍ يَوْمَ الْقِيَامَةِ، يَفْزَعُ النَّاسُ وَلَا يَفْزَعُونَ",
+    "en": "Give glad tidings to those who walk to the mosques in the dark of night: pulpits of light on the Day of Resurrection. The people will be terrified, and they will not be terrified.",
+    "cite": "al-Tabarani, al-Kabir, quoted in Majma' al-Zawa'id 2086 (Abu Umamah)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 109
+     },
+     "quote": "١٩٨ - (٤) [ضعيف] وعن أبي أمامة"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N245": {
+   "title": "\"Where are My neighbours?\" - those who keep the mosques alive",
+   "source": {
+    "book": 22804,
+    "pid": 541,
+    "ar": "إِنَّ اللَّهَ تَعَالَى لَيُنَادِي يَوْمَ الْقِيَامَةِ أَيْنَ جِيرَانِي فَتَقُولُ الْمَلَائِكَةُ رَبَّنَا وَمَنْ يَنْبَغِي أَنْ يُجَاوِرَكَ فَيَقُولُ أَيْنَ عُمَّارُ الْمَسَاجِدِ",
+    "en": "Allah the Exalted will call out on the Day of Resurrection, \"Where are My neighbours?\" The angels will say, \"Our Lord, who should be Your neighbour?\" He will say, \"Where are those who keep the mosques alive?\"",
+    "cite": "Musnad al-Harith, quoted in Ibn Hajar, al-Matalib al-'Aliyah 371 (Anas)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Good chain (jayyid)",
+     "norm": "hasan",
+     "ref": {
+      "book": 9442,
+      "pid": 4040
+     },
+     "quote": "قلت: وهذا إسناد جيد،\nرجاله ثقات"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Weak chain from Abu Sa'id; sound chain as a saying of the Companions",
+     "norm": "supporting",
+     "ref": {
+      "book": 21550,
+      "pid": 424
+     },
+     "quote": "مَوْقُوفا عَلَى أَصْحَاب رَسُول الله ﷺ بِإِسْنَاد صَحِيح"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"those who keep the mosques alive\" ('ummar al-masajid). The book says \"those who used to go often to the masjid\".",
+   "note": "Al-'Iraqi's remark about weakness is about a different chain, from Abu Sa'id. The chain cited here is from Anas."
+  },
+  "SAL-N246": {
+   "title": "The mosques are the dearest places to Allah and the markets the most hateful",
+   "source": {
+    "coll": "muslim",
+    "num": "1528"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N247": {
+   "title": "The mosques are the gardens of Paradise",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3509"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3509"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Chain hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 472
+     },
+     "quote": "وهو مع غرابته حسن الإسناد"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3509"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3509"
+     }
+    }
+   ],
+   "verdict": "disputed"
+  },
+  "SAL-N248": {
+   "title": "Full wudu in hardship, many steps to the mosque and waiting for the next prayer wipe out sins",
+   "source": {
+    "coll": "muslim",
+    "num": "587"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N249": {
+   "title": "The greatest reward in prayer is for those who walk furthest",
+   "source": {
+    "coll": "bukhari",
+    "num": "651"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N250": {
+   "title": "Zayd b. Thabit and Anas walked with short steps to increase their number",
+   "source": {
+    "book": 9944,
+    "pid": 8249,
+    "ar": "أَخَذَ بِيَدِي أَنَسٌ فَجَعَلَ يَمْشِي رُوَيْدًا إِلَى الصَّلَاةِ، ثُمَّ الْتَفَتَ إِلَيَّ فَقَالَ: «هَكَذَا كَانَ يَصْنَعُ زَيْدُ بْنُ ثَابِتٍ لِيُكْثِرَ خُطَاهُ",
+    "en": "Thabit said: Anas took my hand and began to walk slowly to the prayer. Then he turned to me and said, \"This is what Zayd b. Thabit used to do, to increase his steps.\"",
+    "cite": "Ibn Abi Shaybah, al-Musannaf 7411 (7609 in al-Shathri's edition)"
+   },
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 8654
+     },
+     "quote": "صحيح؛ وسبق تخريجه"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Chain sahih, as the practice of the Companions",
+     "norm": "sahih",
+     "ref": {
+      "book": 12762,
+      "pid": 10686
+     },
+     "quote": "وهو موقوف، وإسناده صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Al-Albani graded weak the version in which the Prophet himself does this (book 12762 page id 10685). The book speaks only of Companions."
+  },
+  "SAL-N251": {
+   "title": "If people knew the reward of the adhan, the first row and going early to Zuhr",
+   "source": {
+    "coll": "bukhari",
+    "num": "615"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says people would draw lots for the adhan and the first row, and race to be early for Zuhr. It also mentions 'Isha and Fajr. The book combines these as three things people would fight over."
+  },
+  "SAL-N252": {
+   "title": "Seven people are shaded by Allah, among them one whose heart is attached to the mosques",
+   "source": {
+    "coll": "bukhari",
+    "num": "660"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"in His shade, on a day when there is no shade except His\". \"Allah's mercy\" and \"the unbelievably boiling heat of the sun\" are the book's explanation. That the sun is brought close to the people on that Day is in Sahih Muslim 2864."
+  },
+  "SAL-N253": {
+   "title": "His heart is attached to the mosque from when he leaves until he returns",
+   "source": {
+    "coll": "muslim",
+    "num": "2380"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"when he leaves it until he returns to it\". \"He is anxious to return\" is the book's way of putting it."
+  },
+  "SAL-N254": {
+   "title": "Whoever loves the mosque, Allah loves him",
+   "source": {
+    "book": 61,
+    "pid": 353,
+    "ar": "مَنْ أَلِفَ الْمَسْجِدَ أَلِفَهُ اللَّهُ",
+    "en": "Whoever is attached to the mosque, Allah is attached to him.",
+    "cite": "al-Tabarani, al-Awsat, quoted in Majma' al-Zawa'id 2031 (Abu Sa'id)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 112
+     },
+     "quote": "٢٠٥ - (٣) [ضعيف] وعن أبي سعيد الخدري"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Weak chain",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 419
+     },
+     "quote": "الطَّبَرَانِيّ فِي الْأَوْسَط من حَدِيث أبي سعيد بِسَنَد ضَعِيف"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N255": {
+   "title": "No prayer for the one who hears the call and does not come, unless he has an excuse",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "793"
+   },
+   "also": [
+    "Sahih Ibn Hibban 2064"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "793"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "793"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "The hadith is sound",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 3185
+     },
+     "quote": "وقيس بن الربيع عند البزار كما في التلخيص ٢/٣٠، فصح الحديث"
+    },
+    {
+     "who": "'Abd al-Qadir al-Arna'ut",
+     "grade": "Chain sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25800,
+      "pid": 4029
+     },
+     "quote": "وإسناده صحيح، وقد صححه غير واحد"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"there is no prayer for him, except with an excuse\". \"And he prefers to say his salaah at home\" is the book's explanation.",
+   "note": "Many of Shu'bah's students give this as the words of Ibn 'Abbas, and 'Abd al-Haqq al-Ishbili called that form the sounder one for this chain (noted by al-Arna'ut, book 98138 page id 564). Al-Arna'ut gives another chain to the Prophet, from Qasim b. Asbagh, which he calls sahih, and concludes that the hadith is sound (book 1729 page id 3185). Al-Shathri graded Ibn 'Abbas's own words sahih (book 333 page id 4014)."
+  },
+  "SAL-N256": {
+   "title": "The question about the excuse: \"Illness or fear\"",
+   "source": {
+    "coll": "abudawud",
+    "num": "551"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if with the question and answer",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 125
+     },
+     "quote": "٢٣٠ - (١) [ضعيف] عن ابنِ عباسٍ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if in this wording",
+     "norm": "weak",
+     "ref": {
+      "book": 22592,
+      "pid": 658
+     },
+     "quote": "ضعيف بهذا اللفظ.\nأخرجه أبو داود"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Da'if in this form",
+     "norm": "weak",
+     "ref": {
+      "book": 117359,
+      "pid": 542
+     },
+     "quote": "ضعيف بهذا السياق، أبو جناب -وهو يحيى بن أبي حية الكلبي"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Only the added question and answer is weak. The rest of the hadith is sound (SAL-N255). The dataset prints \"al-Albani: Sahih\" for Abu Dawud 551, but in his own books he says the hadith is sound without this addition."
+  },
+  "SAL-N257": {
+   "title": "One who hears the call and does not come disobeys Allah and His Messenger",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched in Arabic for hearing the call, not answering, and disobeying Allah and His Messenger. The nearest reports say something else: Abu Hurayrah said it of a man who left the mosque after the adhan (Sahih Muslim 655), and Ibn 'Abbas said that one who does not answer has left the sunnah of Muhammad (al-Albani: sahih, book 171 page id 301). The wording \"has disobeyed Allah and His Messenger\" is about refusing an invitation to a meal."
+  },
+  "SAL-N258": {
+   "title": "\"He did not want good, and no good was wanted for him\"",
+   "source": {
+    "book": 9944,
+    "pid": 3847,
+    "ar": "مَنْ سَمِعَ الْمُنَادِيَ فَلَمْ يُجِبْ لَمْ يُرِدْ خَيْرًا، أَوْ لَمْ يُرَدْ بِهِ",
+    "en": "Whoever hears the caller and does not answer did not want good, or no good was wanted for him.",
+    "cite": "Ibn Abi Shaybah, al-Musannaf 3466 ('A'ishah)"
+   },
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Broken chain",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 4016
+     },
+     "quote": "منقطع؛ عدي لم يسمع عائشة"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The book credits this to Ibn 'Abbas. It was found only from 'A'ishah, and the chain to her is broken."
+  },
+  "SAL-N259": {
+   "title": "Better for the ear to be filled with molten lead (saying of Abu Hurayrah)",
+   "source": {
+    "book": 9944,
+    "pid": 3846,
+    "ar": "لَأَنْ يَمْتَلِئَ أُذُنُ ابْنِ آدَمَ رَصَاصًا مُذَابًا، خَيْرٌ لَهُ مِنْ أَنْ يَسْمَعَ الْمُنَادِيَ ثُمَّ لَا يُجِيبُهُ",
+    "en": "That the ear of the son of Adam should be filled with molten lead is better for him than to hear the caller and then not answer him.",
+    "cite": "Ibn Abi Shaybah, al-Musannaf 3465 (3502 in al-Shathri's edition)"
+   },
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 4015
+     },
+     "quote": "(^٤) صحيح."
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The source compares the two: molten lead in the ear would be better for him than hearing the call and not answering. The book gives this as something to be done to such a person.",
+   "note": "Sound as a saying of Abu Hurayrah, but the book does not give what he said. It turns \"this would be better for him than hearing the call and not answering\" into something better to be done to such a person. The sentence is therefore removed."
+  },
+  "SAL-N260": {
+   "title": "Hearing the call and not answering is roughness, disbelief and hypocrisy (Mu'adh b. Anas)",
+   "source": {
+    "book": 25794,
+    "pid": 11934,
+    "ar": "الْجَفَاءُ كُلُّ الْجَفَاءِ، وَالْكُفْرُ وَالنِّفَاقُ مَنْ سَمِعَ مُنَادِيَ اللهِ يُنَادِي بِالصَّلَاةِ يَدْعُو إِلَى الْفَلَاحِ وَلَا يُجِيبُهُ",
+    "en": "It is utter roughness, disbelief and hypocrisy: the one who hears Allah's caller calling to the prayer, summoning to success, and does not answer him.",
+    "cite": "Musnad Ahmad 15627"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 125
+     },
+     "quote": "٢٣٣ - (٤) [ضعيف] وعن معاذ بنِ أنسٍ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Chain da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 11934
+     },
+     "quote": "٤) إسناده ضعيف كسابقه"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N261": {
+   "title": "Enough wretchedness for a believer: to hear the call and not answer (Mu'adh b. Anas)",
+   "source": {
+    "book": 61,
+    "pid": 372,
+    "ar": "حَسْبُ الْمُؤْمِنِ مِنَ الشَّقَاءِ وَالْخَيْبَةِ أَنْ يَسْمَعَ الْمُؤَذِّنَ يُثَوِّبُ بِالصَّلَاةِ فَلَا يُجِيبُهُ",
+    "en": "It is wretchedness and loss enough for a believer that he hears the muezzin calling to the prayer and does not answer him.",
+    "cite": "al-Tabarani, al-Kabir, quoted in Majma' al-Zawa'id 2160"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 126
+     },
+     "quote": "ضعيف] وفي رواية للطبراني"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 6457
+     },
+     "quote": "ضعيف) انظر حديث رقم: ٢٧١١ في ضعيف الجامع"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N262": {
+   "title": "'Umar misses Sulayman b. Abi Hathmah at Fajr",
+   "source": {
+    "coll": "malik",
+    "num": "293"
+   },
+   "gradings": [
+    {
+     "who": "Salim al-Hilali",
+     "grade": "Sahih, a statement of 'Umar",
+     "norm": "sahih",
+     "ref": {
+      "coll": "malik",
+      "num": "293"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih, a statement of 'Umar",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 296
+     },
+     "quote": "صحيح موقوف] وعن أبي بكر بن سليمان بن أبي حَثْمة"
+    },
+    {
+     "who": "'Abd al-Qadir al-Arna'ut",
+     "grade": "Chain sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25800,
+      "pid": 7302
+     },
+     "quote": "وإسناده صحيح"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Broken chain (Ibn Abi Shaybah's, from another narrator)",
+     "norm": "supporting",
+     "ref": {
+      "book": 333,
+      "pid": 3891
+     },
+     "quote": "منقطع؛ يحيي لا يروي عن عمر"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the source 'Umar passed Sulayman's mother, al-Shifa', on his way to the market, because the house lay between the market and the mosque. The book says he went to the house.",
+   "note": "Al-Shathri's remark is about a different chain, in which Yahya b. 'Abd al-Rahman reports from 'Umar. The one cited is Malik's."
+  },
+  "SAL-N263": {
+   "title": "The Prophet thought of burning the houses of those who stay away from prayer",
+   "source": {
+    "coll": "abudawud",
+    "num": "549"
+   },
+   "also": [
+    "Sahih Muslim 651",
+    "Sahih al-Bukhari 644 and 657",
+    "Jami' al-Tirmidhi 217"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "549"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 298
+     },
+     "quote": "٤٢٨ - (٣) [صحيح] وعن أبي هريرة"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih, as in Sahih Muslim",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "549"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih hadith; this chain has an unknown narrator who is supported by another",
+     "norm": "sahih",
+     "ref": {
+      "book": 117359,
+      "pid": 541
+     },
+     "quote": "حديث صحيح، وهذا إسناد ضعيف لجهالة يزيد بن يزيد"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says \"bundles of firewood\", not \"a huge amount\", and \"then go to people who pray in their houses, with nothing wrong with them, and burn the houses over them\". Al-Bukhari and Muslim have the same threat against those who do not come to the prayer, without the words about an excuse. That a real excuse is accepted is established by SAL-N255.",
+   "note": "Al-Albani wrote in his long edition of Abu Dawud (book 25881 page id 948) that the words \"with nothing wrong with them\" are not established in this hadith, though their meaning is sound, and that the correct wording is \"who hear the call\". He also calls this wording weak in Da'if al-Jami' 4706. In Sahih al-Targhib he graded the hadith sahih with these words."
+  },
+  "SAL-N264": {
+   "title": "Three people who do not hold the prayer together are overcome by the devil",
+   "source": {
+    "coll": "abudawud",
+    "num": "547"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "547"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "547"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Chain sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "547"
+     }
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 904
+     },
+     "quote": "٩٠٠ - صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "SAL-N265": {
+   "title": "\"The devil is the wolf of mankind\"",
+   "source": {
+    "book": 25794,
+    "pid": 18207,
+    "ar": "إِنَّ الشَّيْطَانَ ذِئْبُ الْإِنْسَانِ كَذِئْبِ الْغَنَمِ يَأْخُذُ الشَّاةَ الْقَاصِيَةَ",
+    "en": "The devil is the wolf of man, like the wolf of the flock, which takes the sheep that strays far off ...",
+    "cite": "Musnad Ahmad 22029 (Mu'adh b. Jabal)"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 18207
+     },
+     "quote": "حسن لغيره، وهذا سند رجاله ثقات"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 1478
+     },
+     "quote": "إن الشيطان ذئب الإنسان كذئب الغنم يأخذ الشاة القاصية والناحية فإياكم والشعاب وعليكم بالجماعة والعامة والمسجد\n(حم) عن معاذ.\n_________\n(ضعيف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if (this clause, as Razin adds it to the hadith of Abu al-Darda')",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 125
+     },
+     "quote": "٢٣١ - (٢) [ضعيف] وزاد رَزين"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The first half of the book's sentence, that the wolf eats the lone sheep, is sound (SAL-N264). The clause calling the devil the wolf of people is disputed. Both are in one sentence, and the text is never reworded, so the whole sentence goes."
+  },
+  "SAL-N266": {
+   "title": "Prayer in open land reaches fifty prayers",
+   "source": {
+    "coll": "abudawud",
+    "num": "560"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "560"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Chain sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "560"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Strong chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 117359,
+      "pid": 549
+     },
+     "quote": "إسناده قوي، هلال بن ميمون"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "On the conditions of al-Bukhari and Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 748
+     },
+     "quote": "٧٥٣ - على شرطهما"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Chain sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 12520,
+      "pid": 1018
+     },
+     "quote": "إسناده صحيح"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 333,
+      "pid": 9775
+     },
+     "quote": "حسن؛ هلال بن ميمون صدوق"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source adds the condition that he completes the bowing and prostration. It says \"when he prays it in open land\", which Ibn Hajar understood to mean in congregation.",
+   "note": "The editors of the Risala edition of al-Mustadrak (book 1424 page id 749) call the part about fifty prayers irregular, because only Hilal b. Maymun reports it. They are not among the recognised graders used here, and al-Arna'ut himself calls the chain strong in Abu Dawud and in Ibn Hibban."
+  },
+  "SAL-N267": {
+   "title": "The shepherd who gives the adhan and prays on a mountain is forgiven",
+   "source": {
+    "coll": "abudawud",
+    "num": "1203"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1203"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1203"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Chain sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1203"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The source says at the top of a mountain crag, not at the foot of a hill, and \"(or in the fields)\" is the book's addition. The source says \"your Lord is pleased with ...\" and \"Look (plural) at this servant of Mine\". It does not name the angels or say \"proudly\"; that is the book's explanation."
+  },
+  "SAL-N268": {
+   "title": "One who fasts and prays all night but does not attend the congregation is in the Fire (Ibn 'Abbas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "218"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Chain da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "218"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "218"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Da'if, because of Layth",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 4025
+     },
+     "quote": "ضعيف؛ لحال ليث"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAL-N269": {
+   "title": "Three are cursed: the disliked imam, the wife whose husband is angry, and one who does not answer the adhan",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "358"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Not authentic",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "358"
+     },
+     "quote": "حَدِيثُ أَنَسٍ لاَ يَصِحُّ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Chain da'if jiddan (very weak)",
+     "norm": "very_weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "358"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Chain da'if jiddan (very weak)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 1363,
+      "pid": 604
+     },
+     "quote": "إسناده ضعيف جدًا، محمد بن القاسم"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "Al-Tirmidhi says it is known only as a mursal report of al-Hasan. Its narrator Muhammad b. al-Qasim was accused of lying."
+  }
+ },
+ "blocks": {
+  "SAL-0189": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0190": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N201"
+    ]
+   }
+  ],
+  "SAL-0191": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N201",
+     "SAL-N202"
+    ]
+   }
+  ],
+  "SAL-0192": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N201",
+     "SAL-N202"
+    ]
+   }
+  ],
+  "SAL-0193": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N201",
+     "SAL-N202"
+    ]
+   }
+  ],
+  "SAL-0194": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0195": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N203"
+    ]
+   }
+  ],
+  "SAL-0196": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N203"
+    ]
+   }
+  ],
+  "SAL-0197": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N203"
+    ]
+   }
+  ],
+  "SAL-0198": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N203"
+    ]
+   }
+  ],
+  "SAL-0199": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N203"
+    ]
+   }
+  ],
+  "SAL-0200": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N203"
+    ]
+   }
+  ],
+  "SAL-0201": [
+   {
+    "s": "1-9",
+    "role": "narration",
+    "needs": [
+     "SAL-N204",
+     "SAL-N205"
+    ]
+   },
+   {
+    "s": "10-11",
+    "role": "narration",
+    "needs": [
+     "SAL-N206"
+    ]
+   }
+  ],
+  "SAL-0202": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N207"
+    ]
+   }
+  ],
+  "SAL-0203": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "SAL-N208"
+    ]
+   },
+   {
+    "s": "3-5",
+    "role": "narration",
+    "needs": [
+     "SAL-N209"
+    ]
+   }
+  ],
+  "SAL-0204": [
+   {
+    "s": "1-7",
+    "drop": "unsourced",
+    "why": "A story about a man meeting Satan, introduced only by \"it is said\". No source was found."
+   },
+   {
+    "s": "8",
+    "role": "narration",
+    "needs": [
+     "SAL-N210"
+    ]
+   }
+  ],
+  "SAL-0205": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N211"
+    ]
+   }
+  ],
+  "SAL-0206": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N212",
+     "SAL-N243"
+    ]
+   }
+  ],
+  "SAL-0207": [
+   {
+    "s": "1-2",
+    "drop": "unsourced",
+    "why": "States as fact that earthquakes, storms and punishment come to places that neglect prayer. No authentic text was found for this."
+   },
+   {
+    "s": "3-4",
+    "role": "commentary",
+    "needs": [
+     "SAL-N213"
+    ]
+   },
+   {
+    "s": "5-6",
+    "role": "narration",
+    "needs": [
+     "SAL-N213"
+    ]
+   },
+   {
+    "s": "7",
+    "role": "commentary",
+    "needs": [
+     "SAL-N213"
+    ]
+   }
+  ],
+  "SAL-0208": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0209": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "SAL-N214"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAL-N215"
+    ]
+   },
+   {
+    "s": "4-8",
+    "role": "narration",
+    "needs": [
+     "SAL-N216"
+    ]
+   },
+   {
+    "s": "9",
+    "role": "narration",
+    "needs": [
+     "SAL-N217"
+    ]
+   }
+  ],
+  "SAL-0210": [
+   {
+    "s": "1-3",
+    "role": "narration",
+    "needs": [
+     "SAL-N218"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAL-N218",
+     "SAL-N219"
+    ]
+   },
+   {
+    "s": "5-9",
+    "role": "narration",
+    "needs": [
+     "SAL-N219"
+    ]
+   },
+   {
+    "s": "10-11",
+    "drop": "depends_on_removed",
+    "why": "Comments on the punishments that were removed just before it."
+   }
+  ],
+  "SAL-0211": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A story of a burning grave with no chain. The closing prayer refers to the story."
+   }
+  ],
+  "SAL-0212": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0213": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N220"
+    ]
+   },
+   {
+    "s": "2-4",
+    "role": "narration",
+    "needs": [
+     "SAL-N221"
+    ]
+   }
+  ],
+  "SAL-0214": [
+   {
+    "s": "1-3",
+    "role": "narration",
+    "needs": [
+     "SAL-N222"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "commentary",
+    "needs": [
+     "SAL-N222"
+    ]
+   },
+   {
+    "s": "5-6",
+    "role": "narration",
+    "needs": [
+     "SAL-N223",
+     "SAL-N224"
+    ]
+   }
+  ],
+  "SAL-0215": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N225"
+    ]
+   }
+  ],
+  "SAL-0216": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0217": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0218": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0219": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N226"
+    ]
+   }
+  ],
+  "SAL-0220": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N226"
+    ]
+   }
+  ],
+  "SAL-0221": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N227"
+    ]
+   }
+  ],
+  "SAL-0222": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0223": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N228"
+    ]
+   }
+  ],
+  "SAL-0224": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N228"
+    ]
+   }
+  ],
+  "SAL-0225": [
+   {
+    "s": "1-4",
+    "role": "narration",
+    "needs": [
+     "SAL-N229"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "SAL-N230"
+    ]
+   }
+  ],
+  "SAL-0226": [
+   {
+    "s": "1-8",
+    "drop": "saint_story",
+    "why": "The story and dream of Muhammad b. Samaak, without any scholar authenticating it."
+   },
+   {
+    "s": "9",
+    "role": "narration",
+    "needs": [
+     "SAL-N231"
+    ]
+   },
+   {
+    "s": "10",
+    "drop": "factual_error",
+    "why": "Says this forgiveness is possible only in congregation. Sahih Muslim 410 also has a general wording, \"When any one of you says Amin in the prayer\", so the claim goes beyond the evidence."
+   },
+   {
+    "s": "11-13",
+    "drop": "depends_on_removed",
+    "why": "Draws the lesson of the removed story, in which a man repeated his prayer twenty-five times alone."
+   },
+   {
+    "s": "14",
+    "drop": "unsourced",
+    "why": "States a condition for the prayers of the angels without a source, and leads into the weak narration that follows."
+   },
+   {
+    "s": "15",
+    "role": "narration",
+    "needs": [
+     "SAL-N232"
+    ]
+   }
+  ],
+  "SAL-0227": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0228": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N233"
+    ]
+   }
+  ],
+  "SAL-0229": [
+   {
+    "s": "1-3",
+    "role": "narration",
+    "needs": [
+     "SAL-N233"
+    ]
+   },
+   {
+    "s": "4-5",
+    "role": "commentary",
+    "needs": [
+     "SAL-N233"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "commentary",
+    "needs": [
+     "SAL-N234"
+    ]
+   },
+   {
+    "s": "7-8",
+    "role": "narration",
+    "needs": [
+     "SAL-N234"
+    ]
+   }
+  ],
+  "SAL-0230": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N235"
+    ]
+   }
+  ],
+  "SAL-0231": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N236"
+    ]
+   }
+  ],
+  "SAL-0232": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0233": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N237"
+    ]
+   }
+  ],
+  "SAL-0234": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N237"
+    ]
+   }
+  ],
+  "SAL-0235": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0236": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N238"
+    ]
+   }
+  ],
+  "SAL-0237": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N238"
+    ]
+   }
+  ],
+  "SAL-0238": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0239": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N239"
+    ]
+   }
+  ],
+  "SAL-0240": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N240"
+    ]
+   },
+   {
+    "s": "2-5",
+    "role": "commentary",
+    "needs": [
+     "SAL-N240",
+     "SAL-N228"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "narration",
+    "needs": [
+     "SAL-N241"
+    ]
+   }
+  ],
+  "SAL-0241": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0242": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N242"
+    ]
+   }
+  ],
+  "SAL-0243": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "SAL-N242"
+    ]
+   },
+   {
+    "s": "2",
+    "drop": "unsourced",
+    "why": "The authentic hadith promises perfect light. No source was found for a light more brilliant than the sun."
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAL-N244"
+    ]
+   },
+   {
+    "s": "4-6",
+    "role": "narration",
+    "needs": [
+     "SAL-N245"
+    ]
+   }
+  ],
+  "SAL-0244": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N246"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAL-N247"
+    ]
+   }
+  ],
+  "SAL-0245": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "SAL-0246": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N248"
+    ]
+   }
+  ],
+  "SAL-0247": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N248"
+    ]
+   }
+  ],
+  "SAL-0248": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N248"
+    ]
+   }
+  ],
+  "SAL-0249": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N249"
+    ]
+   }
+  ],
+  "SAL-0250": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N249"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "SAL-N249",
+     "SAL-N228"
+    ]
+   }
+  ],
+  "SAL-0251": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N249",
+     "SAL-N228"
+    ]
+   }
+  ],
+  "SAL-0252": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "SAL-N249",
+     "SAL-N228"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAL-N250"
+    ]
+   }
+  ],
+  "SAL-0253": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N250"
+    ]
+   }
+  ],
+  "SAL-0254": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N250"
+    ]
+   }
+  ],
+  "SAL-0255": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N251"
+    ]
+   }
+  ],
+  "SAL-0256": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N251"
+    ]
+   }
+  ],
+  "SAL-0257": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N251"
+    ]
+   }
+  ],
+  "SAL-0258": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N251"
+    ]
+   }
+  ],
+  "SAL-0259": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N251"
+    ]
+   }
+  ],
+  "SAL-0260": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N252"
+    ]
+   }
+  ],
+  "SAL-0261": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N252"
+    ]
+   }
+  ],
+  "SAL-0262": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N252"
+    ]
+   }
+  ],
+  "SAL-0263": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N252"
+    ]
+   }
+  ],
+  "SAL-0264": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N252"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAL-N253"
+    ]
+   }
+  ],
+  "SAL-0265": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N253"
+    ]
+   }
+  ],
+  "SAL-0266": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N254"
+    ]
+   }
+  ],
+  "SAL-0267": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N254"
+    ]
+   }
+  ],
+  "SAL-0268": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0269": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0270": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N255"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAL-N256"
+    ]
+   }
+  ],
+  "SAL-0271": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAL-N257"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAL-N258"
+    ]
+   },
+   {
+    "s": "3",
+    "drop": "factual_error",
+    "why": "Abu Hurayrah said that molten lead in a man's own ear would be better for him than hearing the call and not answering (SAL-N259). The book turns this into something better to be done to people who miss the congregation. He did not say that, and it could mislead."
+   }
+  ],
+  "SAL-0272": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0273": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N260"
+    ]
+   }
+  ],
+  "SAL-0274": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "SAL-N260"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAL-N261"
+    ]
+   }
+  ],
+  "SAL-0275": [
+   {
+    "s": "1",
+    "drop": "unsourced",
+    "why": "That 'Umar put him in charge of the market is stated in biographies without a chain. It is not in the authentic report."
+   },
+   {
+    "s": "2-5",
+    "role": "narration",
+    "needs": [
+     "SAL-N262"
+    ]
+   }
+  ],
+  "SAL-0276": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0277": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAL-N263",
+     "SAL-N255"
+    ]
+   }
+  ],
+  "SAL-0278": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAL-N263"
+    ]
+   }
+  ],
+  "SAL-0279": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0280": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "SAL-N264"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAL-N264",
+     "SAL-N265"
+    ]
+   }
+  ],
+  "SAL-0281": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "SAL-N264"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "SAL-N240"
+    ]
+   },
+   {
+    "s": "3-4",
+    "role": "commentary"
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "SAL-N266"
+    ]
+   },
+   {
+    "s": "6-9",
+    "role": "narration",
+    "needs": [
+     "SAL-N267"
+    ]
+   }
+  ],
+  "SAL-0282": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0283": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "SAL-N268"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "SAL-N268"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAL-N269"
+    ]
+   }
+  ],
+  "SAL-0284": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0285": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "SAL-0286": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0287": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0288": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A story about a later pious person. No recognised scholar has authenticated the report."
+   }
+  ],
+  "SAL-0289": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0290": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A story about a later pious person. No recognised scholar has authenticated the report."
+   }
+  ],
+  "SAL-0291": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0292": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A story about a later pious person. No recognised scholar has authenticated the report."
+   }
+  ],
+  "SAL-0293": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAL-0294": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A story about a later pious person. No recognised scholar has authenticated the report."
+   }
+  ],
+  "SAL-0295": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A story about a later pious person. No recognised scholar has authenticated the report."
+   }
+  ],
+  "SAL-0296": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A story about a later pious person. No recognised scholar has authenticated the report."
+   }
+  ]
+ }
+}
