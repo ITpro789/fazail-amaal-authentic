@@ -1,0 +1,258 @@
+{
+ "batch": "SAH6",
+ "narrations": {
+  "SAH-N601": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim, dataset number 2730 (sunnah.com 1159b), read in full; daily fasting, the whole Qur'an every night, the rights of wife, visitors and body, and a month, twenty, ten, seven days are all there."
+  },
+  "SAH-N602": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1153 read; weak eyes and weak body, rights of the self and the family."
+  },
+  "SAH-N603": {
+   "result": "corrected",
+   "checked": "Sahih al-Bukhari 1978 read ('I am able to do more than that', repeated until 'in three days'), and 5052 and 5054 for the other periods.",
+   "change": "It no longer carries the sentence 'while I am still young' (see SAH-N650), so the fidelity is now 'minor' and the note is shorter."
+  },
+  "SAH-N604": {
+   "result": "corrected",
+   "checked": "Sunan al-Darimi 513 with Husayn Salim Asad's note (21795 page id 562), Ibn Sa'd 2/373 and al-Arna'ut in the Siyar (10906 page id 2698) opened; searched the library for another graded report of the name al-Sadiqah and found none.",
+   "change": "Verdict unchanged. The source is now al-Darimi 513, the text that Husayn Salim Asad actually graded; Ibn Sa'd moved to 'also'."
+  },
+  "SAH-N605": {
+   "result": "confirmed",
+   "checked": "Sunan Abi Dawud 3646, Musnad Ahmad 6510 (25794 page id 5296) and al-Shathri (333 page id 32196) opened; the four gradings are about this text."
+  },
+  "SAH-N606": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 113 read."
+  },
+  "SAH-N607": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3810 read; SAH-N339 in SAH3.final.json uses the same hadith."
+  },
+  "SAH-N608": {
+   "result": "confirmed",
+   "checked": "Sunan al-Darimi with Husayn Salim Asad's note (21795 page id 4105) read; the note about al-Tirmidhi 3791 agrees with SAH-N336 in SAH3.final.json."
+  },
+  "SAH-N609": {
+   "result": "confirmed",
+   "checked": "al-Isabah (9767 page id 1183) read: Ibn Hajar quotes the list of the six with a grade for the chain."
+  },
+  "SAH-N610": {
+   "result": "confirmed",
+   "checked": "al-Tabarani (1733 page id 5738) and al-Haythami's grade (61 page id 2988) read."
+  },
+  "SAH-N611": {
+   "result": "confirmed",
+   "checked": "al-Mustadrak (2266 page id 6244) read; searched the Sirah works and the library for a grade. The same decision as SAH-N541 in SAH5.json."
+  },
+  "SAH-N612": {
+   "result": "corrected",
+   "checked": "The Siyar (10906 page ids 2408-2409) and Musnad Ahmad 21618 (25794 page id 17820) read side by side.",
+   "change": "Musnad Ahmad 21618 does not have the number seventeen but 'more than ten surahs'; the first agent cited it as if it did. Citation and fidelity note corrected; verdict unchanged."
+  },
+  "SAH-N613": {
+   "result": "confirmed",
+   "checked": "Sunan Abi Dawud 3645 read with its gradings."
+  },
+  "SAH-N614": {
+   "result": "corrected",
+   "checked": "Sahih Ibn Hibban 7136 (641 page id 14360), Musnad Ahmad 21587 (25794 page id 17794), al-Dhahabi (2266 page id 6248) and al-Arna'ut on Abu Dawud (117359 page id 3070) read; al-Dhahabi's doubt is answered there.",
+   "change": "Verdict unchanged; added to the note that this and the 'fifteen days' report may be one event."
+  },
+  "SAH-N615": {
+   "result": "corrected",
+   "checked": "al-Tabari with al-Barzanji's note (145435 page id 2544), al-Isabah (9767 page id 751), Ibn Kathir as quoted in 25794 page ids 1248-1249, Ibn al-Athir (25800 page id 10419) and the Siyar (10906 page id 2854) read.",
+   "change": "weak -> disputed: Ibn Kathir calls this date the correct one and Ibn al-Athir the most correct. It still goes, because al-Barzanji called the passage weak."
+  },
+  "SAH-N616": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 1724-1725 (25794 page ids 1254-1255), Sahih Ibn Hibban in 641 (page id 2022) and al-Shathri (333 page id 12500) read; the five prayers and the date are both in this report."
+  },
+  "SAH-N617": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1491 read."
+  },
+  "SAH-N618": {
+   "result": "overturned",
+   "checked": "Read Ibn Khuzaymah in his own book (1446 page ids 1744-1746), Ibn Hibban's words in full in al-Badr al-Munir (5922 page ids 1780-1781), Ibn Hajar (21601 page ids 432-433), al-Albani's answer (22592 page ids 495-498), al-Tabarani 2707 (1733 page id 3230) and al-Du'a' 744 (13016 page id 783), al-Bayhaqi (7861 page id 3568), al-Arna'ut, al-Nawawi, al-Shathri and Husayn Salim Asad.",
+   "change": "disputed -> sahih. The critics reject the words 'in the Witr' because Shu'bah lacks them, and weigh only the route of Abu Ishaq and his sons. The source is now al-Tabarani 2707, where Shu'bah has the words, a route they did not weigh and al-Albani calls sahih. Al-Bayhaqi, al-Nawawi and al-Shathri added as graders; the critics are kept as 'supporting' and explained in the note."
+  },
+  "SAH-N619": {
+   "result": "corrected",
+   "checked": "Musnad Ahmad 1727 (25794 page id 1256), 641 page id 2022, 1446 page id 1745 and 12520 page ids 6776, 6779 and 6782 read.",
+   "change": "Only the note changed, because SAH-N618 is now accepted."
+  },
+  "SAH-N620": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah 5059 (12762 page id 6931, also 4433) and Da'if al-Targhib (179 page id 131) read; nothing in 7351 or 882, and no acceptance found."
+  },
+  "SAH-N621": {
+   "result": "confirmed",
+   "checked": "al-Hilyah (10495 page id 419), al-Mustadrak (2266 page id 5086; 1424 page ids 3872-3873), al-Bayhaqi (7861 page id 10000), the Siyar (10906 page ids 2868, 2875) and al-Bidayah (8376 page id 2869) opened: no grade in any of them."
+  },
+  "SAH-N622": {
+   "result": "confirmed",
+   "checked": "al-Bidayah (8376 page ids 862-863), al-Isabah (9767 page id 4299) and 123671 (page ids 418-420) opened: no grade. A web search gave none either."
+  },
+  "SAH-N623": {
+   "result": "corrected",
+   "checked": "Ibn Sa'd (9351 page id 1152), al-Albani (592 page id 186), al-Dhahabi (2266 page id 4767) and al-Barzanji (145435 page id 430) read.",
+   "change": "Added al-Barzanji's grading; verdict unchanged."
+  },
+  "SAH-N624": {
+   "result": "confirmed",
+   "checked": "al-Haythami (61 page id 2706) and al-Albani's quotation of it (592 page id 191) read."
+  },
+  "SAH-N625": {
+   "result": "confirmed",
+   "checked": "al-Shama'il 382 with its gradings, 700 page id 485 and al-Arna'ut (25794 page id 182) read; Sunan Ibn Majah 1234 has the same chain and is graded sahih as well."
+  },
+  "SAH-N626": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad (25794 page id 10052) read; al-Shathri's 'very weak' (333 page id 45421) is about the route of 'Abd al-'Aziz b. Aban and he refers to al-Bukhari himself."
+  },
+  "SAH-N627": {
+   "result": "corrected",
+   "checked": "Sahih al-Bukhari 3667 and 1241, Musnad Ahmad 25841 (25794 page ids 21722-21723) and Sunan al-Nasa'i 1839 read.",
+   "change": "The first agent left the forehead resting on a disputed report of al-Nasa'i. It is in Musnad Ahmad 25841 with a chain al-Arna'ut calls hasan; note and 'also' corrected."
+  },
+  "SAH-N628": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1241 read; the note about 'Umar sitting down is right."
+  },
+  "SAH-N629": {
+   "result": "confirmed",
+   "checked": "al-'Iraqi's note (21550 page id 4541) read, and the same in 38171 page id 2501; no acceptance found."
+  },
+  "SAH-N630": {
+   "result": "corrected",
+   "checked": "Jami' al-Tirmidhi 1018, Husayn Salim Asad (12520 page ids 23, 41), al-Shathri (333 page id 45403), al-Arna'ut (1363 page id 1179; 25794 page id 182; 98138 page ids 1120-1121), al-Albani (21659), Ibrahim al-'Ali (13606 page id 579) and Ibn Sa'd (9351 page ids 789-790) read.",
+   "change": "Verdict unchanged. The note now says which route each critic faulted, and why the sound report of Salim b. 'Ubayd cannot carry the book's sentence."
+  },
+  "SAH-N631": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3092, 3093 and 6725 read."
+  },
+  "SAH-N632": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah 6652 (12762 page id 10325), Da'if al-Targhib (179 page id 662) and Musnad Ahmad 21 with al-Arna'ut's note (25794 page id 177) read; al-Dhahabi rejects al-Hakim's version too."
+  },
+  "SAH-N633": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3500 and 3501 read."
+  },
+  "SAH-N634": {
+   "result": "corrected",
+   "checked": "al-Albani (23659 page id 256; 641 page id 14054), al-Haythami (61 page id 1763) and 1424 page id 4182 read; nothing in 7351 or 882.",
+   "change": "al-Albani's verdict at 641 page id 14054 is 'very weak', not merely a remark on the narrator; grade and quotation corrected."
+  },
+  "SAH-N635": {
+   "result": "corrected",
+   "checked": "al-Dhahabi (10906 page id 552; quoted in 1424 page id 4978), al-Haythami (61 page id 2599) and Ibn al-Mulaqqin (5922 page id 227) read; nothing in 7351 or 882.",
+   "change": "Verdict unchanged; al-Haythami's and Ibn al-Mulaqqin's remarks added."
+  },
+  "SAH-N636": {
+   "result": "corrected",
+   "checked": "Searched 13606, 145435, 592, 23659, 123671 (page ids 404-406), 9767 (page ids 690, 1186-1187), 1424 (page ids 4010-4013), 10906 (page ids 1650-1652) and the web; read Jami' al-Tirmidhi 3815 with its gradings in 1363 page id 3402 and 2266 page id 5275.",
+   "change": "Verdict unchanged; the note now gives the gradings of al-Tirmidhi 3815 and says why no sentence can be restored from it."
+  },
+  "SAH-N637": {
+   "result": "corrected",
+   "checked": "al-Tabari with al-Barzanji's note (145435 page id 2535), 13606 page id 210 and Sahih al-Bukhari 2805 read.",
+   "change": "Verdict unchanged; the note now says that the core of SAH-0684 sentence 1 is sound."
+  },
+  "SAH-N638": {
+   "result": "corrected",
+   "checked": "Every sentence of SAH-0685 to SAH-0690 compared with 23833 page ids 831-832, 145435 page id 539, 13606 page id 216 and 2266 page id 5225; 25800 page id 6297 and 1424 page ids 3974-3975 read.",
+   "change": "Verdict unchanged. The note said only that the Risalah editors call the chain very weak; they also call the report hasan through its supports. The remarks on the other routes are now mentioned."
+  },
+  "SAH-N639": {
+   "result": "confirmed",
+   "checked": "Searched the Arabic wording in the whole library in several forms and on the web; nothing with a chain or a grade."
+  },
+  "SAH-N640": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 15 read."
+  },
+  "SAH-N641": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 14 read; 'all the people' is indeed only in Anas's report."
+  },
+  "SAH-N642": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 16 read."
+  },
+  "SAH-N643": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 6632 read."
+  },
+  "SAH-N644": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 6171 read."
+  },
+  "SAH-N645": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3688 read."
+  },
+  "SAH-N646": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 6169 read."
+  },
+  "SAH-N647": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 6170 read."
+  },
+  "SAH-N648": {
+   "result": "confirmed",
+   "checked": "Jami' al-Tirmidhi 2387 read with its gradings (al-Tirmidhi hasan sahih, al-Albani hasan, Zubair Ali Zai sahih)."
+  },
+  "SAH-N649": {
+   "result": "confirmed",
+   "checked": "Sunan Abi Dawud 5126 read with its gradings (al-Albani, al-Arna'ut and Zubair Ali Zai all accept it)."
+  },
+  "SAH-N650": {
+   "result": "added",
+   "checked": "Sunan Ibn Majah 1346, Sahih Ibn Hibban 753 in 641 (page id 1649) and Musnad Ahmad 6873 with al-Arna'ut's footnote (25794 page id 5350) read; al-Bukhari 1978, 5052 and 5054 compared.",
+   "change": "New: 'Let me make full use of my strength while I am still young' is a sentence of its own and translates only this report, which Zubair Ali Zai graded weak. Verdict: disputed."
+  }
+ },
+ "blocks": [
+  {
+   "id": "SAH-0604",
+   "change": "Sentence 4 now needs SAH-N650 (disputed) instead of SAH-N603, so it goes.",
+   "why": "The wording 'let me make full use of my strength while I am still young' is not in al-Bukhari or Muslim. It is a whole sentence, not a detail inside one, and Zubair Ali Zai graded its report weak."
+  },
+  {
+   "id": "SAH-0609",
+   "change": "Sentence 2 also needs SAH-N609 and has a note for the reader.",
+   "why": "'Necessary actions' mistranslates fara'id (inheritance). The sentence stays, because Masruq praised Zayd's judgement in exactly such a question, but the reader must be told what is meant."
+  },
+  {
+   "id": "SAH-0618",
+   "change": "The sentence stays (SAH-N618 is now accepted) and has a note.",
+   "why": "The objection to the words 'in my Witr' does not reach the route that is now cited."
+  },
+  {
+   "id": "SAH-0619",
+   "change": "Removed the note that the sentence about Witr had been cut.",
+   "why": "That sentence is now kept."
+  },
+  {
+   "id": "SAH-0686",
+   "change": "Reason for dropping sentences 5-6 corrected; sentence 7 has a note.",
+   "why": "The calling out and the weak voice do have a source, al-Waqidi, but not an accepted one."
+  },
+  {
+   "id": "SAH-0648",
+   "change": "Sentence 4 dropped (factual_error) instead of kept with a note.",
+   "why": "It is a whole sentence whose claim, 'known only to Abu Bakr', is contradicted by Sahih al-Bukhari 3094, 3500 and 3501."
+  },
+  {
+   "id": "SAH-0649",
+   "change": "Note added.",
+   "why": "'These Ahaadith' would otherwise refer to the removed sentence."
+  }
+ ]
+}
