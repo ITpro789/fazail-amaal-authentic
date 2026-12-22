@@ -1,0 +1,255 @@
+{
+ "batch": "QUR3",
+ "narrations": {
+  "QUR-N301": {
+   "result": "corrected",
+   "checked": "Sahih al-Targhib 984 (171/576), al-Arna'ut on Musnad Ahmad 6626 (25794/5089) and al-Da'ifah 12762/11236 read; searched the wording in all books for another route or a later acceptance by al-Arna'ut, none found.",
+   "change": "Note corrected: it pointed to QUR-N309, which now has a different source. Verdict unchanged (disputed)."
+  },
+  "QUR-N302": {
+   "result": "corrected",
+   "checked": "Ibn Majah 1350 with its gradings, al-'Iraqi 21550/923, al-Dhahabi 2266/888, al-Shathri 333/9748, Zubair Ali Zai's own page, Ibn al-Qattan 5923/2148, 2169 and 2505, and Ibn al-Jawzi's two books. Agrees with QUR-N102 in QUR1.",
+   "change": "Added to the note the objection of 'Abd al-Haqq and Ibn al-Qattan's answer. Accepted unchanged."
+  },
+  "QUR-N303": {
+   "result": "corrected",
+   "checked": "al-Bayhaqi 4783 (7861/5418) read in full; al-Dhahabi 10906/1299, Ibn Hajar 22804/809, al-Shathri 333/10001 and 10003, Ibn Kathir 8473/133-134; Ibn al-Jawzi's books and the 'ilal books searched, no objection.",
+   "change": "Added Ibn Kathir's grading (hasan) of Na'ilah's report, which supports the book's \"sometimes\" and \"the whole night\". Fidelity note extended."
+  },
+  "QUR-N304": {
+   "result": "confirmed",
+   "checked": "Searched four Arabic wordings for Ibn al-Zubayr reciting the Qur'an in a night. Only the chainless line in the abridged Qiyam al-Layl (12872/241); nothing in Ibn Abi Shaybah's chapter on it (333/9999-10006). No grading."
+  },
+  "QUR-N305": {
+   "result": "corrected",
+   "checked": "Ibn Abi Shaybah 8590 (9944/9545) and al-Shathri's edition 333/10002 and 10006, 'Abd al-Razzaq 84/1732, and Ibn Kathir 8473/134 read in full: the report through Hammad is inside the list that he calls sound.",
+   "change": "Fidelity note and note rewritten: the source of the \"two rak'ahs\" is explained from 'Abd al-Razzaq. Accepted unchanged."
+  },
+  "QUR-N306": {
+   "result": "confirmed",
+   "checked": "Searched for Thabit, Abu Hurayrah and Abu Hurrah. Hilyat al-Awliya' 10495/703 and Siyar 10906/3996 give Thabit's practice without a grading; 12872/241 names Abu Hurrah, not Abu Hurayrah."
+  },
+  "QUR-N307": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 1393 and its gradings, Zubair Ali Zai's own page (weak), al-Shathri 333/9994, al-'Iraqi 21550/900. Looked for another sound report that most Companions finished in a week; none. Bukhari 5054 covers only the advice."
+  },
+  "QUR-N308": {
+   "result": "confirmed",
+   "checked": "al-'Iraqi 21550/882 read; no other source for the wording in the library. Muslim 804 supports only that the Qur'an is an intercessor, not that it is above the prophets and angels."
+  },
+  "QUR-N309": {
+   "result": "corrected",
+   "checked": "al-Daraqutni, al-'Ilal 748 (9082/1418) read in full, Abu Hatim 1350/2574-2575, al-Shathri 333/36828-36830, al-Haythami, al-Albani 171/793 and 9442/2891, al-Arna'ut 1729/261; Muslim 1874 (sunnah.com 804) read in full.",
+   "change": "Source replaced. The first agent missed that al-Daraqutni rejects exactly the chain it cited (Jabir's) in favour of Ibn Mas'ud's own words. Now Sahih Muslim 804, together with QUR-N339 for the acceptance of the intercession; fidelity matches -> differs, with a note."
+  },
+  "QUR-N310": {
+   "result": "confirmed",
+   "checked": "al-Albani 179/183 (fabricated), Ibn al-Jawzi 882/249, Musnad al-Bazzar 12981/3128. No sound route for the handsome man at the grave found."
+  },
+  "QUR-N311": {
+   "result": "confirmed",
+   "checked": "Mustadrak 2028 (2266/2079), al-Albani 179/428 and 12762/7036, the al-Risalah note 1424/1718. Agrees with QUR-N105 in QUR1."
+  },
+  "QUR-N312": {
+   "result": "confirmed",
+   "checked": "al-Albani 179/427, al-Arna'ut 25794/3773, al-Tirmidhi 1986 and 2566 with Zubair Ali Zai's own pages (weak); al-Mundhiri is the only one who accepts it."
+  },
+  "QUR-N313": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 219 with its gradings, al-Albani 179/45, 179/430 and 1663/6286, al-Mundhiri's \"hasan isnad\" 179/45. Searched the wording for another route; none."
+  },
+  "QUR-N314": {
+   "result": "corrected",
+   "checked": "al-Tirmidhi 2685 read in full, al-Albani 171/141, al-Arna'ut 1363/2504, Zubair Ali Zai's own page (isnad hasan), Ibn al-Jawzi 7351/66-67 (Abu Sa'id's different text).",
+   "change": "Added to the note why Ibn al-Jawzi's rejection of a similar text does not touch this one. Accepted unchanged."
+  },
+  "QUR-N315": {
+   "result": "confirmed",
+   "checked": "Ibn al-Jawzi 7351/127, al-'Iraqi 21550/30, Ibn Majah 222 with its gradings. The route from Abu Hurayrah is weak as well; no sound route."
+  },
+  "QUR-N316": {
+   "result": "confirmed",
+   "checked": "Mustadrak 2041 (2266/2092), Sahih al-Targhib 640 (171/404), al-Sahihah 642 (9442/1184), al-Risalah 1424/1731, Abu Dawud 1398 with Zubair Ali Zai's own page. Al-Daraqutni 1940 and Abu Hatim 1350/973 are about other routes and other texts."
+  },
+  "QUR-N317": {
+   "result": "overturned",
+   "checked": "al-Daraqutni, al-'Ilal 1940 (9082/3420) read in full, al-Risalah's note 1424/968-969, al-Albani 1446/1827 and 9442/1201, al-Shathri 333/36867-36870, Abu Dawud 1398. Searched for another raised route for the five-prayers half; none.",
+   "change": "accepted -> disputed: al-Daraqutni prefers the version that stops at Ka'b over exactly the chain cited, and nothing sound from the Prophet was found for the first half. Added his grading; the sound part is named in the note."
+  },
+  "QUR-N318": {
+   "result": "confirmed",
+   "checked": "al-Albani 12762/2510 (very weak) and 1663/75, Husayn Salim Asad 12520/354, al-Tirmidhi 2906. No report from Ibn 'Abbas found."
+  },
+  "QUR-N319": {
+   "result": "confirmed",
+   "checked": "Sunan al-Darimi 3352 (21795/4614) read in full with its grading; the scan's leads are about the raised version and about Thabit's chain. Same as QUR-N131 in QUR1, which QUR1 keeps, so \"already been mentioned\" still holds."
+  },
+  "QUR-N320": {
+   "result": "confirmed",
+   "checked": "Muslim 6853 (sunnah.com 2699) and Bukhari 3614 read in full; tranquillity, mercy and the angels are all there."
+  },
+  "QUR-N321": {
+   "result": "confirmed",
+   "checked": "Musnad al-Bazzar 695 (12981/862), al-Haythami 61/39, al-Tirmidhi 2863. No grading of the text found; al-Tirmidhi's hadith speaks of remembrance, not of reading the Book."
+  },
+  "QUR-N322": {
+   "result": "confirmed",
+   "checked": "al-Albani 1663/3933, al-Bayhaqi 10660/1752, Husayn Salim Asad 21795/4686: broken chain. No sound narration that al-Fatihah cures every sickness found."
+  },
+  "QUR-N323": {
+   "result": "confirmed",
+   "checked": "Bukhari 4474 read in full against sentences 2-6 and QUR-0240; 4647 and 5006 are the other versions. The verse is quoted in the hadith itself."
+  },
+  "QUR-N324": {
+   "result": "corrected",
+   "checked": "al-Tirmidhi 2875 read in full, al-Albani 21659/13035, al-Arna'ut 25794/7388, Zubair Ali Zai's own page (isnad sahih), al-Daraqutni 9082/2804.",
+   "change": "Added al-Daraqutni's remark to the note. Accepted unchanged."
+  },
+  "QUR-N325": {
+   "result": "confirmed",
+   "checked": "Bukhari 2276, 5736 and 5737 and al-Tirmidhi 2063 read in full. The Arabic word covers a snake bite as well as a scorpion sting; the Prophet's approval is in the text."
+  },
+  "QUR-N326": {
+   "result": "corrected",
+   "checked": "Abu Dawud 3896 and 3901 read in full with Zubair Ali Zai's own pages, al-Arna'ut 1729/8984, al-Shathri 333/28793, Ibn al-Jawzi 7351/882. Searched for a report on epilepsy; none that is sound.",
+   "change": "Fidelity note rewritten and the reason for keeping \"fits\" recorded. Accepted unchanged; this is the one borderline decision of the batch."
+  },
+  "QUR-N327": {
+   "result": "corrected",
+   "checked": "Ibn Rajab 1151/415, al-Daraqutni 9082/2669, al-Tabarani 28171/5055, and a search for the four occasions and for the dust on his head.",
+   "change": "Added al-Daraqutni's statement that even the report of Abu Hurayrah is correct only as Mujahid's words. Verdict unchanged (not found)."
+  },
+  "QUR-N328": {
+   "result": "confirmed",
+   "checked": "Searched for al-Sha'bi with \"Asas al-Qur'an\" and with pain in the side or kidney; only the chainless mention in Ibn Kathir (8473/151)."
+  },
+  "QUR-N329": {
+   "result": "confirmed",
+   "checked": "Muslim 1877 (sunnah.com 806) read in full. Speaker, gate of heaven and \"any prophet\" are stated in the fidelity note."
+  },
+  "QUR-N330": {
+   "result": "confirmed",
+   "checked": "Sunan al-Darimi 3461 (21795/4743) with its grading, and 3462, a different saying of Ibn 'Abbas. No sound route for the book's text."
+  },
+  "QUR-N331": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 2887 and al-Albani 1663/1935 (fabricated). The other wording from Abu Hurayrah is fabricated as well (1663/5730)."
+  },
+  "QUR-N332": {
+   "result": "confirmed",
+   "checked": "Ibn al-Jawzi 882/107, al-Dhahabi 10906/6940, Husayn Salim Asad 21795/4738, al-'Iraqi 21550/885. No defence of the text found in these books."
+  },
+  "QUR-N333": {
+   "result": "confirmed",
+   "checked": "al-Albani 1663/5729 and 22592/818, al-Arna'ut 1729/4369, al-Shathri 333/12688 for the second half. For the first half, Ibn Kathir's \"jayyid\" of a related text (8473/3466) stands against al-Albani (641/5233) and Husayn Salim Asad (21795/4742), so it would at best be disputed."
+  },
+  "QUR-N334": {
+   "result": "confirmed",
+   "checked": "al-Albani, al-Da'ifah 6572 (12762/10118) covers the Yasin wording and the Tabarak wording; al-Haythami 61/2106."
+  },
+  "QUR-N335": {
+   "result": "confirmed",
+   "checked": "al-Albani, al-Da'ifah 6844 (12762/10754, fabricated) and al-Haythami 61/2076."
+  },
+  "QUR-N336": {
+   "result": "confirmed",
+   "checked": "Shu'ab al-Iman 10660/1807-1808: al-Bayhaqi says that it is known from Abu Qilabah's own words. No raised version with a sound chain."
+  },
+  "QUR-N337": {
+   "result": "confirmed",
+   "checked": "al-Albani, al-Da'ifah 289 (12762/509), al-Arna'ut 25794/2490, al-'Iraqi 21550/1236."
+  },
+  "QUR-N338": {
+   "result": "confirmed",
+   "checked": "al-Albani, al-Da'ifah 5668 (12762/8135) and Da'if al-Jami' 1663/3717."
+  },
+  "QUR-N339": {
+   "result": "corrected",
+   "checked": "Abu Dawud 1400, al-Tirmidhi 2891 and Ibn Majah 3786 with Zubair Ali Zai's own pages (isnad hasan), al-Arna'ut 1363/2659, Ibn Hajar 21601/408, Ibn al-Mulaqqin 5922/1708-1709. Weighed al-Bukhari's remark under the rule on answered objections.",
+   "change": "Added al-Bukhari's remark and its answer to the note. Accepted unchanged."
+  },
+  "QUR-N340": {
+   "result": "confirmed",
+   "checked": "al-Albani, al-Da'ifah 4747 (12762/6309, very weak, quoting al-Dhahabi) and al-Hakim 2266/2127."
+  },
+  "QUR-N341": {
+   "result": "confirmed",
+   "checked": "Ibn Abi Shaybah 333/36514 (Tawus's own words) read; searched for a raised report with \"between Maghrib and 'Isha\"; none."
+  },
+  "QUR-N342": {
+   "result": "confirmed",
+   "checked": "Darimi 3452 (21795/4732, Ka'b's words), al-Albani 1341/435 and 9442/1075: the addition is known only from Abu al-Zubayr or Ka'b. The unseen reward has no authentic basis."
+  },
+  "QUR-N343": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 2890, al-Albani 179/441, al-Arna'ut 1363/2659 (first note). Only the protection from the punishment of the grave is sound, by another route."
+  },
+  "QUR-N344": {
+   "result": "corrected",
+   "checked": "Zubair Ali Zai's own note read in full (his objection is to Abu al-Zubayr, so it covers the second route too), al-Albani 9442/1074, al-Arna'ut 1363/2660, al-Shathri 333/36512, Husayn Salim Asad 21795/4734, al-Daraqutni 9082/5245, Abu Hatim 1350/2556.",
+   "change": "Zubair Ali Zai is now cited from his own note, and the note gives the evidence of Abu Hatim, al-Daraqutni and al-Sakhawi. Verdict unchanged (disputed)."
+  },
+  "QUR-N345": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 2948, al-Albani 12762/2581, al-Arna'ut 1363/2708. The other version, from Zurarah, is mursal (21795/4812)."
+  },
+  "QUR-N346": {
+   "result": "confirmed",
+   "checked": "Bukhari 5033 read in full; same oath and same comparison."
+  },
+  "QUR-N347": {
+   "result": "corrected",
+   "checked": "al-Tirmidhi 2916, al-Albani 1446/2083 and 1663/3687, al-Arna'ut 117359/475, al-Daraqutni 9082/4370, Ibn al-Jawzi 7351/108.",
+   "change": "Added al-Daraqutni's rejection. Verdict unchanged (weak)."
+  },
+  "QUR-N348": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 1474 with its gradings, al-Shathri 333/36762, al-Albani 1663/5091 and 5108. No sound route found."
+  },
+  "QUR-N349": {
+   "result": "corrected",
+   "checked": "al-Albani 1663/5707 and 12762/1998, Ibn al-Jawzi 7351/109, al-Bayhaqi 10660/1905; searched for the sound hadith with the same warning.",
+   "change": "Named in the note the sound hadith on not eating by means of the Qur'an, so that it can be found again. Verdict unchanged (fabricated)."
+  },
+  "QUR-N350": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 830 read in full with Zubair Ali Zai's own page (isnad sahih), al-Albani 25881/1305, al-Arna'ut 117359/743, and the two critical remarks on other routes."
+  },
+  "QUR-N351": {
+   "result": "corrected",
+   "checked": "Ibn Majah 2158 with its gradings and Zubair Ali Zai's own page (weak, broken), al-Albani 22592/1811, Ibn al-Jawzi 7351/73. Considered whether 'Ubadah's hadith can carry it: a different man's story, so no.",
+   "change": "Note now says why the hadith of 'Ubadah does not authenticate this story. Verdict unchanged (disputed)."
+  },
+  "QUR-N352": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 3417 with Zubair Ali Zai's own page (hasan), al-Dhahabi 2266/5958, al-Bayhaqi 7861/13465, Abu Hatim 1350/2618. Sound, but \"A similar incident\" cannot be understood without the removed story of Ubayy, so the sentence stays out."
+  },
+  "QUR-N353": {
+   "result": "corrected",
+   "checked": "Abu Dawud 3416 and Ibn Majah 2157 with Zubair Ali Zai's own pages, al-Arna'ut 98138/1510, Ibn al-Jawzi 7351/73, al-Shathri 333/25205, Ibn 'Abd al-Barr at 1350/2618.",
+   "change": "Added Ibn 'Abd al-Barr's criticism to the note. Verdict unchanged (disputed)."
+  }
+ },
+ "blocks": [
+  {
+   "id": "QUR-0209",
+   "change": "Now needs QUR-N339 as well as QUR-N309.",
+   "why": "Sahih Muslim 804 gives the intercession of the Qur'an, and the hadith of Surah al-Mulk gives its acceptance."
+  },
+  {
+   "id": "QUR-0213",
+   "change": "The heading no longer depends on QUR-N311.",
+   "why": "All other batches keep a \"Hadith No\" heading while something below it survives (here Fudayl's advice, QUR-0216), and the build labels it as a removed hadith. The first agent treated this one heading differently from headings 33, 34 and 37."
+  },
+  {
+   "id": "QUR-0219",
+   "change": "Kept: it no longer depends on QUR-N312.",
+   "why": "The four sentences are general advice about the Day of Resurrection and about people who call the recitation useless. They do not quote, explain or refer to the removed hadith, promise no particular reward and make sense alone, so by the rulebook they stay."
+  },
+  {
+   "id": "QUR-0227",
+   "change": "Removed, because QUR-N317 is now disputed. Heading QUR-0226 is left with nothing under it.",
+   "why": "See QUR-N317."
+  }
+ ]
+}

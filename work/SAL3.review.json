@@ -1,0 +1,260 @@
+{
+ "batch": "SAL3",
+ "narrations": {
+  "SAL-N301": {
+   "result": "confirmed",
+   "checked": "al-Arna'ut (25794/15378), al-Albani (641/3890, 171/349), Husayn Salim Asad (hasan 12520/1684, jayyid 12520/6646; he calls two broken chains weak at 1697 and 1718). Zubair Ali Zai's remark on Abu Dawud 796 is about Ibn 'Ajlan's chain only. Nothing in 7351 or 882. One grading added."
+  },
+  "SAL-N302": {
+   "result": "confirmed",
+   "checked": "al-Arna'ut (25794/11824) and al-Albani (171/349) read; 7351 and 882 searched. No dissent."
+  },
+  "SAL-N303": {
+   "result": "confirmed",
+   "checked": "al-Haythami (61/466), al-Albani (171/351, 21659/4334) read. No dissent."
+  },
+  "SAL-N304": {
+   "result": "confirmed",
+   "checked": "al-Albani (179/120), al-'Iraqi (21550/398) and al-Haythami (61/297) read on their pages. The wording searched in the library: no other route from Anas."
+  },
+  "SAL-N305": {
+   "result": "confirmed",
+   "checked": "al-Albani (21659/1314) and al-'Iraqi (21550/398) read on their pages; al-Haythami (61/452) reports that several scholars weakened a narrator, al-Ahwas b. Hakim. The wording searched: all versions go back to 'Ubadah."
+  },
+  "SAL-N306": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 1690, al-Arna'ut in Musnad Ahmad (25794/7615), Husayn Salim Asad (12520/6577). Abu Hatim's 'munkar' (1350/866 and 1309) is about Ibn 'Umar's route. al-Nasa'i also has it as Abu Hurayrah's own words (16953/32177). One grading added."
+  },
+  "SAL-N307": {
+   "result": "corrected",
+   "checked": "Abu Dawud 425 and 1420 with their gradings, al-Shathri (333/8005, 333/44642), the 'A'ishah version (28171/4261) and al-Albani on it (12762/7216).",
+   "change": "Note only: explains that al-Shathri's 'unknown' is about the chain of al-Mukhdaji and not the one cited. Verdict unchanged."
+  },
+  "SAL-N308": {
+   "result": "confirmed",
+   "checked": "al-Mundhiri (179/120) against al-Albani (12762/1976-1977). Ka'b b. 'Ujrah's report (21795/1457, 171/284, 25794/14630) read: it is sound but has neither the oath nor the question asked three times, so the sentence cannot rest on it."
+  },
+  "SAL-N309": {
+   "result": "corrected",
+   "checked": "Tirmidhi 413, Nasa'i 466-467, Abu Dawud 864, 1363/660, al-Shathri (333/44191, 44233, 44084, 37283), Ibn Abi Hatim's 'Ilal 426 and al-Daraqutni 1551 (they discuss only which chain is right).",
+   "change": "The fidelity note said 'to the angels' is the book's explanation. It is in Sunan Abi Dawud 864. Reference added. Verdict unchanged."
+  },
+  "SAL-N310": {
+   "result": "corrected",
+   "checked": "al-Albani (179/116, 1663/2135, 12762/4513, 21659/4945) and Husayn Salim Asad (12520/4150).",
+   "change": "The note said no grading was found for Ibn 'Umar's version. al-Albani graded it da'if (Da'if al-Jami' 2136, al-Da'ifah 3344). Grading added. Still weak."
+  },
+  "SAL-N311": {
+   "result": "confirmed",
+   "checked": "Muslim 6850 (2697b) read in Arabic; al-Silsilah al-Sahihah 3030 (9442/4875) for 'the first thing'."
+  },
+  "SAL-N312": {
+   "result": "confirmed",
+   "checked": "al-Albani (171/271, 9442/2031) and al-Mundhiri read. The objections of al-Haythami and Husayn Salim Asad (12520/3998) are to Anas's chains."
+  },
+  "SAL-N313": {
+   "result": "confirmed",
+   "checked": "al-Albani (8360/682), 'Abd al-Qadir al-Arna'ut (25800/3496, added), and the connected report in 'Abd al-Razzaq 2104 (84/786), which lacks these words. Six books of Companions' reports searched."
+  },
+  "SAL-N314": {
+   "result": "confirmed",
+   "checked": "Searched the library for the wording; same finding as SAL-N168 in SAL1. No source."
+  },
+  "SAL-N315": {
+   "result": "corrected",
+   "checked": "Ibn Mughaffal's report in al-Tabarani (13068/366, 28171/3550), al-Mundhiri and al-Albani (171/343, 171/1369, 21659/968), al-Haythami (61/450). Every objection read: Abu Hatim (1350/1044-1046), al-Daraqutni (9082/1870, 2422), Husayn Salim Asad (21795/1608, 12520/1320), al-Shathri (333/3451, 3458). All are about other chains.",
+   "change": "Note only: Abu Hatim's remark is now cited from the library page, and al-Shathri's remarks on other chains are added. Verdict unchanged."
+  },
+  "SAL-N316": {
+   "result": "corrected",
+   "checked": "'Awf's report with its three gradings (1729/9777, 641/13535, 2266/327), Musnad Ahmad 17473 (25794/13970) and 23990 (25794/20026), Tirmidhi 2653, Husayn Salim Asad (21795/334). Nothing in 7351, 882, 1350 or 9082.",
+   "change": "The fidelity note now gives the source for 'this process will continue': Musnad Ahmad 17473, which al-Arna'ut calls sahih. Verdict unchanged."
+  },
+  "SAL-N317": {
+   "result": "confirmed",
+   "checked": "al-Shathri (333/42925) and al-Dhahabi (2266/9326). Only one chain was found, so the dispute stands. The meaning stays through SAL-N303 and SAL-N316. A sentence added to the note."
+  },
+  "SAL-N318": {
+   "result": "corrected",
+   "checked": "al-Arna'ut at 25794/8204, 12752-12753, 20124 and 20125; al-Albani (171/343, 171/345, 9442/3610); al-'Iraqi (21550/396).",
+   "change": "Source changed from Abu Hurayrah to 'Ali b. Shayban. The first agent's main grading, al-Arna'ut's 'hasan' of Abu Hurayrah's report, was withdrawn by al-Arna'ut himself (25794/20125) because the chain is broken. The same words are 'hadith sahih' in his grading from 'Ali b. Shayban. Still accepted, sahih."
+  },
+  "SAL-N319": {
+   "result": "corrected",
+   "checked": "al-Albani (9442/3609-3610, 171/344-345), al-Shathri (333/3454, hasan as Abu Hurayrah's own words), Ibn 'Adi (12579/4437), al-Mundhiri (only 'its chain should be looked at').",
+   "change": "Note only: Ibn 'Adi's 'not preserved' is now reported, with the reason why it is not a dissent (it is about another chain, which al-Albani knew and set aside). Verdict unchanged."
+  },
+  "SAL-N320": {
+   "result": "confirmed",
+   "checked": "al-Albani (12762/3657, 1663/615), Ibn 'Adi (12579/948), and Ibn al-Jawzi quoting Ibn Hibban: it has no basis."
+  },
+  "SAL-N321": {
+   "result": "confirmed",
+   "checked": "Muslim 968 (430a) read in Arabic against the book's sentence."
+  },
+  "SAL-N322": {
+   "result": "confirmed",
+   "checked": "al-Dhahabi, al-Albani and al-Bayhaqi as cited; al-Shathri (333/7379) also calls it mursal and is added."
+  },
+  "SAL-N323": {
+   "result": "confirmed",
+   "checked": "Searched for a report naming a Companion; only the mursal of Ibn Sirin was found (8473/2869, 13087/160)."
+  },
+  "SAL-N324": {
+   "result": "confirmed",
+   "checked": "Searched for the wording and its parts; only the mursal of Ibn Sirin was found (8473/2869, 13087/160)."
+  },
+  "SAL-N325": {
+   "result": "confirmed",
+   "checked": "al-Dhahabi's sahih against al-Albani's 'mawquf, weak' with his reasons (12762/9318-9319); the editors at 1424/2809 also call it weak."
+  },
+  "SAL-N326": {
+   "result": "confirmed",
+   "checked": "Bukhari 751 read in Arabic against the book's sentence."
+  },
+  "SAL-N327": {
+   "result": "confirmed",
+   "checked": "Muslim 966 (428) read in Arabic against the book's sentence."
+  },
+  "SAL-N328": {
+   "result": "confirmed",
+   "checked": "al-Arna'ut twice (25794/19531-19532; 98138/2904-2905): every report from the Prophet is weak, and the best is Sa'd b. 'Umarah's own words. Zubair Ali Zai da'if. al-Albani (21659/744, 9442/753, 9442/2741) and Ibn Hajar (23177/204) accept it. A real disagreement about the same reports; no route that all accept."
+  },
+  "SAL-N329": {
+   "result": "confirmed",
+   "checked": "al-Albani calls it munkar (12762/1395-1396). The wording searched in the library: no other route found."
+  },
+  "SAL-N330": {
+   "result": "confirmed",
+   "checked": "Searched the library for the wording, and again in 333 and the books of Companions' reports. Not found."
+  },
+  "SAL-N331": {
+   "result": "confirmed",
+   "checked": "The saying is in Ibn Kathir (8473/3187) without a grading; searched for elsewhere, none found."
+  },
+  "SAL-N332": {
+   "result": "corrected",
+   "checked": "al-Albani (12762/52), al-'Iraqi (21550/414: al-Hasan's mursal has a sound chain, Ibn 'Abbas's is soft, Ibn Mas'ud's own words are sound) and 'Ali b. al-Junayd in Ibn Abi Hatim's 'Ilal (1350/1136).",
+   "change": "Note only: adds the verdicts reported in Ibn Abi Hatim's al-'Ilal. Still rejected, because the book gives it as the Prophet's words."
+  },
+  "SAL-N333": {
+   "result": "confirmed",
+   "checked": "al-Arna'ut (25794/7670), al-Albani (641/5205, 9442/6214). The doubt of al-A'mash is only whether the Companion is Abu Hurayrah or Jabir. Nothing in 7351, 882, 1350 or 9082."
+  },
+  "SAL-N334": {
+   "result": "confirmed",
+   "checked": "Muslim 1768 (756a) read in Arabic against the book's sentence."
+  },
+  "SAL-N335": {
+   "result": "confirmed",
+   "checked": "The saying was found from Mujahid in several books (13028/1114, 13087/162, 10495/1050, 8376/3460); none of them grades it."
+  },
+  "SAL-N336": {
+   "result": "confirmed",
+   "checked": "Bukhari 4534 read in Arabic; the verse 2:238 is named there."
+  },
+  "SAL-N337": {
+   "result": "confirmed",
+   "checked": "Bukhari 1199 read in Arabic against the book's sentences."
+  },
+  "SAL-N338": {
+   "result": "confirmed",
+   "checked": "Muslim 1199 (537a) read in full, sentence by sentence, against the book's twelve sentences: the staring, 'why do you look at me', the silencing, no scolding or beating, and the closing words are all there."
+  },
+  "SAL-N339": {
+   "result": "confirmed",
+   "checked": "Abu Dawud's report with its gradings, and 5914/352: only Fulayh has the part about being taught to say 'yarhamukallah'. A real disagreement; the sound version is SAL-N338."
+  },
+  "SAL-N340": {
+   "result": "confirmed",
+   "checked": "Searched for Ibn 'Abbas on 2:238, also in 333, 61, 2266 and 13087. This meaning was not found from him with a grading."
+  },
+  "SAL-N341": {
+   "result": "confirmed",
+   "checked": "Searched for a rope and for the reports on Ta Ha 20:1-2 (61/2035, 10660/1241): they speak of standing on one foot, never of a rope."
+  },
+  "SAL-N342": {
+   "result": "confirmed",
+   "checked": "Bukhari 4836 read in Arabic; same hadith as SAL-N182 in SAL1."
+  },
+  "SAL-N343": {
+   "result": "confirmed",
+   "checked": "Bukhari 6463 and 43 read in Arabic against the book's sentence."
+  },
+  "SAL-N344": {
+   "result": "confirmed",
+   "checked": "al-Arna'ut (25794/834, 898; 117359/794), Husayn Salim Asad (12520/267), al-Albani (641/4609, 171/352). al-Daraqutni (9082/731) only settles that Harithah is the right narrator. al-Albani's 'reprehensible wording' is about Yusuf b. Abi Ishaq's version of Ibn Hibban, not this one. Nothing in 7351 or 882."
+  },
+  "SAL-N345": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 2911 with its gradings, al-Arna'ut (25794/18493), al-Albani (12762/2724, 1663/4985). The wording searched: the only chain is through Bakr b. Khunays and Layth."
+  },
+  "SAL-N346": {
+   "result": "confirmed",
+   "checked": "al-Albani (9442/1448, 1737; 21659/95) and al-Arna'ut 'its isnad is strong' (25794/17736). Ibn Kathir only calls it gharib (8473/2745). al-Albani's weak verdict is about Abu Dharr's version (12762/2514). Nothing in 7351, 882, 1350 or 9082."
+  },
+  "SAL-N347": {
+   "result": "confirmed",
+   "checked": "Ibn Kathir (8473/4318) against al-Albani (12762/2760). Jabir's similar report has a narrator who is not strong (61/47, 61/3420)."
+  },
+  "SAL-N348": {
+   "result": "confirmed",
+   "checked": "Companion story: searched for the wudu story and for the supplication at the mosque door. Not found."
+  },
+  "SAL-N349": {
+   "result": "confirmed",
+   "checked": "The thousand rak'ahs and the fire are in Siyar A'lam al-Nubala' (10906/3544-3545), without a grading; searched for elsewhere, none found."
+  },
+  "SAL-N350": {
+   "result": "confirmed",
+   "checked": "Companion story: searched generally and in 13606, 145435, 592, 23659, 123671 and 333. No source."
+  },
+  "SAL-N351": {
+   "result": "confirmed",
+   "checked": "Searched generally and in 13606, 145435, 592, 23659, 123671 and 333. No graded report found."
+  },
+  "SAL-N352": {
+   "result": "confirmed",
+   "checked": "al-Dhahabi 'its isnad is firm' (10906/3374), Ibn Abi Shaybah (9944/3910, and 333/4083 where al-Shathri does not comment), al-Hilyah (10495/544). Reports of 30, 40 and 50 years exist; 'twenty' was not found and is noted as a small detail. Rests on one grader."
+  },
+  "SAL-N353": {
+   "result": "confirmed",
+   "checked": "Companion story: 333/4749 has a broken chain and no grading; the other five books searched. No accepted source."
+  },
+  "SAL-N354": {
+   "result": "confirmed",
+   "checked": "Searched the library for the story and his words. Not found."
+  },
+  "SAL-N355": {
+   "result": "confirmed",
+   "checked": "Searched the library for the saying. It is quoted without a grading."
+  },
+  "SAL-N356": {
+   "result": "confirmed",
+   "checked": "al-'Iraqi (21550/415) read on its page: he traces it only to a mursal report in a book on weak narrators."
+  },
+  "SAL-N357": {
+   "result": "confirmed",
+   "checked": "Companion story: searched generally and in 13606, 145435, 592, 23659, 123671 and 333. No source."
+  },
+  "SAL-N358": {
+   "result": "confirmed",
+   "checked": "Companion story: searched generally and in 13606, 145435, 592, 23659, 123671 and 333. No source."
+  },
+  "SAL-N359": {
+   "result": "confirmed",
+   "checked": "Searched the library for the story of Muslim b. Yasar. No grading found."
+  },
+  "SAL-N360": {
+   "result": "confirmed",
+   "checked": "Searched the library for the saying of 'Amir. No grading found."
+  }
+ },
+ "blocks": [
+  {
+   "id": "SAL-0346",
+   "change": "No change; the verse 29:45 (sentence 5) stays although the text around it goes.",
+   "why": "It reads correctly on its own, and the reference is right."
+  }
+ ]
+}

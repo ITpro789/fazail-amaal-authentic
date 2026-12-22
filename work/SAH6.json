@@ -1,0 +1,2771 @@
+{
+ "batch": "SAH6",
+ "narrations": {
+  "SAH-N601": {
+   "title": "'Abdullah b. 'Amr fasted daily and recited the whole Qur'an every night",
+   "source": {
+    "coll": "muslim",
+    "num": "2730"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 1159b",
+    "Sahih al-Bukhari 5054 (a month, then seven days)"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "In the source the Prophet ﷺ says: your wife has a right over you, your visitors have a right over you and your body has a right over you. The reading periods given are a month, twenty days, ten days and seven days."
+  },
+  "SAH-N602": {
+   "title": "'Your eyes will become weak and you will become weak' (to 'Abdullah b. 'Amr)",
+   "source": {
+    "coll": "bukhari",
+    "num": "1153"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source joins the two: if you pray all night and fast every day, your eyes will become weak and you will become tired. It mentions the rights of the body and the family; the right of visitors is in Sahih Muslim 1159b."
+  },
+  "SAH-N603": {
+   "title": "'Abdullah b. 'Amr is allowed to complete the Qur'an in three days",
+   "source": {
+    "coll": "bukhari",
+    "num": "1978"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 1159b (a month, twenty days, ten days, seven days)"
+   ],
+   "fidelity": "differs",
+   "fidelity_note": "The source says only 'I am able to do more than that', repeated until the Prophet ﷺ said 'in three days'. The words 'while I am still young' are not in al-Bukhari or Muslim. They come from Sunan Ibn Majah 1346, which al-Albani and Shu'ayb al-Arna'ut accept and Zubair Ali Zai calls weak."
+  },
+  "SAH-N604": {
+   "title": "'Abdullah b. 'Amr's written collection called al-Sadiqah",
+   "source": {
+    "book": 9351,
+    "pid": 870,
+    "ar": "فكان عبد الله يسمي صحيفته تلك الصادقة",
+    "en": "'Abdullah used to call that written sheet of his al-Sadiqah (the True).",
+    "cite": "Ibn Sa'd, al-Tabaqat 2/373"
+   },
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak because of Layth b. Abi Sulaym (al-Darimi's version)",
+     "norm": "weak",
+     "ref": {
+      "book": 21795,
+      "pid": 562
+     },
+     "quote": "إسناده ضعيف من أجل ليث بن أبي سليم"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Ishaq b. Yahya b. Talhah, in the chain of Ibn 'Asakir and Ibn Sa'd, is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 10906,
+      "pid": 2698
+     },
+     "quote": "وإسحاق بن يحيى بن طلحة ضعيف"
+    }
+   ],
+   "verdict": "weak",
+   "note": "That he wrote hadith down is established: Sahih al-Bukhari 113 and Sunan Abi Dawud 3646. Only the name of the collection rests on weak chains."
+  },
+  "SAH-N605": {
+   "title": "'Write, for nothing comes out of it but the truth' (to 'Abdullah b. 'Amr)",
+   "source": {
+    "coll": "abudawud",
+    "num": "3646"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3646"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3646"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 5296
+     },
+     "quote": "إسناده صحيح، رجاله ثقات رجال الشيخين غير الوليد بن عبد الله"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 32196
+     },
+     "quote": "صحيح؛ أخرجه أحمد (٦٥١٠)، وأبو داود (٣٦٤٦)"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Musnad Ahmad 6510"
+   ],
+   "fidelity": "differs",
+   "fidelity_note": "In the source it is Quraysh who objected, saying that the Prophet ﷺ is a human being who speaks in anger and in pleasure. 'Humour' and 'not meant by him' are the book's wording. The Prophet ﷺ pointed to his mouth and said: Write, for by Him in whose hand my soul is, nothing comes out of it but the truth."
+  },
+  "SAH-N606": {
+   "title": "Abu Hurayrah: 'Abdullah b. 'Amr used to write and I did not",
+   "source": {
+    "coll": "bukhari",
+    "num": "113"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source ends 'he used to write and I did not write'. 'I relied on my memory' is the book's explanation."
+  },
+  "SAH-N607": {
+   "title": "Four of the Ansar gathered the Qur'an in the Prophet's lifetime, among them Zayd b. Thabit",
+   "source": {
+    "coll": "bukhari",
+    "num": "3810"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Anas names Ubayy, Mu'adh b. Jabal, Abu Zayd and Zayd b. Thabit."
+  },
+  "SAH-N608": {
+   "title": "Masruq: I found Zayd b. Thabit to be one of those firmly rooted in knowledge",
+   "source": {
+    "book": 21795,
+    "pid": 4105,
+    "ar": "إِنِّي أَتَيْتُ الْمَدِينَةَ فَوَجَدْتُ زَيْدَ بْنَ ثَابِتٍ مِنَ الرَّاسِخِينَ فِي الْعِلْمِ",
+    "en": "I came to Madinah and found Zayd b. Thabit to be one of those firmly rooted in knowledge.",
+    "cite": "Sunan al-Darimi 2933"
+   },
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21795,
+      "pid": 4105
+     },
+     "quote": "إسناده صحيح وأحمد بن عبد الله هو: ابن يونس"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "Masruq said this when he preferred Zayd's judgement in a question of inheritance. The book's 'rules regarding necessary actions' is a mistranslation of fara'id, the rules of inheritance, in which Zayd was the expert.",
+   "note": "The hadith 'the most knowledgeable of my Ummah in inheritance is Zayd' (Jami' al-Tirmidhi 3791) is not cited here. Al-Tirmidhi, al-Albani and others call it sahih, but Ibn Hajar reports (al-Talkhis al-Habir, library book 21601 page id 1229) that al-Daraqutni, al-Bayhaqi and al-Khatib held only its last part, about Abu 'Ubaydah, to be connected."
+  },
+  "SAH-N609": {
+   "title": "Zayd b. Thabit was one of the six Companions who gave rulings",
+   "source": {
+    "book": 9767,
+    "pid": 1183,
+    "ar": "كان زيد بن ثابت أحد أصحاب الفتوى، وهم ستة: عمر، وعلي، وابن مسعود، وأبيّ، وأبو موسى، وزيد بن ثابت",
+    "en": "Zayd b. Thabit was one of those who gave rulings. They were six: 'Umar, 'Ali, Ibn Mas'ud, Ubayy, Abu Musa and Zayd b. Thabit.",
+    "cite": "Ibn Sa'd, quoted by Ibn Hajar in al-Isabah 2/492"
+   },
+   "gradings": [
+    {
+     "who": "Ibn Hajar",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 9767,
+      "pid": 1183
+     },
+     "quote": "وروى ابن سعد بإسناد صحيح، قال: كان زيد بن ثابت أحد أصحاب الفتوى"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source names him among the six Companions to whom people turned for rulings."
+  },
+  "SAH-N610": {
+   "title": "Zayd b. Thabit was eleven when the Prophet ﷺ came to Madinah",
+   "source": {
+    "book": 1733,
+    "pid": 5738,
+    "ar": "قَدِمَ النَّبِيُّ ﷺ الْمَدِينَةَ، وَأَنَا ابْنُ إِحْدَى عَشْرَةَ سَنَةً",
+    "en": "The Prophet ﷺ came to Madinah when I was eleven years old.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 4742"
+   },
+   "gradings": [
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 2988
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ، وَإِسْنَادُهُ حَسَنٌ"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "matches"
+  },
+  "SAH-N611": {
+   "title": "Zayd b. Thabit lost his father at six and was not allowed to fight at Badr",
+   "source": {
+    "book": 2266,
+    "pid": 6244,
+    "ar": "فَلَمْ أُجَزْ فِي بَدْرٍ، وَلَا أُحُدٍ، وَأُجَزْتُ فِي الْخَنْدَقِ",
+    "en": "I was not allowed to take part at Badr or Uhud, and I was allowed at the Trench.",
+    "cite": "al-Hakim, al-Mustadrak 5778"
+   },
+   "gradings": [
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Its chain is weak",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 4642
+     },
+     "quote": "إسناده ضعيف إبراهيم بن محمد بن عبد الرحمن"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "The report comes only through al-Waqidi. No recognised scholar was found grading it. It says that Zayd was six at the time of the battle of Bu'ath; that his father died then is said by the biographers without a graded chain. Searched the Sirah works 13606, 145435, 592, 23659 and 123671 as well."
+  },
+  "SAH-N612": {
+   "title": "Zayd b. Thabit had learnt seventeen surahs when the Prophet ﷺ came to Madinah",
+   "source": {
+    "book": 10906,
+    "pid": 2408,
+    "ar": "أُتِيَ بِي النَّبِيُّ ﷺ مَقْدَمُهُ المَدِيْنَةَ، فَقَالُوا: يَا رَسُوْلَ اللهِ! هَذَا غُلاَمٌ مِنْ بَنِي النَّجَّارِ، وَقَدْ قَرَأَ مِمَّا أُنْزِلَ عَلَيْكَ سَبْعَ عَشْرَةَ سُوْرَةً. فَقَرَأْتُ عَلَى رَسُوْلِ اللهِ ﷺ فَأَعْجَبَهُ ذَلِكَ",
+    "en": "I was brought to the Prophet ﷺ when he came to Madinah. They said: 'Messenger of Allah, this is a boy of the Banu al-Najjar who has learnt seventeen surahs of what has been revealed to you.' I recited to the Messenger of Allah ﷺ and it pleased him.",
+    "cite": "al-Dhahabi, Siyar A'lam al-Nubala' 2/428; also Musnad Ahmad 21618"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 10906,
+      "pid": 2409
+     },
+     "quote": "إسناده حسن من أجل عبد الرحمن بن أبي الزناد"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan (in his edition of Musnad Ahmad)",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 17820
+     },
+     "quote": "إسناده حسن من أجل عبد الرحمن: وهو ابن أبي الزناد"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The source says: 'I recited to the Messenger of Allah ﷺ and it pleased him.' That he asked in order to test Zayd is the book's explanation."
+  },
+  "SAH-N613": {
+   "title": "Zayd b. Thabit learns the writing of the Jews in half a month",
+   "source": {
+    "coll": "abudawud",
+    "num": "3645"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3645"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3645"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "3645"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2715"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Jami' al-Tirmidhi 2715",
+    "Musnad Ahmad 21618"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source says: 'By Allah, I do not trust the Jews with my letters.' The book's 'mischief in miswriting or misreading' explains this. In a version that Ibn Hajar quotes from 'Abd b. Humayd he says 'I fear that they add or leave something out'."
+  },
+  "SAH-N614": {
+   "title": "Zayd b. Thabit learns Syriac in seventeen days",
+   "source": {
+    "book": 641,
+    "pid": 14360,
+    "ar": "قَالَ لِي رَسُولُ اللَّهِ ﷺ: (أتحسنُ السُّريانية)؟ قُلْتُ: لَا قَالَ: (فتعلَّمْها فَإِنَّهُ تَأْتِينَا كُتُبٌ) قَالَ: فتعلَّمتها فِي سَبْعَةِ عَشَرَ يَوْمًا",
+    "en": "The Messenger of Allah ﷺ said to me: 'Do you know Syriac?' I said: 'No.' He said: 'Then learn it, for letters come to us.' I learnt it in seventeen days.",
+    "cite": "Sahih Ibn Hibban 7136"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 14360
+     },
+     "quote": "صحيح ـ ((المشكاة)) (٤٦٥٩)"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 10906,
+      "pid": 2409
+     },
+     "quote": "إسناده صحيح."
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih if Thabit b. 'Ubayd heard it from Zayd",
+     "norm": "supporting",
+     "ref": {
+      "book": 2266,
+      "pid": 6248
+     },
+     "quote": "٥٧٨١ - صحيح إن كان ثابت سمعه من زيد"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Musnad Ahmad 21587"
+   ],
+   "fidelity": "matches",
+   "note": "Al-Dhahabi doubted whether Thabit b. 'Ubayd heard from Zayd. Shu'ayb al-Arna'ut answers in his edition of Sunan Abi Dawud (library book 117359 page id 3070) that al-Bukhari states in al-Tarikh al-Kabir that he did, and calls the chain sahih."
+  },
+  "SAH-N615": {
+   "title": "Al-Hasan was born in Ramadan of the year 3",
+   "source": {
+    "book": 145435,
+    "pid": 2544,
+    "ar": "وُلِدَ الحَسَنُ بن عليّ بن أبي طالب في النصف من شهر رمضان",
+    "en": "Al-Hasan b. 'Ali b. Abi Talib was born in the middle of the month of Ramadan.",
+    "cite": "al-Tabari, Tarikh 2/537"
+   },
+   "gradings": [
+    {
+     "who": "Muhammad ibn Tahir al-Barzanji",
+     "grade": "Da'if (al-Tabari's paragraph on the births of the year 3)",
+     "norm": "weak",
+     "ref": {
+      "book": 145435,
+      "pid": 2544
+     },
+     "quote": "(٣) ضعيف"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "The best established of the dates given (no chain graded)",
+     "norm": "supporting",
+     "ref": {
+      "book": 9767,
+      "pid": 751
+     },
+     "quote": "والأول أثبت"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Ibn Hajar lists other dates (Sha'ban of the year 3, the year 4, the year 5) and prefers this one, but quotes it from historians without grading a chain. Al-Barzanji's remark stands at the end of a paragraph that also holds other events. In either case no accepted report was found."
+  },
+  "SAH-N616": {
+   "title": "Al-Hasan and the date of charity; he learnt the five prayers from the Prophet ﷺ",
+   "source": {
+    "book": 25794,
+    "pid": 1255,
+    "ar": "كُنْتُ أَمْشِي مَعَهُ، فَمَرَّ عَلَى جَرِينٍ مِنْ تَمْرِ الصَّدَقَةِ، فَأَخَذْتُ تَمْرَةً، فَأَلْقَيْتُهَا فِي فِيَّ (١)، فَأَخَذَهَا بِلُعَابِي، فَقَالَ بَعْضُ الْقَوْمِ: وَمَا عَلَيْكَ لَوْ تَرَكْتَهَا؟ قَالَ: \" إِنَّا آلَ مُحَمَّدٍ لَا تَحِلُّ لَنَا الصَّدَقَةُ \" قَالَ: وَعَقَلْتُ مِنْهُ الصَّلَوَاتِ الْخَمْسَ",
+    "en": "I was walking with him and he passed a place where the dates of charity were being dried. I took a date and put it in my mouth, and he took it out with my saliva on it. Someone said: 'What would it matter if you left it?' He said: 'We are the family of Muhammad. Charity is not lawful for us.' He said: And I learnt the five prayers from him.",
+    "cite": "Musnad Ahmad 1725"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 1255
+     },
+     "quote": "إسناده صحيح. أبو أحمد الزبيري"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih (Ibn Abi Shaybah's version: 'charity is not lawful for us')",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 12500
+     },
+     "quote": "صحيح، أخرجه أحمد (١٧٢٤)، وابن خزيمة (٢٣٤٧)"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih (Ibn Hibban's version)",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 2022
+     },
+     "quote": "صحيح ـ ((صحيح أبي داود)) (١٢٨١)"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Ibn Hibban 945",
+    "Sahih Ibn Khuzaymah 2347"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The words 'Kakh! Kakh!' come from Abu Hurayrah's report of the same event (Sahih al-Bukhari 1491). The finger is mentioned in another printing of Musnad Ahmad 1725."
+  },
+  "SAH-N617": {
+   "title": "'Kikh, kikh': the Prophet ﷺ makes al-Hasan spit out a date of charity (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "1491"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 1069"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "Here the Prophet ﷺ tells him to spit it out; in al-Hasan's own report he took it out of his mouth."
+  },
+  "SAH-N618": {
+   "title": "The Prophet ﷺ taught al-Hasan to say this supplication in the Witr prayer",
+   "source": {
+    "coll": "abudawud",
+    "num": "1425"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "464"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1425"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "1425"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 1249
+     },
+     "quote": "إسناده صحيح، رجالُه كلهم ثقات"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is sahih (Abu Ya'la's version)",
+     "norm": "sahih",
+     "ref": {
+      "book": 12520,
+      "pid": 6802
+     },
+     "quote": "إسناده صحيح"
+    },
+    {
+     "who": "Ibn Khuzaymah",
+     "grade": "Not established (that the Prophet ﷺ ordered or said Qunut in Witr)",
+     "norm": "weak",
+     "ref": {
+      "book": 1446,
+      "pid": 1745
+     },
+     "quote": "أَنَّهُ أَمَرَ بِالْقُنُوتِ فِي الْوِتْرِ، أَوْ قَنَتَ فِي الْوِتْرِ لَمْ يَجُزْ عِنْدِي مُخَالَفَةُ خَبَرِ النَّبِيِّ، وَلَسْتُ أَعْلَمُهُ ثَابِتًا"
+    },
+    {
+     "who": "Ibn Hibban",
+     "grade": "The words 'to say in the Qunut of Witr' are not preserved",
+     "norm": "weak",
+     "ref": {
+      "book": 5922,
+      "pid": 1780
+     },
+     "quote": "كَلِمَات أقولهن فِي قنوت الْوتر» لَيست بمحفوظة"
+    }
+   ],
+   "verdict": "disputed",
+   "also": [
+    "Jami' al-Tirmidhi 464",
+    "Musnad Ahmad 1718",
+    "Sunan Ibn Majah 1178"
+   ],
+   "note": "REMOVED ONLY BECAUSE OF THE ONE-DISSENT RULE, and a strong candidate for restoring. The dispute is only about the words 'in the Witr prayer'. The supplication itself is accepted by all and stays. Ibn Khuzaymah and Ibn Hibban point out that Shu'bah, the strongest narrator, has only 'he used to teach us this supplication'. Ibn Hajar supports them in al-Talkhis al-Habir (library book 21601 page id 432). Al-Albani answers in Irwa' al-Ghalil 429 (library book 22592 page id 495) that al-Tabarani has the words 'in Witr' from Shu'bah too, through a chain that he considers sahih."
+  },
+  "SAH-N619": {
+   "title": "The supplication 'O Allah, guide me among those You have guided' (al-Hasan)",
+   "source": {
+    "book": 25794,
+    "pid": 1256,
+    "ar": "وَكَانَ يُعَلِّمُنَا هَذَا الدُّعَاءَ: \" اللهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، إِنَّكَ تَقْضِي وَلا يُقْضَى عَلَيْكَ، إِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ\" قَالَ شُعْبَةُ: وَأَظُنُّهُ قَدْ قَالَ هَذِهِ أَيْضًا: \" تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+    "en": "He used to teach us this supplication: 'O Allah, guide me among those You have guided, keep me well among those You have kept well, take me as a friend among those You have taken as friends, bless me in what You have given, and protect me from the evil of what You have decreed. You decree and none decrees against You. He whom You befriend is not disgraced.' Shu'bah said: I think he also said: 'Blessed are You, our Lord, and exalted.'",
+    "cite": "Musnad Ahmad 1727"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 1256
+     },
+     "quote": "إسناده صحيح. وانظر (١٧٢٣)"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 2022
+     },
+     "quote": "صحيح ـ ((صحيح أبي داود)) (١٢٨١)"
+    },
+    {
+     "who": "al-A'zami",
+     "grade": "Its chain is sahih (Ibn Khuzaymah's version)",
+     "norm": "sahih",
+     "ref": {
+      "book": 1446,
+      "pid": 1745
+     },
+     "quote": "قال الأعظمي: إسناده صحيح"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is hasan (Abu Ya'la's version)",
+     "norm": "hasan",
+     "ref": {
+      "book": 12520,
+      "pid": 6779
+     },
+     "quote": "إسناده حسن"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Ibn Hibban 945",
+    "Sunan Abi Dawud 1425"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The meaning is the same. 'The ill effects of what may have been ordered for me' is 'the evil of what You have decreed'. In this version al-Hasan says only that the Prophet ﷺ used to teach them this supplication, without naming a prayer.",
+   "note": "The book's own sentence, that it was taught for the Witr prayer, is judged separately. Husayn Salim Asad calls two other chains of the supplication weak (Abu Ya'la 6759 and 6765) and this one hasan."
+  },
+  "SAH-N620": {
+   "title": "Sitting in one's place after Fajr until sunrise as a shield from the Fire (al-Hasan)",
+   "source": {
+    "book": 12762,
+    "pid": 6931,
+    "ar": "من صلى صلاة الغداة، فجلس في مصلاه حتى تطلع الشمس؛ كان له حجاباً من النار",
+    "en": "Whoever prays the morning prayer and sits in his place of prayer until the sun rises, it will be a shield for him from the Fire.",
+    "cite": "quoted from Ibn 'Adi in al-Silsilah al-Da'ifah 5059"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 6931
+     },
+     "quote": "موضوع أخرجه الحافظ أبو محمد القاري"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated (in Da'if al-Targhib)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 131
+     },
+     "quote": "[موضوع]"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "Other authentic narrations encourage staying in the place of prayer after Fajr (for example Sahih Muslim 670), but not with this promise."
+  },
+  "SAH-N621": {
+   "title": "Al-Hasan goes to Hajj on foot: 'I am ashamed to meet my Lord without having walked to His House'",
+   "source": {
+    "book": 10495,
+    "pid": 419,
+    "ar": "إني لأستحي من ربي أن ألقاه ولم أمش إلى بيته",
+    "en": "I am ashamed before my Lord to meet Him without having walked to His House.",
+    "cite": "Abu Nu'aym, Hilyat al-Awliya' 2/37"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "No grading by a recognised scholar was found in the library."
+  },
+  "SAH-N622": {
+   "title": "Abu Bakr is beaten in the Haram and asks only after the Prophet ﷺ (Umm Jamil and Umm al-Khayr)",
+   "source": {
+    "book": 8376,
+    "pid": 863,
+    "ar": "فتكلم آخر النهار فقال: ما فعل رسول الله ﷺ؟",
+    "en": "He spoke at the end of the day and said: 'How is the Messenger of Allah ﷺ?'",
+    "cite": "Ibn Kathir, al-Bidayah wa al-Nihayah 3/41"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Quoted by Ibn Kathir (library book 8376 page ids 862-863), by Ibn Hajar in al-Isabah (9767, page id 4299) and in the Sirah work 123671 (page ids 418-420), in each case without a grade. Searched 13606, 145435, 592, 23659 and the web as well. No recognised scholar was found grading it."
+  },
+  "SAH-N623": {
+   "title": "The Muslims could not pray at the Ka'bah until 'Umar accepted Islam (Ibn Mas'ud)",
+   "source": {
+    "book": 9351,
+    "pid": 1152,
+    "ar": "لقد رأيتنا وما نستطيع أن نصلي بالبيت حتى أسلم عمر، فلما أسلم عمر قاتلهم حتى تركونا نصلي",
+    "en": "I have seen us when we were not able to pray at the House until 'Umar accepted Islam. When 'Umar accepted Islam he fought them until they left us to pray.",
+    "cite": "Ibn Sa'd, al-Tabaqat 3/270"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih chain (in Ibn Sa'd)",
+     "norm": "sahih",
+     "ref": {
+      "book": 592,
+      "pid": 186
+     },
+     "quote": "وقد رواه ابن سعد (٣/ ٢٧٠) بسند صحيح"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih (al-Hakim's version, 'we were not able to pray openly at the Ka'bah')",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 4767
+     },
+     "quote": "٤٤٨٧ - صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "Sahih al-Bukhari 3863 ('We have remained strong since 'Umar accepted Islam')",
+    "al-Hakim, al-Mustadrak 4487"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source says that he fought them until they left the Muslims to pray."
+  },
+  "SAH-N624": {
+   "title": "The first to proclaim Islam openly was 'Umar (Ibn 'Abbas)",
+   "source": {
+    "book": 1733,
+    "pid": 12936,
+    "ar": "أَوَّلُ مَنْ جَهَرَ بِالْإِسْلَامِ عُمَرُ بْنُ الْخَطَّابِ",
+    "en": "The first to proclaim Islam openly was 'Umar b. al-Khattab.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 10890"
+   },
+   "gradings": [
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 2706
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ، وَإِسْنَادُهُ حَسَنٌ"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The book's sentence is more general than the source. The Prophet ﷺ himself had already called Quraysh openly from al-Safa (Sahih al-Bukhari 4770)."
+  },
+  "SAH-N625": {
+   "title": "'Umar: I will strike with this sword whoever says that the Prophet ﷺ has died (Salim b. 'Ubayd)",
+   "source": {
+    "coll": "shamail_muhammadiyah",
+    "num": "382"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 700,
+      "pid": 485
+     },
+     "quote": "٣٣٣ - (صحيح) عَنْ سَالِمِ بْنِ عُبَيْدٍ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 182
+     },
+     "quote": "بإسناد صحيح عن سالم بن عبيد"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'I will strike him with this sword of mine', not 'cut off the head'. That he was confused and dazed is the book's description.",
+   "note": "In the same report the people ask Abu Bakr where the Prophet ﷺ is to be buried, and he answers in his own words: in the place where Allah took his soul."
+  },
+  "SAH-N626": {
+   "title": "'Umar: his Lord has sent for him as He sent for Musa",
+   "source": {
+    "book": 25794,
+    "pid": 10052,
+    "ar": "إِنَّ رَسُولَ اللهِ ﷺ لَمْ يَمُتْ، وَلَكِنَّ رَبَّهُ أَرْسَلَ إِلَيْهِ كَمَا أَرْسَلَ إِلَى مُوسَى، فَمَكَثَ عَنْ قَوْمِهِ أَرْبَعِينَ لَيْلَةً",
+    "en": "The Messenger of Allah ﷺ has not died. His Lord has sent for him as He sent for Musa, who stayed away from his people for forty nights.",
+    "cite": "Musnad Ahmad 13028"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih by the conditions of al-Bukhari and Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 10052
+     },
+     "quote": "إسناده صحيح على شرط الشيخين"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source has 'the hands and tongues of men of the hypocrites'. 'Hands and legs' is in Sahih al-Bukhari 3667. Mount Tur is the book's explanation.",
+   "note": "Al-Shathri (library book 333 page id 45421) calls another route of 'Umar's words very weak. It is not the one cited here."
+  },
+  "SAH-N627": {
+   "title": "Abu Bakr's words when the Prophet ﷺ died: whoever worshipped Muhammad, Muhammad has died",
+   "source": {
+    "coll": "bukhari",
+    "num": "3667"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih al-Bukhari 1241"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'he uncovered his face and kissed him'. That it was on the forehead is not in al-Bukhari; Sunan al-Nasa'i 1839 has 'between his eyes', which al-Albani accepts and Zubair Ali Zai calls weak. Abu Bakr first recited 39:30 and then this verse."
+  },
+  "SAH-N628": {
+   "title": "Abu Bakr tells 'Umar to sit down and speaks to the people (Ibn 'Abbas)",
+   "source": {
+    "coll": "bukhari",
+    "num": "1241"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In this report 'Umar did not sit down when he was told to, and the people turned to Abu Bakr. 'A'ishah's report (Sahih al-Bukhari 3667) says that he sat down when Abu Bakr began to speak."
+  },
+  "SAH-N629": {
+   "title": "'Uthman was struck dumb and 'Ali could not move when the Prophet ﷺ died",
+   "source": {
+    "book": 21550,
+    "pid": 4541,
+    "ar": "فَكَانَ عمر بن الْخطاب فِيمَن كذب بِمَوْتِهِ، وَعلي فِيمَن أقعد، وَعُثْمَان فِيمَن أخرس",
+    "en": "'Umar b. al-Khattab was among those who denied his death, 'Ali among those who could not stand up, and 'Uthman among those who were struck dumb.",
+    "cite": "al-Ghazali, Ihya' 'Ulum al-Din, quoted by al-'Iraqi"
+   },
+   "gradings": [
+    {
+     "who": "al-'Iraqi",
+     "grade": "I found no basis for it, and it is munkar",
+     "norm": "no_basis",
+     "ref": {
+      "book": 21550,
+      "pid": 4541
+     },
+     "quote": "لم أجد لَهُ أصلا وَهُوَ مُنكر"
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "SAH-N630": {
+   "title": "'Prophets are buried where they die'",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "1018"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1018"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1018"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih through its routes and supports",
+     "norm": "sahih",
+     "ref": {
+      "book": 1363,
+      "pid": 1179
+     },
+     "quote": "حديث صحيح بطرقه وشواهده"
+    },
+    {
+     "who": "Ibrahim al-'Ali",
+     "grade": "Sahih because of its supports",
+     "norm": "sahih",
+     "ref": {
+      "book": 13606,
+      "pid": 579
+     },
+     "quote": "لكن الحديث صحيح لشواهده"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak ('A'ishah's version)",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 41
+     },
+     "quote": "إسناده ضعيف"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak (Ibn 'Abbas's version)",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 23
+     },
+     "quote": "إسناده ضعيف"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Broken: 'Abd al-'Aziz b. Jurayj did not meet Abu Bakr",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 45403
+     },
+     "quote": "منقطع؛ عبد العزيز بن جريج لم يدرك أبا بكر"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "REMOVED ONLY BECAUSE OF THE ONE-DISSENT RULE, and a strong candidate for restoring. No single route of the Prophet's words is accepted by everyone, and Husayn Salim Asad does not accept the text elsewhere. That Abu Bakr answered 'in the place where Allah took his soul', as his own words, is sound (Shama'il 382, Salim b. 'Ubayd). None of the reports mentions Makkah or Jerusalem; the places named are the mosque and al-Baqi'."
+  },
+  "SAH-N631": {
+   "title": "'We are not inherited from; what we leave is charity'",
+   "source": {
+    "coll": "bukhari",
+    "num": "3093"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih al-Bukhari 3092",
+    "Sahih al-Bukhari 6725",
+    "Sahih Muslim 1759"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source has 'We are not inherited from'. The words 'I heard the Messenger of Allah ﷺ say' were spoken by Abu Bakr to Fatimah."
+  },
+  "SAH-N632": {
+   "title": "Allah's curse on the ruler who appoints someone out of favouritism",
+   "source": {
+    "book": 12762,
+    "pid": 10325,
+    "ar": "مَنْ وَلِيَ مِنْ أَمْرِ الْمُسْلِمِينَ شَيْئًا، فَأَمَّرَ عَلَيْهِمْ أَحَدًا مُحَابَاةً، فَعَلَيْهِ لَعْنَةُ اللَّهِ",
+    "en": "Whoever is given charge of any affair of the Muslims and appoints someone over them out of favouritism, the curse of Allah is on him.",
+    "cite": "Musnad Ahmad 21, quoted in al-Silsilah al-Da'ifah 6652"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 12762,
+      "pid": 10325
+     },
+     "quote": "ضعيف جداً"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Very weak (in Da'if al-Targhib)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 179,
+      "pid": 662
+     },
+     "quote": "[ضعيف جداً] وعن يزيدِ بنِ أبي سفيانَ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 177
+     },
+     "quote": "إسناده ضعيف لجهالة الشيخ من قريش"
+    }
+   ],
+   "verdict": "very_weak"
+  },
+  "SAH-N633": {
+   "title": "'This matter will remain with Quraysh'",
+   "source": {
+    "coll": "bukhari",
+    "num": "3501"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih al-Bukhari 3500",
+    "Sahih Muslim 1820"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source adds 'as long as two of them remain'. Another version adds 'as long as they establish the religion' (Sahih al-Bukhari 3500).",
+   "note": "Abu Bakr quoted 'Quraysh are the holders of this matter' to the Ansar in Musnad Ahmad 18 (library book 25794 page id 174), which Shu'ayb al-Arna'ut calls sahih through its supports."
+  },
+  "SAH-N634": {
+   "title": "Abu 'Ubaydah pulls out the helmet rings with his teeth and loses his front teeth",
+   "source": {
+    "book": 22804,
+    "pid": 5774,
+    "ar": "فأزم عَلَيْهِ بِفِيهِ فَاسْتَخْرَجَ إِحْدَى الْحَلَقَتَيْنِ، وَوَقَعَتْ ثَنِيَّتُهُ مَعَ الْحَلَقَةِ",
+    "en": "He bit on it with his mouth and pulled out one of the two rings, and his front tooth fell out with the ring.",
+    "cite": "Musnad al-Tayalisi, quoted by Ibn Hajar in al-Matalib al-'Aliyah 4271"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Ishaq (b. Yahya b. Talhah) is abandoned (against al-Hakim, who called it sahih; quoted by al-Albani)",
+     "norm": "very_weak",
+     "ref": {
+      "book": 23659,
+      "pid": 256
+     },
+     "quote": "فتعقبه الذهبي بقوله: «قلت: إسحاق متروك»"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Ishaq is weak or abandoned (Ibn Hibban's version, with an arrow instead of helmet rings)",
+     "norm": "weak",
+     "ref": {
+      "book": 641,
+      "pid": 14054
+     },
+     "quote": "قلت: إسحاق - هذا - ضعيفُ أو متروك"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "In it is Ishaq b. Yahya b. Talhah, who is abandoned",
+     "norm": "very_weak",
+     "ref": {
+      "book": 1729,
+      "pid": 10221
+     },
+     "quote": "وفيه إسحاق بن يحيى بن طلحة، وهو متروك"
+    },
+    {
+     "who": "al-Hakim",
+     "grade": "Sahih by the conditions of al-Bukhari and Muslim",
+     "norm": "supporting",
+     "ref": {
+      "book": 2266,
+      "pid": 5534
+     },
+     "quote": "هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ الشَّيْخَيْنِ"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Its chain is very weak",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 4182
+     },
+     "quote": "إسناده ضعيف جدًّا"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "What is sound about the Prophet's wounds at Uhud: his front tooth was broken, his face was wounded and the helmet was crushed on his head; Fatimah washed the blood, and when it kept flowing she put the ash of a burnt mat on the wound (Sahih al-Bukhari 2903 and 4075)."
+  },
+  "SAH-N635": {
+   "title": "Malik b. Sinan swallows the Prophet's blood: 'the Fire will not touch him'",
+   "source": {
+    "book": 10906,
+    "pid": 552,
+    "ar": "من مس دمه دمي لم تمسه النار",
+    "en": "Whoever's blood touches mine, the Fire will not touch him.",
+    "cite": "al-Dhahabi, Siyar A'lam al-Nubala', from Ibn Ishaq"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Broken chain",
+     "norm": "weak",
+     "ref": {
+      "book": 10906,
+      "pid": 552
+     },
+     "quote": "لم تمسه النار\". منقطع"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Its chain is dark (al-Hakim's version, quoted by the editors of al-Mustadrak)",
+     "norm": "weak",
+     "ref": {
+      "book": 1424,
+      "pid": 4978
+     },
+     "quote": "وقال الذهبي في \"تلخيصه\": إسناده مظلم"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "SAH-N636": {
+   "title": "Zayd b. Harithah chooses the Prophet ﷺ over his father and uncle",
+   "source": {
+    "book": 9351,
+    "pid": 924,
+    "ar": "ما أنا بالذي أختار عليك أحدا، أنت مني بمكان الأب والأم",
+    "en": "I am not one to choose anyone over you. You are to me in the place of father and mother.",
+    "cite": "Ibn Sa'd, al-Tabaqat 3/42"
+   },
+   "gradings": [
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "A report that could be considered hasan",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 4012
+     },
+     "quote": "خبر محتمل للتحسين"
+    },
+    {
+     "who": "Ibn Hajar",
+     "grade": "What is preserved is that Harithah came to Makkah in search of Zayd and that Zayd chose the Prophet ﷺ (no grade)",
+     "norm": "supporting",
+     "ref": {
+      "book": 9767,
+      "pid": 690
+     },
+     "quote": "والمحفوظ أن حارثة قدم مكة في طلب ولده زيد فخيّره النبيّ ﷺ"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "Ibn Sa'd has the story and the poem from Hisham b. al-Kalbi. Al-Hakim 4946 has a shorter version from Zayd's descendants, whose narrators Ibn Hajar calls unknown in another long version. No recognised scholar was found grading it; 13606, 145435, 592 and 23659 were searched as well. A related report, in which Zayd's brother Jabalah asks for him and Zayd says that he would choose no one over the Prophet ﷺ (Jami' al-Tirmidhi 3815), is a different event. That Zayd was called Zayd b. Muhammad until 33:5 was revealed is in Sahih al-Bukhari 4782."
+  },
+  "SAH-N637": {
+   "title": "Anas b. al-Nadr at Uhud: what will you do with life after him?",
+   "source": {
+    "book": 145435,
+    "pid": 2535,
+    "ar": "فما تصنعون بالحياة بعده؟ قوموا فموتوا [كرامًا] على ما مات عليه رسول الله",
+    "en": "Then what will you do with life after him? Rise and die as the Messenger of Allah died.",
+    "cite": "al-Tabari, Tarikh 2/517, from Ibn Ishaq"
+   },
+   "gradings": [
+    {
+     "who": "Muhammad ibn Tahir al-Barzanji",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 145435,
+      "pid": 2535
+     },
+     "quote": "(٢) إسناده ضعيف وأخرجه البيهقي في الدلائل"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Ibrahim al-'Ali quotes it without a grade (library book 13606 page id 210). The martyrdom of Anas b. al-Nadr at Uhud is authentic with other words: Sahih al-Bukhari 2805 and 4048, Sahih Muslim 1903. There he says to Sa'd b. Mu'adh that he finds the scent of Paradise from the direction of Uhud, and he is found with more than eighty wounds."
+  },
+  "SAH-N638": {
+   "title": "The last message of Sa'd b. al-Rabi' to the Prophet ﷺ and to his people",
+   "source": {
+    "book": 23833,
+    "pid": 832,
+    "ar": "فَنَظَرَ فَوَجَدَهُ جَرِيحًا فِي الْقَتْلَى وَبِهِ رَمَقٌ. قَالَ: فَقُلْتُ لَهُ: إنَّ رَسُولَ اللَّهِ ﷺ أَمَرَنِي أَنْ أَنْظُرَ، أَفِي الْأَحْيَاءِ أَنْتَ أَمْ فِي الْأَمْوَاتِ؟ قَالَ: أَنَا فِي الْأَمْوَاتِ، فَأَبْلِغْ رَسُولَ اللَّهِ ﷺ عَنِّي السَّلَامَ، وَقُلْ لَهُ: إنَّ سَعْدَ بْنَ الرَّبِيعِ يَقُولُ لَكَ: جَزَاكَ اللَّهُ عَنَّا خَيْرَ مَا جَزَى نَبِيًّا عَنْ أُمَّتِهِ، وَأَبْلِغْ قَوْمَكَ عَنِّي السَّلَامَ وَقُلْ لَهُمْ: إنَّ سَعْدَ ابْن الرَّبِيعِ يَقُولُ لَكُمْ: إنَّهُ لَا عُذْرَ لَكُمْ عِنْدَ اللَّهِ إنْ خَلُصَ إلَى نَبِيِّكُمْ ﷺ وَمِنْكُمْ عَيْنٌ تَطْرِفُ",
+    "en": "He looked and found him wounded among the dead, with a last breath of life in him. He said: I told him: 'The Messenger of Allah ﷺ has ordered me to see whether you are among the living or the dead.' He said: 'I am among the dead. Give the Messenger of Allah ﷺ my salam and tell him: Sa'd b. al-Rabi' says to you: May Allah reward you on our behalf with the best reward He has given a Prophet on behalf of his people. And give your people my salam and tell them: Sa'd b. al-Rabi' says to you: You will have no excuse before Allah if anyone gets through to your Prophet ﷺ while one of you still has an eye that blinks.'",
+    "cite": "Ibn Hisham, al-Sirah al-Nabawiyyah 2/95"
+   },
+   "gradings": [
+    {
+     "who": "Muhammad ibn Tahir al-Barzanji",
+     "grade": "The chain is weak, and the hadith is sahih through all its routes",
+     "norm": "sahih",
+     "ref": {
+      "book": 145435,
+      "pid": 539
+     },
+     "quote": "إسناده ضعيف، والحديث صحيح بمجموعِ طرقه"
+    },
+    {
+     "who": "Ibrahim al-'Ali",
+     "grade": "Sahih through its routes",
+     "norm": "sahih",
+     "ref": {
+      "book": 13606,
+      "pid": 216
+     },
+     "quote": "وبهذه الطرق يكون الحديث صحيحًا"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih (Zayd b. Thabit's version in al-Hakim)",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 5225
+     },
+     "quote": "٤٩٠٦ - صحيح"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Did not decide: Ibn Ishaq's chain stops at a Tabi'i, and he had not found the biography of one narrator of Zayd b. Thabit's version",
+     "norm": "supporting",
+     "ref": {
+      "book": 23659,
+      "pid": 261
+     },
+     "quote": "وفي سنده أبو صالح عبد الرحمن بن عبد الله الطويل، ولم أجد الان ترجمته"
+    }
+   ],
+   "verdict": "sahih",
+   "also": [
+    "al-Hakim, al-Mustadrak 4906",
+    "al-Tabari, Tarikh 2/528"
+   ],
+   "fidelity": "differs",
+   "fidelity_note": "The source has 'you will have no excuse before Allah if anyone reaches your Prophet ﷺ while one of you still has an eye that blinks', where the book says 'nothing will save you from blame on the Day of Qiyaamah ... before all of you have been killed'. In this version one of the Ansar offers to go; in al-Hakim's it is Zayd b. Thabit.",
+   "note": "The editors of the Risalah edition of al-Mustadrak call the chain of al-Hakim 4906 very weak (library book 1424 page id 3974). They are not counted as graders."
+  },
+  "SAH-N639": {
+   "title": "'Ali: the Prophet ﷺ was dearer to us than cold water in thirst",
+   "source": null,
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched for the Arabic wording (al-ma' al-barid 'ala al-zama') in all books of the library and on the web. Nothing with a chain or a grading was found."
+  },
+  "SAH-N640": {
+   "title": "'None of you believes until I am dearer to him than his father, his children and all people' (Anas)",
+   "source": {
+    "coll": "bukhari",
+    "num": "15"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 44b"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source has 'his father and his children'."
+  },
+  "SAH-N641": {
+   "title": "'None of you believes until I am dearer to him than his father and his children' (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "14"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Abu Hurayrah's report does not have the words 'and all the people'. They are in the report of Anas (Sahih al-Bukhari 15)."
+  },
+  "SAH-N642": {
+   "title": "Three things that bring the sweetness of faith",
+   "source": {
+    "coll": "bukhari",
+    "num": "16"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 43a"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'to return to unbelief'."
+  },
+  "SAH-N643": {
+   "title": "'Now, 'Umar': loving the Prophet ﷺ more than oneself",
+   "source": {
+    "coll": "bukhari",
+    "num": "6632"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says: 'No, by Him in whose hand my soul is, not until I am dearer to you than your own self.' 'Perfect Mo'min' is the book's explanation."
+  },
+  "SAH-N644": {
+   "title": "'When is the Hour?' 'What have you prepared for it?'",
+   "source": {
+    "coll": "bukhari",
+    "num": "6171"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih Muslim 2639"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'You will be with those whom you love'. 'On the Day of Qiyaamah' is understood from the question."
+  },
+  "SAH-N645": {
+   "title": "Anas: nothing made us as glad as 'You will be with those whom you love'",
+   "source": {
+    "coll": "bukhari",
+    "num": "3688"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih al-Bukhari 6167",
+    "Sahih Muslim 2639"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "In the source Anas says 'we were never so glad about anything'. In Sahih Muslim he adds 'after Islam'."
+  },
+  "SAH-N646": {
+   "title": "'A man is with those he loves' (Ibn Mas'ud)",
+   "source": {
+    "coll": "bukhari",
+    "num": "6169"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "also": [
+    "Sahih al-Bukhari 6168"
+   ],
+   "fidelity": "minor",
+   "fidelity_note": "Said in answer to another question: about a man who loves people but has not caught up with them."
+  },
+  "SAH-N647": {
+   "title": "'A man is with those he loves' (Abu Musa al-Ash'ari)",
+   "source": {
+    "coll": "bukhari",
+    "num": "6170"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Said in answer to a similar question."
+  },
+  "SAH-N648": {
+   "title": "'A man is with those he loves' (Safwan b. 'Assal)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2387"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2387"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2387"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2387"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Said to a Bedouin who asked about a man who loves people but has not caught up with them."
+  },
+  "SAH-N649": {
+   "title": "'You are with those you love' (Abu Dharr)",
+   "source": {
+    "coll": "abudawud",
+    "num": "5126"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "5126"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "5126"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "5126"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "Abu Dharr himself asked about a man who loves people but cannot do as they do."
+  }
+ },
+ "blocks": {
+  "SAH-0602": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "SAH-N605"
+    ]
+   }
+  ],
+  "SAH-0603": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "SAH-N601"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAH-N601"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAH-N602"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAH-N601",
+     "SAH-N602"
+    ]
+   }
+  ],
+  "SAH-0604": [
+   {
+    "s": "1-3",
+    "role": "narration",
+    "needs": [
+     "SAH-N601",
+     "SAH-N603"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAH-N603"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "SAH-N601"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "narration",
+    "needs": [
+     "SAH-N603"
+    ]
+   }
+  ],
+  "SAH-0605": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAH-N604"
+    ]
+   },
+   {
+    "s": "2-7",
+    "role": "narration",
+    "needs": [
+     "SAH-N605"
+    ]
+   }
+  ],
+  "SAH-0606": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N606"
+    ]
+   }
+  ],
+  "SAH-0607": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAH-N606",
+     "SAH-N601"
+    ]
+   }
+  ],
+  "SAH-0608": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "SAH-N607"
+    ]
+   }
+  ],
+  "SAH-0609": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAH-N608",
+     "SAH-N609"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAH-N608"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAH-N607",
+     "SAH-N608"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAH-N610"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "SAH-N611"
+    ]
+   }
+  ],
+  "SAH-0610": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAH-N611"
+    ]
+   },
+   {
+    "s": "2-3",
+    "drop": "unsourced",
+    "why": "No report was found that the people of Madinah brought their children to be blessed on that occasion, or that Zayd was brought for this purpose. In the authentic report he was presented as a boy who had learnt seventeen surahs."
+   },
+   {
+    "s": "4-5",
+    "role": "narration",
+    "needs": [
+     "SAH-N612"
+    ]
+   },
+   {
+    "s": "6",
+    "drop": "unsourced",
+    "why": "None of the reports names Surah Qaaf."
+   },
+   {
+    "s": "7",
+    "role": "narration",
+    "needs": [
+     "SAH-N612"
+    ]
+   }
+  ],
+  "SAH-0611": [
+   {
+    "s": "1",
+    "drop": "unsourced",
+    "why": "No report was found that says who wrote the letters before Zayd learnt to do so."
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "SAH-N613"
+    ],
+    "note": "'He' is the Prophet ﷺ."
+   }
+  ],
+  "SAH-0612": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N613"
+    ]
+   }
+  ],
+  "SAH-0613": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N614"
+    ]
+   }
+  ],
+  "SAH-0614": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAH-0615": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "SAH-N615"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "SAH-N616"
+    ]
+   }
+  ],
+  "SAH-0616": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N616"
+    ]
+   }
+  ],
+  "SAH-0617": [
+   {
+    "s": "1-4",
+    "role": "narration",
+    "needs": [
+     "SAH-N616"
+    ]
+   },
+   {
+    "s": "5-6",
+    "role": "narration",
+    "needs": [
+     "SAH-N617"
+    ]
+   },
+   {
+    "s": "7-8",
+    "role": "narration",
+    "needs": [
+     "SAH-N616"
+    ]
+   }
+  ],
+  "SAH-0618": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N618"
+    ]
+   }
+  ],
+  "SAH-0619": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N619"
+    ],
+    "note": "Al-Hasan said that the Prophet ﷺ used to teach them this supplication. The book's sentence that it was taught for the Witr prayer was removed because scholars differ over those words."
+   }
+  ],
+  "SAH-0620": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N619"
+    ]
+   }
+  ],
+  "SAH-0621": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N620"
+    ]
+   }
+  ],
+  "SAH-0622": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N621"
+    ]
+   }
+  ],
+  "SAH-0623": [
+   {
+    "s": "1-3",
+    "role": "commentary"
+   },
+   {
+    "s": "4-5",
+    "drop": "depends_on_removed",
+    "why": "Built on the age of seven, which rests on the removed report of his birth."
+   }
+  ],
+  "SAH-0624": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAH-0625": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAH-0626": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "SAH-0627": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0628": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "SAH-N622"
+    ]
+   },
+   {
+    "s": "3-4",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0629": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0630": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0631": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0632": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0633": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0634": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0635": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0636": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0637": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0638": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0639": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0640": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAH-N622"
+    ]
+   }
+  ],
+  "SAH-0641": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "SAH-N626"
+    ]
+   }
+  ],
+  "SAH-0642": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAH-N623",
+     "SAH-N624"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAH-N623"
+    ]
+   }
+  ],
+  "SAH-0643": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "SAH-N625"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAH-N625"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAH-N626"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "SAH-N626",
+     "SAH-N627"
+    ]
+   }
+  ],
+  "SAH-0644": [
+   {
+    "s": "1-4",
+    "role": "narration",
+    "needs": [
+     "SAH-N629"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "commentary",
+    "needs": [
+     "SAH-N627"
+    ],
+    "note": "The 'last story' is the account of Abu Bakr being beaten in Makkah, which was removed because no scholar was found authenticating it."
+   },
+   {
+    "s": "6",
+    "role": "narration",
+    "needs": [
+     "SAH-N627"
+    ]
+   },
+   {
+    "s": "7",
+    "role": "narration",
+    "needs": [
+     "SAH-N627",
+     "SAH-N628"
+    ]
+   }
+  ],
+  "SAH-0645": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N627"
+    ]
+   }
+  ],
+  "SAH-0646": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "3:144"
+   }
+  ],
+  "SAH-0647": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "3:144"
+   }
+  ],
+  "SAH-0648": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "SAH-N627"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "SAH-N625",
+     "SAH-N631"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "SAH-N630"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "commentary",
+    "needs": [
+     "SAH-N631",
+     "SAH-N633"
+    ],
+    "note": "Other Companions knew these hadiths too. In Sahih al-Bukhari 3094 'Umar, 'Uthman, 'Ali and others confirm that the Prophet ﷺ said that he is not inherited from."
+   }
+  ],
+  "SAH-0649": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAH-N631",
+     "SAH-N633"
+    ]
+   }
+  ],
+  "SAH-0650": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N631"
+    ]
+   }
+  ],
+  "SAH-0651": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N632"
+    ]
+   }
+  ],
+  "SAH-0652": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N633"
+    ]
+   }
+  ],
+  "SAH-0653": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "SAH-N634"
+    ]
+   }
+  ],
+  "SAH-0654": [
+   {
+    "s": "1-6",
+    "role": "narration",
+    "needs": [
+     "SAH-N634"
+    ]
+   },
+   {
+    "s": "7-9",
+    "role": "narration",
+    "needs": [
+     "SAH-N635",
+     "SAH-N634"
+    ]
+   }
+  ],
+  "SAH-0655": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0656": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0657": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0658": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0659": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0660": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0661": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0662": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0663": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0664": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0665": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0666": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0667": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0668": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0669": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0670": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0671": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0672": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0673": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0674": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0675": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0676": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0677": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0678": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "SAH-N636"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "SAH-N636"
+    ]
+   }
+  ],
+  "SAH-0679": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "SAH-N637"
+    ]
+   }
+  ],
+  "SAH-0680": [
+   {
+    "s": "all",
+    "drop": "incoherent_remainder",
+    "why": "Only introduces the removed report about Anas b. al-Nadr meeting 'Umar and Talhah."
+   }
+  ],
+  "SAH-0681": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N637"
+    ]
+   }
+  ],
+  "SAH-0682": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N637"
+    ]
+   }
+  ],
+  "SAH-0683": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N637"
+    ]
+   }
+  ],
+  "SAH-0684": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAH-N637"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "SAH-N637"
+    ]
+   }
+  ],
+  "SAH-0685": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "SAH-N638"
+    ]
+   }
+  ],
+  "SAH-0686": [
+   {
+    "s": "1-4",
+    "role": "narration",
+    "needs": [
+     "SAH-N638"
+    ]
+   },
+   {
+    "s": "5-6",
+    "drop": "unsourced",
+    "why": "The shouting among the dead and the weak voice that answered are not in the report."
+   },
+   {
+    "s": "7",
+    "role": "narration",
+    "needs": [
+     "SAH-N638"
+    ]
+   }
+  ],
+  "SAH-0687": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N638"
+    ]
+   }
+  ],
+  "SAH-0688": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N638"
+    ]
+   }
+  ],
+  "SAH-0689": [
+   {
+    "s": "all",
+    "drop": "layout",
+    "why": "The author's own short prayer for Sa'd. The Arabic is garbled in the PDF and no source holds it."
+   }
+  ],
+  "SAH-0690": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAH-N638"
+    ]
+   }
+  ],
+  "SAH-0691": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAH-0692": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N639"
+    ]
+   }
+  ],
+  "SAH-0693": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N639"
+    ]
+   }
+  ],
+  "SAH-0694": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAH-N639"
+    ]
+   }
+  ],
+  "SAH-0695": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "9:24"
+   }
+  ],
+  "SAH-0696": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "9:24"
+   }
+  ],
+  "SAH-0697": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "SAH-N640",
+     "SAH-N641"
+    ]
+   }
+  ],
+  "SAH-0698": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAH-N640"
+    ]
+   }
+  ],
+  "SAH-0699": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N642"
+    ]
+   }
+  ],
+  "SAH-0700": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N642"
+    ]
+   }
+  ],
+  "SAH-0701": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N642"
+    ]
+   }
+  ],
+  "SAH-0702": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N642"
+    ]
+   }
+  ],
+  "SAH-0703": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N642"
+    ]
+   }
+  ],
+  "SAH-0704": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N642"
+    ]
+   }
+  ],
+  "SAH-0705": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N642"
+    ]
+   }
+  ],
+  "SAH-0706": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N642"
+    ]
+   }
+  ],
+  "SAH-0707": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAH-0708": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAH-0709": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAH-0710": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N643"
+    ]
+   }
+  ],
+  "SAH-0711": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N643"
+    ]
+   }
+  ],
+  "SAH-0712": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N643"
+    ]
+   }
+  ],
+  "SAH-0713": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "SAH-N643"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "SAH-N643"
+    ]
+   }
+  ],
+  "SAH-0714": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAH-N643"
+    ]
+   }
+  ],
+  "SAH-0715": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAH-N643"
+    ]
+   }
+  ],
+  "SAH-0716": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAH-N643"
+    ]
+   }
+  ],
+  "SAH-0717": [
+   {
+    "s": "all",
+    "drop": "saint_story",
+    "why": "A saying of the later Sufi Sahl al-Tustari. No source with a chain or an authentication was found."
+   }
+  ],
+  "SAH-0718": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "SAH-0719": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N644"
+    ]
+   }
+  ],
+  "SAH-0720": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N644"
+    ]
+   }
+  ],
+  "SAH-0721": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N644"
+    ]
+   }
+  ],
+  "SAH-0722": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N644"
+    ]
+   }
+  ],
+  "SAH-0723": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N646",
+     "SAH-N647",
+     "SAH-N648",
+     "SAH-N649"
+    ]
+   }
+  ],
+  "SAH-0724": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "SAH-N645"
+    ]
+   }
+  ],
+  "SAH-0725": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "SAH-N645"
+    ]
+   }
+  ]
+ }
+}
