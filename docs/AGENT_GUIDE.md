@@ -51,7 +51,7 @@ In the GRADES line, "Zubair Ali Zai" and "Zubair Ali Zai (Darussalam ed.)" are t
 
 **blocks**: every block and every sentence number must appear exactly once. `s` is `"all"`, `"3"` or `"2-5"`. Each piece has either
 * `role` (`heading`, `narration`, `commentary`, `verse`) with `needs` listing the narrations it depends on. If any of them is rejected the script removes the piece by itself, so still give `role` and `needs` for text about rejected narrations rather than `drop`; or
-* `drop` with a reason code (`weak`, `fabricated`, `disputed`, `unsourced`, `saint_story`, `depends_on_removed`, `incoherent_remainder`, `factual_error`, `layout`) and a short `why` in plain English.
+* `drop` with a reason code (`weak`, `fabricated`, `disputed`, `unsourced`, `saint_story`, `depends_on_removed`, `incoherent_remainder`, `factual_error`, `layout`) and a short `why` in plain English. `incoherent_remainder` is for words that mislead or cannot be understood once their surroundings are gone. A sound hadith is not dropped because its sentence opens with "Firstly" or "The second thing": keep it with a `note` that the list was removed.
 
 `verse` pieces need `"quran": "3:110"` (or a range). Add `"note"` if the book's reference is wrong or its translation is off. `<arabic>` blocks are garbled in the PDF: give the verse reference, or `needs` plus `role: narration`, or, for a du'a, `needs` pointing at a narration whose source holds that Arabic.
 
@@ -73,3 +73,4 @@ Write the JSON with a small Python script if that is easier. Then run `python3 t
 * A recognised scholar's bare "it is mursal" or "its chain is broken" counts as weak.
 * When al-Albani's works disagree, his full studies (al-Sahihah, al-Da'ifah, Irwa', Sahih and Da'if al-Targhib) outweigh the short marks in Mishkat and the one-word grades in the dataset.
 * Before finishing, run both scans for your batch and read the leads: `tools/dissent_scan.py` (later graders) and `tools/critics_scan.py` (the early critics).
+* Mishkat (book 8360) marks some hadiths "لم تتم دراسته" (not yet studied). That is not a grade.

@@ -386,12 +386,21 @@
       "pid": 2181
      },
      "quote": "وَثَّقَهُ ابْنُ حِبَّانَ وَغَيْرُهُ وَفِيهِ خِلَافٌ"
+    },
+    {
+     "who": "Ibn Rajab",
+     "grade": "It is told by several routes, and there is something to be said about their chains",
+     "norm": "supporting",
+     "ref": {
+      "url": "https://shamela.ws/book/132/3"
+     },
+     "quote": "وقد روي من وجوه متعددة في أسانيدها مقال"
     }
    ],
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "The source has only 'When my Companions are mentioned, hold back', that is, from speaking ill of them. 'With disrespect' is the book's explanation. The hadith goes on to say the same about the stars and the divine decree.",
-   "note": "al-Albani says that each chain is weak but that they support each other, above all the first one, cited here, with a sound mursal chain from Tawus (al-Silsilah al-Sahihah 34, book 9442 page ids 75-80). al-'Iraqi calls the chain of the clause about the stars weak in a later place of the same book (book 21550 page id 3871) and points back to the place quoted here, where he calls it hasan. Ibn Rajab's remark that there is something to be said about all its chains is known here only through al-Munawi, who answers it, as quoted by al-Albani; it is not a rejection of the text."
+   "note": "al-Albani says that each chain is weak but that they support each other, above all the first one, cited here, with a sound mursal chain from Tawus (al-Silsilah al-Sahihah 34, book 9442 page ids 75-80). al-'Iraqi calls the chain of the clause about the stars weak in a later place of the same book (book 21550 page id 3871) and points back to the place quoted here, where he calls it hasan. Ibn Rajab uses the hadith as evidence and adds the remark on its chains given above. That is a reservation and not a rejection of the text; al-Albani knew it and answers with the mursal of Tawus."
   },
   "SAH-N715": {
    "title": "'Follow the two after me, Abu Bakr and 'Umar' (Anas)",

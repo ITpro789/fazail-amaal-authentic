@@ -1205,7 +1205,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The hadith says \"I will fill your chest with richness\", which means contentment of the heart, and \"I will fill your hands with work\".",
-   "note": "In one route the words stop at Abu Hurayrah. Sa'd al-Shathri says that this is a narrator's mistake and that the correct version is from the Prophet ﷺ."
+   "note": "In one route the words stop at Abu Hurayrah. Sa'd al-Shathri says that this is a narrator's mistake and that the correct version is from the Prophet ﷺ. Ibn al-Jawzi (al-'Ilal al-Mutanahiyah 1340) rejects only one chain of another report, from Ma'qil ibn Yasar, because of its narrators Sallam al-Tawil and Zayd al-'Ammi."
   },
   "RAM-N238": {
    "title": "Look for Laylat al-Qadr in the odd nights of the last ten",
@@ -1214,7 +1214,7 @@
     "num": "2017"
    },
    "also": [
-    "Sahih Muslim 1169"
+    "Sahih Muslim 1169 (without \"odd nights\")"
    ],
    "gradings": [],
    "verdict": "sahih",

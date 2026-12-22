@@ -251,44 +251,9 @@
    "result": "added",
    "checked": "al-Albani's notes on Ibn Hibban 874 (641/1882), al-Arna'ut (1729/1332, 25794/6501), and Khuzaymah's report (21659/117, 171/1164) read; the scan's 'weak' leads are about the hadith of the three persons as a whole.",
    "change": "New entry for the clouds, the opened gates and Allah's oath in RAM-0090."
-  },
-  "RAM-N160": {
-   "result": "added",
-   "checked": "Abu Dawud 3854, al-Arna'ut's note (117359/3240), al-Zabidi quoting al-'Iraqi and Ibn Hajar (38171/899), al-Bayhaqi (7861/16865), Ibn Majah 1747 (98138/1202) read; the weak remarks in the scan are on Yahya ibn Abi Kathir's route.",
-   "change": "New entry for the general statement in RAM-0033 that the Prophet mentioned the virtue of feeding a fasting person."
   }
  },
  "blocks": [
-  {
-   "id": "RAM-0033",
-   "change": "Sentence 2 kept (was removed); it now rests on N160 instead of the disputed N113.",
-   "why": "The sentence names no reward, only that the Prophet mentioned the virtue of feeding a fasting person. His prayer for those who fed him is sound."
-  },
-  {
-   "id": "RAM-0040",
-   "change": "Sentence 2 dropped as incoherent_remainder.",
-   "why": "'Firstly' opens a list whose introduction and other items are gone, and it is not a full sentence. Its hadith (N115) is sound."
-  },
-  {
-   "id": "RAM-0041",
-   "change": "Sentence 1 dropped as incoherent_remainder.",
-   "why": "'The second thing' counts off the removed sermon."
-  },
-  {
-   "id": "RAM-0046",
-   "change": "Dropped as incoherent_remainder.",
-   "why": "'First' counts off five gifts whose hadith and other items are removed. Its hadith (N123) is sound."
-  },
-  {
-   "id": "RAM-0050",
-   "change": "Sentences 1-4 dropped as incoherent_remainder.",
-   "why": "'Explains this further' refers to a removed text about fish. Its hadith (N125) is sound but is not about fasting."
-  },
-  {
-   "id": "RAM-0052",
-   "change": "Sentence 1 dropped as incoherent_remainder; sentences 2-6 stay.",
-   "why": "'The fourth favour' counts off a removed hadith. RAM-0053 still says that the devils are chained."
-  },
   {
    "id": "RAM-0089",
    "change": "Heading restored; it rests on N146 and N150.",
@@ -298,6 +263,36 @@
    "id": "RAM-0090",
    "change": "Restored; it rests on N146, N150 and N159.",
    "why": "Each part of the hadith is accepted through a route that no recognised scholar was found to reject."
+  },
+  {
+   "id": "RAM-0040",
+   "change": "Sentence 2 restored by the project lead: the hadith is sound (RAM-N115), the words are clear without the list, and the app marks the cut.",
+   "why": "Project lead, after the review."
+  },
+  {
+   "id": "RAM-0041",
+   "change": "Sentence 1 restored by the project lead for the same reason as RAM-0040.",
+   "why": "Project lead, after the review."
+  },
+  {
+   "id": "RAM-0046",
+   "change": "Restored by the project lead: a sound hadith (RAM-N123) that reads by itself.",
+   "why": "Project lead, after the review."
+  },
+  {
+   "id": "RAM-0050",
+   "change": "Sentences 1-4 restored by the project lead: a sound hadith (RAM-N125), with a note that the passage it was explaining is gone.",
+   "why": "Project lead, after the review."
+  },
+  {
+   "id": "RAM-0052",
+   "change": "Sentence 1 restored by the project lead: sound (RAM-N127).",
+   "why": "Project lead, after the review."
+  },
+  {
+   "id": "RAM-0033",
+   "change": "Sentence 2 removed again by the project lead: the virtue it speaks of is the disputed hadith of the same reward (RAM-N113). A prayer for a host (Abu Dawud 3854) is not a statement of that virtue, so RAM-N160 was taken out.",
+   "why": "Project lead, after the review."
   }
  ]
 }

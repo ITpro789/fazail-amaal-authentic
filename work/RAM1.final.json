@@ -1989,61 +1989,6 @@
    "fidelity": "minor",
    "fidelity_note": "The source says \"the gates of the heavens\", not \"the doors of Jannah\", and \"By My might\" where the book has \"by my honour\".",
    "note": "Its narrator Abu Mudillah is little known, so al-Albani and al-Arna'ut accept the words through other reports, above all that of Khuzaymah ibn Thabit, which al-Albani grades sahih in Sahih al-Jami' 117 and hasan because of other reports in Sahih al-Targhib 2230. al-Albani's grade \"weak\" for the hadith of the three persons (see RAM-N150) is about that wording as a whole."
-  },
-  "RAM-N160": {
-   "title": "The Prophet's ﷺ prayer for those who feed a fasting person (Anas)",
-   "source": {
-    "coll": "abudawud",
-    "num": "3854"
-   },
-   "also": [
-    "Sunan Ibn Majah 1747, from 'Abdullah ibn al-Zubayr",
-    "Musnad Ahmad 12406"
-   ],
-   "gradings": [
-    {
-     "who": "al-Albani",
-     "grade": "Sahih",
-     "norm": "sahih",
-     "ref": {
-      "coll": "abudawud",
-      "num": "3854"
-     }
-    },
-    {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Its chain is sahih",
-     "norm": "sahih",
-     "ref": {
-      "book": 117359,
-      "pid": 3240
-     },
-     "quote": "إسناده صحيح كما قال الإِمام النووي في"
-    },
-    {
-     "who": "Zubair Ali Zai",
-     "grade": "Hasan",
-     "norm": "hasan",
-     "ref": {
-      "coll": "abudawud",
-      "num": "3854"
-     }
-    },
-    {
-     "who": "al-'Iraqi",
-     "grade": "Its chain is sahih",
-     "norm": "sahih",
-     "ref": {
-      "book": 38171,
-      "pid": 899
-     },
-     "quote": "قال العراقي: إسناده صحيح"
-    }
-   ],
-   "verdict": "sahih",
-   "fidelity": "differs",
-   "fidelity_note": "The book only says that the Prophet ﷺ mentioned the virtue of feeding a fasting person, and names no reward. This narration is his prayer for a man who fed him: may the fasting break their fast with you, may the righteous eat your food, and may the angels send blessings on you. Ibn Majah places it (1747) in his chapter on the reward of the one who gives a fasting person food to break his fast.",
-   "note": "The hadith usually quoted for this, that such a person has the same reward as the one who fasts, is disputed (RAM-N113) and is not used. al-Shathri's remark that the chain is broken is about another route, that of Yahya ibn Abi Kathir from Anas (book 333, page id 11353); this one is through Thabit. al-Zabidi quotes Ibn Hajar as questioning what Ma'mar reports from Thabit (book 38171, page id 899); al-Arna'ut records that Ibn Hajar himself called this chain sahih in al-Talkhis al-Habir 3/199, and Ja'far ibn Sulayman also reports it from Thabit (book 7861, page id 16865)."
   }
  },
  "blocks": {
@@ -2390,7 +2335,7 @@
     "s": "2",
     "role": "narration",
     "needs": [
-     "RAM-N160"
+     "RAM-N113"
     ]
    },
    {
@@ -2466,8 +2411,11 @@
    },
    {
     "s": "2",
-    "drop": "incoherent_remainder",
-    "why": "\"Firstly\" opens a list of four things whose introduction and other items went with the removed sermon, and the words are not a full sentence without it. The hadith itself is sound: the best remembrance is La ilaha illallah (Jami' al-Tirmidhi 3383, RAM-N115)."
+    "role": "narration",
+    "needs": [
+     "RAM-N115"
+    ],
+    "note": "The list or sermon this belongs to was removed. The words are left as printed."
    },
    {
     "s": "3-6",
@@ -2479,17 +2427,13 @@
   ],
   "RAM-0041": [
    {
-    "s": "1",
-    "drop": "incoherent_remainder",
-    "why": "\"The second thing\" counts off the four things of the removed sermon. The next sentence, on the rewards of istighfaar, stands by itself."
-   },
-   {
-    "s": "2",
+    "s": "1-2",
     "role": "narration",
     "needs": [
      "RAM-N117",
      "RAM-N118"
-    ]
+    ],
+    "note": "The list or sermon this belongs to was removed. The words are left as printed."
    },
    {
     "s": "3-4",
@@ -2556,8 +2500,11 @@
   "RAM-0046": [
    {
     "s": "all",
-    "drop": "incoherent_remainder",
-    "why": "\"First, we are told\" opens the commentary on the five gifts, and that hadith and the other gifts are removed. The statement itself is sound (al-Bukhari 1904, RAM-N123)."
+    "role": "narration",
+    "needs": [
+     "RAM-N123"
+    ],
+    "note": "The list or sermon this belongs to was removed. The words are left as printed."
    }
   ],
   "RAM-0047": [
@@ -2605,8 +2552,11 @@
   "RAM-0050": [
    {
     "s": "1-4",
-    "drop": "incoherent_remainder",
-    "why": "\"One Hadeeth explains this further\" refers to the fish asking forgiveness for those who fast, which is removed. Left alone it would seem to explain something else. The hadith is sound (Sahih Muslim 2637a, al-Bukhari 3209, RAM-N125) but it says nothing about fasting."
+    "role": "narration",
+    "needs": [
+     "RAM-N125"
+    ],
+    "note": "The passage that this hadith was explaining was removed."
    },
    {
     "s": "5-6",
@@ -2642,8 +2592,11 @@
   "RAM-0052": [
    {
     "s": "1",
-    "drop": "incoherent_remainder",
-    "why": "\"The fourth favour\" counts off the five gifts of a removed hadith. That the devils are chained in Ramadan is sound (al-Bukhari 3277, RAM-N127) and is still stated in the next paragraph."
+    "role": "narration",
+    "needs": [
+     "RAM-N127"
+    ],
+    "note": "The list or sermon this belongs to was removed. The words are left as printed."
    },
    {
     "s": "2-6",

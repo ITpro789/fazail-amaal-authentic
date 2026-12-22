@@ -292,7 +292,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "In the source the question came from a group, not from one Companion.",
-   "note": "It refers to the Ramadan in question, not to every year. In Sahih Muslim 1168 'Abdullah ibn Unays says that the sign the Prophet ﷺ had described, rain and mud, came on the twenty-third night. Abu Sa'id al-Khudri saw the same sign on the twenty-first (Sahih al-Bukhari 2027)."
+   "note": "The reports place it on different nights. In Sahih Muslim 1168 'Abdullah ibn Unays says that the sign the Prophet ﷺ had described, rain and mud, came on the twenty-third night. Abu Sa'id al-Khudri saw the same sign on the twenty-first (Sahih al-Bukhari 2027)."
   },
   "RAM-N308": {
    "title": "Ibn 'Abbas is told in a dream that it is Laylat al-Qadr, the twenty-third",
@@ -348,7 +348,7 @@
     "cite": "Musnad Ahmad 23890"
    },
    "also": [
-    "al-Tayalisi 2281 (Abu Sa'id), numbered 2167 in al-Arna'ut's note"
+    "al-Tayalisi 2167, as numbered by al-Arna'ut (Abu Sa'id)"
    ],
    "gradings": [
     {
@@ -532,7 +532,7 @@
     }
    ],
    "verdict": "disputed",
-   "note": "al-Albani's grade stands over Wathilah's version. In the same study he looks at 'Ubadah's and finds its chain broken or weak (book 12762, page id 5843). What is sound: the night is bright, neither hot nor cold, as if there were a moon in it, from Jabir (Sahih Ibn Hibban 3688; al-Albani sahih li-ghayrihi, book 641, page id 7470; al-Arna'ut sahih because of its supports, book 1729, page id 5402); the sun rises without rays (Sahih Muslim 762); and the night is peace until dawn (Qur'an 97:5). The shooting stars, and Satan not rising with the sun, are only in the disputed version, and they share a sentence or stand alone, so those sentences go."
+   "note": "al-Albani's grade stands over Wathilah's version. In the same study he looks at 'Ubadah's and finds its chain broken or weak (book 12762, page id 5843). What is sound: the night is bright, neither hot nor cold, as if there were a moon in it, from Jabir (Sahih Ibn Hibban 3688; al-Albani sahih li-ghayrihi, book 641, page id 7470; al-Arna'ut sahih because of its supports, book 1729, page id 5402); the sun rises without rays (Sahih Muslim 762); and the night is peace until dawn (Qur'an 97:5). The shooting stars, and Satan not rising with the sun, are only in the disputed versions. The book's sentence about the night joins the sound signs to the shooting stars, so it goes as a whole."
   },
   "RAM-N315": {
    "title": "The sun rises without rays on the following morning (Ubayy ibn Ka'b)",
@@ -839,28 +839,18 @@
       "pid": 332
      },
      "quote": "٦٦٧ - (٢) [موضوع] وروي عن معاذ بن جبل"
-    },
-    {
-     "who": "Ibn al-Jawzi",
-     "grade": "Not authentic; he quotes Ibn Ma'in that its narrator was a liar",
-     "norm": "weak",
-     "ref": {
-      "book": 7351,
-      "pid": 561
-     },
-     "quote": "هَذَا حَدِيثُ لا يَصِحُّ قَالَ يحيى عبد الرحيم كَذَّابٌ"
     }
    ],
    "verdict": "fabricated",
-   "note": "Ibn al-Jawzi's words are about the version with four nights, which has the same chain. al-Albani graded that one fabricated as well (al-Da'ifah 522)."
+   "note": "The version with four nights, without the middle of Sha'ban, has the same chain. al-Albani graded it fabricated too (al-Da'ifah 522), and Ibn al-Jawzi said that it is not authentic and that its narrator 'Abd al-Rahim ibn Zayd was called a liar (book 7351, page id 561)."
   },
   "RAM-N329": {
    "title": "Five nights in which du'a is answered (al-Shafi'i)",
    "source": {
     "book": 7861,
     "pid": 7233,
-    "ar": "إِنَّ الدُّعَاءَ يُسْتَجَابُ فِي خَمْسِ لَيَالٍ، فِي لَيْلَةِ الْجُمُعَةِ، وَلَيْلَةِ الْأَضْحَى، وَلَيْلَةِ الْفِطْرِ",
-    "en": "(al-Shafi'i said: It has reached us that it used to be said:) Du'a is answered on five nights: the night of Friday, the night of al-Adha and the night of al-Fitr ...",
+    "ar": "وَبَلَغَنَا أَنَّهُ كَانَ يُقَالُ: إِنَّ الدُّعَاءَ يُسْتَجَابُ فِي خَمْسِ لَيَالٍ، فِي لَيْلَةِ الْجُمُعَةِ، وَلَيْلَةِ الْأَضْحَى، وَلَيْلَةِ الْفِطْرِ، وَأَوَّلِ لَيْلَةٍ مِنْ رَجَبٍ، وَلَيْلَةِ النِّصْفِ مِنْ شَعْبَانَ",
+    "en": "(al-Shafi'i said:) It has reached us that it used to be said: Du'a is answered on five nights: the night of Friday, the night of al-Adha, the night of al-Fitr, the first night of Rajab and the night of the middle of Sha'ban.",
     "cite": "al-Shafi'i, in al-Bayhaqi, al-Sunan al-Kubra, vol. 3 p. 445"
    },
    "gradings": [],
