@@ -8,13 +8,15 @@ import kotlinx.serialization.Serializable
 data class Book(val meta: Meta, val chapters: List<Chapter>, val narrations: Map<String, Narration>)
 
 @Serializable
-data class Meta(val version: String, val stats: Stats)
+data class Meta(val version: String, val draft: Boolean = false, val stats: Stats)
 
 @Serializable
 data class Stats(
     val narrationsChecked: Int,
     val narrationsKept: Int,
     val narrationsRejected: Int,
+    /** Authentic, but the sentence that used it was removed for another reason. */
+    val narrationsUnused: Int = 0,
     val sahih: Int,
     val hasan: Int,
     val wordsKept: Int,
@@ -42,6 +44,8 @@ data class Block(
     @SerialName("t") val type: String,
     val text: String,
     @SerialName("n") val narrationIds: List<String> = emptyList(),
+    /** Narrations that a piece of commentary rests on. They are named under it, and their evidence opens on a tap. */
+    @SerialName("b") val basis: List<String> = emptyList(),
     /** Narrations whose evidence card is shown directly after this block. */
     @SerialName("e") val evidence: List<String> = emptyList(),
     @SerialName("v") val verse: Verse? = null,

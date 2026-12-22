@@ -24,7 +24,10 @@ class Prefs(context: Context) {
     fun changeArabicScale(v: Float) { arabicScale = v; sp.edit { putFloat("arabic", v) } }
     fun changeTheme(v: ThemeMode) { theme = v; sp.edit { putString("theme", v.name) } }
     fun changeShowQuotes(v: Boolean) { showQuotes = v; sp.edit { putBoolean("quotes", v) } }
-    fun rememberPlace(id: String) { if (id != lastSection) { lastSection = id; sp.edit { putString("last", id) } } }
+    /** How far down the last page the reader had scrolled, in pixels. */
+    var lastOffset = sp.getInt("offset", 0); private set
+    fun rememberPlace(id: String) { if (id != lastSection) { lastSection = id; lastOffset = 0; sp.edit { putString("last", id); putInt("offset", 0) } } }
+    fun rememberOffset(id: String, px: Int) { if (id == lastSection && px != lastOffset) { lastOffset = px; sp.edit { putInt("offset", px) } } }
 
     fun toggleSaved(id: String) {
         saved = if (id in saved) saved - id else listOf(id) + saved

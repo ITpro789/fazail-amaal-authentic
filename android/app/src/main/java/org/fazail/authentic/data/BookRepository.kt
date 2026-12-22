@@ -3,6 +3,7 @@ package org.fazail.authentic.data
 import android.content.Context
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.decodeFromStream
+import java.text.Normalizer
 
 /** A section together with where it sits in the book. */
 data class Place(val chapter: Chapter, val index: Int) {
@@ -15,7 +16,7 @@ class Library(val book: Book) {
     fun indexOf(sectionId: String): Int? = byId[sectionId]
 
     fun narrationsIn(s: Section): List<Narration> =
-        s.blocks.flatMap { it.narrationIds }.distinct().mapNotNull(book.narrations::get)
+        s.blocks.flatMap { it.narrationIds + it.basis }.distinct().mapNotNull(book.narrations::get)
 
     private val searchable: List<Pair<Place, String>> by lazy {
         places.map { p ->
@@ -28,7 +29,8 @@ class Library(val book: Book) {
                     n.gradings.forEach { append(it.who).append(' ') }
                 }
             }
-            p to normalise(text)
+            // the mushaf writes some long vowels as a small alif; index such text both ways
+            p to normalise(text) + if (SMALL_ALIF in text) " " + normalise(fullAlif(text)) else ""
         }
     }
 
@@ -64,11 +66,22 @@ class Library(val book: Book) {
         private val marks = Regex("[\\u0610-\\u061a\\u064b-\\u065f\\u0670\\u06d6-\\u06ed\\u0640]")
         private val junk = Regex("[^\\p{L}\\p{N}]+")
 
-        /** Ignores case, punctuation, Arabic vowel marks and the usual Arabic spelling variants. */
-        fun normalise(s: String): String = s.lowercase()
-            .replace(marks, "")
-            .replace(Regex("[إأآٱ]"), "ا").replace('ى', 'ي').replace('ة', 'ه').replace('ؤ', 'و').replace('ئ', 'ي')
-            .replace(Regex("['’‘`ʿʾ]"), "")
+        private val alifs = Regex("[إأآٱ]")
+        private val accents = Regex("\\p{Mn}+")
+        private val insideWord = Regex("['’‘`ʿʾ]|(?<=\\p{L})[-‐‑](?=\\p{L})")
+        private const val SMALL_ALIF = '\u0670'
+        private fun fullAlif(s: String) = s.replace("و\u0670", "ا").replace("ى\u0670", "ى").replace(SMALL_ALIF, 'ا')
+
+        /**
+         * Ignores case, punctuation, vowel marks and spelling variants, so that "Quran" finds "Qur-aan", "salah" finds "salaah",
+         * and letters typed on an Urdu or Persian keyboard find the Arabic ones.
+         */
+        fun normalise(s: String): String = Normalizer.normalize(s.lowercase(), Normalizer.Form.NFD)
+            .replace(marks, "").replace(accents, "")
+            .replace(alifs, "ا").replace('ى', 'ي').replace('ة', 'ه').replace('ؤ', 'و').replace('ئ', 'ي')
+            .replace('ی', 'ي').replace('ک', 'ك').replace('ہ', 'ه').replace('ۃ', 'ه').replace('ھ', 'ه').replace('ے', 'ي')
+            .replace(insideWord, "")
+            .replace("aa", "a").replace("ee", "i").replace("oo", "u").replace("dh", "d")
             .replace(junk, " ").trim()
     }
 }

@@ -1,0 +1,2407 @@
+{
+ "batch": "RAM2",
+ "narrations": {
+  "RAM-N201": {
+   "title": "Allah and His angels send blessings on those who eat sahur",
+   "source": {
+    "book": 25794,
+    "pid": 8468,
+    "ar": "السَّحُورُ أَكْلُهُ بَرَكَةٌ، فَلَا تَدَعُوهُ وَلَوْ أَنْ يَجْرَعَ أَحَدُكُمْ جُرْعَةً مِنْ مَاءٍ، فَإِنَّ اللهَ ﷿ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى الْمُتَسَحِّرِينَ",
+    "en": "Eating the sahur meal is a blessing, so do not leave it, even if one of you only takes a gulp of water, for Allah, the Mighty and Majestic, and His angels send blessings on those who eat sahur.",
+    "cite": "Musnad Ahmad 11086 (Abu Sa'id al-Khudri)"
+   },
+   "also": [
+    "Sahih Ibn Hibban 3467 (Ibn 'Umar)"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sound hadith; this chain is weak",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 8468
+     },
+     "quote": "حديث صحيح، وهذا إسناد ضعيف لجهالة حال أبي رفاعة"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sound hadith (on Ibn 'Umar's report)",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 5071
+     },
+     "quote": "حديث صحيح. إدريس بن يحيى"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 618
+     },
+     "quote": "١٠٧٠ - (٨) [حسن لغيره] وعن أبي سعيد"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih (on Ibn 'Umar's report)",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 617
+     },
+     "quote": "١٠٦٦ - (٤) [حسن صحيح] وعن ابن عمر"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "fidelity_note": "The book quotes Ibn 'Umar's report, which is Ibn Hibban 3467. The source shown is Abu Sa'id al-Khudri's report, which contains the same sentence.",
+   "note": "Abu Hatim called Ibn 'Umar's route munkar. That is known here only through al-Albani, who quotes it in al-Silsilah al-Sahihah in order to answer it. Abu Sa'id's report does not go through that route."
+  },
+  "RAM-N202": {
+   "title": "The difference between our fast and the fast of the People of the Book is the sahur meal",
+   "source": {
+    "coll": "muslim",
+    "num": "2550"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N203": {
+   "title": "\"Eat sahur, for in sahur there is blessing\"",
+   "source": {
+    "coll": "bukhari",
+    "num": "1923"
+   },
+   "also": [
+    "Sahih Muslim 1095"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The hadith says \"blessing\"; the book says \"great blessings\"."
+  },
+  "RAM-N204": {
+   "title": "Blessing is in three things: the group, tharid and sahur",
+   "source": {
+    "book": 1733,
+    "pid": 7518,
+    "ar": "الْبَرَكَةُ فِي ثَلَاثَةٍ: فِي الْجَمَاعَةِ، وَالثَّرِيدِ، وَالسُّحُورِ",
+    "en": "Blessing is in three things: in the group, in tharid and in the sahur meal.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 6127 (Salman al-Farisi)"
+   },
+   "also": [
+    "al-Bayhaqi, Shu'ab al-Iman"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 616
+     },
+     "quote": "١٠٦٥ - (٣) [حسن لغيره] وعن سلمان"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Cites it as a supporting report; quotes that one narrator is not known",
+     "norm": "supporting",
+     "ref": {
+      "book": 25794,
+      "pid": 6307
+     },
+     "quote": "وللثريدِ شاهد من حديث سلمانَ الفارسي رفعه"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The hadith says \"blessing\"; the book says \"great blessings\".",
+   "note": "al-Albani studied it in al-Silsilah al-Sahihah (no. 1045) and accepted it through Abu Hurayrah's reports. al-Haythami only says that Abu 'Abdullah al-Basri is not known according to al-Dhahabi and that the other narrators are trustworthy; he gives no grade. A longer wording about the group (al-Silsilah al-Da'ifah 2673) is a different report."
+  },
+  "RAM-N205": {
+   "title": "\"Come to the blessed morning meal\"",
+   "source": {
+    "coll": "nasai",
+    "num": "2164"
+   },
+   "also": [
+    "Sunan Abi Dawud 2344 (al-'Irbad ibn Sariyah)",
+    "Sunan al-Nasa'i 2163 (al-'Irbad)",
+    "Sunan al-Nasa'i 2165 (Khalid ibn Ma'dan)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 6012
+     },
+     "quote": "وهذا إسناد صحيح، رجاله ثقات كلهم"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "2164"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan through its supporting reports",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 13727
+     },
+     "quote": "حديث حسن بشواهده، وهذا إسناد ضعيف"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The report shown (al-Miqdam) is a general instruction: \"Take the sahur meal, for it is the blessed breakfast.\" The invitation itself, \"Come to the blessed morning meal\", is in al-'Irbad's report (Abu Dawud 2344) and in Khalid ibn Ma'dan's (al-Nasa'i 2165). \"With me\" is the book's own wording.",
+   "note": "Sa'd al-Shathri calls the chain of al-'Irbad's report unknown because of al-Harith ibn Ziyad (Ibn Abi Shaybah, his footnote). al-Albani, Zubair Ali Zai and al-Arna'ut accept that report, and al-Miqdam's report does not go through al-Harith."
+  },
+  "RAM-N206": {
+   "title": "Get help from sahur for the fast and from the siesta for the night prayer",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "1693"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1693"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1693"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1693"
+     }
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Albani also placed it in al-Silsilah al-Da'ifah (no. 2758)."
+  },
+  "RAM-N207": {
+   "title": "\"It is a blessing Allah has given you, so do not leave it\"",
+   "source": {
+    "coll": "nasai",
+    "num": "2162"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "2162"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "2162"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 19243
+     },
+     "quote": "إسناده صحيح، رجاله ثقات رجال الشيخين غير صحابيه"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N208": {
+   "title": "\"Eat sahur, even if only with a gulp of water\"",
+   "source": {
+    "book": 1729,
+    "pid": 5085,
+    "ar": "تَسَحَّرُوا وَلَوْ بِجَرْعَةٍ من ماء",
+    "en": "Eat sahur, even if only with a gulp of water.",
+    "cite": "Sahih Ibn Hibban 3476 ('Abdullah ibn 'Amr)"
+   },
+   "also": [
+    "Musnad Ahmad 11086 (Abu Sa'id)"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 1729,
+      "pid": 5085
+     },
+     "quote": "إسناده حسن. إبراهيم بن راشد"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 7042
+     },
+     "quote": "حسن صحيح - ((الضعيفة)) تحت الحديث (١٤٠٥)"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The hadith names only a gulp of water. The date comes from another sound hadith: \"The best sahur of the believer is dates\" (Abu Dawud 2345).",
+   "note": "Husayn Salim Asad calls the chain of Anas's report with the same words weak (Abu Ya'la 3340). That is a different route."
+  },
+  "RAM-N209": {
+   "title": "The best sahur of the believer is dates",
+   "source": {
+    "coll": "abudawud",
+    "num": "2345"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2345"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2345"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2345"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The hadith praises dates as the sahur meal. It does not say \"at least a date\"."
+  },
+  "RAM-N210": {
+   "title": "Many who fast get nothing from it but hunger",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "1690"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1690"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1690"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1690"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N211": {
+   "title": "Fasting is a shield as long as it is not torn (Abu 'Ubaydah)",
+   "source": {
+    "coll": "nasai",
+    "num": "2233"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 328
+     },
+     "quote": "٦٥٧ - (١) [ضعيف] وعن أبي عبيدة"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Unknown, because Bashshar ibn Abi Sayf is unknown",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 10385
+     },
+     "quote": "مجهول، لجهالة بشار بن أبي سيف"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "nasai",
+      "num": "2233"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 1224
+     },
+     "quote": "إسناده حسن، بشارُ بن أبي سيف الجرمي"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 21795,
+      "pid": 2207
+     },
+     "quote": "إسناده حسن"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Only the addition \"as long as he does not tear it\" is disputed. That fasting is a shield is in al-Bukhari 1904, and that it is a shield from the Fire is in Ibn Majah 1639."
+  },
+  "RAM-N212": {
+   "title": "The fast is torn by lies and backbiting",
+   "source": {
+    "book": 28171,
+    "pid": 4802,
+    "ar": "الصِّيَامُ جُنَّةٌ مَا لَمْ يَخْرِقْهُ» قِيلَ: وَبِمَ يَخْرِقُهُ؟ قَالَ: «بِكَذِبٍ، أَوْ غِيبَةٍ",
+    "en": "\"Fasting is a shield as long as he does not tear it.\" It was said: \"And with what does he tear it?\" He said: \"With a lie or with backbiting.\"",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 4536 (Abu Hurayrah)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 179,
+      "pid": 328
+     },
+     "quote": "٦٥٨ - (٢) [ضعيف جداً] ورواه الطبراني"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "Also in al-Silsilah al-Da'ifah (no. 1440), with the same verdict. A sound hadith on lying while fasting is al-Bukhari 1903."
+  },
+  "RAM-N213": {
+   "title": "Two fasting women vomit flesh and blood",
+   "source": {
+    "book": 25794,
+    "pid": 19669,
+    "ar": "إِنَّ هَاتَيْنِ صَامَتَا عَمَّا أَحَلَّ اللهُ لَهُمَا، وَأَفْطَرَتَا عَلَى مَا حَرَّمَ اللهُ عَلَيْهِمَا، جَلَسَتْ إِحْدَاهُمَا إِلَى الْأُخْرَى، فَجَعَلَتَا يَأْكُلَانِ لُحُومَ النَّاسِ",
+    "en": "These two fasted from what Allah made lawful for them and broke their fast on what Allah made unlawful for them. One of them sat with the other and they began to eat people's flesh. (End of the report.)",
+    "cite": "Musnad Ahmad 23653 ('Ubayd)"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 19669
+     },
+     "quote": "إسناده ضعيف كسابقه"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 328
+     },
+     "quote": "٦٥٩ - (٣) [ضعيف] وعن عبيد مولى"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak because it is broken",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 1629
+     },
+     "quote": "إسناده ضعيف لانقطاعه"
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Arna'ut calls the similar report from Anas very weak on the same page. al-Albani discusses both in al-Silsilah al-Da'ifah (no. 519)."
+  },
+  "RAM-N214": {
+   "title": "Two graves: punishment for urine and for backbiting",
+   "source": {
+    "book": 25794,
+    "pid": 16782,
+    "ar": "إِنَّهُ يُهَوَّنُ عَلَيْهِمَا مَا كَانَتَا رَطْبَتَيْنِ، وَمَا يُعَذَّبَانِ إِلَّا فِي الْبَوْلِ وَالْغِيبَةِ",
+    "en": "It will be made lighter for them as long as the two pieces stay moist, and they are being punished only because of urine and backbiting. (End of the report; before this he passed two graves and put a piece of a palm branch on each.)",
+    "cite": "Musnad Ahmad 20373 (Abu Bakrah)"
+   },
+   "also": [
+    "Sunan Ibn Majah 349",
+    "Sahih al-Bukhari 216 and 218 (there the second sin is tale-bearing)"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is strong",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 16782
+     },
+     "quote": "إسناده قوي، بحر بن مَرَّار"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 1418
+     },
+     "quote": "٢٨٤١ - (١٤) [حسن صحيح] وعن أبي بَكْرَةَ"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "349"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the report of Ibn 'Abbas in al-Bukhari the second sin is carrying tales (namimah), not backbiting.",
+   "note": "In Ibn Majah 349 the grandson quotes Abu Bakrah directly, and Sa'd al-Shathri calls that chain broken. The report shown has the missing link between them ('Abd al-Rahman ibn Abi Bakrah), and al-Arna'ut says that this connected version is the correct one."
+  },
+  "RAM-N215": {
+   "title": "The one who listens to backbiting shares its sin",
+   "source": {
+    "book": 21550,
+    "pid": 763,
+    "ar": "المغتاب والمستمع شريكان فِي الْإِثْم",
+    "en": "The backbiter and the listener are partners in the sin.",
+    "cite": "al-Ghazali, Ihya' 'Ulum al-Din, as quoted by al-'Iraqi"
+   },
+   "gradings": [
+    {
+     "who": "al-'Iraqi",
+     "grade": "Gharib; gives no source for this wording",
+     "norm": "supporting",
+     "ref": {
+      "book": 21550,
+      "pid": 763
+     },
+     "quote": "غَرِيب وللطبراني من حَدِيث ابْن عمر بِسَنَد ضَعِيف"
+    }
+   ],
+   "verdict": "not_found",
+   "note": "No collection with a chain was found for these words. al-'Iraqi and al-Sakhawi (al-Maqasid al-Hasanah 1036) only point to a different report, that the Prophet ﷺ forbade backbiting and listening to it, and al-'Iraqi calls its chain weak."
+  },
+  "RAM-N216": {
+   "title": "Fasting is a shield from the Fire",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "1639"
+   },
+   "also": [
+    "Sahih al-Bukhari 2840 (whoever fasts a day in the way of Allah is kept far from the Fire)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1639"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1639"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1639"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The hadith says \"a shield from the Fire\". The book summarises it as saving from Allah's punishment and the Fire."
+  },
+  "RAM-N217": {
+   "title": "Fasting is a shield; if someone quarrels, say \"I am fasting\"",
+   "source": {
+    "coll": "bukhari",
+    "num": "1904"
+   },
+   "also": [
+    "Sahih al-Bukhari 1894"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The hadith forbids obscene talk and shouting, and says that if someone insults or fights the fasting person he should say \"I am fasting\". \"Joking\" is the book's own wording."
+  },
+  "RAM-N218": {
+   "title": "\"Narrow Satan's paths by hunger\"",
+   "source": {
+    "book": 21550,
+    "pid": 753,
+    "ar": "إِن الشَّيْطَان ليجري من ابْن آدم مجْرى الدَّم فضيقوا مجاريه بِالْجُوعِ",
+    "en": "Satan runs through the son of Adam as blood runs, so narrow his paths by hunger.",
+    "cite": "al-Ghazali, Ihya' 'Ulum al-Din, as quoted by al-'Iraqi"
+   },
+   "gradings": [
+    {
+     "who": "al-'Iraqi",
+     "grade": "Agreed upon, but without the words \"so narrow his paths by hunger\"",
+     "norm": "no_basis",
+     "ref": {
+      "book": 21550,
+      "pid": 753
+     },
+     "quote": "مُتَّفق عَلَيْهِ من حَدِيث صَفِيَّة دون قَوْله «فضيقوا مجاريه بِالْجُوعِ»"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "The first half is sound: Satan runs through man as blood runs (al-Bukhari 2039, Muslim 2174). The second half is not part of the hadith. al-'Ajluni (Kashf al-Khafa' 671) quotes al-'Iraqi that some Sufis inserted it. The book's sentence joins the two, so it goes as a whole."
+  },
+  "RAM-N219": {
+   "title": "Man fills no vessel worse than a belly",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2380"
+   },
+   "also": [
+    "Sunan Ibn Majah 3349"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2380"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2380"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2380"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 1363,
+      "pid": 2277
+     },
+     "quote": "إسناده صحيح، رجاله ثقات رجال الصحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The hadith first says that a few bites are enough, and allows the three thirds only \"if he must\" eat more. The book calls the thirds \"the best way\". The last third is for breathing."
+  },
+  "RAM-N220": {
+   "title": "The Prophet ﷺ fasted for days without a break",
+   "source": {
+    "coll": "bukhari",
+    "num": "1962"
+   },
+   "also": [
+    "Sahih al-Bukhari 1922 and 1965",
+    "Sahih Muslim 1102a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The hadith also says what the book leaves out: the Prophet ﷺ forbade others to fast like this (wisal) and said, \"I am not like you; I am given food and drink.\""
+  },
+  "RAM-N221": {
+   "title": "One missed day of Ramadan is not made up by a lifetime of fasting",
+   "source": {
+    "coll": "abudawud",
+    "num": "2396"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 723",
+    "Sunan Ibn Majah 1672"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2396"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2396"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2396"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Unknown, because al-Mutawwis and his son are unknown",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 14787
+     },
+     "quote": "مجهول؛ لجهالة المطوس وابنه"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Similar words are sound only as the opinion of the Companion Ibn Mas'ud (Ibn Abi Shaybah 10046; Sa'd al-Shathri grades them sahih). The book gives them as words of the Prophet ﷺ."
+  },
+  "RAM-N222": {
+   "title": "'Ali: a day of Ramadan broken on purpose is never made up",
+   "source": {
+    "book": 333,
+    "pid": 11403,
+    "ar": "من أفطر يومًا من رمضان متعمدًا لم يقضه أبدًا طول الدهر",
+    "en": "Whoever breaks the fast of a day of Ramadan on purpose will never make it up, however long time lasts.",
+    "cite": "Musannaf Ibn Abi Shaybah 10047 ('Ali)"
+   },
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Weak, because 'Umar ibn Ya'la is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 11403
+     },
+     "quote": "ضعيف؛ لضعف عمر بن يعلى"
+    }
+   ],
+   "verdict": "weak",
+   "note": "The view is sound from Ibn Mas'ud (Ibn Abi Shaybah 10046, graded sahih by Sa'd al-Shathri), not from 'Ali."
+  },
+  "RAM-N223": {
+   "title": "Islam is built on five",
+   "source": {
+    "coll": "bukhari",
+    "num": "8"
+   },
+   "also": [
+    "Sahih Muslim 16a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N224": {
+   "title": "Islam is based on three things; whoever leaves one is a disbeliever",
+   "source": {
+    "book": 12520,
+    "pid": 2403,
+    "ar": "عُرَى الْإِسْلَامِ وَقَوَاعِدُ الدِّينِ ثَلَاثَةٌ عَلَيْهِنَّ أُسِّسَ الْإِسْلَامُ مَنْ تَرَكَ مِنْهُنَّ وَاحِدَةً فَهُوَ بِهَا كَافِرٌ حَلَالُ الدَّمِ: شَهَادَةُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَالصَّلَاةُ الْمَكْتُوبَةُ وَصَوْمُ رَمَضَانَ",
+    "en": "The handholds of Islam and the foundations of the religion are three, on which Islam is founded. Whoever leaves one of them is by that a disbeliever whose blood may be shed: the testimony that there is no god but Allah, the prescribed prayer and the fast of Ramadan.",
+    "cite": "Musnad Abi Ya'la 2349 (Ibn 'Abbas)"
+   },
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 12520,
+      "pid": 2403
+     },
+     "quote": "إسناده ضعيف"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 228
+     },
+     "quote": "ضعيف.\nرواه أبو يعلى في \" مسنده"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 179,
+      "pid": 160
+     },
+     "quote": "رواه أبو يعلى بإسناد حسن"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 43
+     },
+     "quote": "وَإِسْنَادُهُ حَسَنٌ"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "al-Albani answers al-Mundhiri and al-Haythami at length. He adds that the text goes against the agreed hadith of the five pillars, and that if it has a basis it is Ibn 'Abbas's own words."
+  },
+  "RAM-N225": {
+   "title": "Laylat al-Qadr was given to this ummah and to no earlier one",
+   "source": {
+    "book": 12762,
+    "pid": 4208,
+    "ar": "إن الله وهب لأمتي ليلة القدر ولم يعطها من كان قبلهم",
+    "en": "Allah granted my ummah Laylat al-Qadr and did not give it to those before them.",
+    "cite": "al-Daylami, Musnad al-Firdaws, as quoted by al-Albani, al-Da'ifah 3106 (Anas)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 4208
+     },
+     "quote": "موضوع\nرواه الديلمي"
+    }
+   ],
+   "verdict": "fabricated"
+  },
+  "RAM-N226": {
+   "title": "The Prophet ﷺ was shown the long lives of earlier people",
+   "source": {
+    "coll": "malik",
+    "num": "703"
+   },
+   "gradings": [
+    {
+     "who": "Salim al-Hilali",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "malik",
+      "num": "703"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Da'if, two or more narrators missing",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 305
+     },
+     "quote": "٦٠٤ - (٢١) [ضعيف معضل] وعن مالك"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "RAM-N227": {
+   "title": "The Israelite who bore arms for a thousand months",
+   "source": {
+    "book": 7861,
+    "pid": 9852,
+    "ar": "ذَكَرَ رَجُلًا مِنْ بَنِي إِسْرَائِيلَ لَبِسَ السِّلَاحَ فِي سَبِيلِ اللهِ أَلْفَ شَهْرٍ قَالَ: فَعَجِبَ الْمُسْلِمُونَ مِنْ ذَلِكَ",
+    "en": "He mentioned a man of the Children of Israel who wore arms in the way of Allah for a thousand months, and the Muslims were amazed at that.",
+    "cite": "al-Bayhaqi, al-Sunan al-Kubra 8522 (Mujahid)"
+   },
+   "gradings": [
+    {
+     "who": "al-Bayhaqi",
+     "grade": "Mursal: the Tabi'i Mujahid quotes the Prophet ﷺ without naming a Companion",
+     "norm": "weak",
+     "ref": {
+      "book": 7861,
+      "pid": 9852
+     },
+     "quote": "وَهَذَا مُرْسَلٌ"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "RAM-N228": {
+   "title": "Four Israelites who worshipped for eighty years",
+   "source": {
+    "book": 8473,
+    "pid": 4489,
+    "ar": "ذكر رسول الله ﷺ يوما أربعة من بني إسرائيل، عبدوا الله ثمانين عامًا، لم يَعْصوه طرفة عين: فذكر أيوب، وزكريا، وحزْقيل بن العجوز، ويوشع بن نون",
+    "en": "One day the Messenger of Allah ﷺ mentioned four of the Children of Israel who worshipped Allah for eighty years without disobeying Him for the blink of an eye. He mentioned Ayyub, Zakariyya, Hizqil the son of the old woman, and Yusha' ibn Nun.",
+    "cite": "Tafsir Ibn Kathir on Surah al-Qadr, from Ibn Abi Hatim ('Ali ibn 'Urwah)"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Ibn Kathir copies it with a chain that ends at 'Ali ibn 'Urwah, who quotes the Prophet ﷺ without naming his source. No grading was found."
+  },
+  "RAM-N229": {
+   "title": "Whoever misses that night has missed all good",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "1644"
+   },
+   "also": [
+    "Sunan al-Nasa'i 2106 (Abu Hurayrah)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1644"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1644"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Da'if",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1644"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Zubair Ali Zai is the only one found who rejects it. In his own notes he weighs the supporting reports as well (al-Nasa'i 2108 and 'Abd al-Razzaq 7383) and calls them broken and mursal, and he also grades Abu Hurayrah's report in al-Nasa'i 2106 weak. Against him, al-Albani grades that report sahih, and so do al-Arna'ut (Musnad Ahmad) and Sa'd al-Shathri (Ibn Abi Shaybah). That a night in Ramadan is better than a thousand months is in the Qur'an (97:3)."
+  },
+  "RAM-N230": {
+   "title": "Jibril comes down on Laylat al-Qadr, and Allah boasts of the worshippers on 'Id (Anas)",
+   "source": {
+    "book": 10660,
+    "pid": 2560,
+    "ar": "إذا كان ليلة القدر نزل جبريل ﵇ في كبكبة من الملائكة يُصلّون على كلّ عبد قائم أو قاعد يذكر الله ﷿",
+    "en": "When it is Laylat al-Qadr, Jibril, peace be upon him, comes down with a company of angels who pray for every servant who stands or sits remembering Allah. (Opening of the report.)",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 3444 (Anas)"
+   },
+   "gradings": [
+    {
+     "who": "Ibn Hibban",
+     "grade": "A false text (as quoted by Ibn 'Arraq)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 1432,
+      "pid": 564
+     },
+     "quote": "قَالَ ابْن حبَان هَذَا متن بَاطِل"
+    },
+    {
+     "who": "Ibn 'Arraq",
+     "grade": "Not authentic; it comes through Asram ibn Hawshab",
+     "norm": "weak",
+     "ref": {
+      "book": 1432,
+      "pid": 564
+     },
+     "quote": "وَلا يَصح فِيهِ أَصْرَم بن حَوْشَب"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "Ibn al-Jawzi (al-'Ilal al-Mutanahiyah 878) quotes another part of the report through the same chain, says it is not authentic, and reports that Yahya ibn Ma'in called Asram a liar. He also calls the longer version from Anas not authentic (no. 879). That the angels and the Spirit come down on this night is in the Qur'an (97:4)."
+  },
+  "RAM-N231": {
+   "title": "The angels visit every house and shake hands, but avoid some houses (Ibn 'Abbas)",
+   "source": {
+    "book": 10660,
+    "pid": 2546,
+    "ar": "وإذا كانت ليلةُ القدر يأمُر الله ﷿ جبريلَ ﵇ فيَهبط في كبكَبة من الملائكة إلى الأرض",
+    "en": "And when it is Laylat al-Qadr, Allah, the Mighty and Majestic, commands Jibril, peace be upon him, and he comes down to the earth with a company of angels. (From a long report; it goes on to say that they greet every worshipper and shake their hands.)",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 3421 (Ibn 'Abbas)"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 298
+     },
+     "quote": "٥٩٤ - (١١) [موضوع] وروي عن ابن عباس"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not authentic",
+     "norm": "weak",
+     "ref": {
+      "book": 7351,
+      "pid": 528
+     },
+     "quote": "وَهَذَا حَدِيثٌ لا يَصِحُّ قَالَ يَحْيَى بْنُ سَعِيدٍ الضحاك عندنا ضعيف"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "The book takes this from al-Ghunyah, which is not in the library. The report shown is the closest one found from Ibn 'Abbas. The details about ships, pigs and people in need of a bath were not found with any chain. A sound hadith says that angels do not enter a house with a dog or a picture (al-Bukhari 3225), but it is not about this night."
+  },
+  "RAM-N232": {
+   "title": "Whoever stands in prayer on Laylat al-Qadr with faith and hope is forgiven his past sins",
+   "source": {
+    "coll": "bukhari",
+    "num": "1901"
+   },
+   "also": [
+    "Sahih al-Bukhari 35 and 2014",
+    "Sahih Muslim 760a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The hadith says \"stands\" in prayer; \"and ibaadah\" is the book's explanation. The heading says \"all sins\"; the hadith says \"his past sins\"."
+  },
+  "RAM-N233": {
+   "title": "The Prophet ﷺ stood in prayer until his feet swelled",
+   "source": {
+    "coll": "bukhari",
+    "num": "4836"
+   },
+   "also": [
+    "Sahih al-Bukhari 1130 and 4837",
+    "Sahih Muslim 2819a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the hadith the good news is that Allah had forgiven him what came before and what was to come. The book words this more generally."
+  },
+  "RAM-N234": {
+   "title": "'Umar prayed from 'Isha until Fajr",
+   "source": {
+    "book": 8376,
+    "pid": 2583,
+    "ar": "وكان يصلي بالناس العشاء ثم يدخل بيته فلا يزال يصلي إلى الفجر",
+    "en": "He used to lead the people in 'Isha, then enter his house and keep on praying until Fajr.",
+    "cite": "Ibn Kathir, al-Bidayah wa'l-Nihayah, without a chain"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Ibn Kathir mentions it without a chain or a grade. No other source was found."
+  },
+  "RAM-N235": {
+   "title": "'Uthman fasted and stood all night except for a nap",
+   "source": {
+    "book": 333,
+    "pid": 11133,
+    "ar": "كان عثمان يصوم الدهر ويقوم الليل إلا هجعة من أوله",
+    "en": "'Uthman used to fast continually and stand the night in prayer except for a nap in its first part.",
+    "cite": "Musannaf Ibn Abi Shaybah 9818 (grandmother of al-Zubayr ibn 'Abdullah)"
+   },
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Unknown, because a narrator is unknown",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 11133
+     },
+     "quote": "مجهول؛ لجهالة جد الزبير"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "RAM-N236": {
+   "title": "'Uthman recited the whole Qur'an in one rak'ah",
+   "source": {
+    "book": 9944,
+    "pid": 9544,
+    "ar": "قُمْتُ خَلْفَ الْمَقَامِ أُصَلِّي، وَأَنَا أُرِيدُ أَنْ لَا يَغْلِبَنِي عَلَيْهِ أَحَدٌ تِلْكَ اللَّيْلَةَ، فَإِذَا رَجُلٌ مِنْ خَلْفِي يَغْمِزُنِي فَلَمْ أَلْتَفِتْ إِلَيْهِ، ثُمَّ غَمَزَنِي فَالْتَفَتُّ، فَإِذَا هُوَ عُثْمَانُ بْنُ عَفَّانَ، فَتَنَحَّيْتُ، وَتَقَدَّمَ وَقَرَأَ الْقُرْآنَ كُلَّهُ فِي رَكْعَةٍ ثُمَّ انْصَرَفَ",
+    "en": "I stood behind the Maqam to pray, and I wanted no one to take that place from me that night. A man behind me nudged me, and I did not turn to him. He nudged me again, so I turned, and it was 'Uthman ibn 'Affan. I moved aside, and he went forward and recited the whole Qur'an in one rak'ah, then left.",
+    "cite": "Musannaf Ibn Abi Shaybah 8589 ('Abd al-Rahman ibn 'Uthman)"
+   },
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 333,
+      "pid": 10001
+     },
+     "quote": "حسن؛ محمد بن عمرو صدوق"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sound through several routes",
+     "norm": "sahih",
+     "ref": {
+      "book": 10906,
+      "pid": 1299
+     },
+     "quote": "وصح من وجوه، أن عثمان قرأ القرآن كله في ركعة"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The report is about one night at the Maqam in Makkah. It does not say that he always did so.",
+   "note": "The narration is accepted, but the book's sentence says only \"him\". The sentence that names 'Uthman was removed, so this sentence had to go too."
+  },
+  "RAM-N237": {
+   "title": "\"Son of Adam, devote yourself to My worship\"",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2466"
+   },
+   "also": [
+    "Sunan Ibn Majah 4107"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2466"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2466"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "4107"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2466"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The hadith says \"I will fill your chest with richness\", which means contentment of the heart, and \"I will fill your hands with work\".",
+   "note": "In one route the words stop at Abu Hurayrah. Sa'd al-Shathri says that this is a narrator's mistake and that the correct version is from the Prophet ﷺ."
+  },
+  "RAM-N238": {
+   "title": "Look for Laylat al-Qadr in the odd nights of the last ten",
+   "source": {
+    "coll": "bukhari",
+    "num": "2017"
+   },
+   "also": [
+    "Sahih Muslim 1169"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N239": {
+   "title": "I'tikaf in the last ten nights, from the twenty-first",
+   "source": {
+    "coll": "bukhari",
+    "num": "2027"
+   },
+   "also": [
+    "Sahih al-Bukhari 2018 and 2026"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The hadith speaks of the night of the twenty-first and of i'tikaf in the last ten. It does not mention agreement of the scholars. al-Tirmidhi (791) reports that they differ: some say one enters before sunset, on the evening the twenty-first night begins, and others after the Fajr prayer."
+  },
+  "RAM-N240": {
+   "title": "The Qur'an came down as a whole to the lowest heaven on Laylat al-Qadr (Ibn 'Abbas)",
+   "source": {
+    "book": 2266,
+    "pid": 2991,
+    "ar": "أُنْزِلَ الْقُرْآنُ جُمْلَةً وَاحِدَةً إِلَى السَّمَاءِ الدُّنْيَا فِي لَيْلَةِ الْقَدْرِ، ثُمَّ أُنْزِلَ بَعْدَ ذَلِكَ بِعِشْرِينَ سَنَةً",
+    "en": "The Qur'an was sent down all at once to the lowest heaven on Laylat al-Qadr; after that it was sent down over twenty years.",
+    "cite": "al-Hakim, al-Mustadrak 2879 (Ibn 'Abbas)"
+   },
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 2991
+     },
+     "quote": "٢٨٧٩ - صحيح"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih (a parallel wording: in Ramadan)",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 36994
+     },
+     "quote": "صحيح؛ داود هو ابن أبي هند"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "These are the words of Ibn 'Abbas, not a hadith of the Prophet ﷺ. They do not name the Preserved Tablet, which the Qur'an mentions in 85:21-22."
+  },
+  "RAM-N241": {
+   "title": "In the last third of the night Allah answers those who call on Him",
+   "source": {
+    "coll": "bukhari",
+    "num": "1145"
+   },
+   "also": [
+    "Sahih Muslim 758a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The hadith speaks of the last third of every night, which is when sahur is eaten. It does not mention sahur."
+  },
+  "RAM-N242": {
+   "title": "What is backbiting?",
+   "source": {
+    "coll": "muslim",
+    "num": "6593"
+   },
+   "also": [
+    "Sunan Abi Dawud 4874"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In Muslim the Prophet ﷺ himself asks, \"Do you know what backbiting is?\" In Abu Dawud he is asked, as the book has it. \"Behind his back\" is the book's explanation."
+  }
+ },
+ "blocks": {
+  "RAM-0103": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0104": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N201"
+    ]
+   }
+  ],
+  "RAM-0105": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N201"
+    ]
+   }
+  ],
+  "RAM-0106": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N201"
+    ]
+   }
+  ],
+  "RAM-0107": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0108": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0109": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0110": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N202"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N203"
+    ]
+   }
+  ],
+  "RAM-0111": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N204"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N204"
+    ]
+   }
+  ],
+  "RAM-0112": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N204"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N205"
+    ]
+   }
+  ],
+  "RAM-0113": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N206"
+    ]
+   },
+   {
+    "s": "2-4",
+    "role": "narration",
+    "needs": [
+     "RAM-N207"
+    ]
+   }
+  ],
+  "RAM-0114": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N208",
+     "RAM-N209"
+    ]
+   },
+   {
+    "s": "2-5",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0115": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0116": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0117": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0118": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0119": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0120": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0121": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0122": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0123": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0124": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N241"
+    ]
+   }
+  ],
+  "RAM-0125": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0126": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0127": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "drop": "unsourced",
+    "why": "A promise of safety from Satan for a whole year, credited to unnamed pious people. No verse or authentic narration was found for it."
+   }
+  ],
+  "RAM-0128": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "RAM-N210"
+    ]
+   }
+  ],
+  "RAM-0129": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N210"
+    ]
+   }
+  ],
+  "RAM-0130": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N210"
+    ]
+   }
+  ],
+  "RAM-0131": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N210"
+    ]
+   }
+  ],
+  "RAM-0132": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N210"
+    ]
+   }
+  ],
+  "RAM-0133": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N210"
+    ]
+   }
+  ],
+  "RAM-0134": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N210"
+    ]
+   }
+  ],
+  "RAM-0135": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "RAM-N217"
+    ]
+   }
+  ],
+  "RAM-0136": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N211"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N217"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N216"
+    ]
+   }
+  ],
+  "RAM-0137": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N212"
+    ]
+   }
+  ],
+  "RAM-0138": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0139": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0140": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0141": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "RAM-N217"
+    ]
+   }
+  ],
+  "RAM-0142": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N217"
+    ]
+   }
+  ],
+  "RAM-0143": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N213"
+    ]
+   }
+  ],
+  "RAM-0144": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "verse",
+    "quran": "49:12",
+    "note": "The book sums up part of this verse. The verse asks whether anyone would like to eat the flesh of his dead brother."
+   }
+  ],
+  "RAM-0145": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N242"
+    ]
+   }
+  ],
+  "RAM-0146": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N214"
+    ]
+   }
+  ],
+  "RAM-0147": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N215"
+    ]
+   }
+  ],
+  "RAM-0148": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0149": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0150": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0151": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0152": [
+   {
+    "s": "1-4",
+    "role": "commentary"
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "RAM-N218"
+    ]
+   }
+  ],
+  "RAM-0153": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0154": [
+   {
+    "s": "1",
+    "drop": "unsourced",
+    "why": "No authentic hadith was found in which the Prophet ﷺ says that Allah hates this most. The sound hadith says: \"Man fills no vessel worse than a belly\" (Jami' al-Tirmidhi 2380)."
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "RAM-N219"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "RAM-N220"
+    ]
+   }
+  ],
+  "RAM-0155": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0156": [
+   {
+    "s": "1",
+    "role": "verse",
+    "quran": "2:183",
+    "note": "The book quotes part of this verse."
+   },
+   {
+    "s": "2-4",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0157": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "RAM-N221"
+    ]
+   }
+  ],
+  "RAM-0158": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N221"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N222"
+    ]
+   },
+   {
+    "s": "4-5",
+    "role": "commentary"
+   },
+   {
+    "s": "6-7",
+    "role": "commentary",
+    "needs": [
+     "RAM-N221"
+    ]
+   }
+  ],
+  "RAM-0159": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0160": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N223"
+    ]
+   }
+  ],
+  "RAM-0161": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "RAM-N224"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "RAM-N224"
+    ]
+   }
+  ],
+  "RAM-0162": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0163": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0164": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0165": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0166": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "verse",
+    "quran": "97:3",
+    "note": "The verse says \"better than a thousand months\". The book turns this into eighty-three years and four months."
+   }
+  ],
+  "RAM-0167": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0168": [
+   {
+    "s": "all",
+    "drop": "incoherent_remainder",
+    "why": "Every report about how this night was granted was removed, so nothing under this heading explains an origin."
+   }
+  ],
+  "RAM-0169": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N225"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N226"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N226"
+    ]
+   },
+   {
+    "s": "4-5",
+    "role": "commentary",
+    "needs": [
+     "RAM-N226"
+    ]
+   },
+   {
+    "s": "6",
+    "drop": "incoherent_remainder",
+    "why": "It begins \"This means\" and draws a conclusion from the removed sentences."
+   }
+  ],
+  "RAM-0170": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N227"
+    ]
+   }
+  ],
+  "RAM-0171": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N228"
+    ]
+   }
+  ],
+  "RAM-0172": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "drop": "saint_story",
+    "why": "An unsourced claim about unnamed saints."
+   },
+   {
+    "s": "4-5",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0173": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "97:1"
+   }
+  ],
+  "RAM-0174": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "97:1",
+    "note": "The book begins with the translation of the Basmalah."
+   }
+  ],
+  "RAM-0175": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N240"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0176": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "97:2"
+   }
+  ],
+  "RAM-0177": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "97:2"
+   }
+  ],
+  "RAM-0178": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0179": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "97:3"
+   }
+  ],
+  "RAM-0180": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "97:3"
+   }
+  ],
+  "RAM-0181": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0182": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "97:4"
+   }
+  ],
+  "RAM-0183": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "97:4"
+   }
+  ],
+  "RAM-0184": [
+   {
+    "s": "all",
+    "drop": "incoherent_remainder",
+    "why": "It only leads up to the claim in the next paragraph about what the angels felt, which was removed."
+   }
+  ],
+  "RAM-0185": [
+   {
+    "s": "1",
+    "drop": "incoherent_remainder",
+    "why": "It only leads up to the next sentence, which was removed."
+   },
+   {
+    "s": "2",
+    "drop": "unsourced",
+    "why": "It says what the angels felt and why they come down. No verse or authentic narration was found for this."
+   }
+  ],
+  "RAM-0186": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N230"
+    ]
+   }
+  ],
+  "RAM-0187": [
+   {
+    "s": "all",
+    "drop": "incoherent_remainder",
+    "why": "It introduces the explanation in the next paragraph, which was removed."
+   }
+  ],
+  "RAM-0188": [
+   {
+    "s": "all",
+    "drop": "unsourced",
+    "why": "Claims about the creation of the angels, Adam and the trees of Paradise on this night, and about supplications in general terms. No authentic narration was found for them."
+   }
+  ],
+  "RAM-0189": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "97:5"
+   }
+  ],
+  "RAM-0190": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "97:5"
+   }
+  ],
+  "RAM-0191": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2-3",
+    "drop": "unsourced",
+    "why": "What the angels do on this night needs an authentic narration. The greeting is known only as an explanation given by the Tabi'i al-Sha'bi, for which no grading was found. Nothing was found for the groups going up and down."
+   },
+   {
+    "s": "4-5",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0192": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "RAM-N232"
+    ]
+   }
+  ],
+  "RAM-0193": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N232"
+    ]
+   }
+  ],
+  "RAM-0194": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0195": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N232"
+    ]
+   }
+  ],
+  "RAM-0196": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N232"
+    ]
+   },
+   {
+    "s": "3",
+    "drop": "factual_error",
+    "why": "The Qur'an does not say this. It says that Allah forgives whatever is less than associating partners with Him, for whom He wills (4:48). Repentance is required of the sinner, but Allah may also forgive without it."
+   },
+   {
+    "s": "4-5",
+    "role": "commentary",
+    "needs": [
+     "RAM-N232"
+    ]
+   }
+  ],
+  "RAM-0197": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0198": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "RAM-N229"
+    ]
+   }
+  ],
+  "RAM-0199": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N229"
+    ]
+   }
+  ],
+  "RAM-0200": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N229"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0201": [
+   {
+    "s": "1-3",
+    "role": "commentary"
+   },
+   {
+    "s": "4-5",
+    "role": "narration",
+    "needs": [
+     "RAM-N233"
+    ]
+   },
+   {
+    "s": "6-8",
+    "role": "commentary"
+   },
+   {
+    "s": "9",
+    "drop": "incoherent_remainder",
+    "why": "It introduces the examples that follow, and all of them were removed."
+   },
+   {
+    "s": "10",
+    "role": "narration",
+    "needs": [
+     "RAM-N234"
+    ]
+   },
+   {
+    "s": "11",
+    "role": "narration",
+    "needs": [
+     "RAM-N235"
+    ]
+   },
+   {
+    "s": "12",
+    "drop": "incoherent_remainder",
+    "why": "\"Him\" is 'Uthman, who is named only in the removed sentence before this one. Without it the reader would think of the Prophet ﷺ. The report about one such night is itself authentic (Musannaf Ibn Abi Shaybah 8589).",
+    "needs": [
+     "RAM-N236"
+    ]
+   }
+  ],
+  "RAM-0202": [
+   {
+    "s": "1-2",
+    "drop": "saint_story",
+    "why": "Feats of later saints and scholars. No recognised scholar was found who authenticated these reports."
+   },
+   {
+    "s": "3",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0203": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "51:56"
+   }
+  ],
+  "RAM-0204": [
+   {
+    "s": "1",
+    "drop": "incoherent_remainder",
+    "why": "It refers back to the examples, which were removed."
+   },
+   {
+    "s": "2",
+    "role": "commentary"
+   },
+   {
+    "s": "3-4",
+    "role": "narration",
+    "needs": [
+     "RAM-N237"
+    ]
+   },
+   {
+    "s": "5-6",
+    "role": "commentary",
+    "needs": [
+     "RAM-N237"
+    ]
+   }
+  ],
+  "RAM-0205": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0206": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N230"
+    ]
+   }
+  ],
+  "RAM-0207": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N230"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N231"
+    ]
+   }
+  ],
+  "RAM-0208": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N231"
+    ]
+   }
+  ],
+  "RAM-0209": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N231"
+    ]
+   }
+  ],
+  "RAM-0210": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0211": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N238"
+    ]
+   }
+  ],
+  "RAM-0212": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N238"
+    ]
+   }
+  ],
+  "RAM-0213": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N239"
+    ]
+   }
+  ],
+  "RAM-0214": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ]
+ }
+}

@@ -62,6 +62,14 @@ val copyBook = tasks.register<Copy>("copyBook") {
 }
 tasks.named("preBuild") { dependsOn(copyBook) }
 
+// A book built with --draft holds sections that nobody has reviewed. It must never reach a release.
+val refuseDraft = tasks.register("refuseDraft") {
+    dependsOn(copyBook)
+    val book = layout.projectDirectory.file("src/main/assets/app_book.json").asFile
+    doLast { check("\"draft\":false" in book.readText().take(300)) { "data/app_book.json is a draft. Run tools/build_outputs.py without --draft." } }
+}
+tasks.matching { it.name == "preReleaseBuild" }.configureEach { dependsOn(refuseDraft) }
+
 dependencies {
     implementation(platform(libs.compose.bom))
     implementation(libs.androidx.core.ktx)

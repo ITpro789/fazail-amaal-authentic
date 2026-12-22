@@ -2,47 +2,19 @@
  "batch": "SAH4",
  "narrations": {
   "SAH-N401": {
-   "title": "Abu Hurayrah kept the Prophet's company for four years",
+   "title": "Abu Hurayrah comes to the Prophet at Khaybar",
    "source": {
-    "coll": "abudawud",
-    "num": "81"
+    "coll": "bukhari",
+    "num": "2827"
    },
    "also": [
-    "Sahih al-Bukhari 2827",
     "Sahih al-Bukhari 3591"
    ],
-   "gradings": [
-    {
-     "who": "al-Albani",
-     "grade": "Sahih",
-     "norm": "sahih",
-     "ref": {
-      "coll": "abudawud",
-      "num": "81"
-     }
-    },
-    {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih",
-     "norm": "sahih",
-     "ref": {
-      "coll": "abudawud",
-      "num": "81"
-     }
-    },
-    {
-     "who": "Zubair Ali Zai",
-     "grade": "Isnaad Sahih",
-     "norm": "sahih",
-     "ref": {
-      "coll": "abudawud",
-      "num": "81"
-     }
-    }
-   ],
+   "gradings": [],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The report gives the four years. That he came at Khaybar (7 AH) is in Sahih al-Bukhari 2827, where he comes to the Prophet ﷺ while he is still at Khaybar after its conquest. In Sahih al-Bukhari 3591 Abu Hurayrah himself counts three years."
+   "fidelity_note": "This hadith shows Abu Hurayrah coming to the Prophet ﷺ while he was still at Khaybar after its conquest, which was in 7 AH. In Sahih al-Bukhari 3591 Abu Hurayrah himself counts three years with the Prophet ﷺ. The four years are in Sunan Abi Dawud 81, where a Companion is said to have kept his company 'four years, as Abu Hurayrah did'.",
+   "note": "Sunan Abi Dawud 81 is not used as the source: al-Albani, al-Arna'ut and Zubair Ali Zai accept it, but al-Bayhaqi rejects its ruling (al-Sunan al-Kubra, book 7861 page 1073). That ruling, about left-over washing water, has nothing to do with this sentence."
   },
   "SAH-N402": {
    "title": "Why Abu Hurayrah narrated so many hadith",
@@ -695,7 +667,7 @@
      "ref": {
       "url": "https://en.tohed.com/hadith/abu-dawud/3641/"
      },
-     "quote": "داود بن جميل وشيخه كثير بن قيس"
+     "quote": "داود بن جميل وشيخه كثير بن قيس : ضعيفان"
     }
    ],
    "verdict": "disputed",
@@ -1149,7 +1121,8 @@
    ],
    "verdict": "sahih",
    "fidelity": "differs",
-   "fidelity_note": "Ibn Mas'ud's words about his worry are only: 'old and new things came over me.' The guesses that the Prophet ﷺ was displeased or angry, and the 'sigh of relief', are the book's explanation. After the prayer the Prophet ﷺ told him the new ruling and returned his greeting."
+   "fidelity_note": "Ibn Mas'ud's words about his worry are only: 'old and new things came over me.' The guesses that the Prophet ﷺ was displeased or angry, and the 'sigh of relief', are the book's explanation. After the prayer the Prophet ﷺ told him the new ruling and returned his greeting.",
+   "note": "Ibn 'Abd al-Barr says that versions which place these words on the day Ibn Mas'ud came back from Abyssinia are a mistake by 'Asim, whose memory he criticises, and that it happened in Madinah (quoted in al-Badr al-Munir, book 5922 page 1997, where Ibn al-Mulaqqin himself calls the hadith sahih). 'Asim is also in the chain of Abu Dawud 924, but that version gives no place or time, and neither does the book."
   },
   "SAH-N437": {
    "title": "Khuraym al-Asadi cuts his hair and raises his lower garment (Ibn al-Hanzaliyyah)",
@@ -1375,37 +1348,34 @@
    "fidelity_note": "Fatimah did not find the Prophet ﷺ and left word with 'A'ishah. He came to the house the same night, when she and 'Ali had gone to bed, and spoke to both of them. He began with Allahu Akbar 34 times."
   },
   "SAH-N444": {
-   "title": "'Ali tells Fatimah to ask her father for a servant",
+   "title": "'Ali tells Fatimah to ask the Prophet for a servant",
    "source": {
-    "coll": "tirmidhi",
-    "num": "3408"
+    "book": 25794,
+    "pid": 941,
+    "ar": "قُلْتُ لِفَاطِمَةَ: لَوِ أَتَيْتِ النَّبِيَّ ﷺ فَسَأَلْتِهِ خَادِمًا، فَقَدِ أجْهَدَكِ الطَّحْنُ وَالْعَمَلُ",
+    "en": "I said to Fatimah: 'Why do you not go to the Prophet ﷺ and ask him for a servant? The grinding and the work have worn you out.'",
+    "cite": "Musnad Ahmad 1250"
    },
    "also": [
-    "Sahih al-Bukhari 3113"
+    "Sahih al-Bukhari 3113",
+    "Jami' al-Tirmidhi 3408"
    ],
    "gradings": [
     {
-     "who": "al-Albani",
-     "grade": "Sahih",
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih hadith, and this chain is hasan",
      "norm": "sahih",
      "ref": {
-      "coll": "tirmidhi",
-      "num": "3408"
-     }
-    },
-    {
-     "who": "Zubair Ali Zai",
-     "grade": "Isnaad Sahih",
-     "norm": "sahih",
-     "ref": {
-      "coll": "tirmidhi",
-      "num": "3408"
-     }
+      "book": 25794,
+      "pid": 942
+     },
+     "quote": "حديث صحيح، وهذا إسناد حسن، رجاله ثقات رجال الشيخين غير هبيرة"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The speaker is 'Ali. He said it after Fatimah complained to him that her hands were blistered from grinding flour. That captives had been brought is in Sahih al-Bukhari 3113."
+   "fidelity_note": "The speaker is 'Ali. That captives had been brought at that time is in Sahih al-Bukhari 3113.",
+   "note": "The same words of 'Ali are in Jami' al-Tirmidhi 3408, which al-Albani and Zubair Ali Zai accept. It is not used here because al-Daraqutni prefers the broken chain to Azhar's connected one (al-'Ilal, book 9082 page 857), and al-Bukhari reports that Azhar's own book was said to have it broken (al-'Ilal al-Kabir, book 13131 page 884). This narration comes by another chain, from Hubayrah b. Yarim. Abu Hatim did not accept Hubayrah as a proof (quoted in book 16953 page 21399); al-Arna'ut calls him hasan in hadith and the hadith sahih."
   },
   "SAH-N445": {
    "title": "'Ali tells Ibn A'bud about Fatimah's work in the house",
@@ -1524,12 +1494,13 @@
    "gradings": [
     {
      "who": "al-Albani",
-     "grade": "Sahih",
-     "norm": "sahih",
+     "grade": "Weak: Ibn Umm al-Hakam is unknown (his last verdict)",
+     "norm": "weak",
      "ref": {
-      "coll": "abudawud",
-      "num": "2987"
-     }
+      "book": 5914,
+      "pid": 830
+     },
+     "quote": "الإسناد\nضعيف لأن (ابن أم الحكم) لا يعرف- كما في \"التقريب \"-.\nوأقول: هذا هو الراجح عندي أخيراً"
     },
     {
      "who": "Shu'ayb al-Arna'ut",
@@ -1550,9 +1521,8 @@
      }
     }
    ],
-   "verdict": "sahih",
-   "fidelity": "minor",
-   "fidelity_note": "A daughter of al-Zubayr b. 'Abd al-Muttalib, her sister and Fatimah went together to ask for captives, and the Prophet ﷺ taught this to all of them. The order in the hadith is Allahu Akbar, Subhanallah, Alhamdulillah."
+   "verdict": "disputed",
+   "note": "al-Albani first graded this hadith sahih (al-Silsilah al-Sahihah 1882) and later had it moved to Da'if Sunan Abi Dawud, where he explains that a narrator between the Prophet's cousin and al-Fadl b. al-Hasan is unknown. Lists that still show 'Sahih' under his name are out of date. The dhikr itself is authentic without the story of Fatimah: Subhanallah, Alhamdulillah and Allahu Akbar 33 times each after every prayer, completed with La ilaha illallah wahdahu la sharika lah, lahu al-mulk wa lahu al-hamd wa huwa 'ala kulli shay'in qadir (Sahih Muslim 597a)."
   },
   "SAH-N449": {
    "title": "Umm Ziyad and five other women at Khaybar",

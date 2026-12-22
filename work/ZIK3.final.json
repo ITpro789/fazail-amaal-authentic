@@ -1,0 +1,2176 @@
+{
+ "batch": "ZIK3",
+ "narrations": {
+  "ZIK-N301": {
+   "title": "The words of Isa about this Ummah's deeds on the Scale",
+   "source": null,
+   "also": [],
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "No hadith collection in the library has this report and no scholar was found who graded it. Searched in Arabic for Isa, the heaviness of this Ummah's deeds and the kalimah that was hard for earlier nations. The nearest text is a saying of the Tabi'i 'Ata' in Abu Nu'aym's Hilyat al-Awliya' (book 10495, page id 1726), which is ungraded, does not mention Isa and is not a hadith."
+  },
+  "ZIK-N302": {
+   "title": "Reciting la ilaha illallah seventy thousand times as a ransom from the Fire",
+   "source": null,
+   "also": [],
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Shaykh Abu Yazid al-Qurtubi's account rests on the claim that seventy thousand recitations save a person from the Fire. The Arabic was searched under seventy thousand, ransom, and release from the Fire. No source and no grading was found."
+  },
+  "ZIK-N303": {
+   "title": "Whoever dies bearing witness sincerely from the heart enters Paradise (Mu'adh)",
+   "source": {
+    "book": 25794,
+    "pid": 18178,
+    "ar": "مَنْ مَاتَ وَهُوَ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ، صَادِقًا مِنْ قَلْبِهِ، دَخَلَ الْجَنَّةَ",
+    "en": "Whoever dies while bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah, truthfully from his heart, enters Paradise.",
+    "cite": "Musnad Ahmad 22003"
+   },
+   "also": [
+    "al-Nasa'i, al-Sunan al-Kubra 10907",
+    "Sahih al-Bukhari 128 (truthfully from the heart: Allah forbids him to the Fire)",
+    "Sahih al-Bukhari 5827",
+    "Sahih Muslim 26"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain, by the standard of al-Bukhari and Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 18178
+     },
+     "quote": "إسناده صحيح على شرط الشيخين"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih chain, by the standard of al-Bukhari and Muslim",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 3208
+     },
+     "quote": "وإسناده صحيح على شرط الشيخين"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source mentions both halves of the shahadah, including that Muhammad is the Messenger of Allah."
+  },
+  "ZIK-N304": {
+   "title": "No soul dies bearing witness with certainty but Allah forgives it (Mu'adh)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "3796"
+   },
+   "also": [
+    "Musnad Ahmad 21998"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3796"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih hadith; this chain can be counted hasan",
+     "norm": "sahih",
+     "ref": {
+      "book": 98138,
+      "pid": 2620
+     },
+     "quote": "حديث صحيح، وهذا إسناد محتمل للتحسين"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3796"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N305": {
+   "title": "Take good news, and give it to others (Abu Musa)",
+   "source": {
+    "book": 25794,
+    "pid": 16146,
+    "ar": "أَبْشِرُوا وَبَشِّرُوا مَنْ وَرَاءَكُمْ أَنَّهُ مَنْ شَهِدَ أَنْ لَا إِلَهَ إِلَّا اللهُ صَادِقًا بِهَا دَخَلَ الْجَنَّةَ",
+    "en": "Rejoice, and give the good news to those behind you: whoever bears witness that there is no god but Allah, being truthful in it, enters Paradise.",
+    "cite": "Musnad Ahmad 19597"
+   },
+   "also": [
+    "Musnad Ahmad 19689"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih hadith",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 16146
+     },
+     "quote": "حديث صحيح، مُؤمَّلُ بنُ إسماعيل"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 35
+     },
+     "quote": "[حكم الألباني] (صحيح)"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N306": {
+   "title": "Everything is veiled from Allah except la ilaha illallah and a father's supplication (Anas)",
+   "source": {
+    "book": 21659,
+    "pid": 9715,
+    "ar": "كُلُّ شَيْءٍ بَيْنَهُ وَبَيْنَ الله تَعَالى حِجَابٌ إلا شهادة أن لا إله إِلا الله وَدُعَاءَ الْوَالِدِ لِوَلَدِهِ",
+    "en": "Everything has a veil between it and Allah the Exalted, except the testimony that there is no god but Allah and a father's supplication for his child.",
+    "cite": "Ibn al-Najjar, in al-Suyuti, al-Jami' al-Saghir wa Ziyadatuh 9715"
+   },
+   "also": [],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 21659,
+      "pid": 9715
+     },
+     "quote": "[حكم الألباني] (ضعيف)"
+    }
+   ],
+   "verdict": "weak",
+   "note": "Ibn al-Najjar's book is not in the library, so the text is quoted from al-Suyuti. al-Albani gives the same verdict in Da'if al-Jami' 4231 (book 1663, page id 4208). No scholar was found who accepts it. A similar report from 'Abdullah ibn 'Amr, that nothing veils la ilaha illallah from Allah (Jami' al-Tirmidhi 3518), is also weak according to al-Tirmidhi, al-Albani, Zubair Ali Zai and al-Arna'ut. Two sound hadith come near it but do not say the same: the gates of heaven are opened for whoever says la ilaha illallah sincerely, as long as he keeps away from major sins (Tirmidhi 3590), and a father's supplication is answered (Abu Dawud 1536)."
+  },
+  "ZIK-N307": {
+   "title": "The disbelieving king who was put in a pot over a fire",
+   "source": {
+    "book": 10660,
+    "pid": 4673,
+    "ar": "فلما رآهم لا يغنون عنه شيئًا، رفع رأسه إلى السماء، فقال: لا إله إلا الله فدعا الله ﷿ مخلصا فقال: لا إله إلا الله فصب الله ﷿ مثعبا من السماء فأطفأ تلك النار، وجاءت ريح فاحتملت القمقم فجعل يدور بين السماء والأرض، وهو يقول: لا إله إلا الله فقذفه الله إلى قوم لا يعبدون الله ولا يعرفون الله، وهو يقول: لا إله إلا الله فأخرجوه",
+    "en": "When he saw that they were of no use to him he raised his head to the sky and said: There is no god but Allah. He called on Allah sincerely and said: There is no god but Allah. Allah poured down a stream of water from the sky and put out that fire, and a wind came and carried off the pot, and it went round between the sky and the earth while he was saying: There is no god but Allah. Then Allah cast it down among a people who did not worship Allah and did not know Allah, while he was saying: There is no god but Allah. So they took him out.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman (al-Rushd ed.) 6711"
+   },
+   "also": [
+    "Abu Nu'aym, Hilyat al-Awliya' 2/227-228",
+    "'Abdullah ibn Ahmad, additions to al-Zuhd, pp. 314-315"
+   ],
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "This is a tale told by the Tabi'i Bakr ibn 'Abdullah al-Muzani. He does not say who he had it from. No recognised scholar was found who graded it. The editor of Shu'ab al-Iman remarks that its chain has a man he could not identify."
+  },
+  "ZIK-N308": {
+   "title": "Talhah's grief over the word he had not asked about ('Umar and Talhah)",
+   "source": {
+    "book": 12520,
+    "pid": 632,
+    "ar": "رَأَى عُمَرُ، طَلْحَةَ بْنَ عُبَيْدِ اللَّهِ حَزِينًا فَقَالَ: مَا لِكَ؟ قَالَ: إِنِّي سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ: «إِنِّي لَأَعْلَمُ كَلِمَاتٍ لَا يَقُولُهُنَّ عَبْدٌ عِنْدَ الْمَوْتِ إِلَّا نُفِّسَ عَنْهُ، وَأَشْرَقَ لَوْنُهُ، وَرَأَى مَا يَسُرُّهُ» فَمَا مَنَعَنِي أَنْ أَسْأَلَهُ عَنْهَا إِلَّا الْقُدْرَةُ عَلَيْهَا، فَقَالَ عُمَرُ: إِنِّي لَأَعْلَمُ مَا هِيَ، قَالَ طَلْحَةُ: «مَا هِيَ؟» قَالَ: هَلْ تَعْلَمُ كَلِمَةً هِيَ أَفْضَلُ مِنْ كَلِمَةٍ دَعَا إِلَيْهَا رَسُولُ اللَّهِ ﷺ عَمَّهُ عِنْدَ الْمَوْتِ؟ قَالَ طَلْحَةُ: هِيَ وَاللَّهِ هِيَ، قَالَ عُمَرُ: «لَا إِلَهَ إِلَّا اللَّهُ»",
+    "en": "'Umar saw Talhah ibn 'Ubaydullah sad and said: What is the matter? He said: I heard the Messenger of Allah ﷺ say: \"I know words which no servant says at death but he is relieved, his colour brightens and he sees what gives him joy.\" Nothing kept me from asking him about them except that I was able to. 'Umar said: I know what they are. Talhah said: What are they? He said: Do you know a word better than the word to which the Messenger of Allah ﷺ called his uncle at death? Talhah said: That is it, by Allah, that is it. 'Umar said: There is no god but Allah.",
+    "cite": "Musnad Abu Ya'la 655"
+   },
+   "also": [
+    "Musnad Ahmad 1386",
+    "al-Hakim, al-Mustadrak (al-Risalah ed.) 1313",
+    "Sunan Ibn Majah 3795 (different wording; graded sahih by al-Albani, al-Arna'ut and Zubair Ali Zai)"
+   ],
+   "gradings": [
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 12520,
+      "pid": 632
+     },
+     "quote": "[حكم حسين سليم أسد] : إسناده صحيح"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain (Musnad Ahmad 1386, the same report)",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 1014
+     },
+     "quote": "إسنادُه صحيح، إبراهيمُ بن مهدي"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Sahih hadith (al-Mustadrak 1313, the same report)",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 1084
+     },
+     "quote": "حديث صحيح، محمد بن الخليل الأصبهاني"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says that the dying person is relieved, that his colour brightens and that he sees what gives him joy. The one who asked Talhah was 'Umar himself.",
+   "note": "Husayn Salim Asad calls two other chains of the same event weak (Abu Ya'la, book 12520, page ids 619 and 620). They are different routes, and he grades this one sahih."
+  },
+  "ZIK-N309": {
+   "title": "Adam asks forgiveness through Muhammad ﷺ ('Umar)",
+   "source": {
+    "book": 2266,
+    "pid": 4492,
+    "ar": "لَمَّا اقْتَرَفَ آدَمُ الْخَطِيئَةَ قَالَ: يَا رَبِّ أَسْأَلُكَ بِحَقِّ مُحَمَّدٍ لَمَا غَفَرْتَ لِي، فَقَالَ اللَّهُ: يَا آدَمُ، وَكَيْفَ عَرَفْتَ مُحَمَّدًا وَلَمْ أَخْلُقْهُ؟ قَالَ: يَا رَبِّ، لِأَنَّكَ لَمَّا خَلَقْتَنِي بِيَدِكَ وَنَفَخْتَ فِيَّ مِنْ رُوحِكَ رَفَعْتُ رَأْسِي فَرَأَيْتُ عَلَىَ قَوَائِمِ الْعَرْشِ مَكْتُوبًا لَا إِلَهَ إِلَّا اللَّهُ مُحَمَّدٌ رَسُولُ اللَّهِ فَعَلِمْتُ أَنَّكَ لَمْ تُضِفْ إِلَى اسْمِكَ إِلَّا أَحَبَّ الْخَلْقِ إِلَيْكَ، فَقَالَ اللَّهُ: صَدَقْتَ يَا آدَمُ، إِنَّهُ لَأُحِبُّ الْخَلْقِ إِلَيَّ ادْعُنِي بِحَقِّهِ فَقَدْ غَفَرْتُ لَكَ وَلَوْلَا مُحَمَّدٌ مَا خَلَقْتُكَ",
+    "en": "When Adam committed the sin he said: My Lord, I ask You by the right of Muhammad to forgive me. Allah said: O Adam, how did you know Muhammad when I have not created him? He said: My Lord, because when You created me with Your hand and breathed into me of Your spirit, I raised my head and saw written on the pillars of the Throne: There is no god but Allah, Muhammad is the Messenger of Allah. So I knew that You would not add to Your name any but the most beloved of creation to You. Allah said: You spoke the truth, O Adam. He is the most beloved of creation to Me. Call on Me by his right, for I have forgiven you, and were it not for Muhammad I would not have created you.",
+    "cite": "al-Hakim, al-Mustadrak 4228 (Dar al-Kutub al-'Ilmiyyah ed.)"
+   },
+   "also": [
+    "al-Tabarani, al-Mu'jam al-Awsat 6502 (closest to the book's wording, with: he is the last of the prophets from your offspring)",
+    "al-Bayhaqi, Dala'il al-Nubuwwah 5/488-489"
+   ],
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 2266,
+      "pid": 4492
+     },
+     "quote": "٤٢٢٨ - بل موضوع"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 91
+     },
+     "quote": "موضوع. أخرجه الحاكم في \" المستدرك \" (٢ / ٦١٥)"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Very weak chain",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 3335
+     },
+     "quote": "إسناده ضعيف جدًّا لتفرد عبد الرحمن بن زيد بن أسلم به"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "al-Hakim called the chain sahih and al-Dhahabi answered that it is fabricated. That the Prophet ﷺ is the last of the prophets is in the Qur'an (33:40), but it cannot be separated from this story."
+  },
+  "ZIK-N310": {
+   "title": "Adam's forty years in prostration",
+   "source": null,
+   "also": [],
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "Searched in Arabic for Adam, forty years, prostration and not raising the head. No hadith was found and no grading. A similar report without the prostration, from the Tabi'i Ibn al-Munkadir, is in Abu al-Shaykh or a similar work (book 13087, page id 949) and nobody was found who graded it. The first half of the sentence is the same claim as ZIK-N311."
+  },
+  "ZIK-N311": {
+   "title": "Adam's weeping outweighs that of all the people of the earth (Buraydah)",
+   "source": {
+    "book": 28171,
+    "pid": 144,
+    "ar": "لَوْ أن بُكَاءُ دَاوُدَ ﷺ، وَبُكَاءُ جَمِيعِ أَهْلِ الْأَرْضِ، جَمِيعًا، يَعْدِلُ بِبُكَاءِ آدَمَ، مَا عَدَلَهُ",
+    "en": "If the weeping of Dawud and the weeping of all the people of the earth were weighed against the weeping of Adam, it would not equal it.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 143"
+   },
+   "also": [],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 1125
+     },
+     "quote": "٧٨٥ - \" لوأن بكاء داود وبكاء جميع أهل الأرض يعدل ببكاء آدم ما عدله \". موضوع"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its narrators are trustworthy",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 2527
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ فِي الْأَوْسَطِ، وَرِجَالُهُ ثِقَاتٌ"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "al-Albani disagrees with al-Haythami because one of the narrators is unknown and others report it as the Tabi'i's own words. Ibn 'Adi likewise says that the version which stops at Ibn Buraydah, without Buraydah and the Prophet ﷺ, is the sounder one (book 12579, page ids 192 and 193). In Ibn Abi Shaybah it is given as Ibn Buraydah's words, and al-Shathri leaves it ungraded (book 333, page id 43705)."
+  },
+  "ZIK-N312": {
+   "title": "Take out of the Fire whoever remembered Me one day or feared Me (Anas)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2594"
+   },
+   "also": [
+    "al-Hakim, al-Mustadrak"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2594"
+     }
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Weak (Da'if al-Targhib 1965): it would be hasan but for Mubarak ibn Fadalah reporting without saying that he heard it",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 937
+     },
+     "quote": "قلت: هو حسن كما قال لولا عنعنة (المبارك بن فضالة)، فإنه مدلس"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2594"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2594"
+     },
+     "quote": "هذا حديث حسن غريب"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 2432
+     },
+     "quote": "إسناده حسن المبارك بن فضالة"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The book's sentence joins two things. The first part, that whoever said la ilaha illallah and had a little faith in his heart is taken out of the Fire, is sound: Sahih al-Bukhari 44 and Sahih Muslim 193 (recorded here as ZIK-N340). The second part, about whoever remembered Allah or feared Him, is only in this report. al-Tirmidhi, al-Arna'ut, 'Abd al-Qadir al-Arna'ut (book 25800, page id 7469), Zubair Ali Zai and al-Dhahabi (book 2266, page id 225) accept it. al-Arna'ut answers al-Albani's objection: Mubarak states in one version that he heard it (book 1363, page id 2432). al-Albani still rejects it, also in Da'if al-Jami' (book 1663, page id 6345), so it is disputed. Since it is one sentence, all of it goes."
+  },
+  "ZIK-N313": {
+   "title": "One hundred times a day, and a face like the full moon (Abu al-Darda')",
+   "source": {
+    "book": 61,
+    "pid": 3148,
+    "ar": "لَيْسَ مِنْ عَبْدٍ يَقُولُ: لَا إِلَهَ إِلَّا اللَّهُ مِائَةَ مَرَّةٍ، إِلَّا بَعَثَهُ اللَّهُ يَوْمَ الْقِيَامَةِ، وَوَجْهُهُ كَالْقَمَرِ لَيْلَةَ الْبَدْرِ، وَلَمْ يَرْفَعْ لِأَحَدٍ يَوْمَئِذٍ عَمَلًا أَفْضَلَ مِنْ عَمِلِهِ، إِلَّا مَنْ قَالَ مِثْلَ قَوْلِهِ أَوْ زَادَ",
+    "en": "No servant says: There is no god but Allah, one hundred times, but Allah the Exalted will raise him on the Day of Resurrection with his face like the moon on the night when it is full, and no deed better than his will be raised up for anyone that day, except for one who says the same as he said or more.",
+    "cite": "al-Tabarani, in al-Haythami, Majma' al-Zawa'id 10/86"
+   },
+   "also": [],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Very weak",
+     "norm": "very_weak",
+     "ref": {
+      "book": 179,
+      "pid": 485
+     },
+     "quote": "٩٨١ - (٩) [ضعيف جداً] ورُوِيَ عن أبي الدرداء"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "In it is 'Abd al-Wahhab ibn al-Dahhak, who is abandoned",
+     "norm": "very_weak",
+     "ref": {
+      "book": 61,
+      "pid": 3148
+     },
+     "quote": "وَفِيهِ عَبْدُ الْوَهَّابِ بْنُ الضَّحَّاكِ، وَهُوَ مَتْرُوكٌ"
+    }
+   ],
+   "verdict": "very_weak",
+   "note": "al-Albani called it weak in Da'if al-Jami' (4930) and very weak in Da'if al-Targhib (981). Sound hadith on saying the longer form of the kalimah one hundred times a day are in Sahih al-Bukhari 3293 and Sahih Muslim 2691, but they do not mention the face like the moon."
+  },
+  "ZIK-N314": {
+   "title": "Teach a child the kalimah first, and a thousand years without account (Ibn 'Abbas)",
+   "source": {
+    "book": 10660,
+    "pid": 5613,
+    "ar": "افتحوا على صبيانكم أوّل كلمة بلا إله إلاَّ الله، ولقّنوهم عند الموت لا إله إلاَّ الله، فإنّه من كان أوّل كلامه لا إله إلاَّ الله وآخر كلامه لا إله إلاَّ الله، ثم عاش ألف سنة ما سئل عن ذنب واحد",
+    "en": "Begin your children's speech with: There is no god but Allah, and prompt them at death with: There is no god but Allah. For whoever's first words are: There is no god but Allah, and whose last words are: There is no god but Allah, and who then lives a thousand years, will not be asked about a single sin.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman (al-Rushd ed.) 8282"
+   },
+   "also": [],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "False",
+     "norm": "fabricated",
+     "ref": {
+      "book": 12762,
+      "pid": 9122
+     },
+     "quote": "باطل."
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 882,
+      "pid": 945
+     },
+     "quote": "هَذَا حَدِيثٌ مَوْضُوعٌ عَلَى رَسُولِ الله"
+    },
+    {
+     "who": "al-Dhahabi",
+     "grade": "Fabricated",
+     "norm": "fabricated",
+     "ref": {
+      "book": 6068,
+      "pid": 320
+     },
+     "quote": "هذا موضوع"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "Prompting a dying person to say la ilaha illallah is sound on its own (Sahih Muslim 916), but in the book it is joined to this report."
+  },
+  "ZIK-N315": {
+   "title": "Faith has over seventy branches (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "153"
+   },
+   "also": [
+    "Sahih Muslim 35",
+    "Sahih al-Bukhari 9 (over sixty branches)"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source has: over seventy, or over sixty, branches. It says that modesty is a branch of faith."
+  },
+  "ZIK-N316": {
+   "title": "Two phrases light on the tongue and heavy in the Scale (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "6682"
+   },
+   "also": [
+    "Sahih al-Bukhari 6406 and 7563",
+    "Sahih Muslim 2694"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N317": {
+   "title": "A thousand good deeds a day (Sa'd ibn Abi Waqqas)",
+   "source": {
+    "coll": "muslim",
+    "num": "6852"
+   },
+   "also": [
+    "Sahih Muslim 2698"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The authentic hadith says to glorify Allah one hundred times (one hundred tasbih). It does not name the words subhanallahi wabihamdihi, and it asks whether anyone is unable to earn a thousand good deeds a day. It says that a thousand good deeds are written for him or a thousand sins are removed from him.",
+   "note": "The book's wording (none of you should miss, with subhanallahi wabihamdihi) is that of Abu al-Darda's report in Musnad Ahmad 27478, which is weak: al-Arna'ut (book 25794, page id 23197) and al-Albani (book 179, page id 195). The reward of one thousand for saying subhanallahi wabihamdihi one hundred times is also reported from Ibn 'Umar. Zubair Ali Zai calls the chain in al-Nasa'i, 'Amal al-Yawm 160, hasan (his note on Tirmidhi 3470, https://en.tohed.com/hadith/tirmidhi/3470/), but al-Arna'ut calls it weak (book 1363, page id 3132), so it is not used. The same reward for one hundred tasbih is sound through Sa'd in Sahih Muslim, so that is cited. Saying subhanallahi wabihamdihi is itself a tasbih, and 'Abd al-Qadir al-Arna'ut says that Muslim's hadith holds this meaning (book 25800, page id 2646)."
+  },
+  "ZIK-N318": {
+   "title": "One hundred times morning and evening, and sins are forgiven (Abu Hurayrah)",
+   "source": {
+    "book": 1729,
+    "pid": 1315,
+    "ar": "مَنْ قَالَ حِينَ يُصْبِحُ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، مِائَةَ مَرَّةٍ، وَإِذَا أَمْسَى مِائَةَ مَرَّةٍ، غُفِرَتْ ذُنُوبُهُ وَإِنْ كَانَتْ أَكْثَرَ مِنْ زَبَدِ الْبَحْرِ",
+    "en": "Whoever says in the morning: Glory be to Allah and praise be to Him, one hundred times, and one hundred times in the evening, his sins are forgiven even if they are more than the foam of the sea.",
+    "cite": "Sahih Ibn Hibban 859"
+   },
+   "also": [
+    "Sahih al-Bukhari 6405 (one hundred times in a day)",
+    "Sahih Muslim 2692 (morning and evening, a different reward)"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Strong chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 1315
+     },
+     "quote": "إسناده قوي، وأخرجه الحاكم"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Sahih hadith",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 1599
+     },
+     "quote": "حديث صحيح، وأبو النصر متابع"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 1853
+     },
+     "quote": "= (٨٥٩) [٢: ١] صحيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N319": {
+   "title": "The speech most beloved to Allah (Abu Dharr)",
+   "source": {
+    "coll": "muslim",
+    "num": "6926"
+   },
+   "also": [
+    "Sahih Muslim 2731"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N320": {
+   "title": "What Allah chose for His angels (Abu Dharr)",
+   "source": {
+    "coll": "muslim",
+    "num": "6925"
+   },
+   "also": [
+    "Sahih Muslim 2731"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says that these are the words Allah chose for His angels or for His servants."
+  },
+  "ZIK-N321": {
+   "title": "Ibrahim's greeting to this Ummah on the Night Journey (Ibn Mas'ud)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3462"
+   },
+   "also": [
+    "al-Tabarani, al-Mu'jam al-Saghir and al-Awsat"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3462"
+     }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan gharib",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3462"
+     },
+     "quote": "هذا حديث حسن غريب من هذا الوجه من حديث ابن مسعود"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan through its supports; this chain is weak",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 3127
+     },
+     "quote": "حديث حسن بشواهده، وهذا إسناد ضعيف"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3462"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Hard case. Everyone agrees that this chain is weak because of 'Abd al-Rahman ibn Ishaq (al-Mundhiri calls him feeble, book 171, page id 861), and al-Arna'ut adds that Abu Hatim and Abu Zur'ah found a break in it (book 1363, page id 3127). al-Albani (hasan li-ghayrihi in Sahih al-Targhib 1550, book 171, page id 860) and al-Arna'ut accept the text through supporting reports. Zubair Ali Zai rejects it, and in his published note he points instead to a good chain in Musnad Ahmad (23552) where Ibrahim tells the Prophet ﷺ that the planting of Paradise is la hawla wala quwwata illa billah. No other sound route was found for the greeting, or for Ibrahim naming these four phrases, so one dissent removes it. The planting of a tree for each phrase is kept through ZIK-N322."
+  },
+  "ZIK-N322": {
+   "title": "A tree in Paradise for each of the four phrases (Ibn 'Abbas)",
+   "source": {
+    "book": 28171,
+    "pid": 8844,
+    "ar": "مَنْ قَالَ: سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ غَرَسَ اللَّهُ لَهُ بِكُلِّ وَاحِدَةٍ مِنْهُنَّ شَجَرَةً فِي الْجَنَّةِ",
+    "en": "Whoever says: Glory be to Allah, praise be to Allah, there is no god but Allah, and Allah is the greatest, Allah will plant for him a tree in Paradise for each one of them.",
+    "cite": "al-Tabarani, al-Mu'jam al-Awsat 8475"
+   },
+   "also": [
+    "al-Tabarani, al-Du'a 1676",
+    "al-Albani, Silsilat al-Ahadith al-Sahihah 2880",
+    "al-Haythami, Majma' al-Zawa'id 10/91 (narrators declared trustworthy)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 861
+     },
+     "quote": "١٥٥٢ - (١٦) [حسن لغيره] وَعَن ابنِ عَبَّاسٍ"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan chain; no harm in it as a support",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 861
+     },
+     "quote": "رواه الطبراني، وإسناده حسن، لا بأس به في المتابعات"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Strengthened by its supporting reports taken together",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 3127
+     },
+     "quote": "وبمجموع هذه الشواهد يتقوى الحديث"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The source names the four phrases: subhanallah, alhamdulillah, la ilaha illallah, allahu akbar. One tree is planted for each of them.",
+   "note": "al-Arna'ut calls this one chain weak in a footnote to Musnad Ahmad (book 25794, page id 19582), but accepts the planting of Paradise with these phrases through its supports (book 1363, page id 3127), so this is not a dissent. Zubair Ali Zai's weak grades are on the reports of Ibn Mas'ud (Tirmidhi 3462) and Abu Hurayrah (Ibn Majah 3807). On the second he adds that the core of the hadith is sound without the story (Anwar al-Sahifah p. 513, read at en.tohed.com/hadith/ibn-majah/3807/)."
+  },
+  "ZIK-N323": {
+   "title": "A palm tree in Paradise for subhanallahi wabihamdihi ('Abdullah ibn 'Amr)",
+   "source": {
+    "book": 12981,
+    "pid": 2955,
+    "ar": "مَنْ قَالَ سُبْحَانَ اللَّهِ وَبِحَمْدِهِ غُرِسَتْ لَهُ نَخْلَةٌ فِي الْجَنَّةِ",
+    "en": "Whoever says: Glory be to Allah and praise be to Him, a palm tree is planted for him in Paradise.",
+    "cite": "Musnad al-Bazzar 2468"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 3464 and 3465, from Jabir (graded sahih by al-Albani)",
+    "Sahih Ibn Hibban 826, from Jabir",
+    "Musnad Abu Ya'la 2233, from Jabir"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 856
+     },
+     "quote": "١٥٣٩ - (٣) [صحيح لغيره] وعن عبد الله بن عمروٍ"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Good (jayyid) chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 856
+     },
+     "quote": "رواه البزار بإسناد جيد"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Good (jayyid) chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 3156
+     },
+     "quote": "رَوَاهُ الْبَزَّارُ، وَإِسْنَادُهُ جَيِّدٌ"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Weak chain, and its supporting reports in Ahmad and elsewhere are weak (on Tirmidhi 3464, from Jabir)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://en.tohed.com/hadith/tirmidhi/3464/"
+     },
+     "quote": "أبو الزبير مدلس وعنعن، وللحديث شواهد ضعيفة عند أحمد"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Hard case. The same words are reported from Jabir (Tirmidhi 3464 and 3465) and from 'Abdullah ibn 'Amr (cited here). al-Albani, al-Mundhiri and al-Haythami accept this one. al-Arna'ut accepts the hadith through its supports (book 1363, page id 3128, and book 1729, page id 1283), and Husayn Salim Asad calls Jabir's chain sahih (book 12520, page id 2286). Zubair Ali Zai calls Jabir's chain weak and says that the supporting reports, in Musnad Ahmad and elsewhere, are weak too. A scholar who weakens a hadith together with its supports has rejected the text, so this is a dissent and not a remark on one route. He makes no exception for the version cited here, and its chain rests on Yunus ibn al-Harith, whom he says most scholars weakened (https://en.tohed.com/hadith/abu-dawud/659/). al-Shathri calls 'Abdullah ibn 'Amr's version through the same Yunus weak and broken (book 333, page id 36036). No other sound route was found. The planting of a tree for each of the four phrases is a separate hadith and stays (ZIK-N322)."
+  },
+  "ZIK-N324": {
+   "title": "The Prophet ﷺ passes Abu Hurayrah while he is planting",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "3807"
+   },
+   "also": [
+    "al-Hakim, al-Mustadrak 1/512"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan li-ghayrihi (Sahih al-Targhib 1549)",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 860
+     },
+     "quote": "١٥٤٩ - (١٣) [حسن لغيره] وعن أبي هريرةَ"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3807"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain because of Abu Sinan",
+     "norm": "weak",
+     "ref": {
+      "book": 98138,
+      "pid": 2625
+     },
+     "quote": "إسناده ضعيف لضعف أبي سنان"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The story of Abu Hurayrah planting is disputed. al-Mundhiri calls the chain hasan (book 171, page id 860). al-Arna'ut calls it weak here, and in his notes on al-Tirmidhi he accepts it only as a support (book 1363, page id 3127). Zubair Ali Zai adds that the core of the hadith is sound without this story (https://en.tohed.com/hadith/ibn-majah/3807/). Its last clause, that a tree is planted in Paradise for each of these phrases, is kept through ZIK-N322."
+  },
+  "ZIK-N325": {
+   "title": "Whoever is too weak for the night prayer, too miserly or too afraid (Abu Umamah)",
+   "source": {
+    "book": 1733,
+    "pid": 9648,
+    "ar": "مَنْ هَالَهُ اللَّيْلُ أَنْ يُكَابِدَهُ، وَبَخِلَ بِالْمَالِ أَنْ يُنْفِقَهُ، وَجَبُنَ عَنِ الْعَدُوِّ أَنْ يُقَاتِلَهُ، فَلْيُكْثِرْ أَنْ يَقُولَ: سُبْحَانَ اللهِ وَبِحَمْدِهِ، فَإِنَّهَا أَحَبُّ إِلَى اللهِ مِنْ جَبَلِ ذَهَبٍ وَفِضَّةٍ يُنْفَقَانِ فِي سَبِيلِ اللهِ",
+    "en": "Whoever finds the night too daunting to struggle through, is too miserly to spend his wealth, and is too cowardly to fight the enemy, let him often say: Glory be to Allah and praise be to Him, for it is more beloved to Allah than a mountain of gold and silver spent in the way of Allah.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 7795"
+   },
+   "also": [
+    "al-Tabarani, al-Mu'jam al-Kabir 7800 and 7877 (other chains)",
+    "al-Albani, Silsilat al-Ahadith al-Sahihah 2714"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih li-ghayrihi",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 857
+     },
+     "quote": "١٥٤١ - (٥) [صحيح لغيره] وعن أبي أمامة"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Gharib, and there is no harm in its chain, God willing",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 857
+     },
+     "quote": "وهو حديث غريب، ولا بأس بإسناده إن شاء الله"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says a mountain of gold and silver. In al-Mundhiri's text the three weaknesses are joined by or, as in the book.",
+   "note": "al-Haythami (book 61, page id 3156) mentions Sulayman ibn Ahmad al-Wasiti, whom most scholars weakened. He is in the chain of no. 7800, not in the one cited here (7795), and al-Haythami does not reject the text."
+  },
+  "ZIK-N326": {
+   "title": "The poor Emigrants and the wealthy (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "1347"
+   },
+   "also": [
+    "Sahih Muslim 595",
+    "Sahih al-Bukhari 843"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the source the poor say that the wealthy have gained the highest ranks and lasting bliss. Their second visit is reported there by Abu Salih, who narrates from Abu Hurayrah."
+  },
+  "ZIK-N327": {
+   "title": "Thirty-three times each after every prayer, and once la ilaha illallah (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "1352"
+   },
+   "also": [
+    "Sahih Muslim 597"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N328": {
+   "title": "Phrases whose reciter is never disappointed (Ka'b ibn 'Ujrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "1349"
+   },
+   "also": [
+    "Sahih Muslim 596"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N329": {
+   "title": "Deeds like Mount Uhud every day ('Imran ibn Husayn)",
+   "source": {
+    "book": 1733,
+    "pid": 18293,
+    "ar": "أَمَا يَسْتَطِيعُ أَحَدُكُمْ أَنْ يَعْمَلَ كُلَّ يَوْمٍ مِثْلَ أُحُدٍ عَمَلًا؟» قَالُوا: يَا رَسُولَ اللهِ، وَمَنْ يَسْتَطِيعُ أَنْ يَعْمَلَ كُلَّ يَوْمٍ مِثْلَ أُحُدٍ عَمَلًا؟ قَالَ: «كُلُّكُمْ يَسْتَطِيعُهُ» قَالُوا: يَا رَسُولَ اللهِ مَاذَا؟ قَالَ: «سُبْحَانَ اللهِ أَعْظَمُ مِنْ أُحُدٍ، وَلَا إِلَهَ إِلَّا اللهُ أَعْظَمُ مِنْ أُحُدٍ، وَالْحَمْدُ لِلَّهِ أَعْظَمُ مِنْ أُحُدٍ، وَاللهُ أَكْبَرُ أَعْظَمُ مِنْ أُحُدٍ",
+    "en": "Can none of you do a deed like Uhud every day? They said: O Messenger of Allah, and who can do a deed like Uhud every day? He said: All of you can do it. They said: O Messenger of Allah, what is it? He said: Subhanallah is greater than Uhud, la ilaha illallah is greater than Uhud, alhamdulillah is greater than Uhud, and allahu akbar is greater than Uhud.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 18/398"
+   },
+   "also": [
+    "al-Nasa'i, al-Sunan al-Kubra 10604",
+    "Musnad al-Bazzar"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "book": 179,
+      "pid": 470
+     },
+     "quote": "٩٥١ - (١٥) [ضعيف] وعن عمْران"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its narrators are those of the Sahih",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 3153
+     },
+     "quote": "رَوَاهُ الطَّبَرَانِيُّ وَالْبَزَّارُ، وَرِجَالُهُمَا رِجَالُ الصَّحِيحِ"
+    }
+   ],
+   "verdict": "weak",
+   "note": "al-Mundhiri points out that al-Hasan reported it from 'Imran and did not hear from him, though some say he did (book 179, page id 471)."
+  },
+  "ZIK-N330": {
+   "title": "Subhanallah and alhamdulillah fill what is between the heavens and the earth (Abu Malik al-Ash'ari)",
+   "source": {
+    "coll": "muslim",
+    "num": "534"
+   },
+   "also": [
+    "Sahih Muslim 223"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says that they fill what is between the heavens and the earth."
+  },
+  "ZIK-N331": {
+   "title": "Nuh's advice to his son (a man of the Ansar)",
+   "source": {
+    "book": 8361,
+    "pid": 14473,
+    "ar": "قَالَ نُوحٌ لِابْنِهِ: \" إِنِّي مُوصِيكَ بِوَصِيَّةٍ وَقَاصِرُهَا كَيْ لَا تَنْسَاهَا، أُوصِيكَ بِاثْنَتَيْنِ، وَأَنْهَاكَ عَنِ اثْنَتَيْنِ: أَمَّا اللَّتَانِ أُوصِيكَ بِهِمَا فَيَسْتَبْشِرُ اللهُ بِهِمَا، وَصَالِحُ خَلْقِهِ، وَهُمَا يُكْثِرَانِ الْوُلُوجَ عَلَى اللهِ تَعَالَى، أُوصِيكَ بِلَا إِلَهَ إِلَّا اللهُ، فَإِنَّ السَّمَوَاتِ وَالْأَرْضَ لَوْ كَانَتَا حَلْقَةً قَصَمَتْهُمَا، وَلَوْ كَانَتْ فِي كَفَّةٍ وَزَنَتْهُمَا، وَأُوصِيكَ بِسُبْحَانَ اللهِ وَبِحَمْدِهِ، فَإِنَّهَا صَلَاةُ الْخَلْقِ، وَبِهَا يُرْزَقُ الْخَلْقُ، ﴿وَإِنْ مِنْ شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ وَلَكِنْ لَا تَفْقَهُونَ تَسْبِيحَهُمْ إِنَّهُ كَانَ حَلِيمًا غَفُورًا﴾ [الإسراء: ٤٤]، وَأَمَّا اللَّتَانِ أَنْهَاكَ عَنْهُمَا فَيَحْتَجِبُ اللهُ مِنْهُمَا، وَصَالِحُ خَلْقِهِ، أَنْهَاكَ عَنِ الشِّرْكِ وَالْكِبْرِ",
+    "en": "Nuh said to his son: I am giving you advice, and I will keep it short so that you do not forget it. I advise you to do two things and I forbid you two things. As for the two that I advise, Allah is glad of them, and so are the righteous of His creation, and they go in to Allah the Exalted often. I advise you to say: There is no god but Allah, for if the heavens and the earth were a ring it would break them, and if they were in one pan of a scale it would outweigh them. And I advise you to say: Glory be to Allah and praise be to Him, for it is the prayer of creation, and by it creation is given its provision. (There is not a thing but glorifies Him with praise, but you do not understand their glorification. He is ever Forbearing, Forgiving.) As for the two that I forbid you, Allah and the righteous of His creation are veiled from them: I forbid you shirk and arrogance.",
+    "cite": "al-Nasa'i, al-Sunan al-Kubra 10600"
+   },
+   "also": [
+    "Musnad Ahmad 6583 and 7101, from 'Abdullah ibn 'Amr",
+    "al-Bukhari, al-Adab al-Mufrad 548",
+    "al-Albani, Silsilat al-Ahadith al-Sahihah 134"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 858
+     },
+     "quote": "١٥٤٣ - (٧) [صحيح] وعن سليمانَ بن يَسارٍ عن رَجُلٍ منَ الأنصار"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain (Musnad Ahmad 6583, from 'Abdullah ibn 'Amr)",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 5041
+     },
+     "quote": "إسناده صحيح، الصقعبُ بن زهير"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source speaks of one son. It says that if the heavens and the earth were a ring, la ilaha illallah would break through them. It does not mention a mighty sky.",
+   "note": "al-Haythami mentions a weakness in Ibn 'Umar's version (book 61, page id 3146), and al-Shathri calls Jabir's version weak because of Musa ibn 'Ubaydah (book 333, page id 36023). Those are other Companions' reports, not this one."
+  },
+  "ZIK-N332": {
+   "title": "What Umm Hani was told to say while sitting",
+   "source": {
+    "book": 1733,
+    "pid": 25924,
+    "ar": "مَرَّ بِي رَسُولُ اللهِ ﷺ ذَاتَ يَوْمٍ فَقُلْتُ: يَا رَسُولَ اللهِ، إِنِّي قَدْ كَبِرْتُ فَمُرْنِي بِعَمَلٍ أَعْمَلُهُ وَأَنَا جَالِسَةٌ، فَقَالَ: «سَبِّحِي اللهَ مِائَةَ تَسْبِيحَةٍ، فَإِنَّهَا تَعْدِلُ مِائَةَ رَقَبَةٍ مِنْ وَلَدِ إِسْمَاعِيلَ، وَاحْمَدِي اللهَ مِائَةَ تَحْمِيدَةٍ فَإِنَّهَا تَعْدِلُ مِائَةَ فَرَسٍ مُسْرَجَةٍ مُلْجَمَةٍ تَحْمِلِينَ عَلَيْهَا فِي سَبِيلِ اللهِ، وَكَبِّرِي اللهَ مِائَةَ تَكْبِيرَةٍ فَإِنَّهَا تَعْدِلُ مِائَةَ بَدَنَةٍ مُتَقَبَّلَةٍ، وَهَلِّلِي اللهَ مِائَةَ تَهْلِيلَةٍ فَإِنَّهَا تَمْلَأُ مَا بَيْنَ السَّمَاءِ وَالْأَرْضِ، وَلَا يُرْفَعُ لِأَحَدٍ عَمِلٌ أَفْضَلُ مِنْهَا إِلَّا أَنْ يَأْتِيَ بِمِثْلِ مَا أَتَيْتِ",
+    "en": "The Messenger of Allah ﷺ passed by me one day and I said: O Messenger of Allah, I have grown old, so tell me of a deed I can do while sitting. He said: Say subhanallah one hundred times, for it equals one hundred slaves from the children of Isma'il. Say alhamdulillah one hundred times, for it equals one hundred horses, saddled and bridled, on which you carry people in the way of Allah. Say allahu akbar one hundred times, for it equals one hundred accepted camels. And say la ilaha illallah one hundred times, for it fills what is between the sky and the earth, and no one will have a better deed raised up unless he brings the like of what you brought.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 24/1008"
+   },
+   "also": [
+    "Musnad Ahmad 26911",
+    "al-Nasa'i, al-Sunan al-Kubra 10613",
+    "Sunan Ibn Majah 3810 (shorter)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 862
+     },
+     "quote": "١٥٥٣ - (١٧) [حسن] وعن أم هانئٍ"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "book": 171,
+      "pid": 862
+     },
+     "quote": "رواه أحمد بإسناد حسن"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak chain; all its routes are weak",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 22574
+     },
+     "quote": "وهذه الطرق كلها ضعيفة"
+    },
+    {
+     "who": "al-Bukhari",
+     "grade": "This is not sound from Umm Hani (al-Tarikh al-Kabir), quoted by al-Arna'ut",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 22574
+     },
+     "quote": "ولا يصحُّ هذا عن أمِّ هانئ"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Weak, and its supporting reports in Ahmad and elsewhere are weak (on Ibn Majah 3810)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://en.tohed.com/hadith/ibn-majah/3810/"
+     },
+     "quote": "زكريا بن منظور: ضعيف ومحمد بن عقبة: مستور, وللحديث شواهد ضعيفة عند أحمد"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The scholars differ over who Abu Salih is in the chain. al-Albani takes him to be the reliable Abu Salih al-Samman (Sahihah 1316). al-Arna'ut takes him to be Badham, the weak freedman of Umm Hani. al-Haythami calls the chains hasan (book 61, page id 3154), and al-Dhahabi rejected the route in al-Mustadrak (quoted in book 98138, page id 2627). On the shorter version in Sunan Ibn Majah 3810, al-Albani says hasan and al-Arna'ut says weak."
+  },
+  "ZIK-N333": {
+   "title": "The angels who look for people remembering Allah (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "6408"
+   },
+   "also": [
+    "Sahih Muslim 2689"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In this version the angels call one another and surround the people up to the lowest heaven. That Allah asks the angels where they have come from, and that He says the passer-by is forgiven too, are in Sahih Muslim 2689."
+  },
+  "ZIK-N334": {
+   "title": "The words the Prophet ﷺ said when leaving a gathering (Abu Barzah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "4859"
+   },
+   "also": [
+    "Musnad Ahmad 19812",
+    "al-Nasa'i, al-Sunan al-Kubra 10187",
+    "Sunan al-Darimi 2700 (Husayn Salim Asad: sahih chain)",
+    "Jami' al-Tirmidhi 3433, from Abu Hurayrah"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4859"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 117359,
+      "pid": 4113
+     },
+     "quote": "إسناده صحيح. أبو هاشم: هو يحيى بن دينار"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4859"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 35900
+     },
+     "quote": "صحيح؛ والرفع زيادة ثقة مقبولة"
+    },
+    {
+     "who": "Abu Hatim al-Razi, Abu Zur'ah al-Razi and al-Daraqutni (reported and answered by al-Shathri)",
+     "grade": "They prefer the version without the Companion's name; al-Shathri answers that a trustworthy narrator's connected chain is accepted",
+     "norm": "supporting",
+     "ref": {
+      "book": 333,
+      "pid": 35902
+     },
+     "quote": "والاتصال زيادة ثقة فتقبل"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The Arabic printed in the book begins with the extra words subhanallahi wabihamdihi. They are not in this hadith, but they are in Jubayr ibn Mut'im's report of the same supplication (al-Tabarani, al-Mu'jam al-Kabir 1586, graded sahih by al-Albani).",
+   "note": "For the reviewer: al-Shathri reports that Abu Hatim, Abu Zur'ah and al-Daraqutni preferred the version in which Abu al-'Aliyah does not name a Companion, and he answers them (book 333, page id 35902). The al-Risalah editors of al-Mustadrak answer the same objection (book 1424, page id 1663). The original remarks are not in the library, so under the rulebook this is recorded as supporting and not as a dissent. al-Arna'ut also mentions the preference (book 25794, page id 16319) and still calls the hadith sahih. The same supplication as an expiation for a gathering is sound by separate routes: Jubayr ibn Mut'im (al-Albani: sahih, book 9442, page id 163) and 'Aishah (Sunan al-Nasa'i 1344, al-Albani: sahih)."
+  },
+  "ZIK-N335": {
+   "title": "The words for leaving a gathering were taught by Jibril (a Companion who is not named)",
+   "source": {
+    "book": 22804,
+    "pid": 4575,
+    "ar": "أَنَّهُ جَلَسَ مَجْلِسًا، فَلَمَّا أَرَادَ أَنْ يَقُومَ، قَالَ: سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ قَالَ: فَقَالَ رَجُلٌ مِنَ الْقَوْمِ: مَا هَذَا الْحَدِيثُ يَا رَسُولَ اللَّهِ؟ قَالَ ﷺ: كَلِمَاتٌ علمنيهن جبريل ﵇ كَفَّارَاتٍ لِخَطَايَا الْمَجْلِسِ",
+    "en": "He sat in a gathering, and when he wanted to get up he said: Glory be to You, O Allah, and praise be to You. I bear witness that there is no god but You. I ask Your forgiveness and I repent to You. A man among the people said: What are these words, O Messenger of Allah? He ﷺ said: They are words that Jibril taught me, an expiation for the sins of the gathering.",
+    "cite": "Ibn Abi Shaybah's Musnad, in Ibn Hajar, al-Matalib al-'Aliyah 3383"
+   },
+   "also": [
+    "al-Nasa'i, al-Sunan al-Kubra 10188, from Rafi' ibn Khadij",
+    "al-Nasa'i, al-Sunan al-Kubra 10189, from Abu al-'Aliyah"
+   ],
+   "gradings": [
+    {
+     "who": "Ibn Hajar",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 22804,
+      "pid": 4575
+     },
+     "quote": "إسناده صَحِيحٌ، وأبو معشر كوفي"
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Sahih li-ghayrihi (Rafi' ibn Khadij's version, without the added sentence in the supplication)",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 1663
+     },
+     "quote": "صحيح لغيره دون قوله في الدعاء: \"عملت سوءًا … \" إلى آخره"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Hasan chain (Rafi' ibn Khadij's version)",
+     "norm": "supporting",
+     "ref": {
+      "book": 21550,
+      "pid": 1145
+     },
+     "quote": "من حَدِيث رَافع بن خديج بِإِسْنَاد حسن"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "For the reviewer: al-Albani calls Rafi' ibn Khadij's version munkar (book 179, page id 456). His objection is to a narrator in that chain and to an added sentence in the supplication (I did evil and wronged myself), which is not in the text cited here. al-Shathri notes that Abu al-'Aliyah's version is mursal (book 333, page id 35902). Both remarks are on other routes."
+  },
+  "ZIK-N336": {
+   "title": "The words of remembrance hum around the Throne (al-Nu'man ibn Bashir)",
+   "source": {
+    "book": 9944,
+    "pid": 39654,
+    "ar": "الَّذِينَ يَذْكُرُونَ اللَّهَ مِنْ تَسْبِيحِهِ وَتَحْمِيدِهِ وَتَكْبِيرِهِ وَتَهْلِيلِهِ يَتَعَاطَفْنَ حَوْلَ الْعَرْشِ لَهُنَّ دَوِيٌّ كَدَوِيِّ النَّحْلِ , يُذَكِّرْنَ بِصَاحِبِهِنَّ , أَوَلَا يُحِبُّ أَحَدُكُمْ أَنْ لَا يَزَالَ عِنْدَ الرَّحْمَنِ شَيْءٌ يُذَكِّرُ بِهِ",
+    "en": "Those who remember Allah by glorifying Him, praising Him, declaring His greatness and declaring that there is no god but Him: these words circle around the Throne, humming like bees, mentioning the one who said them. Would none of you like always to have something with the Most Merciful that mentions him?",
+    "cite": "Ibn Abi Shaybah, al-Musannaf 35037"
+   },
+   "also": [
+    "Musnad Ahmad 18362",
+    "Sunan Ibn Majah 3809"
+   ],
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 43178
+     },
+     "quote": "صحيح؛ أخرجه أحمد (١٨٣٦٢)، وابن ماجه (٣٨٠٩)"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3809"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain (Ibn Majah 3809)",
+     "norm": "sahih",
+     "ref": {
+      "book": 98138,
+      "pid": 2626
+     },
+     "quote": "إسناده صحيح. وأبو عون بن عبد الله"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3809"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "ZIK-N337": {
+   "title": "Four phrases that outweigh a morning's remembrance (Juwayriyah)",
+   "source": {
+    "coll": "muslim",
+    "num": "6913"
+   },
+   "also": [
+    "Sahih Muslim 2726"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says that he came back after the forenoon had come. It does not mention a Chasht prayer."
+  },
+  "ZIK-N338": {
+   "title": "'Ali tells Ibn A'bud about Fatimah's housework",
+   "source": {
+    "coll": "abudawud",
+    "num": "2988"
+   },
+   "also": [
+    "Sunan Abi Dawud 5063"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2988"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2988"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Weak",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "2988"
+     }
+    }
+   ],
+   "verdict": "weak",
+   "note": "The core is sound in Sahih al-Bukhari 3113, 5361 and 6318 and Sahih Muslim 2727: Fatimah complained of what the hand mill did to her hands, she went to ask for a servant, and the Prophet ﷺ taught her and 'Ali to say, on going to bed, subhanallah 33 times, alhamdulillah 33 times and allahu akbar 34 times, and said that it is better for them than a servant. The book follows this weak version instead: the waterskin's mark on her chest, the dusty clothes, the crowd, the visit on the next day, the words 'fear Allah, complete your duties to Him and do the work of the house', and her reply. The sentence that holds the sound teaching is joined to those words, so it goes with them."
+  },
+  "ZIK-N339": {
+   "title": "The angels are asked where they have come from (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "6839"
+   },
+   "also": [
+    "Sahih Muslim 2689"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "This is Muslim's version of the hadith of al-Bukhari 6408. Here Allah asks the angels where they have come from, and says that He has forgiven the passer-by as well."
+  },
+  "ZIK-N340": {
+   "title": "Whoever said la ilaha illallah with a little faith in his heart comes out of the Fire (Anas)",
+   "source": {
+    "coll": "bukhari",
+    "num": "44"
+   },
+   "also": [
+    "Sahih Muslim 193"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Added to support a sentence of the author's own explanation (ZIK-0227)."
+  },
+  "ZIK-N341": {
+   "title": "Islam wipes out what came before it ('Amr ibn al-'As)",
+   "source": {
+    "coll": "muslim",
+    "num": "321"
+   },
+   "also": [
+    "Sahih Muslim 121"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches",
+   "note": "Added to support a sentence of the author's own explanation (ZIK-0227)."
+  },
+  "ZIK-N342": {
+   "title": "The words of the third kalimah, said on waking at night ('Ubadah ibn al-Samit)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "3878"
+   },
+   "also": [
+    "Sahih al-Bukhari 1154 (without the words al-'Aliyy al-'Azim)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3878"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 98138,
+      "pid": 2678
+     },
+     "quote": "(١) إسناده صحيح. وأخرجه البخاري (١١٥٤)"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "3878"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book prints only the words of the third kalimah. In the hadith they follow la ilaha illallahu wahdahu la sharika lah and are said by someone who wakes at night.",
+   "note": "Cited because it holds the Arabic exactly as the book prints it. The hadith does not call these words the third kalimah."
+  }
+ },
+ "blocks": {
+  "ZIK-0206": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0207": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N301"
+    ]
+   }
+  ],
+  "ZIK-0208": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N301"
+    ]
+   },
+   {
+    "s": "2",
+    "drop": "saint_story",
+    "why": "Shah Waliullah's account of his father's practice (two hundred times in one breath). It is a feat of a later scholar with no authenticated report."
+   }
+  ],
+  "ZIK-0209": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N302"
+    ]
+   }
+  ],
+  "ZIK-0210": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0211": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N303"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N304"
+    ]
+   }
+  ],
+  "ZIK-0212": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N305"
+    ]
+   }
+  ],
+  "ZIK-0213": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N303",
+     "ZIK-N304"
+    ]
+   },
+   {
+    "s": "4-5",
+    "role": "commentary"
+   }
+  ],
+  "ZIK-0214": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0215": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N306"
+    ]
+   }
+  ],
+  "ZIK-0216": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N306"
+    ]
+   }
+  ],
+  "ZIK-0217": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N307"
+    ]
+   }
+  ],
+  "ZIK-0218": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0219": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N308"
+    ]
+   }
+  ],
+  "ZIK-0220": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N308"
+    ]
+   }
+  ],
+  "ZIK-0221": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0222": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N309"
+    ]
+   }
+  ],
+  "ZIK-0223": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N309"
+    ]
+   }
+  ],
+  "ZIK-0224": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N310"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N311"
+    ]
+   }
+  ],
+  "ZIK-0225": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0226": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N312"
+    ]
+   }
+  ],
+  "ZIK-0227": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N340",
+     "ZIK-N341"
+    ],
+    "note": "This is the author's own explanation. It does not depend on the removed part of the hadith above it: both of its claims are in al-Bukhari and Muslim."
+   }
+  ],
+  "ZIK-0228": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0229": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N313"
+    ]
+   }
+  ],
+  "ZIK-0230": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N313"
+    ]
+   }
+  ],
+  "ZIK-0231": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0232": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N314"
+    ]
+   }
+  ],
+  "ZIK-0233": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0234": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N315"
+    ]
+   }
+  ],
+  "ZIK-0235": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0236": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N342"
+    ]
+   }
+  ],
+  "ZIK-0237": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0238": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "3:41",
+    "note": "In the Qur'an these words are part of what was said to the prophet Zakariyya. The verse says: in the evening and the morning. The book quotes the end of the verse."
+   }
+  ],
+  "ZIK-0239": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "17:44",
+    "note": "The book quotes the first part of the verse."
+   }
+  ],
+  "ZIK-0240": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "17:44",
+    "note": "The book quotes the middle part of the verse."
+   }
+  ],
+  "ZIK-0241": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "27:8",
+    "note": "The book quotes the end of the verse."
+   }
+  ],
+  "ZIK-0242": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "30:17-18"
+   }
+  ],
+  "ZIK-0243": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "42:5",
+    "note": "The book quotes the middle part of the verse."
+   }
+  ],
+  "ZIK-0244": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "87:1"
+   }
+  ],
+  "ZIK-0245": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "110:3"
+   }
+  ],
+  "ZIK-0246": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "1:2"
+   }
+  ],
+  "ZIK-0247": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "6:1"
+   }
+  ],
+  "ZIK-0248": [
+   {
+    "s": "all",
+    "role": "verse",
+    "quran": "7:43",
+    "note": "These are the words of the people of Paradise. The book quotes the middle part of the verse."
+   }
+  ],
+  "ZIK-0249": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0250": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0251": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N316"
+    ]
+   }
+  ],
+  "ZIK-0252": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N316"
+    ]
+   }
+  ],
+  "ZIK-0253": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N317"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N318"
+    ]
+   }
+  ],
+  "ZIK-0254": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0255": [
+   {
+    "s": "1-3",
+    "role": "narration",
+    "needs": [
+     "ZIK-N319"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "ZIK-N320"
+    ]
+   }
+  ],
+  "ZIK-0256": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0257": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N321"
+    ]
+   }
+  ],
+  "ZIK-0258": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N322"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N323"
+    ]
+   },
+   {
+    "s": "3-7",
+    "role": "narration",
+    "needs": [
+     "ZIK-N324"
+    ]
+   }
+  ],
+  "ZIK-0259": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0260": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N325"
+    ]
+   }
+  ],
+  "ZIK-0261": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N325"
+    ]
+   }
+  ],
+  "ZIK-0262": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0263": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N326"
+    ]
+   }
+  ],
+  "ZIK-0264": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N326"
+    ]
+   }
+  ],
+  "ZIK-0265": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N326"
+    ]
+   }
+  ],
+  "ZIK-0266": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0267": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N327"
+    ]
+   }
+  ],
+  "ZIK-0268": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N327"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N327"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N328"
+    ]
+   }
+  ],
+  "ZIK-0269": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0270": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N328"
+    ]
+   }
+  ],
+  "ZIK-0271": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0272": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N329"
+    ]
+   }
+  ],
+  "ZIK-0273": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N329"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N330"
+    ]
+   }
+  ],
+  "ZIK-0274": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0275": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N331"
+    ]
+   }
+  ],
+  "ZIK-0276": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0277": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N332"
+    ]
+   }
+  ],
+  "ZIK-0278": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0279": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N333",
+     "ZIK-N339"
+    ]
+   }
+  ],
+  "ZIK-0280": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0281": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N334"
+    ]
+   }
+  ],
+  "ZIK-0282": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N334"
+    ]
+   }
+  ],
+  "ZIK-0283": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N334"
+    ]
+   }
+  ],
+  "ZIK-0284": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N335"
+    ]
+   }
+  ],
+  "ZIK-0285": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N334"
+    ]
+   }
+  ],
+  "ZIK-0286": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0287": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N336"
+    ]
+   }
+  ],
+  "ZIK-0288": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N336"
+    ]
+   }
+  ],
+  "ZIK-0289": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N336"
+    ]
+   }
+  ],
+  "ZIK-0290": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0291": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N337"
+    ]
+   }
+  ],
+  "ZIK-0292": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N337"
+    ]
+   }
+  ],
+  "ZIK-0293": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N337"
+    ]
+   }
+  ],
+  "ZIK-0294": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "ZIK-0295": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "ZIK-N338"
+    ]
+   }
+  ],
+  "ZIK-0296": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N338"
+    ]
+   }
+  ],
+  "ZIK-0297": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "ZIK-N338"
+    ]
+   }
+  ]
+ }
+}

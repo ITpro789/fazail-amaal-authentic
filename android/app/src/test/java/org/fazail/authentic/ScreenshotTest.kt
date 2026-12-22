@@ -8,7 +8,10 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
@@ -21,6 +24,10 @@ import org.fazail.authentic.data.ThemeMode
 import org.fazail.authentic.ui.FazailApp
 import org.fazail.authentic.ui.FazailTheme
 import org.fazail.authentic.ui.ReaderScreen
+import org.fazail.authentic.ui.authenticators
+import org.fazail.authentic.ui.gradeName
+import org.fazail.authentic.ui.shareText
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -84,4 +91,54 @@ class ScreenshotTest {
     }
 
     @Test fun largeText() { prefs.changeTextScale(1.8f); prefs.changeArabicScale(1.8f); prefs.changeShowQuotes(true); prefs.rememberPlace(first.section.id); show(); rule.onNodeWithText("Continue reading").performClick(); shot("reader-large") }
+
+    /** The promise on the home screen, checked on the screen itself: source, grade and scholars stand on the page of every narration. */
+    @Test fun everyCardShowsSourceGradeAndScholars() {
+        val pages = library.places.filter { it.section.blocks.any { b -> b.evidence.isNotEmpty() } }.let { all -> all.filterIndexed { i, _ -> i % (all.size / 16 + 1) == 0 } }
+        var at by mutableStateOf(0)
+        rule.setContent { FazailTheme(prefs.theme) { Surface { key(at) { ReaderScreen(library, prefs, library.places.indexOf(pages[at])) {} } } } }
+        pages.forEachIndexed { i, p ->
+            at = i; rule.waitForIdle()
+            fun shown(text: String) = assertTrue("${p.section.id} does not show: $text", rule.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty())
+            library.narrationsIn(p.section).forEach { shown(it.cite); shown(gradeName(it.grade)) }
+            p.section.blocks.flatMap { it.evidence }.map(library.book.narrations::getValue).forEach { n ->
+                shown(authenticators(n)); n.gradings.forEach { shown("${it.who}: ${it.grade}") }
+                if (n.fidelity == "differs") shown(n.note)
+            }
+            p.section.blocks.forEach { if (it.text.isNotBlank()) shown(it.text) }
+        }
+    }
+
+    @Test fun commentaryOpensTheNarrationItRestsOn() {
+        val (place, id) = library.places.firstNotNullOf { p -> p.section.blocks.firstNotNullOfOrNull { b -> b.basis.firstOrNull() }?.let { p to it } }
+        val n = library.book.narrations.getValue(id)
+        rule.setContent { FazailTheme(prefs.theme) { Surface { ReaderScreen(library, prefs, library.places.indexOf(place)) {} } } }
+        rule.onAllNodesWithText("Rests on ${n.cite}").onFirst().performScrollTo(); shot("rests-on")
+        rule.onAllNodesWithText("Rests on ${n.cite}").onFirst().performClick(); rule.waitForIdle()
+        rule.onNodeWithText(n.title).assertExists()
+    }
+
+    @Test fun sharedTextCarriesSourceGradeAndWarning() = library.places.forEach { p ->
+        val text = shareText(library, p)
+        library.narrationsIn(p.section).forEach { n ->
+            assertTrue("${p.section.id} ${n.id}", "[${n.cite}. ${gradeName(n.grade)}. ${authenticators(n)}." in text)
+        }
+        p.section.blocks.filter { it.type == "narration" }.flatMap { it.narrationIds }.map(library.book.narrations::getValue).filter { it.fidelity == "differs" }
+            .forEach { assertTrue("${p.section.id} ${it.id} warning", it.note in text) }
+        assertTrue("${p.section.id} shares only a title", text.lines().size > 2)
+    }
+
+    @Test fun aDoubleTapOnBackStopsAtHome() {
+        prefs.rememberPlace(first.section.id); show()
+        rule.onNodeWithText("Continue reading").performClick(); rule.waitForIdle()
+        rule.mainClock.autoAdvance = false
+        rule.onNodeWithContentDescription("Back").performClick()
+        rule.mainClock.advanceTimeBy(100)
+        runCatching { rule.onNodeWithContentDescription("Back").performClick() }
+        rule.mainClock.autoAdvance = true; rule.waitForIdle()
+        rule.onNodeWithText("Virtues of Salaah").assertExists()
+    }
+
+    @Test @Config(qualifiers = "ar-ldrtl-w400dp-h860dp-xhdpi")
+    fun englishReadsLeftToRightOnAnArabicPhone() { prefs.rememberPlace(first.section.id); show(); rule.onNodeWithText("Continue reading").performClick(); shot("reader-arabic-phone") }
 }

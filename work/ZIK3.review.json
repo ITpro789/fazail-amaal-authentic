@@ -1,0 +1,185 @@
+{
+ "batch": "ZIK3",
+ "narrations": {
+  "ZIK-N301": {
+   "result": "confirmed",
+   "checked": "Searched the library again for the words of 'Isa about this Ummah and the Scale; only the ungraded saying of 'Ata' came up (10495/1726)."
+  },
+  "ZIK-N302": {
+   "result": "confirmed",
+   "checked": "Searched the library again for seventy thousand recitations and release from the Fire; no source or grading came up."
+  },
+  "ZIK-N303": {
+   "result": "corrected",
+   "checked": "Read Musnad Ahmad 22003 with al-Arna'ut's note (25794/18178) and al-Albani's study (9442/3208), and looked for the same teaching in al-Bukhari and Muslim.",
+   "change": "Stays accepted. The reports in al-Bukhari 128 and 5827 and Muslim 26 with the same teaching were added."
+  },
+  "ZIK-N304": {
+   "result": "confirmed",
+   "checked": "Read Ibn Majah 3796 with its gradings, al-Arna'ut's note (98138/2620) and Zubair Ali Zai's own note (hasan chain). No dissent found."
+  },
+  "ZIK-N305": {
+   "result": "confirmed",
+   "checked": "Read Musnad Ahmad 19597 with al-Arna'ut's note (25794/16146) and al-Albani (21659/35, al-Sahihah 712). No dissent found."
+  },
+  "ZIK-N306": {
+   "result": "corrected",
+   "checked": "Read al-Albani's verdict in 21659/9715 and 1663/4208; read Tirmidhi 3518 and 3590 and Abu Dawud 1536 with their gradings to see whether the meaning is sound by another route.",
+   "change": "Still not accepted. The note now names the similar weak report and the two sound hadith that come near it, and says why they cannot carry this sentence."
+  },
+  "ZIK-N307": {
+   "result": "confirmed",
+   "checked": "Searched the library again for the king and the pot; only the ungraded tale of Bakr ibn 'Abdullah in Shu'ab al-Iman is there, with no source named."
+  },
+  "ZIK-N308": {
+   "result": "corrected",
+   "checked": "Read the report in Abu Ya'la 655 (12520/632), Musnad Ahmad 1386 (25794/1014), al-Mustadrak 1313 (1424/1084) and Ibn Majah 3795 (98138/2619) and compared each with the book's sentences.",
+   "change": "Stays accepted. The source is now Musnad Abu Ya'la 655, whose words are the closest to the book ('I know words ...') and are graded sahih on the same page. The old note wrongly said that no source mentions happiness: this one says he sees what gives him joy."
+  },
+  "ZIK-N309": {
+   "result": "confirmed",
+   "checked": "Read the report in al-Mustadrak with al-Dhahabi's verdict (2266/4492) and al-Albani's study (12762/91), and searched for another route; the other versions go back to the same narrator."
+  },
+  "ZIK-N310": {
+   "result": "confirmed",
+   "checked": "Searched the library again for Adam's forty years in prostration; no hadith and no grading came up."
+  },
+  "ZIK-N311": {
+   "result": "corrected",
+   "checked": "Read al-Albani's study (al-Da'ifah 785, 12762/1125), al-Haythami (61/2527), Ibn 'Adi (12579/192-193) and Ibn Abi Shaybah's version (333/43705).",
+   "change": "Still not accepted. al-Albani's full study is cited instead of the one-word verdict, and a note gives his reason and Ibn 'Adi's."
+  },
+  "ZIK-N312": {
+   "result": "corrected",
+   "checked": "Read Tirmidhi 2594 with its gradings, al-Albani's reason (179/937), al-Arna'ut's answer (1363/2432), al-Mustadrak 234 with al-Dhahabi's verdict (2266/225), and looked for another route for the words 'or feared Me'.",
+   "change": "Still disputed. al-Albani's reason is now quoted from Da'if al-Targhib, and the note gives al-Arna'ut's answer to it and names everyone who accepts the report."
+  },
+  "ZIK-N313": {
+   "result": "confirmed",
+   "checked": "Read al-Albani (179/485, 1663/4891) and al-Haythami (61/3148) and searched for another route with the face like the full moon; none found."
+  },
+  "ZIK-N314": {
+   "result": "confirmed",
+   "checked": "Read al-Albani's study (12762/9122) and the text in Shu'ab al-Iman (10660/5613), whose author calls it gharib with only this chain. Prompting the dying is sound alone, but the book joins it to the rest."
+  },
+  "ZIK-N315": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 35 in Arabic beside the book, with al-Bukhari 9; the differences are in the fidelity note."
+  },
+  "ZIK-N316": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 6682 in Arabic beside the book; the wording matches."
+  },
+  "ZIK-N317": {
+   "result": "corrected",
+   "checked": "Read Sahih Muslim 2698, Abu al-Darda's report with its two weak gradings, and all the routes of Ibn 'Umar's report (8361/13645-13646, 1363/3132, 12762/5414, 9442/4038-4039, and Zubair Ali Zai's note on Tirmidhi 3470).",
+   "change": "Stays accepted on Sahih Muslim. The note said that a thousand sins are wiped away as well; Muslim's text says 'or'. The disputed report from Ibn 'Umar with the book's own words is now mentioned, with the reason it is not cited."
+  },
+  "ZIK-N318": {
+   "result": "confirmed",
+   "checked": "Read Sahih Ibn Hibban 859 with al-Arna'ut's note (1729/1315) and al-Albani (641/1853), and compared al-Bukhari 6405 and Muslim 2692. No dissent found."
+  },
+  "ZIK-N319": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 2731 (the version with the question to Abu Dharr) in Arabic beside the book."
+  },
+  "ZIK-N320": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 2731 (the version about the angels) in Arabic beside the book."
+  },
+  "ZIK-N321": {
+   "result": "corrected",
+   "checked": "Read Tirmidhi 3462 with its gradings, al-Arna'ut (1363/3127), al-Albani and al-Mundhiri (171/860-861) and Zubair Ali Zai's own note at en.tohed.com/hadith/tirmidhi/3462/.",
+   "change": "Still disputed. The note now also gives the break in the chain and al-Albani's more exact grade."
+  },
+  "ZIK-N322": {
+   "result": "confirmed",
+   "checked": "Read the text in al-Awsat 8475 (28171/8844), al-Albani (171/861 and al-Sahihah 2880, 9442/4418-4419), al-Arna'ut in both places (1363/3127, 25794/19582) and Zubair Ali Zai's note on Ibn Majah 3807, who says the core is sound. No scholar rejects this sentence."
+  },
+  "ZIK-N323": {
+   "result": "overturned",
+   "checked": "Read Zubair Ali Zai's published notes on Tirmidhi 3464 and 3465 and on Abu Dawud 659, al-Shathri (333/36036 and 36013), al-Arna'ut (1363/3128, 1729/1283), al-Albani (171/856), al-Haythami (61/3156), and searched for another sound route.",
+   "change": "Accepted became disputed, so the sentence is removed. Zubair Ali Zai weakens the hadith and also its supporting reports, which rejects the text itself; the first agent had treated this as a remark on another route."
+  },
+  "ZIK-N324": {
+   "result": "corrected",
+   "checked": "Read Ibn Majah 3807, al-Albani (171/860), al-Arna'ut in both places (98138/2625, 1363/3127) and Zubair Ali Zai's own note.",
+   "change": "Still disputed. al-Albani's grade is hasan li-ghayrihi, not sahih, and the note now says what each scholar accepts."
+  },
+  "ZIK-N325": {
+   "result": "confirmed",
+   "checked": "Read al-Mu'jam al-Kabir 7795 (1733/9648), al-Albani and al-Mundhiri (171/857) and al-Haythami (61/3156), whose remark is on a narrator of no. 7800 only. al-Albani also grades a similar report from 'Abdullah ibn Khubayb sahih (21659/11323). No dissent found."
+  },
+  "ZIK-N326": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 595 in Arabic beside the three blocks of the book, with al-Bukhari 843."
+  },
+  "ZIK-N327": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 597 in Arabic beside the book; the wording matches."
+  },
+  "ZIK-N328": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 596 in Arabic beside the book; the counts 33, 33 and 34 match."
+  },
+  "ZIK-N329": {
+   "result": "confirmed",
+   "checked": "Read al-Albani's verdict (179/470-471), al-Nasa'i 10604 (8361/14477) and al-Haythami, and searched for a scholar who accepts it; none found."
+  },
+  "ZIK-N330": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 223 in Arabic beside the book; the difference is in the fidelity note."
+  },
+  "ZIK-N331": {
+   "result": "confirmed",
+   "checked": "Read al-Nasa'i 10600 (8361/14473), al-Albani (171/858) and al-Arna'ut (25794/5041-5042, who also quotes Ibn Kathir calling the chain sahih). The weaknesses that al-Haythami and al-Shathri mention are on other Companions' reports."
+  },
+  "ZIK-N332": {
+   "result": "corrected",
+   "checked": "Read al-Arna'ut and al-Bukhari's words (25794/22574), al-Arna'ut on Ibn Majah (98138/2627), al-Albani and al-Mundhiri (171/862) and Zubair Ali Zai's own note on Ibn Majah 3810.",
+   "change": "Still disputed. Zubair Ali Zai is now listed as a dissenter: he weakens Ibn Majah's version and also its supports in Musnad Ahmad."
+  },
+  "ZIK-N333": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 6408 in Arabic beside all twenty-three sentences of the book; what it lacks is in Muslim 2689 (ZIK-N339)."
+  },
+  "ZIK-N334": {
+   "result": "confirmed",
+   "checked": "Read all four gradings, Zubair Ali Zai's own note, al-Darimi 2700 (21795/3709), al-Shathri (333/35900 and 35902) and al-Arna'ut (25794/16319). Abu Hatim, Abu Zur'ah and al-Daraqutni are known only through scholars who answer them. The same words are also sound from Abu Hurayrah, Jubayr and 'Aishah."
+  },
+  "ZIK-N335": {
+   "result": "corrected",
+   "checked": "Read al-Matalib 3383 with Ibn Hajar's verdict (22804/4575), al-Albani's reason for 'munkar' on Rafi's version (179/456), al-Shathri on Abu al-'Aliyah's version (333/35902) and al-'Iraqi (21550/1145).",
+   "change": "Stays accepted on Ibn Hajar's verdict. al-'Iraqi's grade is now supporting only, because it is on Rafi' ibn Khadij's version and not on the one cited."
+  },
+  "ZIK-N336": {
+   "result": "confirmed",
+   "checked": "Read the text (9944/39654), al-Shathri (333/43178), al-Arna'ut (98138/2626) and Zubair Ali Zai's own note on Ibn Majah 3809 (hasan chain). No dissent found."
+  },
+  "ZIK-N337": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 2726 in Arabic beside the book, with the four phrases of the Arabic line."
+  },
+  "ZIK-N338": {
+   "result": "confirmed",
+   "checked": "Read Abu Dawud 2988 and 5063 with their gradings and Zubair Ali Zai's own note, who says the core is in al-Bukhari and Muslim without this story. The sound teaching is joined to the unsound words in the same sentences."
+  },
+  "ZIK-N339": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 2689 in Arabic; it has the question to the angels and the forgiveness of the passer-by."
+  },
+  "ZIK-N340": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 44 in Arabic; it supports the last claim of ZIK-0227."
+  },
+  "ZIK-N341": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 121 in Arabic; it supports the first claim of ZIK-0227."
+  },
+  "ZIK-N342": {
+   "result": "confirmed",
+   "checked": "Read Ibn Majah 3878 in Arabic beside the book's Arabic line, with al-Arna'ut (98138/2678), al-Albani and Zubair Ali Zai. al-Bukhari 1154 lacks the last two names; no scholar was found who objects to them."
+  }
+ },
+ "blocks": []
+}

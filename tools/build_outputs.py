@@ -82,6 +82,8 @@ def narration(k, n):
     elif s:
         c, url = cite_book(s['book'], s['pid'])
         o.update(cite=s['cite'], url=url, ar=clean_ar(s['ar']), en=s['en'], enBy='project')
+    if o.get('cite') and not o['url']:      # some collections have no page of their own online: link the scholar's edition that prints the text
+        o['url'] = next((cite_book(g['ref']['book'], g['ref']['pid'])[1] for g in n.get('gradings', []) if 'book' in g['ref']), '')
     for g in n.get('gradings', []):
         r = g['ref']
         if 'book' in r:

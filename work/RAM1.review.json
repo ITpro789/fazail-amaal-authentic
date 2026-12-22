@@ -1,0 +1,303 @@
+{
+ "batch": "RAM1",
+ "narrations": {
+  "RAM-N101": {
+   "result": "corrected",
+   "checked": "al-Albani's al-Da'ifah entry (book 12762 pid 1219), Da'if al-Targhib (179/294) and al-A'zami's note on Ibn Khuzaymah (1446/3115) re-read; every sentence of RAM-0004 to 0010 belongs to this sermon.",
+   "change": "Only a cross-reference added to the note, to the sound report on feeding a fasting person (N160). Verdict unchanged."
+  },
+  "RAM-N102": {
+   "result": "confirmed",
+   "checked": "Nasa'i 2210 read with its grades; al-Arna'ut's note on Ibn Majah (98138/925), which quotes al-Bukhari's rejection, read."
+  },
+  "RAM-N103": {
+   "result": "confirmed",
+   "checked": "Da'if al-Jami' (1663/6216), 21550/421 and al-Shathri's note (333/4019) re-read: weak from the Prophet, and as 'Ali's words it has an unknown narrator."
+  },
+  "RAM-N104": {
+   "result": "confirmed",
+   "checked": "al-Albani's acceptance (9442/2298) and al-Arna'ut's note in the Musnad (25794/13490) both read in context; they conflict, so it is disputed."
+  },
+  "RAM-N105": {
+   "result": "corrected",
+   "checked": "Shathri's grade (333/36994) and al-Dhahabi's two grades (2266/2991 and 2993) read; Ibn Kathir (8473/4487, 8473/2538) and al-Diya' (10480/6780) read for the Preserved Tablet and the twenty-three years.",
+   "change": "Fidelity note rewritten: the Preserved Tablet and the twenty-three years are quoted from Ibn 'Abbas by Ibn Kathir, so the book did not add them; the graded wordings differ."
+  },
+  "RAM-N106": {
+   "result": "confirmed",
+   "checked": "Bukhari 3851 read in Arabic and English and compared with the book's sentence."
+  },
+  "RAM-N107": {
+   "result": "confirmed",
+   "checked": "Bukhari 4998 read in Arabic and English and compared with the book's sentence."
+  },
+  "RAM-N108": {
+   "result": "confirmed",
+   "checked": "Bukhari 1902 read in Arabic and English and compared with the book's sentence."
+  },
+  "RAM-N109": {
+   "result": "confirmed",
+   "checked": "Nasa'i 2408 read with the grades of al-Albani (sahih) and Zubair Ali Zai (isnad sahih); all its scan leads read and found to be about other texts."
+  },
+  "RAM-N110": {
+   "result": "confirmed",
+   "checked": "Bukhari 3798 read in full and compared with the book's story."
+  },
+  "RAM-N111": {
+   "result": "corrected",
+   "checked": "The al-Risalah editors' note on al-Mustadrak (1424/4105) and the text in Ibn al-Mubarak's al-Zuhd (13028/542) read; no recognised scholar's own grade found.",
+   "change": "Added the al-Mustadrak editors' 'chain is sahih' as supporting only, matching SAH-N308. Still not accepted."
+  },
+  "RAM-N112": {
+   "result": "confirmed",
+   "checked": "Searched the scholars' books and collections in Arabic for feeding the hungry, clothing the naked and sheltering the traveller with the terrors of the Resurrection, in two wordings; only reports of other rewards came up."
+  },
+  "RAM-N113": {
+   "result": "corrected",
+   "checked": "al-Shathri's note (333/23655), al-Arna'ut in the Musnad (25794/13560-13561), Ibn Hibban (1729/5019) and Ibn Majah (98138/1202) read; routes from Zayd checked for one without 'Ata'.",
+   "change": "Note only: no route from Zayd avoids 'Ata', and the general statement in RAM-0033 now rests on N160. Still disputed."
+  },
+  "RAM-N114": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib (179/326) re-read; al-Albani's grade is on this text."
+  },
+  "RAM-N115": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 3800 and its three acceptances read; the scan leads are about other wordings."
+  },
+  "RAM-N116": {
+   "result": "corrected",
+   "checked": "al-Arna'ut's note on Ibn Hibban 6218 (1729/9132) and the al-Mustadrak editors' note (1424/1630) read; the first reports Ibn Hajar's authentication, which the first agent had not listed.",
+   "change": "Verdict weak changed to disputed, because Ibn Hajar authenticated it as al-Arna'ut reports. Still removed."
+  },
+  "RAM-N117": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 3818 and its three acceptances read; the scan leads are about other texts."
+  },
+  "RAM-N118": {
+   "result": "confirmed",
+   "checked": "Bukhari 6306 read in Arabic and English and compared with the book's sentence."
+  },
+  "RAM-N119": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 1518 read with its three da'if grades."
+  },
+  "RAM-N120": {
+   "result": "corrected",
+   "checked": "Zubair Ali Zai's own note on Ibn Majah 4251 and Tirmidhi 2499, al-Arna'ut's note and the two acceptances read.",
+   "change": "Note now gives Zubair Ali Zai's own reasons. Still disputed."
+  },
+  "RAM-N121": {
+   "result": "corrected",
+   "checked": "Zubair Ali Zai's own notes on Tirmidhi 3334 and Ibn Majah 4244 read (chain weak, Ibn 'Ajlan); routes checked for one without Ibn 'Ajlan; Ibn Mas'ud's words read at 333/37171.",
+   "change": "Note corrected: Zubair Ali Zai's own later note calls the chain weak, so the objection is a real one and not a conflict between his grades. Still disputed."
+  },
+  "RAM-N122": {
+   "result": "confirmed",
+   "checked": "al-Arna'ut in the Musnad (25794/6386), Da'if al-Targhib (179/292) and al-Haythami (61/800) re-read."
+  },
+  "RAM-N123": {
+   "result": "confirmed",
+   "checked": "Bukhari 1904 read in Arabic and English and compared with RAM-0046."
+  },
+  "RAM-N124": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/3695), Da'if al-Jami' (1663/4684) and al-'Iraqi through al-Zabidi (38171/599) re-read."
+  },
+  "RAM-N125": {
+   "result": "confirmed",
+   "checked": "Muslim 6705 (2637a) read in Arabic and English and compared with RAM-0050."
+  },
+  "RAM-N126": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/1957) re-read: al-Albani calls it munkar."
+  },
+  "RAM-N127": {
+   "result": "confirmed",
+   "checked": "Bukhari 3277 read in Arabic and English and compared with RAM-0052."
+  },
+  "RAM-N128": {
+   "result": "confirmed",
+   "checked": "Nasa'i 2107 and 2108 and al-Arna'ut's note (25794/15299) read; al-Shathri's remark was checked and is on Ibn Fudayl's route only, not the one cited."
+  },
+  "RAM-N129": {
+   "result": "confirmed",
+   "checked": "al-Dhahabi's grade (2266/8081), Sahih al-Targhib (171/580) and Ahmad 7451, graded sahih by al-Arna'ut (25794/5997), read."
+  },
+  "RAM-N130": {
+   "result": "confirmed",
+   "checked": "Muslim 912 read in Arabic and English and compared with the book's sentence."
+  },
+  "RAM-N131": {
+   "result": "corrected",
+   "checked": "Sahih al-Targhib (171/921), Ibn al-Qayyim's Jala' al-Afham (18124/141, 18124/126, 6829/49), al-Arna'ut on 'Amir's report (25794/11995) and al-Albani (21659/10682) read.",
+   "change": "Note and 'also' strengthened: Ibn al-Qayyim's words 'weak but fit for support' are not a rejection, and he, al-Albani and al-Arna'ut accept 'Amir's report with the same meaning. Still accepted."
+  },
+  "RAM-N132": {
+   "result": "confirmed",
+   "checked": "Da'if al-Jami' (1663/5615) re-read; the grade is on this text."
+  },
+  "RAM-N133": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 1900 with its grades, al-Arna'ut (25794/23260, 1363/1923) read; al-Shathri's remark is on Ibn Fudayl's route only."
+  },
+  "RAM-N134": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 3662 read with its three da'if grades."
+  },
+  "RAM-N135": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/9386) and 10906/11904 re-read; both reject this text."
+  },
+  "RAM-N136": {
+   "result": "confirmed",
+   "checked": "Husayn Salim Asad (12520/5830) read; al-Haythami's two remarks on the narrator Harb (61/1984, 61/3440) and al-Bazzar's read, and none rejects the text."
+  },
+  "RAM-N137": {
+   "result": "confirmed",
+   "checked": "al-Dhahabi (2266/8181), al-Albani (21659/5121, 9442/1800) and the al-Risalah note on al-Mustadrak read."
+  },
+  "RAM-N138": {
+   "result": "corrected",
+   "checked": "al-Shathri's two footnotes (333/30958 and 333/40990), al-Sakhawi (23177/261) and the four acceptances read.",
+   "change": "Note corrected: al-Shathri's objection covers the cited route too, and his second footnote does not accept the text. Still disputed."
+  },
+  "RAM-N139": {
+   "result": "corrected",
+   "checked": "Tirmidhi 1899, al-Arna'ut (1363/1923, 1729/773), al-Dhahabi (2266/8074) and al-Sakhawi (23177/340-341) read on whether the words are the Prophet's or the Companion's.",
+   "change": "Added the grades of al-Arna'ut and al-Dhahabi, and a note answering al-Tirmidhi's view that the words are the Companion's."
+  },
+  "RAM-N140": {
+   "result": "confirmed",
+   "checked": "Muslim 4223 read in Arabic and English and compared with the book's sentence."
+  },
+  "RAM-N141": {
+   "result": "confirmed",
+   "checked": "al-Arna'ut (98138/2541), al-Albani (9442/2323), al-Shathri (333/36414) read; the scan lead 25794/8095 is about another wording."
+  },
+  "RAM-N142": {
+   "result": "confirmed",
+   "checked": "Both rejections (882/813 and 8360/5861) re-read in context."
+  },
+  "RAM-N143": {
+   "result": "corrected",
+   "checked": "Muslim 6513 and 6515 read side by side; 6515 has the words after the father's death that the book gives.",
+   "change": "Source changed to the wording that has 'after his death' (Muslim 2552c), so the text now matches the book."
+  },
+  "RAM-N144": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib (179/297) re-read; the grade is on this text."
+  },
+  "RAM-N145": {
+   "result": "corrected",
+   "checked": "Musnad 7450 with al-Arna'ut's note (25794/5996), the note after it (5997), al-Albani (21659/3932, 171/583), al-Haythami (61/3278, 61/803, 61/3211) and al-Daraqutni's 'Ilal (9082/2641, 5335) read.",
+   "change": "Source changed to Musnad Ahmad 7450, because the al-Bazzar chain cited first has an abandoned narrator; grades and fidelity note rewritten."
+  },
+  "RAM-N146": {
+   "result": "corrected",
+   "checked": "al-Sahihah 1797 (9442/2600-2601), al-Arna'ut (25794/6057) and al-Shathri (333/10388) read in full.",
+   "change": "Fidelity note only: 'without dispute' removed, and it now says where the words 'until he breaks the fast' come from."
+  },
+  "RAM-N147": {
+   "result": "confirmed",
+   "checked": "Zubair Ali Zai's note on Ibn Majah 1753 and al-Albani's Irwa' 921 (22592/1125) read against the acceptances."
+  },
+  "RAM-N148": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 2358 read with its three weak grades; al-Albani's discussion in Irwa' (22592/1122) read."
+  },
+  "RAM-N149": {
+   "result": "confirmed",
+   "checked": "Searched the Arabic words of the supplication in two wordings; only 'O You whose forgiveness is vast' came up (10495/812, 10660/2676, 1144/360), with no grade."
+  },
+  "RAM-N150": {
+   "result": "overturned",
+   "checked": "Read al-Da'ifah 1358 (12762/2001-2002), al-Sahihah 3374 (9442/5932), al-Arna'ut (25794/6501, 1729/5017, 98138/2665), al-Haythami's remark and al-Shathri (333/10388); found that al-Albani accepts each part by other routes.",
+   "change": "Rejected as disputed before; now accepted as hasan through another report from Abu Hurayrah that al-Albani and al-Arna'ut both accept. The disputed wording of Tirmidhi 3598 is not used as proof."
+  },
+  "RAM-N151": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/10278) and Da'if al-Jami' (1663/4370) re-read."
+  },
+  "RAM-N152": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/3214) re-read; the grade is on this text."
+  },
+  "RAM-N153": {
+   "result": "confirmed",
+   "checked": "Searched in Arabic for the carriers of the Throne with Ramadan, those who fast, supplication and Ameen, in two wordings; nothing of this kind came up."
+  },
+  "RAM-N154": {
+   "result": "confirmed",
+   "checked": "Sahih al-Targhib (171/907), al-Arna'ut (25794/8532) and al-Shathri (333/35709) read; the weak remark at 1424/1524 is about another hadith."
+  },
+  "RAM-N155": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/1249) and Da'if al-Targhib (179/501) re-read."
+  },
+  "RAM-N156": {
+   "result": "confirmed",
+   "checked": "al-Da'ifah (12762/4857) and Da'if al-Jami' (1663/3031) re-read."
+  },
+  "RAM-N157": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib with al-Mundhiri's words (179/303) and Shu'ab al-Iman with Ibn Hajar's remark (10660/2491) read; looked for 'open your eyes' in another route and found none."
+  },
+  "RAM-N158": {
+   "result": "confirmed",
+   "checked": "Muslim 2346 read in Arabic and English and compared with the book's sentence."
+  },
+  "RAM-N159": {
+   "result": "added",
+   "checked": "al-Albani's notes on Ibn Hibban 874 (641/1882), al-Arna'ut (1729/1332, 25794/6501), and Khuzaymah's report (21659/117, 171/1164) read; the scan's 'weak' leads are about the hadith of the three persons as a whole.",
+   "change": "New entry for the clouds, the opened gates and Allah's oath in RAM-0090."
+  },
+  "RAM-N160": {
+   "result": "added",
+   "checked": "Abu Dawud 3854, al-Arna'ut's note (117359/3240), al-Zabidi quoting al-'Iraqi and Ibn Hajar (38171/899), al-Bayhaqi (7861/16865), Ibn Majah 1747 (98138/1202) read; the weak remarks in the scan are on Yahya ibn Abi Kathir's route.",
+   "change": "New entry for the general statement in RAM-0033 that the Prophet mentioned the virtue of feeding a fasting person."
+  }
+ },
+ "blocks": [
+  {
+   "id": "RAM-0033",
+   "change": "Sentence 2 kept (was removed); it now rests on N160 instead of the disputed N113.",
+   "why": "The sentence names no reward, only that the Prophet mentioned the virtue of feeding a fasting person. His prayer for those who fed him is sound."
+  },
+  {
+   "id": "RAM-0040",
+   "change": "Sentence 2 dropped as incoherent_remainder.",
+   "why": "'Firstly' opens a list whose introduction and other items are gone, and it is not a full sentence. Its hadith (N115) is sound."
+  },
+  {
+   "id": "RAM-0041",
+   "change": "Sentence 1 dropped as incoherent_remainder.",
+   "why": "'The second thing' counts off the removed sermon."
+  },
+  {
+   "id": "RAM-0046",
+   "change": "Dropped as incoherent_remainder.",
+   "why": "'First' counts off five gifts whose hadith and other items are removed. Its hadith (N123) is sound."
+  },
+  {
+   "id": "RAM-0050",
+   "change": "Sentences 1-4 dropped as incoherent_remainder.",
+   "why": "'Explains this further' refers to a removed text about fish. Its hadith (N125) is sound but is not about fasting."
+  },
+  {
+   "id": "RAM-0052",
+   "change": "Sentence 1 dropped as incoherent_remainder; sentences 2-6 stay.",
+   "why": "'The fourth favour' counts off a removed hadith. RAM-0053 still says that the devils are chained."
+  },
+  {
+   "id": "RAM-0089",
+   "change": "Heading restored; it rests on N146 and N150.",
+   "why": "The three persons are each sound in separate reports."
+  },
+  {
+   "id": "RAM-0090",
+   "change": "Restored; it rests on N146, N150 and N159.",
+   "why": "Each part of the hadith is accepted through a route that no recognised scholar was found to reject."
+  }
+ ]
+}

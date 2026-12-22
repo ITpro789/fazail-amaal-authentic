@@ -1,0 +1,292 @@
+{
+ "batch": "SAH2",
+ "narrations": {
+  "SAH-N201": {
+   "result": "corrected",
+   "checked": "Sahih Muslim 2750a read in full, with 2750b, al-Tirmidhi 2514 and Ibn Majah 4239; the ending in all of them is about \"a time for this and a time for that\".",
+   "change": "Fidelity note and note rewritten: 'This is rare!' is not a loose rendering but different words given to the Prophet, so those sentences now go."
+  },
+  "SAH-N202": {
+   "result": "corrected",
+   "checked": "Sahih Muslim 2750b read in full.",
+   "change": "Fidelity note now also covers 'repeating these words' in SAH-0124."
+  },
+  "SAH-N203": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 2514 read in full: he passes Abu Bakr weeping. The scan lead (Mishkat) concerns the text only and has no objection."
+  },
+  "SAH-N204": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 2347; al-Albani in Da'if al-Jami' 3704 and Da'if al-Targhib 1902; al-Arna'ut on Musnad Ahmad 22190. Looked for the same meaning elsewhere: 'A'ishah's 'mountains of gold' report (Abu Ya'la 4920) is about another choice. Also searched the verified Sirah works (13606, 592, 23659, 123671): nothing."
+  },
+  "SAH-N205": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 2468 and 5191 read in full and compared with SAH-0135 to 0145 sentence by sentence."
+  },
+  "SAH-N206": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 1479a and Ibn Majah 4153 read in full and compared with SAH-0137 to 0144."
+  },
+  "SAH-N207": {
+   "result": "corrected",
+   "checked": "Sahih al-Bukhari 6456 read in full. Searched Ahmad, Ibn Sa'd, Abu Ya'la and the verified Sirah works for a sound report in which somebody asks 'A'ishah: only the Shama'il report has it.",
+   "change": "Note added; the passage that used it now also needs SAH-N208."
+  },
+  "SAH-N208": {
+   "result": "corrected",
+   "checked": "al-Shama'il 317; al-Albani, al-Da'ifah (12762 pages 5626 and 6532); al-'Iraqi. The verified Sirah works have only the leather bed.",
+   "change": "Note added on what the report covers."
+  },
+  "SAH-N209": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 7324 read in full: people thought him mad (majnun)."
+  },
+  "SAH-N210": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 5441 read in full."
+  },
+  "SAH-N211": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 10977 and Abu Dawud 2174; al-Albani's Da'if Abi Dawud (5914 page 630) and al-Shathri's note (333 page 8945) read. No other chain found."
+  },
+  "SAH-N212": {
+   "result": "corrected",
+   "checked": "Ibn Sa'd 3/184 (both chains); al-Albani, Irwa' (22592 pages 2838-2839); al-Barzanji's notes on al-Tabari (145435 pages 911-912), who has only al-Waqidi's version, which he calls weak.",
+   "change": "Note rewritten: the first two sentences of SAH-0155 rest on al-Bukhari and were restored."
+  },
+  "SAH-N213": {
+   "result": "confirmed",
+   "checked": "Searched again for Abu Bakr's wife, a sweet dish and savings returned to the treasury, in the whole library and in the verified Sirah works: nothing found."
+  },
+  "SAH-N214": {
+   "result": "corrected",
+   "checked": "Sahih al-Bukhari 2070 read in full. For 'cloth' see Ibn Sa'd 3/184 (mursal).",
+   "change": "Now also covers SAH-0155 sentences 1-2 (he lived by trade; he was made khalifah); note on 'cloth' added."
+  },
+  "SAH-N215": {
+   "result": "corrected",
+   "checked": "al-Shathri's notes in both places where Ibn Abi Shaybah has it (333 pages 26903 and 40318); al-Barzanji 145435 page 911; Ibn Sa'd 3/192-193. No objection found.",
+   "change": "Added al-Barzanji, who accepts it because of the sound reports beside it, and a note: the event no longer rests on one scholar."
+  },
+  "SAH-N216": {
+   "result": "overturned",
+   "checked": "al-Barzanji, Sahih wa Da'if Tarikh al-Tabari 3/126-127 (145435 pages 910-911) quotes Ibn Sa'd's report through Thabit from Anas and says 'this chain is sahih'; Ibn Sa'd 3/192-193 and al-Mustadrak 4519 read. Searched al-Albani, al-Shathri, al-Haythami and al-Matalib for an objection: none.",
+   "change": "not_found -> sahih: the first agent had not looked in al-Barzanji."
+  },
+  "SAH-N217": {
+   "result": "corrected",
+   "checked": "al-Tabarani 38; al-Haythami 5/231; al-Barzanji 145435 page 912 (the version with the sheet, through al-Waqidi).",
+   "change": "Note extended with al-Barzanji; result unchanged."
+  },
+  "SAH-N218": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 6447 read in full."
+  },
+  "SAH-N219": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 148a read in full; it has nothing about the system of the universe."
+  },
+  "SAH-N220": {
+   "result": "corrected",
+   "checked": "al-Tirmidhi 2350; al-Albani, al-Sahihah 2827-2828 (9442 pages 4318-4320) and his notes on Ibn Hibban 2922 (641 page 5924); al-Arna'ut on Musnad Ahmad 11379 (25794 pages 8790-8791); Ka'b's report in Sahih al-Targhib (171 page 1613).",
+   "change": "Al-Albani's earlier 'weak' replaced by his later acceptance; note rewritten, with the reason why Ka'b's report cannot carry the passage. Still disputed."
+  },
+  "SAH-N221": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 2483 read in full and compared with SAH-0186, 0188-0190."
+  },
+  "SAH-N222": {
+   "result": "corrected",
+   "checked": "Sahih al-Bukhari 4361 read in full; al-Barzanji's section on this expedition (145435 pages 656-657), Ibrahim al-'Ali, and al-Waqidi's story in Siyar (10906 page 2714) searched for the purchase.",
+   "change": "Note now names the source of the purchase story and how it differs from the book. SAH-0187 stays removed."
+  },
+  "SAH-N223": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 1935a read in full."
+  },
+  "SAH-N224": {
+   "result": "confirmed",
+   "checked": "al-Tirmidhi 2398 read in full; gradings checked. The scan leads are about other chains (al-Haythami and others), not this one."
+  },
+  "SAH-N225": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3557 read in full."
+  },
+  "SAH-N226": {
+   "result": "confirmed",
+   "checked": "al-Mustadrak 2173 with al-Dhahabi's 'sahih'; Musnad Ahmad 6691, 6720 and 6820 with al-Arna'ut's notes; al-'Iraqi. No report has 'in case it should be wasted', and no objection to the text was found."
+  },
+  "SAH-N227": {
+   "result": "confirmed",
+   "checked": "al-Muwatta' 606 in al-A'zami's edition; Mishkat 1836; Jami' al-Usul 2759; al-Bayhaqi in al-Sunan 7/14 and Shu'ab al-Iman: every chain is Zayd b. Aslam from 'Umar, broken. Nothing in the verified Sirah works."
+  },
+  "SAH-N228": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 1015 read in full, with both verses."
+  },
+  "SAH-N229": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 1426 (Tamim al-Dari) read in full; al-Shathri's and Zubair Ali Zai's weak marks from the scan are for Abu Hurayrah's chain, not this one."
+  },
+  "SAH-N230": {
+   "result": "corrected",
+   "checked": "Sahih Muslim 82a, Sunan al-Nasa'i 464 and Ibn Majah 1080 read with their gradings.",
+   "change": "The note said that 'only' is not in the hadith. It is, in al-Nasa'i 464. Note and fidelity corrected."
+  },
+  "SAH-N231": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 6502 read in full and compared with SAH-0225."
+  },
+  "SAH-N232": {
+   "result": "corrected",
+   "checked": "Ibn Hibban 620 with al-Arna'ut's footnote; al-Albani, al-Sahihah 68 (9442 pages 147-149), and his notes on Ibn Hibban; al-'Iraqi; Ibn Kathir's Tafsir on 3:190.",
+   "change": "Now also carries SAH-0229 sentence 3, which was wrongly removed; fidelity note and note rewritten."
+  },
+  "SAH-N233": {
+   "result": "confirmed",
+   "checked": "al-'Iraqi, al-Mughni (21550 pages 3832 and 4450); al-Albani, al-Sahihah 68, who answers the charge of tadlis but grades the hadith through the other chain; al-Zabidi's takhrij."
+  },
+  "SAH-N234": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 4836 and 4837 read in full."
+  },
+  "SAH-N235": {
+   "result": "confirmed",
+   "checked": "al-Shathri's notes in Ibn Abi Shaybah (333 pages 8460, 8461 and 42946): sahih for Ibn al-Zubayr, broken for Abu Bakr. No connected report about Abu Bakr found."
+  },
+  "SAH-N236": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 73 with al-Arna'ut's footnote (no grade), al-Bayhaqi 2/73, Siyar (10906 page 4580, editor's note without a grade), al-Haythami."
+  },
+  "SAH-N237": {
+   "result": "confirmed",
+   "checked": "al-Bidayah (8376 page 3195), Siyar (10906 page 2977) with its footnotes, al-Shathri, and the verified Sirah works. The library has the birds graded by nobody; for others (al-'Anbas b. 'Uqbah) the same is told."
+  },
+  "SAH-N238": {
+   "result": "confirmed",
+   "checked": "al-Bidayah (8376 page 3195), Siyar (10906 page 2977) with its footnotes, al-Bayhaqi's Shu'ab (10660 page 2216) and the verified Sirah works: no grading."
+  },
+  "SAH-N239": {
+   "result": "confirmed",
+   "checked": "Siyar (10906 page 2978) with its footnote (only a reference to Ibn 'Asakir) and the verified Sirah works: no grading."
+  },
+  "SAH-N240": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3700: the stabbing and 'Umar's death from the wound."
+  },
+  "SAH-N241": {
+   "result": "confirmed",
+   "checked": "Ibn Sa'd 3/350 and al-Shathri's note (333 page 45456), whose text has the fainting, the waking for prayer and the saying. Searched al-Barzanji for an objection: none."
+  },
+  "SAH-N242": {
+   "result": "corrected",
+   "checked": "al-Shathri 333 page 10001 and, for Na'ilah's report, pages 4267 and 7964; al-Dhahabi, Siyar 10906 page 1299; Ibn Hajar, al-Matalib 582; Ibn Kathir's Tafsir (8473 page 134). No scholar was found who rejects the event.",
+   "change": "Added Ibn Hajar's grading, and Ibn Kathir's view of the report on the habit, to the fidelity note."
+  },
+  "SAH-N243": {
+   "result": "confirmed",
+   "checked": "Searched again for 'Ali's trembling and the trust: nothing on 'Ali. Siyar and al-Bidayah tell something similar of his grandson 'Ali b. al-Husayn, without a grading."
+  },
+  "SAH-N244": {
+   "result": "confirmed",
+   "checked": "Hilyah 2/290-291 and 6/130, Siyar (10906 page 3665) with its footnotes, al-Shathri: no grading. It is a report about a Tabi'i."
+  },
+  "SAH-N245": {
+   "result": "overturned",
+   "checked": "The report in Ibn Khuzaymah 36, Musnad Ahmad and Abu Dawud 198 with their gradings; al-Albani, Sahih Abi Dawud, the full edition, no. 193 (25881 pages 351-353); Ibrahim al-'Ali (13606 page 370); al-Barzanji, volume of weak Sirah reports (145435 page 2558). Searched al-Barzanji's other volumes for an acceptance of the story: none.",
+   "change": "sahih -> disputed: al-Barzanji grades the chain of Ahmad and al-Bayhaqi weak and accepts the text nowhere. Also added Ibrahim al-'Ali, who calls it hasan."
+  },
+  "SAH-N246": {
+   "result": "added",
+   "checked": "Musnad Ahmad 8301 with al-Arna'ut's footnote; Sahih al-Targhib 3307; Irwa' no. 1960 discussion ('isnaduhu sahih'). A similar report of three days (Ibn Hibban 6533) is weak according to al-Albani and was not used.",
+   "change": "Supports SAH-0151 sentence 1 ('had to remain hungry for days on end'), which al-Bukhari 7324 does not say."
+  },
+  "SAH-N247": {
+   "result": "added",
+   "checked": "Musnad Ahmad 3600 with al-Arna'ut's footnote (which cites al-Tabarani 8582); al-Albani, al-Da'ifah no. 533, where he accepts it as Ibn Mas'ud's words and rejects only the version ascribed to the Prophet; al-Sakhawi 'mawquf hasan'. al-Shathri's notes searched: not there.",
+   "change": "SAH-0197 says that Allah specially chose the Companions. That is a claim about Allah and needs a narration; the first agent had left it without one."
+  },
+  "SAH-N248": {
+   "result": "added",
+   "checked": "Sunan al-Nasa'i 1638, al-Nasa'i's al-Kubra, al-Tirmidhi 2175 and Ibn Kathir's Tafsir (from Ahmad) read; al-Albani also in Sahih al-Jami' 2433. No objection found.",
+   "change": "The heading of SAH-0227 says that he spent a whole night in prayer; this report has exactly that."
+  }
+ },
+ "blocks": [
+  {
+   "id": "SAH-0127",
+   "change": "Sentences 4-6 removed",
+   "why": "They are sentences of their own that give the Prophet ﷺ words no report has, and they change what he taught. The true ending is shown with SAH-N201."
+  },
+  {
+   "id": "SAH-0128",
+   "change": "Sentence 2 removed; sentence 3 given a note",
+   "why": "Sentence 2 reports the removed words as a saying of the Prophet ﷺ."
+  },
+  {
+   "id": "SAH-0137",
+   "change": "Sentences 2-4 now also need SAH-N206",
+   "why": "The name Rabah is only in Sahih Muslim."
+  },
+  {
+   "id": "SAH-0138",
+   "change": "Now also needs SAH-N206",
+   "why": "The name Rabah is only in Sahih Muslim."
+  },
+  {
+   "id": "SAH-0146",
+   "change": "Now also needs SAH-N208, so it goes",
+   "why": "The question is a sentence of its own and exists only in the weak report. Without it the answer ('She said: \"It consisted of...\"') has no beginning. The sound hadith stays on record as SAH-N207."
+  },
+  {
+   "id": "SAH-0151",
+   "change": "Sentence 1 now rests on SAH-N246",
+   "why": "Sahih al-Bukhari 7324 speaks of his collapsing from hunger, not of days without food."
+  },
+  {
+   "id": "SAH-0155",
+   "change": "Sentences 1 and 2 restored through SAH-N214",
+   "why": "Both facts are in Sahih al-Bukhari 2070. 'Cloth' is a small detail and is corrected in the note."
+  },
+  {
+   "id": "SAH-0167",
+   "change": "Restored (same pieces)",
+   "why": "SAH-N216 is now accepted."
+  },
+  {
+   "id": "SAH-0168",
+   "change": "Sentences 2-3 now also need SAH-N216",
+   "why": "'All these' now refers to the she-camel, the bowl and the servant of SAH-0167, which are in that report."
+  },
+  {
+   "id": "SAH-0197",
+   "change": "Now needs SAH-N247",
+   "why": "A statement about what Allah chose is not plain advice; it needs an authentic narration, and there is one."
+  },
+  {
+   "id": "SAH-0227",
+   "change": "Heading restored",
+   "why": "It was removed as a factual error, but Khabbab's sound report says that the Prophet ﷺ prayed one whole night until Fajr. The note says that the story below is about part of a night."
+  },
+  {
+   "id": "SAH-0229",
+   "change": "Sentence 3 restored through SAH-N232",
+   "why": "The sound report has the night and 'A'ishah's being beside him; only the lying down is a small detail from the other version. Without this sentence 'he got up' in sentence 4 seems to speak of the man who asked the question."
+  },
+  {
+   "id": "SAH-0231",
+   "change": "Now also needs SAH-N234",
+   "why": "In SAH-N232 Bilal asks; 'A'ishah's own question is in Sahih al-Bukhari 4837."
+  },
+  {
+   "id": "SAH-0252 to SAH-0258",
+   "change": "Removed (same pieces)",
+   "why": "SAH-N245 is now disputed."
+  },
+  {
+   "id": "SAH-0259",
+   "change": "Sentence 1 no longer depends on SAH-N245",
+   "why": "The two schools' views on bleeding stand without the story. Sentence 2 speaks only of 'Abbad's view, so it goes with the story."
+  }
+ ]
+}

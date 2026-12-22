@@ -72,3 +72,4 @@ Write the JSON with a small Python script if that is easier. Then run `python3 t
 * `gradings` holds verdicts on this text only. A remark about a different route goes in `note`, because the script treats every weak entry in `gradings` as a dissent.
 * A recognised scholar's bare "it is mursal" or "its chain is broken" counts as weak.
 * When al-Albani's works disagree, his full studies (al-Sahihah, al-Da'ifah, Irwa', Sahih and Da'if al-Targhib) outweigh the short marks in Mishkat and the one-word grades in the dataset.
+* Before finishing, run both scans for your batch and read the leads: `tools/dissent_scan.py` (later graders) and `tools/critics_scan.py` (the early critics).

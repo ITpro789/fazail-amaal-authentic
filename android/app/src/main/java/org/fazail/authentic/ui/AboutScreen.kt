@@ -2,6 +2,8 @@ package org.fazail.authentic.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -23,6 +25,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.dp
 import org.fazail.authentic.data.Library
 import org.fazail.authentic.data.Prefs
@@ -39,9 +42,10 @@ fun AboutScreen(library: Library, prefs: Prefs) {
         ScreenTitle("About")
         Head("What this is")
         Para("A selection from the abridged English Fazail-e-Amaal of Shaykh Muhammad Zakariyya Kandhlawi, reduced to narrations that recognised hadith scholars graded sahih or hasan. It is not the complete book, and the author did not make this selection.")
-        Para("The book’s own words are exactly as printed. Arabic, source translations, gradings and notes were added.")
+        Para("The book’s own words are exactly as printed. The mark […] shows where a sentence was removed from a paragraph. Arabic, source translations, gradings and notes were added.")
         Head("How it was checked")
-        Para("${st.narrationsChecked} narrations were looked up. ${st.narrationsKept} are included: ${st.sahih} sahih and ${st.hasan} hasan. ${st.narrationsRejected} were rejected as weak, fabricated, disputed between scholars, or without a source.")
+        Para("${st.narrationsChecked} narrations were looked up. ${st.narrationsKept} are included: ${st.sahih} sahih and ${st.hasan} hasan. ${st.narrationsRejected} were rejected as weak, fabricated, disputed between scholars, or without a source." +
+            if (st.narrationsUnused > 0) " Another ${st.narrationsUnused} are authentic, but the sentence that used them was removed for a different reason." else "")
         Para("One AI agent looked up the published gradings, a second agent checked its work, and a program confirmed that each quoted Arabic grading appears on the cited page.")
         Head("Please keep in mind")
         Para("The lookups were done by AI, not by a hadith scholar, and mistakes are possible. Open the linked source to check anything important, and ask a qualified scholar before relying on it for a ruling.")
@@ -64,6 +68,7 @@ private fun Head(t: String) = Text(t, Modifier.padding(top = 24.dp, bottom = 6.d
 @Composable
 private fun Para(t: String) = Text(t, Modifier.padding(vertical = 5.dp), style = MaterialTheme.typography.bodyLarge)
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ReadingSettings(prefs: Prefs) {
     Column(Modifier.fillMaxWidth(), Arrangement.spacedBy(10.dp)) {
@@ -79,8 +84,8 @@ fun ReadingSettings(prefs: Prefs) {
             }
             Switch(prefs.showQuotes, null)
         }
-        Row(Modifier.fillMaxWidth(), Arrangement.spacedBy(8.dp), Alignment.CenterVertically) {
-            Text("Theme", Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+        Text("Theme", style = MaterialTheme.typography.bodyLarge)
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             ThemeMode.entries.forEach { m -> FilterChip(prefs.theme == m, { prefs.changeTheme(m) }, { Text(m.name) }) }
         }
     }
@@ -92,5 +97,5 @@ private fun Scale(label: String, value: Float, onChange: (Float) -> Unit) = Colu
         Text(label, style = MaterialTheme.typography.bodyLarge)
         Text("${(value * 100).roundToInt()}%", color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyLarge)
     }
-    Slider(value, { onChange((it * 10).roundToInt() / 10f) }, Modifier.semantics { contentDescription = label }, valueRange = 0.8f..1.8f, steps = 9)
+    Slider(value, { onChange((it * 10).roundToInt() / 10f) }, Modifier.semantics { contentDescription = label; stateDescription = "${(value * 100).roundToInt()}%" }, valueRange = 0.8f..1.8f, steps = 9)
 }

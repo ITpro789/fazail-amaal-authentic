@@ -1,8 +1,14 @@
 package org.fazail.authentic.ui
 
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.WindowInsetsSides
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.outlined.BookmarkBorder
@@ -21,6 +27,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.lifecycle.Lifecycle
+import androidx.navigation.NavBackStackEntry
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -47,7 +55,10 @@ fun FazailApp(library: Library?, prefs: Prefs, start: String = Tab.Read.route) {
             val nav = rememberNavController()
             val route = nav.currentBackStackEntryAsState().value?.destination?.route
             val open = { id: String -> nav.navigate("read/$id") }
+            // a second tap on Back while the page is already closing must not close the page below it too
+            val back = { e: NavBackStackEntry -> if (e.lifecycle.currentState == Lifecycle.State.RESUMED && nav.previousBackStackEntry != null) nav.popBackStack() }
             Scaffold(
+                Modifier.windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal)),
                 bottomBar = {
                     if (route == null || Tab.entries.any { it.route == route }) NavigationBar {
                         Tab.entries.forEach { t ->
@@ -66,20 +77,20 @@ fun FazailApp(library: Library?, prefs: Prefs, start: String = Tab.Read.route) {
                         }
                     }
                 },
-                contentWindowInsets = androidx.compose.foundation.layout.WindowInsets(0),
+                contentWindowInsets = WindowInsets(0),
             ) { pad ->
-                NavHost(nav, startDestination = start, Modifier.padding(pad)) {
+                NavHost(nav, startDestination = start, Modifier.padding(pad).consumeWindowInsets(pad)) {
                     composable(Tab.Read.route) { HomeScreen(library, prefs, onChapter = { nav.navigate("chapter/$it") }, onOpen = open) }
                     composable(Tab.Find.route) { SearchScreen(library, open) }
                     composable(Tab.Saved.route) { SavedScreen(library, prefs, open) }
                     composable(Tab.About.route) { AboutScreen(library, prefs) }
                     composable("chapter/{id}") { e ->
                         library.book.chapters.firstOrNull { it.id == e.arguments?.getString("id") }
-                            ?.let { ChapterScreen(library, it, onBack = nav::popBackStack, onOpen = open) }
+                            ?.let { ChapterScreen(library, it, onBack = { back(e) }, onOpen = open) }
                     }
                     composable("read/{id}") { e ->
                         library.indexOf(e.arguments?.getString("id").orEmpty())
-                            ?.let { ReaderScreen(library, prefs, it, onBack = nav::popBackStack) }
+                            ?.let { ReaderScreen(library, prefs, it, onBack = { back(e) }) }
                     }
                 }
             }
