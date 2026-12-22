@@ -8,8 +8,8 @@
   },
   "QUR-N302": {
    "result": "corrected",
-   "checked": "Ibn Majah 1350 with its gradings, al-'Iraqi 21550/923, al-Dhahabi 2266/888, al-Shathri 333/9748, Zubair Ali Zai's own page, Ibn al-Qattan 5923/2148, 2169 and 2505, and Ibn al-Jawzi's two books. Agrees with QUR-N102 in QUR1.",
-   "change": "Added to the note the objection of 'Abd al-Haqq and Ibn al-Qattan's answer. Accepted unchanged."
+   "checked": "Ibn Majah 1350 with its gradings, al-'Iraqi 21550/923, al-Dhahabi 2266/888, al-Shathri 333/9748, Zubair Ali Zai's own page, Ibn al-Qattan 5923/2148, 2169 and 2505, and Ibn al-Jawzi's two books. Agrees with QUR-N102 in QUR1. Al-Bukhari (16953/38388), Ibn Khuzaymah (16953/27176) and al-Bazzar (16953/27177) read: no rejection of this hadith.",
+   "change": "Added to the note the objection of 'Abd al-Haqq and Ibn al-Qattan's answer. Accepted unchanged. The early critics' remarks are now in the note. No rejection of the cited route; accepted unchanged."
   },
   "QUR-N303": {
    "result": "corrected",
@@ -60,29 +60,31 @@
   },
   "QUR-N314": {
    "result": "corrected",
-   "checked": "al-Tirmidhi 2685 read in full, al-Albani 171/141, al-Arna'ut 1363/2504, Zubair Ali Zai's own page (isnad hasan), Ibn al-Jawzi 7351/66-67 (Abu Sa'id's different text).",
-   "change": "Added to the note why Ibn al-Jawzi's rejection of a similar text does not touch this one. Accepted unchanged."
+   "checked": "al-Tirmidhi 2685 read in full, al-Albani 171/141, al-Arna'ut 1363/2504, Zubair Ali Zai's own page (isnad hasan), Ibn al-Jawzi 7351/66-67 (Abu Sa'id's different text). Abu Hatim's general remark on al-Walid ibn Jamil (16953/25909) and Ibn 'Adi's entry on him (12579/4139-4140) read: this hadith is not named.",
+   "change": "Added to the note why Ibn al-Jawzi's rejection of a similar text does not touch this one. Accepted unchanged. The early critics' remarks are now in the note. No rejection of the cited route; accepted unchanged."
   },
   "QUR-N315": {
    "result": "confirmed",
    "checked": "Ibn al-Jawzi 7351/127, al-'Iraqi 21550/30, Ibn Majah 222 with its gradings. The route from Abu Hurayrah is weak as well; no sound route."
   },
   "QUR-N316": {
-   "result": "confirmed",
-   "checked": "Mustadrak 2041 (2266/2092), Sahih al-Targhib 640 (171/404), al-Sahihah 642 (9442/1184), al-Risalah 1424/1731, Abu Dawud 1398 with Zubair Ali Zai's own page. Al-Daraqutni 1940 and Abu Hatim 1350/973 are about other routes and other texts."
+   "result": "corrected",
+   "checked": "Mustadrak 2041 (2266/2092), Sahih al-Targhib 640 (171/404), al-Sahihah 642 (9442/1184), al-Risalah 1424/1731, Abu Dawud 1398 with Zubair Ali Zai's own page. Al-Daraqutni 1940 and Abu Hatim 1350/973 are about other routes and other texts. Both remarks read again on the page.",
+   "change": "The early critics' remarks are now in the note. No rejection of the cited route; accepted unchanged."
   },
   "QUR-N317": {
    "result": "overturned",
-   "checked": "al-Daraqutni, al-'Ilal 1940 (9082/3420) read in full, al-Risalah's note 1424/968-969, al-Albani 1446/1827 and 9442/1201, al-Shathri 333/36867-36870, Abu Dawud 1398. Searched for another raised route for the five-prayers half; none.",
-   "change": "accepted -> disputed: al-Daraqutni prefers the version that stops at Ka'b over exactly the chain cited, and nothing sound from the Prophet was found for the first half. Added his grading; the sound part is named in the note."
+   "checked": "al-Daraqutni, al-'Ilal 1940 (9082/3420) read in full, al-Risalah's note 1424/968-969, al-Albani 1446/1827 and 9442/1201, al-Shathri 333/36867-36870, Abu Dawud 1398. Searched for another raised route for the five-prayers half; none. Read a second time against the early critics' books: 'Ilal 1940 names this chain (Abu Hamzah from al-A'mash) and says of the version that stops at Ka'b \"and this is more correct\"; nothing in 16953, 1350 or 9082 gives another raised route for the five prayers.",
+   "change": "accepted -> disputed: al-Daraqutni prefers the version that stops at Ka'b over exactly the chain cited, and nothing sound from the Prophet was found for the first half. Added his grading; the sound part is named in the note. Confirmed on the second reading."
   },
   "QUR-N318": {
    "result": "confirmed",
    "checked": "al-Albani 12762/2510 (very weak) and 1663/75, Husayn Salim Asad 12520/354, al-Tirmidhi 2906. No report from Ibn 'Abbas found."
   },
   "QUR-N319": {
-   "result": "confirmed",
-   "checked": "Sunan al-Darimi 3352 (21795/4614) read in full with its grading; the scan's leads are about the raised version and about Thabit's chain. Same as QUR-N131 in QUR1, which QUR1 keeps, so \"already been mentioned\" still holds."
+   "result": "corrected",
+   "checked": "Sunan al-Darimi 3352 (21795/4614) read in full with its grading; the scan's leads are about the raised version and about Thabit's chain. Same as QUR-N131 in QUR1, which QUR1 keeps, so \"already been mentioned\" still holds. Abu Hatim 1660 (1350/2546) read: it is about the raised version from Anas.",
+   "change": "The early critics' remarks are now in the note. No rejection of the cited route; accepted unchanged."
   },
   "QUR-N320": {
    "result": "confirmed",
@@ -111,8 +113,8 @@
   },
   "QUR-N326": {
    "result": "corrected",
-   "checked": "Abu Dawud 3896 and 3901 read in full with Zubair Ali Zai's own pages, al-Arna'ut 1729/8984, al-Shathri 333/28793, Ibn al-Jawzi 7351/882. Searched for a report on epilepsy; none that is sound.",
-   "change": "Fidelity note rewritten and the reason for keeping \"fits\" recorded. Accepted unchanged; this is the one borderline decision of the batch."
+   "checked": "Abu Dawud 3896 and 3901 read in full with Zubair Ali Zai's own pages, al-Arna'ut 1729/8984, al-Shathri 333/28793, Ibn al-Jawzi 7351/882. Searched for a report on epilepsy; none that is sound. Abu Zur'ah in Ibn Abi Hatim 2708 (1350/3860-3861) read: he prefers the cited route.",
+   "change": "Fidelity note rewritten and the reason for keeping \"fits\" recorded. Accepted unchanged; this is the one borderline decision of the batch. The early critics' remarks are now in the note. No rejection of the cited route; accepted unchanged."
   },
   "QUR-N327": {
    "result": "corrected",
@@ -212,8 +214,9 @@
    "change": "Named in the note the sound hadith on not eating by means of the Qur'an, so that it can be found again. Verdict unchanged (fabricated)."
   },
   "QUR-N350": {
-   "result": "confirmed",
-   "checked": "Abu Dawud 830 read in full with Zubair Ali Zai's own page (isnad sahih), al-Albani 25881/1305, al-Arna'ut 117359/743, and the two critical remarks on other routes."
+   "result": "corrected",
+   "checked": "Abu Dawud 830 read in full with Zubair Ali Zai's own page (isnad sahih), al-Albani 25881/1305, al-Arna'ut 117359/743, and the two critical remarks on other routes. Al-Daraqutni 3209 (9082/5233) read in full: \"the mursal is more likely\" closes his account of the disagreement over al-Thawri; Humayd's chain is named and not faulted. His wording elsewhere (9082/4052) also uses the singular \"over him\" for the last man named. Al-Bayhaqi (10660/1913) and al-Arna'ut (25794/11260) give the mursal versions too. A close case.",
+   "change": "Added al-Daraqutni's remark to the note. It is about al-Thawri's versions, not the cited chain; accepted unchanged, and named as the closest case of the batch."
   },
   "QUR-N351": {
    "result": "corrected",
@@ -221,8 +224,9 @@
    "change": "Note now says why the hadith of 'Ubadah does not authenticate this story. Verdict unchanged (disputed)."
   },
   "QUR-N352": {
-   "result": "confirmed",
-   "checked": "Abu Dawud 3417 with Zubair Ali Zai's own page (hasan), al-Dhahabi 2266/5958, al-Bayhaqi 7861/13465, Abu Hatim 1350/2618. Sound, but \"A similar incident\" cannot be understood without the removed story of Ubayy, so the sentence stays out."
+   "result": "corrected",
+   "checked": "Abu Dawud 3417 with Zubair Ali Zai's own page (hasan), al-Dhahabi 2266/5958, al-Bayhaqi 7861/13465, Abu Hatim 1350/2618. Sound, but \"A similar incident\" cannot be understood without the removed story of Ubayy, so the sentence stays out. Abu Hatim 1716 read again: no preference.",
+   "change": "The early critics' remarks are now in the note. No rejection of the cited route; accepted unchanged."
   },
   "QUR-N353": {
    "result": "corrected",

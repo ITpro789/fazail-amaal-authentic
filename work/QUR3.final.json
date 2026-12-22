@@ -117,7 +117,7 @@
    ],
    "fidelity": "differs",
    "fidelity_note": "The source tells of one night, on which the Prophet repeated a single verse (al-Ma'idah 5:118) in prayer until morning. 'A'ishah said that she did not know him to recite the whole Qur'an in one night or to pray a whole night until morning (Sahih Muslim 746), so \"sometimes\" should be read as something rare.",
-   "note": "Same hadith as QUR-N102 in batch QUR1. Al-Albani calls a longer version munkar because of details that the book does not quote (al-Da'ifah 6037). Ibn al-Qattan reports that 'Abd al-Haqq weakened it because of Jasrah and answers that it is hasan (book 5923, pid 2505), so that objection is known only from its answer and is not a dissent."
+   "note": "Same hadith as QUR-N102 in batch QUR1. Al-Albani calls a longer version munkar because of details that the book does not quote (al-Da'ifah 6037). Ibn al-Qattan reports that 'Abd al-Haqq weakened it because of Jasrah and answers that it is hasan (book 5923, pid 2505), so that objection is known only from its answer and is not a dissent. Al-Bukhari's remark that Jasrah has strange reports (book 16953, pid 38388) is general and does not name this hadith, and Ibn Khuzaymah heads his chapter with \"if the report is sound\" (pid 27176), which is a doubt and not a rejection."
   },
   "QUR-N303": {
    "title": "'Uthman recites the whole Qur'an in the single rak'ah of his Witr",
@@ -554,7 +554,7 @@
    ],
    "verdict": "sahih",
    "fidelity": "matches",
-   "note": "Al-Albani also marks it sahih in Sahih al-Jami' 4213 (book 21659, pid 7662). Al-Arna'ut adds that the hadith of Abu al-Darda' (al-Tirmidhi 2682) supports it. Ibn al-Jawzi rejects a different wording, \"like my superiority over my nation\", from another Companion (book 7351, pids 66 and 67)."
+   "note": "Al-Albani also marks it sahih in Sahih al-Jami' 4213 (book 21659, pid 7662). Al-Arna'ut adds that the hadith of Abu al-Darda' (al-Tirmidhi 2682) supports it. Ibn al-Jawzi rejects a different wording, \"like my superiority over my nation\", from another Companion (book 7351, pids 66 and 67). Abu Hatim says that al-Walid ibn Jamil reports munkar hadiths from al-Qasim (book 16953, pid 25909); that is a general remark on the narrator, and neither he nor Ibn 'Adi, who lists hadiths of his, names this one."
   },
   "QUR-N315": {
    "title": "One jurist is harder on Satan than a thousand worshippers (Ibn 'Abbas)",
@@ -663,7 +663,7 @@
     "Sunan Abi Dawud 1398 (same meaning, from 'Abdullah ibn 'Amr)"
    ],
    "fidelity": "matches",
-   "note": "Al-Albani finds this chain weak (al-Sahihah 642) and accepts the text because of other reports. The same meaning comes from 'Abdullah ibn 'Amr in Abu Dawud 1398: \"Whoever stands [in prayer] with ten verses is not written among the neglectful.\" Al-Albani grades that sahih, al-Arna'ut hasan, and Zubair Ali Zai calls its isnad hasan. Al-Shathri's remark in book 333, pid 36870 is about Ibn 'Umar's own saying, a different route."
+   "note": "Al-Albani finds this chain weak (al-Sahihah 642) and accepts the text because of other reports. The same meaning comes from 'Abdullah ibn 'Amr in Abu Dawud 1398: \"Whoever stands [in prayer] with ten verses is not written among the neglectful.\" Al-Albani grades that sahih, al-Arna'ut hasan, and Zubair Ali Zai calls its isnad hasan. Al-Shathri's remark in book 333, pid 36870 is about Ibn 'Umar's own saying, a different route. Abu Hatim calls a longer version from Tamim and Fadalah a mistake for their own words (book 1350, pid 973), and al-Daraqutni 1940 is about the hundred verses through al-A'mash (book 9082, pid 3420); neither speaks of the chain cited here."
   },
   "QUR-N317": {
    "title": "The five prayers and a hundred verses at night (Abu Hurayrah)",
@@ -793,7 +793,7 @@
    ],
    "fidelity": "minor",
    "fidelity_note": "These are Abu Hurayrah's own words. Muslim 780 has from the Prophet that Satan runs away from the house in which Surah al-Baqarah is recited.",
-   "note": "Same report as QUR-N131 in batch QUR1. Al-Albani grades a version attributed to the Prophet weak (book 12762, pid 6233), and al-Shathri calls a second chain of the saying broken (book 333, pid 36798). Neither is the chain cited here."
+   "note": "Same report as QUR-N131 in batch QUR1. Al-Albani grades a version attributed to the Prophet weak (book 12762, pid 6233), and al-Shathri calls a second chain of the saying broken (book 333, pid 36798). Neither is the chain cited here. Abu Hatim calls a version from Anas, attributed to the Prophet, munkar (book 1350, pid 2546); Abu Hurayrah's own words are not touched by it."
   },
   "QUR-N320": {
    "title": "Tranquillity and mercy come down on those who recite together (Abu Hurayrah)",
@@ -1015,7 +1015,7 @@
    ],
    "fidelity": "differs",
    "fidelity_note": "The source is about one man who had lost his mind and was kept in chains. A Companion recited al-Fatihah over him and spat lightly after it, and the Prophet approved. The two versions use two words for his condition (Sunan Abi Dawud 3896 and 3901), and the book seems to give them as \"fits\" and \"mentally disturbed\". No sound report was found about a person with epilepsy.",
-   "note": "Kept because the wrong detail is a turn of phrase for the same patient and does not change what is taught: the recitation of al-Fatihah over an afflicted man, approved by the Prophet. The hadith of the man with \"lamam\" (Musnad Ahmad, book 25794, pid 17437; Ibn al-Jawzi, book 7351, pid 882) is a different and weak report and is not used."
+   "note": "Kept because the wrong detail is a turn of phrase for the same patient and does not change what is taught: the recitation of al-Fatihah over an afflicted man, approved by the Prophet. The hadith of the man with \"lamam\" (Musnad Ahmad, book 25794, pid 17437; Ibn al-Jawzi, book 7351, pid 882) is a different and weak report and is not used. Abu Zur'ah was asked about the routes of this hadith and preferred the one cited here, through al-Sha'bi from Kharijah from his uncle (book 1350, pid 3861)."
   },
   "QUR-N327": {
    "title": "Satan cried on four occasions",
@@ -1903,7 +1903,7 @@
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "The words \"We read the Qur'an\" and \"There are amongst us Arabs as well as non-Arabs\" are Jabir's description of the scene, not words of the Prophet. The Prophet came to them and said: \"Recite, for all of it is good.\" The source ends: they will hasten it and not delay it, meaning that they want its reward now and not in the Hereafter. The words in brackets are the author's.",
-   "note": "Husayn Salim Asad's \"weak isnad\" (book 12520, pid 2250) is about the chain of Usamah ibn Zayd in Abu Ya'la, and al-Shathri's \"mursal\" (book 333, pid 36772) about Ibn al-Munkadir's report without Jabir. Both are different routes."
+   "note": "Husayn Salim Asad's \"weak isnad\" (book 12520, pid 2250) is about the chain of Usamah ibn Zayd in Abu Ya'la, and al-Shathri's \"mursal\" (book 333, pid 36772) about Ibn al-Munkadir's report without Jabir. Both are different routes. Al-Daraqutni (al-'Ilal 3209, book 9082, pid 5233) names Humayd al-A'raj, whose chain is cited here, and then al-Thawri, \"over whom there was disagreement\", and says of al-Thawri's two versions that the one without Jabir \"is more likely\"; he does not fault Humayd's chain, and al-Arna'ut, who knows of the version without Jabir, still grades the hadith sahih and Usamah's chain hasan (Musnad Ahmad 14855, book 25794, pid 11260)."
   },
   "QUR-N351": {
    "title": "Ubayy ibn Ka'b and the bow",
@@ -2002,7 +2002,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source says: \"A live coal between your shoulders which you have put on\", or \"hung on\". The gift was a bow, from a man whom 'Ubadah had taught the Qur'an.",
-   "note": "Accepted, but the book's sentence begins \"A similar incident\" and cannot be understood without the removed story of Ubayy. Al-Shathri's and Ibn al-Jawzi's criticism is of the other route, through al-Aswad ibn Tha'labah (QUR-N353). Al-Bayhaqi says that the hadith is reported from 'Ubadah ibn Nusayy in differing ways and that the hadiths of Ibn 'Abbas and Abu Sa'id have sounder chains (book 7861, pid 13465); that is a preference, not a rejection."
+   "note": "Accepted, but the book's sentence begins \"A similar incident\" and cannot be understood without the removed story of Ubayy. Al-Shathri's and Ibn al-Jawzi's criticism is of the other route, through al-Aswad ibn Tha'labah (QUR-N353). Al-Bayhaqi says that the hadith is reported from 'Ubadah ibn Nusayy in differing ways and that the hadiths of Ibn 'Abbas and Abu Sa'id have sounder chains (book 7861, pid 13465); that is a preference, not a rejection. Abu Hatim lists both routes without preferring either (book 1350, pids 2617 and 2618)."
   },
   "QUR-N353": {
    "title": "'Ubadah ibn al-Samit: a necklace of fire",
