@@ -37,7 +37,7 @@
   },
   "ZIK-N209": {
    "result": "confirmed",
-   "checked": "al-Tirmidhi 1633 read with al-Albani, Zubair Ali Zai and al-Shathri (333/23454); all accept it."
+   "checked": "al-Tirmidhi 1633 read with al-Albani, Zubair Ali Zai and al-Shathri (333/23454); all accept it. al-Daraqutni's 'Ilal no. 1606 (9082/2783) read afterwards: he lists the difference and rejects only Ibn 'Uyaynah's version from Mis'ar."
   },
   "ZIK-N210": {
    "result": "confirmed",
@@ -94,8 +94,9 @@
    "checked": "al-Da'ifah (12762/3159) and al-Arna'ut on Abu Dawud (117359/3089) read; weak in both."
   },
   "ZIK-N223": {
-   "result": "confirmed",
-   "checked": "al-Tirmidhi 3474, Sahih al-Targhib (171/318), al-Arna'ut (1363/3135) and Zubair Ali Zai's note read; all accept it. His reason was added to the note."
+   "result": "corrected",
+   "checked": "al-Daraqutni's 'Ilal no. 1109 (9082/1991-1992) read in his own book, with al-Tirmidhi 3474, Sahih al-Targhib 472-477 (171/318-320) and al-Arna'ut (1363/3135, 25794/14466). Musnad Ahmad 23518 and 23568 with al-Arna'ut (25794/19548-19549, 19592), al-Silsilah al-Sahihah 114 and 2563 (9442/230-232, 3662-3663), Sahih Ibn Hibban 2023 (1729/3121-3122) and al-Mundhiri (171/414) read. Searched for remarks on Abu Ayyub's route in 9082, 1350, 13131, 26075, 13041 and 12579: none; al-Daraqutni no. 1008 (9082/1827-1830) is about al-Sha'bi's route.",
+   "change": "The source is now Musnad Ahmad 23568 (Abu Ayyub) instead of al-Tirmidhi 3474 (Abu Dharr), because al-Daraqutni rejects that chain: 'the correct version from Ibn Abi Husayn is the mursal of Ibn Ghanm from the Prophet'. Still sahih. Fidelity changed to 'differs', because staying seated and silent is only in the report through Shahr."
   },
   "ZIK-N224": {
    "result": "confirmed",

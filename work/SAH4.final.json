@@ -395,7 +395,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "Ibn Umm 'Abd is 'Abdullah b. Mas'ud. The hadith says 'as it was sent down', without 'to me'.",
-   "note": "Sa'd al-Shathri weakens another chain of this hadith, that of 'Asim from Zirr from Ibn Mas'ud (book 333 page 36933), but grades this narration of 'Umar sahih."
+   "note": "Sa'd al-Shathri weakens another chain of this hadith, that of 'Asim from Zirr from Ibn Mas'ud (book 333 page 36933), but grades this narration of 'Umar sahih. al-Daraqutni says of the version from Ibn Mas'ud that 'it is sound from 'Abdullah' (book 9082 page 168)."
   },
   "SAH-N416": {
    "title": "'Believe what Ibn Mas'ud tells you' (Hudhayfah)",
@@ -541,7 +541,7 @@
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "The words 'Insha-Allah' are not in the authenticated reports. Here Ibn Mas'ud says: 'or more than that, or less than that, or close to that, or something like it.' The tears and swollen veins are in this report; the year and the sweat are in al-Mustadrak 5374, and the trembling is in Musnad Ahmad 4015.",
-   "note": "'Insha-Allah' occurs in the version of Ibn Sa'd (book 9351 page 1038), for which no grading was found."
+   "note": "'Insha-Allah' occurs in the version of Ibn Sa'd (book 9351 page 1038), for which no grading was found. al-Daraqutni weighs the chains of this hadith and leans to that of Ibn 'Awn, the one cited here ('his addition is accepted'); he thinks that the shorter version is sound as well (book 9082 pages 5135 and 5136)."
   },
   "SAH-N420": {
    "title": "A year passes without Ibn Mas'ud quoting the Prophet, then sweat runs down his forehead ('Amr b. Maymun)",
@@ -779,7 +779,7 @@
    "verdict": "hasan",
    "fidelity": "minor",
    "fidelity_note": "The sheet was dyed with safflower ('usfur), a reddish-yellow dye, not saffron. The Prophet ﷺ noticed it on the way, when they came down from a mountain pass. In Sahih Muslim 2077 'Abdullah b. 'Amr is told about two such garments: 'Rather, burn them.'",
-   "note": "Sa'd al-Shathri calls the chain in Ibn Abi Shaybah weak because of a narrator named Muhammad (book 333 page 30155). That narrator is not in this chain, which comes through Hisham b. al-Ghaz from 'Amr b. Shu'ayb."
+   "note": "Sa'd al-Shathri calls the chain in Ibn Abi Shaybah weak because of a narrator named Muhammad (book 333 page 30155). That narrator is not in this chain, which comes through Hisham b. al-Ghaz from 'Amr b. Shu'ayb. Abu Hatim calls a version that names Ibn 'Umar 'a mistake; it is from 'Abdullah b. 'Amr' (book 1350 page 2298), who is the Companion here."
   },
   "SAH-N428": {
    "title": "The Ansari who levelled his domed building",
@@ -1227,7 +1227,7 @@
      "quote": "هذه القصة صحيحة، وسياقها- هنا- مركب من ثلاث روايات"
     },
     {
-     "who": "Muhammad b. Tahir al-Barzanji",
+     "who": "al-Barzanji",
      "grade": "Its chain is weak, but its text is sahih in separate reports",
      "norm": "supporting",
      "ref": {
@@ -1584,7 +1584,7 @@
    },
    "gradings": [
     {
-     "who": "Muhammad b. Tahir al-Barzanji",
+     "who": "al-Barzanji",
      "grade": "This chain is weak; the hadith of Umm Sulaym is sahih in Muslim",
      "norm": "weak",
      "ref": {
@@ -1792,7 +1792,7 @@
      "quote": "ضعيف، رواه ابن إسحاق بدون إسناد"
     },
     {
-     "who": "Muhammad b. Tahir al-Barzanji",
+     "who": "al-Barzanji",
      "grade": "Weak",
      "norm": "weak",
      "ref": {

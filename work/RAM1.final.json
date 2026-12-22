@@ -248,34 +248,53 @@
    "fidelity": "matches"
   },
   "RAM-N109": {
-   "title": "Ramadan is called the month of patience (Abu Hurayrah)",
+   "title": "Ramadan is called the month of patience (a Bedouin Companion)",
    "source": {
-    "coll": "nasai",
-    "num": "2408"
+    "book": 25794,
+    "pid": 19215,
+    "ar": "صَوْمُ شَهْرِ الصَّبْرِ، وَثَلَاثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ، يُذْهِبْنَ وَحَرَ الصَّدْرِ",
+    "en": "Fasting the month of patience and three days of every month takes away the rancour of the heart.",
+    "cite": "Musnad Ahmad 23070"
    },
+   "also": [
+    "Sunan al-Nasa'i 2408 (Abu Hurayrah)"
+   ],
    "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 19215
+     },
+     "quote": "(٢) إسناده صحيح، رجاله ثقات رجال الشيخين غير صحابيه"
+    },
     {
      "who": "al-Albani",
      "grade": "Sahih",
      "norm": "sahih",
      "ref": {
-      "coll": "nasai",
-      "num": "2408"
-     }
+      "book": 171,
+      "pid": 596
+     },
+     "quote": "١٠٣٣ - (٧) [صحيح] ورواه أحمد"
     },
     {
-     "who": "Zubair Ali Zai",
-     "grade": "Isnad sahih",
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
      "norm": "sahih",
      "ref": {
-      "coll": "nasai",
-      "num": "2408"
-     }
+      "book": 333,
+      "pid": 44979
+     },
+     "quote": "صحيح؛ أخرجه أحمد (٢٣٠٧٠)"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The narration names Ramadan \"the month of patience\"; the advice built on it is the author's own."
+   "fidelity_note": "The narration calls Ramadan 'the month of patience'; the advice built on it is the author's own. In Sahih al-Targhib the phrase is explained as 'it is Ramadan'.",
+   "note": "The same name for Ramadan is in al-Nasa'i 2408 from Abu Hurayrah, which al-Albani and Zubair Ali Zai call sahih. It is not the one cited, because al-Daraqutni says of that chain that Abu Dharr's version is 'nearer to what is right' (al-'Ilal no. 1141, book 9082 page 2037), and Abu Dharr's version does not have the phrase. Elsewhere he only lists the ways in which it comes from Abu Hurayrah (no. 2232, page 3945). The report cited here comes by a separate chain, and no critic was found who faults it."
   },
   "RAM-N110": {
    "title": "The Ansari and his wife who gave their food to a guest and went hungry (Abu Hurayrah)",

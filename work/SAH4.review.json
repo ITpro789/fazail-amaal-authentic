@@ -61,7 +61,7 @@
   },
   "SAH-N415": {
    "result": "confirmed",
-   "checked": "Musnad Ahmad 175 (25794:284) read. al-Daraqutni (9082:507) and al-Bukhari (13131:850) prefer one chain over another and do not reject the hadith; al-Shathri (333:36933) and Husayn Asad (12520:6123) weaken other routes."
+   "checked": "Musnad Ahmad 175 (25794:284) read. al-Daraqutni (9082:507) and al-Bukhari (13131:850) prefer one chain over another and do not reject the hadith; al-Shathri (333:36933) and Husayn Asad (12520:6123) weaken other routes. al-Daraqutni on Ibn Mas'ud's version (9082:168) read afterwards."
   },
   "SAH-N416": {
    "result": "confirmed",
@@ -77,7 +77,7 @@
   },
   "SAH-N419": {
    "result": "confirmed",
-   "checked": "Sunan Ibn Majah 23 read with its gradings; al-Daraqutni (9082:5134) only lists the differences between chains. 'Insha-Allah' is not in it, as the note says."
+   "checked": "Sunan Ibn Majah 23 read with its gradings; al-Daraqutni (9082:5134-5136) lists the differences between the chains and leans to the one cited. 'Insha-Allah' is not in it, as the note says."
   },
   "SAH-N420": {
    "result": "confirmed",
@@ -109,7 +109,7 @@
   },
   "SAH-N427": {
    "result": "confirmed",
-   "checked": "Abu Dawud's page (117359:3409) and Musnad Ahmad (25794:5329) read. al-Shathri's weakening is of another chain."
+   "checked": "Abu Dawud's page (117359:3409) and Musnad Ahmad (25794:5329) read. al-Shathri's weakening is of another chain. Abu Hatim's remark (1350:2298) read afterwards: it corrects the Companion's name in another version."
   },
   "SAH-N428": {
    "result": "confirmed",

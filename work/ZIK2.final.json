@@ -241,7 +241,8 @@
     }
    ],
    "verdict": "sahih",
-   "fidelity": "matches"
+   "fidelity": "matches",
+   "note": "al-Daraqutni lists that some narrators of this chain give it as Abu Hurayrah's own words and others raise it to the Prophet ﷺ. He does not decide between them; only one raised version, Ibn 'Uyaynah's from Mis'ar, is 'not established' in his view, and that is not the one cited (al-'Ilal no. 1606, book 9082 page 2783)."
   },
   "ZIK-N210": {
    "title": "Tears that reach the ground: no punishment on the Day of Resurrection (Anas)",
@@ -690,56 +691,54 @@
    "note": "A related report from Anas says that sitting with such people at these two times is dearer to the Prophet ﷺ than freeing four slaves (Abu Dawud 3667). al-Albani accepts that one and Zubair Ali Zai does not."
   },
   "ZIK-N223": {
-   "title": "Ten times after Fajr before speaking: la ilaha illallahu wahdah (Abu Dharr)",
+   "title": "Ten times in the morning: la ilaha illallahu wahdah (Abu Ayyub)",
    "source": {
-    "coll": "tirmidhi",
-    "num": "3474"
+    "book": 25794,
+    "pid": 19592,
+    "ar": "مَنْ قَالَ حِينَ يُصْبِحُ: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، عَشْرَ مَرَّاتٍ، كَتَبَ اللهُ لَهُ بِكُلِّ وَاحِدَةٍ قَالَهَا عَشْرَ حَسَنَاتٍ، وَحَطَّ اللهُ عَنْهُ بِهَا عَشْرَ سَيِّئَاتٍ، وَرَفَعَهُ اللهُ بِهَا عَشْرَ دَرَجَاتٍ، وَكُنَّ لَهُ كَعَشْرِ رِقَابٍ، وَكُنَّ لَهُ مَسْلَحَةً مِنْ أَوَّلِ النَّهَارِ إِلَى آخِرِهِ، وَلَمْ يَعْمَلْ يَوْمَئِذٍ عَمَلًا يَقْهَرُهُنَّ، فَإِنْ قَالَ حِينَ يُمْسِي، فَمِثْلُ ذَلِكَ",
+    "en": "Whoever says when he reaches the morning, 'There is no god but Allah alone, with no partner. His is the dominion and His is the praise; He gives life and causes death, and He has power over all things', ten times, for each one that he says Allah writes ten good deeds for him, removes ten bad deeds from him by it and raises him ten degrees by it. They are for him like freeing ten slaves, and they are an armed guard for him from the beginning of the day to its end, and he does no deed that day that outdoes them. If he says it when he reaches the evening, it is the same.",
+    "cite": "Musnad Ahmad 23568"
    },
+   "also": [
+    "Musnad Ahmad 23518",
+    "Sahih Ibn Hibban 2023"
+   ],
    "gradings": [
     {
-     "who": "al-Tirmidhi",
-     "grade": "Hasan gharib sahih",
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih hadith; this chain is hasan",
      "norm": "sahih",
      "ref": {
-      "coll": "tirmidhi",
-      "num": "3474"
+      "book": 25794,
+      "pid": 19592
      },
-     "quote": "هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ صَحِيحٌ"
+     "quote": "حديث صحيح، وهذا إسناد حسن من أجل إسماعيل بن عياش"
     },
     {
      "who": "al-Albani",
-     "grade": "Hasan li-ghayrihi",
+     "grade": "Its chain is sahih (al-Silsilah al-Sahihah 114 and 2563)",
+     "norm": "sahih",
+     "ref": {
+      "book": 9442,
+      "pid": 232
+     },
+     "quote": "قلت: وهذا سند صحيح، رجاله كلهم ثقات"
+    },
+    {
+     "who": "al-Mundhiri",
+     "grade": "The chains of Ahmad and al-Tabarani are good",
      "norm": "hasan",
      "ref": {
       "book": 171,
-      "pid": 318
+      "pid": 414
      },
-     "quote": "٤٧٢ - (١) [حسن لغيره] عن أبي ذر"
-    },
-    {
-     "who": "Zubair Ali Zai",
-     "grade": "Hasan",
-     "norm": "hasan",
-     "ref": {
-      "coll": "tirmidhi",
-      "num": "3474"
-     }
-    },
-    {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Hasan li-ghayrihi, with a weak chain",
-     "norm": "hasan",
-     "ref": {
-      "book": 1363,
-      "pid": 3135
-     },
-     "quote": "حديث حسن لغيره، وهذا إسناد ضعيف لضعف شهر بن حوشب"
+     "quote": "ورواه الطبراني بنحو أحمد، وإسنادهما جيد"
     }
    ],
    "verdict": "sahih",
-   "fidelity": "minor",
-   "fidelity_note": "The source says 'ten degrees are raised for him'; 'in Jannah' is added. It also says that no sin can reach him that day except associating partners with Allah. 'This world and the Hereafter belong to Him' is the book's wording for 'His is the dominion', and 'He controls the faith [taqdeer] of everything' for 'He has power over all things'.",
-   "note": "The English dataset still shows al-Albani's older grade, Da'if, for al-Tirmidhi 3474. In Sahih al-Targhib he grades this hadith hasan li-ghayrihi, and his book is followed here. al-Daraqutni held that the correct form of this chain is the one from Ibn Ghanm with no Companion; al-Arna'ut reports this and still grades the hadith hasan li-ghayrihi (book 25794 page 14466). Zubair Ali Zai calls it hasan and says that most scholars accepted Shahr ibn Hawshab (https://en.tohed.com/hadith/tirmidhi/3474/)."
+   "fidelity": "differs",
+   "fidelity_note": "This hadith says 'when he reaches the morning'. In Musnad Ahmad 23518, also from Abu Ayyub, it is 'when he has prayed Subh', and the words are 'a guard from Shaytan until evening'. Staying seated and not speaking first are in neither; for these ten times they come only in the report of Shahr b. Hawshab (al-Tirmidhi 3474). 'Other evils' is not in the source, which speaks of a guard for the whole day. The source promises ten good deeds for each time the words are said. 'In Jannah' is added. 'This world and the Hereafter belong to Him' is the book's wording for 'His is the dominion', and 'He controls the faith [taqdeer] of everything' for 'He has power over all things'.",
+   "note": "The book follows the wording of al-Tirmidhi 3474 (Abu Dharr, through Shahr b. Hawshab), which al-Tirmidhi calls hasan sahih and which al-Albani (Sahih al-Targhib 472), al-Arna'ut and Zubair Ali Zai call hasan. It is not cited, because al-Daraqutni says that the correct form of that chain is mursal, from Ibn Ghanm with no Companion, and puts the confusion down to Shahr (al-'Ilal no. 1109, book 9082 pages 1991 and 1992). The same promise comes from Abu Ayyub by chains without Shahr, and no critic was found who faults this one. al-Arna'ut calls the chain of Musnad Ahmad 23518 weak and its hadith sahih; he quotes Ibn Hajar, who calls that chain hasan (book 25794 page 19549). al-Albani wrote in al-Silsilah al-Sahihah 114 that the condition of staying seated is not established, because only Shahr has it (book 9442 page 232); in Sahih al-Targhib he later graded the report that contains it hasan li-ghayrihi."
   },
   "ZIK-N224": {
    "title": "Its root is in the earth and its branch in heaven: a phrase after every prayer (Qatadah)",

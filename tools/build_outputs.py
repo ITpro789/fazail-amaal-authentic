@@ -200,12 +200,14 @@ def main():
                         item['text'] = CUT + ' ' + item['text']; cuts += 1
                 gap = False
                 # the PDF prints some lists one line per paragraph: glue a line onto the unfinished one before it
-                if (prev and not out and b['type'] == 'body' and prev['t'] == item['t'] == 'commentary' and prev.get('open')
+                # (a line that starts in lower case goes on with the sentence before it, even where the PDF sets one of the two as a quotation)
+                same = prev and prev['t'] == item['t'] and (item['t'] == 'commentary' or item['t'] == 'narration' and prev['n'] == item['n'] or item['t'] == 'verse' and prev['v'] == item['v'])
+                if (same and not out and (prev.get('open') and b['type'] == 'body' or not re.search(ENDS, prev['text']) and re.match('[a-z]', item['text']))
                         and not re.match(r'(\d+[.)]|•|\([a-z0-9]+\))\s', item['text'])):
                     prev['text'] += ' ' + item['text']; prev['b'] = list(dict.fromkeys(prev['b'] + item['b'])); add_note(prev, item.get('note'))
-                    prev['open'] = not re.search(r'[.!?:”"’\')\]]$', item['text'])
+                    prev['open'] = not re.search(ENDS, item['text'])
                     continue
-                item['open'] = b['type'] == 'body' and not re.search(r'[.!?:”"’\')\]]$', txt)
+                item['open'] = b['type'] == 'body' and not re.search(ENDS, txt)
                 # neighbouring pieces of one paragraph with the same treatment stay one paragraph
                 if out and out[-1]['t'] == item['t'] and (item['t'] == 'commentary' or item['t'] == 'narration' and out[-1]['n'] == item['n']):
                     o = out[-1]; o['text'] += ' ' + item['text']; o['b'] = list(dict.fromkeys(o['b'] + item['b'])); o['open'] = item['open']; add_note(o, item.get('note'))
@@ -304,6 +306,7 @@ def md_narration(n, h='####'):
     return L
 
 
+ENDS = r'[.!?:”"’\')\]]$'   # how a finished sentence ends
 PART = 200_000       # bytes; larger files are cut into parts, so that a reviewer can load one whole
 
 

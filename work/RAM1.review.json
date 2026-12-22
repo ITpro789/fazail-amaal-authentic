@@ -36,8 +36,9 @@
    "checked": "Bukhari 1902 read in Arabic and English and compared with the book's sentence."
   },
   "RAM-N109": {
-   "result": "confirmed",
-   "checked": "Nasa'i 2408 read with the grades of al-Albani (sahih) and Zubair Ali Zai (isnad sahih); all its scan leads read and found to be about other texts."
+   "result": "corrected",
+   "checked": "al-Daraqutni's 'Ilal nos. 1141 and 2232 (9082/2037, 3945), al-Nasa'i 2408, Musnad Ahmad 23070 and 23077 with al-Arna'ut (25794/19215, 19219), Sahih al-Targhib 1032-1034 (171/596) and al-Shathri (333/44979) read. Searched for remarks on the cited report in 9082, 1350, 13131, 26075, 13041 and 12579: none.",
+   "change": "The source is now Musnad Ahmad 23070 (a Bedouin Companion) instead of al-Nasa'i 2408 (Abu Hurayrah), because al-Daraqutni prefers Abu Dharr's version of that chain, which does not call Ramadan the month of patience. Still sahih."
   },
   "RAM-N110": {
    "result": "confirmed",
