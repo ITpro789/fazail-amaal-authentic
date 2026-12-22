@@ -32,11 +32,9 @@ A narration in al-Bukhari or Muslim is shown as Sahih. Any other accepted narrat
 
 * **One dissent is enough.** If a single recognised scholar rejects the text and nothing sound can be cited for the same meaning, it is disputed, however many others accept it. Shaykh al-Shathri's footnotes in Ibn Abi Shaybah count like anyone else's, even where they rest on a general view of a chain (for example 'Asim from Zirr). Disputed narrations are listed separately in `markdown/92-disputed.md` so that they can be restored.
 * **Mursal reports** (the chain stops at a Tabi'i) are not accepted because the chain is sound "up to" him. A recognised scholar must have accepted the text itself.
-* A wrong name or detail inside an otherwise authentic sentence stays, with a correction in `fidelity_note`. If it is a separate sentence, it goes.
-
-* **A sentence that joins a sound core to an unsupported addition goes as a whole.** The book's sentences are never rewritten or cut in the middle. Say in `note` what the sound part is, so that it can be found again.
-* **A weak grade given to one chain is not a rejection of the text** if the same scholar accepts the text through another chain, or if the grade is plainly about a different route. Cite the route that is accepted.
-* **Remarks about one route.** "In its chain is X, who is weak" (common in al-Haythami) and "its isnad is weak" speak of that route. They make a narration weak when nobody accepts the text, but they do not turn it into a dispute when a recognised scholar accepts the text with its other routes. A scholar whose editions differ is taken at his verdict on the text as a whole.
+* **Small wrong details stay with a correction; added events go.** A wrong name, place, number or turn of phrase that does not change what happened or what is taught stays, with the correction in `fidelity_note`. If the unsupported part adds an event, a saying, a reward, a ruling or a claim about the unseen, the sentence goes. A wrong detail that is a sentence of its own also goes.
+* **A sentence that joins a sound core to an unsupported addition of that second kind goes as a whole.** The book's sentences are never rewritten or cut in the middle. Say in `note` what the sound part is, so that it can be found again.
+* **When a remark about a chain is a dissent.** A grader who says of this hadith only "its isnad is weak", and who does not accept the text anywhere else, has graded it weak: that is a dissent. It is **not** a dissent when (a) the same scholar accepts the text elsewhere ("sahih li-ghayrihi", "sound hadith, weak isnad"), or (b) his remark is about a different route from the one cited, such as another Companion's report or another collection's chain, and he does not reject the text itself. This applies to al-Haythami's "in it is X, who is weak" as well. A scholar whose editions differ is taken at his verdict on the text as a whole.
 * **A Companion's words given as the Prophet's.** If a saying is authentic only as the words of a Companion and the book attributes it to the Prophet ﷺ, it is rejected. If the book itself attributes it to the Companion, it is judged as his words.
 * A scholar who only says "I did not find it" is recorded as `supporting`; the verdict is then `not_found` unless someone graded the text.
 * A sentence that only explains or draws a ruling from a removed narration goes with it, even if the ruling may be right on other grounds. A ruling that stands on its own stays.
@@ -45,10 +43,15 @@ A narration in al-Bukhari or Muslim is shown as Sahih. Any other accepted narrat
 
 * Classical: al-Tirmidhi, Ibn Khuzaymah, Ibn Hibban, al-Hakim **when al-Dhahabi agrees**, al-Bayhaqi, al-Mundhiri, al-Nawawi, al-Dhahabi, Ibn Kathir, al-'Iraqi, al-Haythami (only when he states a grade for the chain), al-Busiri, Ibn Hajar, al-Sakhawi, Ibn al-Jawzi, al-Suyuti.
 * Modern: Ahmad Shakir, al-Albani, Shu'ayb al-Arna'ut, 'Abd al-Qadir al-Arna'ut, Husayn Salim Asad, Zubair Ali Zai, Wasiullah Abbas, Muqbil al-Wadi'i, al-A'zami, Sa'd al-Shathri, Salim al-Hilali.
+* For reports of the Sirah and the Companions, also the authors of the verified Sirah works: Ibrahim al-'Ali (Sahih al-Sirah al-Nabawiyyah) and Muhammad ibn Tahir al-Barzanji (Sahih wa Da'if Tarikh al-Tabari), where they state a grade.
 
 * Other classical hadith masters who state a grade: Ibn 'Abd al-Hadi and Ibn al-Qayyim count both ways. For any other classical hadith master (for example Mughaltay, Abu Musa al-Madini, al-Daraqutni, Abu Hatim), an explicit rejection counts as a rejection, and an acceptance on its own is only `supporting`.
 
-A scholar's later verdict replaces his earlier one. List only the later one and mention the earlier one in `note`. When the English dataset and his own later book disagree, the book wins.
+An objection that is known only because another scholar reports it in order to answer it does not count as a dissent. (Example: Ibn Hajar mentions that Ibn Hazm weakened a narration and replies in the same line that the narrator is truthful.) Record it as `supporting` and say so in `note`.
+
+The gradings in al-Risalah's edition of al-Mustadrak (book 1424) are the work of Shu'ayb al-Arna'ut's students, as he says himself in its foreword. They must not be given under his name. Write "The al-Risalah editors of al-Mustadrak", as `supporting`.
+
+A scholar's later verdict replaces his earlier one. (Zubair Ali Zai's grades in the English Darussalam editions are replaced by his own published notes where the two conflict.) List only the later one and mention the earlier one in `note`. When the English dataset and his own later book disagree, the book wins.
 
 Not enough on its own (`"norm":"supporting"`): al-Hakim alone; "its narrators are trustworthy" (رجاله ثقات / رجاله رجال الصحيح); inclusion in Riyad al-Salihin, Mishkat or Hayat al-Sahabah; silence.
 
@@ -83,3 +86,15 @@ The book is a simplified translation. For each kept narration compare it with th
 2. The **reviewer**, a separate agent, looks up each narration again, tries to prove the decision wrong, and records corrections.
 3. `tools/validate.py` then checks by machine that every quoted grading really is on the cited page, that every sentence of the book has a decision, and that the inclusion rule was applied exactly.
 4. If the two agents cannot settle a point with evidence, the narration is removed.
+
+## Where the lookups were made
+
+Gradings were read in an offline library so that every quotation could be checked by script. It was built from public data:
+
+* Hadith collections with English translations and graders: `fawazahmed0/hadith-api` (GitHub), `meeAtif/hadith_datasets` (Hugging Face, for sunnah.com links), `alcoder01/Hadith_Books` (Hugging Face), and HadeethEnc.com.
+* 87 works of the scholars from al-Maktabah al-Shamilah through `mundiah/shamela-db` (Hugging Face). Page ids are the same as on the website, so each citation links to `https://shamela.ws/book/<book>/<page>`. Their titles are in `data/library.json`.
+* The Qur'an: Tanzil Uthmani text.
+
+A few works that are not in the library were read online. `tools/check_web.py` fetches those pages and confirms the quotations.
+
+The hadith-api data credits Muhammad Muhyi al-Din Abd al-Hamid, Muhammad Fuad Abd al-Baqi, Abu Ghuddah and Ahmad Shakir with gradings that match al-Albani's 98 to 99 times in 100, and the ones it credits to Bashar Awwad mostly repeat al-Tirmidhi's own. All five were removed from the library before any checking began.

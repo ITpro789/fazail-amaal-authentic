@@ -73,6 +73,8 @@ def check(path):
                 err.append(f'{k}: {w} is an editor, not a grader')
             if g['norm'] not in GOOD | BAD | {'supporting'}:
                 err.append(f"{k}: bad norm {g['norm']}")
+            if r.get('book') == 1424 and "arna" in w.lower():
+                err.append(f"{k}: book 1424 was graded by al-Arna'ut's students, not by him; use 'The al-Risalah editors of al-Mustadrak' with norm supporting")
             if w.lower() in ('al-hakim', 'hakim') and g['norm'] in GOOD:
                 err.append(f'{k}: al-Hakim alone is only supporting (add al-Dhahabi as the grader if he agreed)')
             if 'book' in r:
@@ -88,7 +90,9 @@ def check(path):
                     if squash(g['quote']) not in squash(h[0]):
                         err.append(f'{k}: quote for {w} not in {r}')
                 else:
-                    m = [y for x, y in json.loads(h[2]) if x.split(' (')[0].lower() == w.split(' (')[0].lower()]
+                    G = json.loads(h[2]); base = w.split(' (')[0].lower()
+                    # a plain entry ("Zubair Ali Zai") replaces the one from an edition ("... (Darussalam ed.)")
+                    m = [y for x, y in G if x.lower() == base] or [y for x, y in G if x.split(' (')[0].lower() == base]
                     if not m:
                         err.append(f'{k}: {r} has no grading by {w} in the library')
                     else:

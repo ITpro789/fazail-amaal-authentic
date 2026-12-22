@@ -45,7 +45,7 @@ If a long story needs more than one report, make one narration per report and li
 
 **gradings**: `norm` is one of `sahih`, `hasan`, `weak`, `very_weak`, `fabricated`, `no_basis`, `supporting`. `ref` is `{"book","pid"}` with a `quote` copied exactly from that page (10 to 200 characters, containing the grade), or `{"coll","num"}` when `ref.py` printed that scholar's name in the GRADES line (no quote needed), or `{"url"}` with a `quote`. For Bukhari and Muslim no grading is needed. List dissenting gradings honestly: the script uses them to detect a dispute. Two scholars are plenty when all agree. For "Isnaad Daif" from Zubair Ali Zai where the same meaning is sound by another route, cite the other route as the source and explain in `note`.
 
-In the GRADES line, "Zubair Ali Zai" and "Zubair Ali Zai (Darussalam ed.)" are the same person. If they conflict, treat him as not accepting it. Ignore "sunnah.com label". Al-Tirmidhi's own verdict is at the end of his Arabic text; `{"who":"al-Tirmidhi","grade":"Hasan sahih","norm":"sahih","ref":{"coll":"tirmidhi","num":"..."},"quote":"هذا حديث حسن صحيح"}`.
+In the GRADES line, "Zubair Ali Zai" and "Zubair Ali Zai (Darussalam ed.)" are the same person. The plain entry matches the reasoning he published himself and replaces the Darussalam one, so if they conflict follow the plain entry (weak there = a dissent; sound there = an acceptance). His own words are at `https://en.tohed.com/hadith/<ibn-majah|abu-dawud|tirmidhi|nasai>/<number>/`; read them whenever a decision rests on him alone, because he sometimes adds that the hadith is sound by another route. Ignore "sunnah.com label". Al-Tirmidhi's own verdict is at the end of his Arabic text; `{"who":"al-Tirmidhi","grade":"Hasan sahih","norm":"sahih","ref":{"coll":"tirmidhi","num":"..."},"quote":"هذا حديث حسن صحيح"}`.
 
 **verdict**: `sahih`, `hasan`, `weak`, `very_weak`, `fabricated`, `disputed`, `not_found`. Record rejected narrations too, with the evidence for rejecting them, because reviewers will want to see why. For `not_found`, `source` may be null; list what you searched in `note`.
 
@@ -63,7 +63,12 @@ Write the JSON with a small Python script if that is easier. Then run `python3 t
 
 ## Notes from the first finished batches
 
-* The dataset numbers Muslim differently from sunnah.com. In `source` and `ref` use the dataset number (the build converts it). In `also`, `note`, `fidelity_note` and `cite`, which are printed as you write them, use the number in the sunnah.com URL.
+* The dataset numbers Muslim differently from sunnah.com. `ref.py sn muslim 2750` looks a hadith up by its sunnah.com number; `ref.py h muslim 2750` uses the dataset's own. In `source` and `ref` use the dataset number (the build converts it). In `also`, `note`, `fidelity_note` and `cite`, which are printed as you write them, use the number in the sunnah.com URL.
 * The dataset's al-Albani grades sometimes conflict with his books (for example Tirmidhi 4). Where a grade matters, check it in his books: 10, 179, 21659, 9442, 12762, 22592.
 * Before accepting anything from outside al-Bukhari and Muslim, search al-Shathri's Ibn Abi Shaybah (book 333) as well: his footnotes often disagree, and they are easy to miss.
 * `ref.py` output above about 30 KB is cut off, so keep each call small.
+* "Jayyid" (good) for a chain or hadith is `norm: "hasan"`.
+* al-Bukhari also contains hanging reports, without a connected chain ("al-Layth said...", "it is mentioned from..."). They are not "in his Sahih" in the usual sense. Look for the connected version, in his book or elsewhere, and cite that.
+* `gradings` holds verdicts on this text only. A remark about a different route goes in `note`, because the script treats every weak entry in `gradings` as a dissent.
+* A recognised scholar's bare "it is mursal" or "its chain is broken" counts as weak.
+* When al-Albani's works disagree, his full studies (al-Sahihah, al-Da'ifah, Irwa', Sahih and Da'if al-Targhib) outweigh the short marks in Mishkat and the one-word grades in the dataset.

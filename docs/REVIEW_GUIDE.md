@@ -18,6 +18,8 @@ Work from `work/<BATCH>.txt` (the book) and `work/<BATCH>.json` (the first agent
 
 **Every verse**: right reference, and does the book's translation convey the verse?
 
+**Leads from the scan**: once your final file validates, run `python3 tools/dissent_scan.py <BATCH>`. It prints pages in the library where the text of an accepted narration stands near wording of weakness. Most leads are noise (other hadiths, other routes); read them all, and deal with every real objection.
+
 ## Output
 
 1. `work/<BATCH>.final.json`: a complete corrected copy in the same format. Start by copying the first agent's file, then edit it with a script. It must pass `python3 tools/validate.py work/<BATCH>.final.json` with zero errors.

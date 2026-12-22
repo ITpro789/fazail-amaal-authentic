@@ -6,12 +6,13 @@
   ref.py bk  "كلمات عربية"          [-n 8] [-b 9442,12762]       search inside the scholars' books
   ref.py pg  BOOK PID [N]          print a book page (and N following pages)
   ref.py h   COLL NUM              one hadith in full with its gradings
+  ref.py sn  COLL NUM              the same by its sunnah.com number (Muslim is numbered differently in the dataset)
   ref.py q   "english words" | S:A[-B]                         Qur'an
   ref.py books                     list the scholars' books
 Several queries can be run at once by separating them with a lone  +  argument.
 """
 import json, os, re, sqlite3, sys
-DB = os.environ.get('REF_DB', '/tmp/claude-0/s/744879736991/scratchpad/ref.db')
+DB = os.environ.get('REF_DB', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'ref.db'))      # not in the repository: about 1.3 GB
 DIA = re.compile('[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640\u200e\u200f\ufeff]')
 
 
@@ -95,6 +96,9 @@ def run(db, a):
             print(f'## book {b} pid {r[0]} vol {r[1]} p.{r[2]}  https://shamela.ws/book/{b}/{r[0]}\n{r[3]}')
     elif cmd == 'h':
         for r in db.execute('select * from hadith where coll=? and num=?', pos[:2]):
+            show_h(r, True)
+    elif cmd == 'sn':
+        for r in db.execute('select * from hadith where coll=? and (url=? or url glob ?)', (pos[0], f'https://sunnah.com/{pos[0]}:{pos[1]}', f'https://sunnah.com/{pos[0]}:{pos[1]}[a-z]')):
             show_h(r, True)
     elif cmd == 'q':
         m = re.fullmatch(r'(\d+):(\d+)(?:-(\d+))?', pos[0])
