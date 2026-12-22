@@ -527,7 +527,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The book gives only the first part of the hadith. 'When I am no more with you' stands for 'after me'.",
-   "note": "The best known version is Hudhayfah's (Jami` at-Tirmidhi 3662). al-Shathri calls the chains of it that Ibn Abi Shaybah has weak: in one a freed slave of Rib'i is unnamed, in the other Salim al-Muradi is weak (book 333 page ids 39184, 45436 and 45437). Ibn Hazm rejects it for the same two reasons (al-Ihkam 6/80-81). Neither mentions the report of Anas cited here, which comes through Hammad b. Dalil and has neither narrator; al-Albani calls its chain good. The meaning is also sound in Sahih Muslim 681. So this is not a dissent under the rules, but it is the closest case in this batch. al-Bazzar is quoted (book 5922 page id 5960) as preferring the hadith of al-'Irbad to Hudhayfah's because the chain of Hudhayfah's is disputed; Ibn 'Abd al-Barr agrees and still calls Hudhayfah's hasan (page id 5961). Ibn al-Mulaqqin and Ibn Hajar (book 21601 page id 1885) answer both: there are other chains, and the freed slave has a name and was trusted. Abu Hatim only prefers the chain that names him (book 1350 page id 3797). A version from Ibn Mas'ud is very weak (al-Dhahabi, book 2266 page id 4733), and so is a longer one from Abu al-Darda' (al-Albani: weak, book 21659 page id 2985). The vowel signs of this edition are faulty here and are left out."
+   "note": "The best known version is Hudhayfah's (Jami` at-Tirmidhi 3662). al-Shathri calls the chains of it that Ibn Abi Shaybah has weak: in one a freed slave of Rib'i is unnamed, in the other Salim al-Muradi is weak (book 333 page ids 39184, 45436 and 45437). Ibn Hazm rejects it for the same two reasons (al-Ihkam 6/80-81). Neither mentions the report of Anas cited here, which comes through Hammad b. Dalil and has neither narrator; al-Albani calls its chain good. The meaning is also sound in Sahih Muslim 681. So this is not a dissent under the rules, but it is the closest case in this batch. al-Bazzar is quoted (book 5922 page id 5960) as preferring the hadith of al-'Irbad to Hudhayfah's because the chain of Hudhayfah's is disputed; Ibn 'Abd al-Barr agrees and still calls Hudhayfah's hasan (page id 5961). Ibn al-Mulaqqin and Ibn Hajar (book 21601 page id 1885) answer both: there are other chains, and the freed slave has a name and was trusted. Abu Hatim only prefers the chain that includes him (book 1350 page id 3797). A version from Ibn Mas'ud is very weak (al-Dhahabi, book 2266 page id 4733), and so is a longer one from Abu al-Darda' (al-Albani: weak, book 21659 page id 2985). The vowel signs of this edition are faulty here and are left out."
   },
   "SAH-N716": {
    "title": "'My Companions are like stars'",
@@ -558,6 +558,16 @@
       "pid": 5965
      },
      "quote": "وَهَذَا الْكَلَام لم يَصح عَن النَّبِي"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not sound (the version from 'Umar: 'your Companions are to Me like the stars in the sky')",
+     "norm": "weak",
+     "ref": {
+      "book": 7351,
+      "pid": 283
+     },
+     "quote": "وَهَذَا لا يَصِحُّ نُعَيْمٌ مَجْرَوحٌ"
     }
    ],
    "verdict": "fabricated",
@@ -943,7 +953,7 @@
    },
    "gradings": [],
    "verdict": "not_found",
-   "note": "Ayyub was a Tabi'i. Ibn Kathir quotes these words from Hammad b. Salamah, from Ayyub, without a grade. The book takes them from al-Qadi 'Iyad's al-Shifa (2/54), which has the ending as well (whoever belittles one of them is an innovator, and his deeds may not rise until he loves them all), but gives no chain. No recognised scholar was found who authenticated the saying, and it speaks of guidance, light and hypocrisy as matters of the unseen."
+   "note": "Ayyub was a Tabi'i. Ibn Kathir quotes these words from Hammad b. Salamah, from Ayyub, without a grade. The book takes them from al-Qadi 'Iyad's al-Shifa (2/54), which has the ending as well (whoever belittles one of them is an innovator, and his deeds may not rise until he loves them all), but gives no chain. Nearly the same words are also told as a hadith of the Prophet ﷺ from Anas, and Ibn al-Jawzi says that it is not sound (book 7351 page id 254). No recognised scholar was found who authenticated the saying of Ayyub, and it speaks of guidance, light and hypocrisy as matters of the unseen."
   }
  },
  "blocks": {
@@ -1057,7 +1067,7 @@
    {
     "s": "3",
     "drop": "unsourced",
-    "why": "Says that the Prophet ﷺ recited the verses to several people to remove their fears. The established report has one man, and says only that Jibril came down with the verse. The reports in which he recites it are weak (SAH-N703 to SAH-N705)."
+    "why": "Says that the Prophet ﷺ recited the verses to several people to remove their fears. The established report has one man, and says only that Jibril came down with the verse. The reports in which he recites it to someone are weak, or no grading of them was found (SAH-N703 to SAH-N705)."
    }
   ],
   "SAH-0738": [

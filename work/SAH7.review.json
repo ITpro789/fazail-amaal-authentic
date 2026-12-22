@@ -1,0 +1,155 @@
+{
+ "batch": "SAH7",
+ "narrations": {
+  "SAH-N701": {
+   "result": "confirmed",
+   "checked": "Searched the story of Harithah's houses in all books: only Ibn Sa'd (9351/3400-3401, 3544) and al-Isabah (9767/4177), both from al-Waqidi, with no grading. Nothing in the verified Sirah works (13606, 145435, 592, 23659, 123671) or in al-Shathri's edition (333)."
+  },
+  "SAH-N702": {
+   "result": "corrected",
+   "checked": "Text read on al-Mu'jam al-Saghir (13068/55) and compared sentence by sentence; al-Albani (9442/4573), al-Haythami (61/1986) and Ibn Kathir with al-Diya's remark (8473/1136) read; al-'Ilal of al-Daraqutni (9082) and the critics' books searched, no rejection. Abu Nu'aym only says that one man alone tells it. al-Shathri's 'mursal' (333/38997) is about the chain of Abu al-Duha.",
+   "change": "Accepted unchanged. Fidelity note rewritten, because the book's sentence that the Prophet ﷺ 'did not know what to say' is now removed."
+  },
+  "SAH-N703": {
+   "result": "confirmed",
+   "checked": "al-Mu'jam al-Kabir (1733/14635), al-Haythami's remark, al-Albani's use of it as a support only (9442/4573) and al-Diya' (10480/6292, which adds no verdict) read. No one was found who accepts it."
+  },
+  "SAH-N704": {
+   "result": "confirmed",
+   "checked": "Tafsir Ibn Kathir 8473/1136 read: a mursal report from Sa'id b. Jubayr without a grading. Searched the wording in the other books, no grading found."
+  },
+  "SAH-N705": {
+   "result": "confirmed",
+   "checked": "Ibn Abi Shaybah with al-Shathri's note (333/38997) read: mursal. No scholar found who accepts the text."
+  },
+  "SAH-N706": {
+   "result": "confirmed",
+   "checked": "Tafsir Ibn Kathir 8473/1136 read: from al-Rabi' b. Anas. Ibn Kathir's words 'among the best of them in chain' compare the reports with each other and are not a grading. Searched the reply about those in higher positions coming down in 13606, 592, 171, 179, 21659, 12762 and 9442: nothing."
+  },
+  "SAH-N707": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 2832 (dataset 7145) read in Arabic and English and compared with the book. 'Families, wealth, possessions' only repeats the hadith's 'his family and his wealth'."
+  },
+  "SAH-N708": {
+   "result": "confirmed",
+   "checked": "Hilyah (10495/1741) and Siyar (10906/3692) read: told by his daughter, no grading; the editor of the Siyar only gives the place. Not in the verified Sirah works."
+  },
+  "SAH-N709": {
+   "result": "corrected",
+   "checked": "al-Isabah 9767/3731 read: 'its chain is sahih' is said of these very words from Anas. Compared the other versions of the chain: Ahmad (25794/9803), Abu Ya'la (12520/2877), Ibn Hibban (1729/8128), al-Bazzar (12981/6696), al-Hakim (2266/5422) and al-Diya' (10480/3787-3788): none has Abu Bakr's words. Searched for a critic who rejects them, also on dorar.net: none.",
+   "change": "Accepted unchanged. Fidelity changed from minor to differs, because the book's present tense makes it sound as if Abu Talib were alive and Abu Bakr's father not yet a Muslim. al-Hakim's remark is now marked as being about a shorter version."
+  },
+  "SAH-N710": {
+   "result": "confirmed",
+   "checked": "al-Matalib al-'Aliyah 22804/5820 (text and 'this is a sahih hadith'), al-Albani 9442/5839, Ibrahim al-'Ali 13606/404-405 and al-Barzanji 145435/675-676 read; the sentence is in the version that they grade. No objection found."
+  },
+  "SAH-N711": {
+   "result": "confirmed",
+   "checked": "Only in Ibn al-Mubarak's al-Zuhd (13028/1061), without a grading. Searched the poem and the story in the other books, including 13606, 145435, 592, 23659, 123671 and 333: nothing."
+  },
+  "SAH-N712": {
+   "result": "confirmed",
+   "checked": "Bilal's words are only in Siyar 10906/1785, without a chain. Searched 'tomorrow we meet the loved ones' in 13606, 145435, 592, 23659, 123671, 333, 9767, 9351 and 8376: it is sound only as the chant of the Ash'aris when they came to Madinah, not from Bilal at his death."
+  },
+  "SAH-N713": {
+   "result": "corrected",
+   "checked": "al-Barzanji 145435/2546 read: weak and mursal. al-Albani 23659/267, Ibrahim al-'Ali 13606/237 (only al-Bukhari's version, without this conversation), al-Isabah 9767/1191, al-Bidayah 8376/1316 and 'Urwa's report in al-Haythami 61/1851-1852 read. No one accepts this conversation of Zayd and Abu Sufyan.",
+   "change": "Verdict unchanged. Note extended with 'Urwa's similar report about Khubayb and what al-Haythami says of it."
+  },
+  "SAH-N714": {
+   "result": "overturned",
+   "checked": "al-Albani 9442/75-80, 21659/546 and 12762/10365, al-'Iraqi 21550/85 and 21550/3871, al-Haythami 61/2181 and Ibn Rajab read. Searched for a rejection outside the library and found al-Sakhawi, Fath al-Mughith 3/268, read on shamela.ws (5963/920): the hadith of Ibn Mas'ud and that of Ibn 'Umar, 'neither is sound'. Checked al-Khatib's book, which he is speaking of (21491/51-52): it has the hadith by several chains, among them the one of al-A'mash cited here.",
+   "change": "From accepted to disputed. al-Sakhawi is on the list of recognised graders and rejects these very words from this Companion and by this route. al-'Iraqi's hasan is now supporting only, because he calls the same chain weak later in the same book. The sentence in SAH-0772 goes."
+  },
+  "SAH-N715": {
+   "result": "corrected",
+   "checked": "Ibn 'Adi 12579/1033-1034 and al-Albani 9442/1921-1923 read for Anas; al-Tirmidhi 3662-3663, Ibn Majah 97, al-Arna'ut 1363/3293, al-Dhahabi 2266/4728, al-'Uqayli 13041/3526, Abu Hatim 1350/3797, al-Bazzar 12981/3300-3302, al-Shathri 333/39184, 45436 and 45437, Ibn al-Mulaqqin 5922/5958-5961 and Ibn Hajar 21601/1885 read for Hudhayfah; Ibn Hazm's own words read on shamela.ws (10432/957-958). Both objectors speak only of Hudhayfah's chains. Sahih Muslim 681 read: 'if they obey Abu Bakr and 'Umar they will be rightly guided'.",
+   "change": "Accepted. Ibn Hazm's own words and al-Shathri's are now shown as supporting notes, Sahih Muslim 681 is added as sound evidence for the meaning, and the note is rewritten: al-Bazzar's words are a comparison, not a plain rejection."
+  },
+  "SAH-N716": {
+   "result": "corrected",
+   "checked": "al-Albani 12762/155, Ibn Hajar 21601/1885-1886, Ibn al-Mulaqqin 5922/5962-5965, al-Sakhawi 23177/47, Ibn 'Adi 12579/1265 and Ibn Hazm's al-Ihkam read; searched 7351 (found at 282-283), 882, 2671, 1432 and 6068. Everyone rejects it.",
+   "change": "Verdict unchanged. Added the rejections by al-Bazzar and Ibn al-Jawzi (7351/283), and a pointer to the nearest sound hadith (Sahih Muslim 2531)."
+  },
+  "SAH-N717": {
+   "result": "corrected",
+   "checked": "Husayn Salim Asad 12520/2808, al-Albani 21659/12015 and 12762/2494, al-Haythami 61/3080, al-Sakhawi 23177/554 and al-Tabarani's report from Samurah (1733/8731) read.",
+   "change": "From weak to disputed, still removed: al-Haythami gives the report of Samurah, which has the same meaning, a hasan chain, and al-Albani rejects that. The first agent had not recorded it."
+  },
+  "SAH-N718": {
+   "result": "confirmed",
+   "checked": "Jami` at-Tirmidhi 3862 with its gradings, al-Albani 12762/3936 and 21659/3085 and al-Arna'ut 25794/13297 read; all of them speak of this text and this chain, and al-Tirmidhi says that he knows it by no other. Searched dorar.net: only rejections besides al-Tirmidhi."
+  },
+  "SAH-N719": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3673 read in Arabic and English and compared with the book; 'of grain' and 'reward' are explanation. The text is a full report, not a chapter heading."
+  },
+  "SAH-N720": {
+   "result": "corrected",
+   "checked": "al-Albani 9442/3306-3308, al-Haythami 61/3083, al-Shathri 333/39715 and al-Albani 12762/4266 read; al-'Uqayli's own words read in his book (13041/1794): the prohibition is established, the narration about the curse is weak. That is about the text, so the dissent stands.",
+   "change": "Verdict unchanged. al-'Uqayli is now quoted from his own book and not through al-Albani."
+  },
+  "SAH-N721": {
+   "result": "confirmed",
+   "checked": "al-Mustadrak 2266/7347 with al-Dhahabi's 'sahih', al-Albani 12762/4122-4123 and al-Haythami 61/3079 ('in it are people I do not know') read: the same text, with 'neither obligatory nor voluntary worship'. The version from Anas (9442/3307) is weak as well."
+  },
+  "SAH-N722": {
+   "result": "confirmed",
+   "checked": "al-Albani 12762/9055-9058, Abu Hatim and Abu Zur'ah in 10906/6663, al-Haythami 61/3078 and Ibn al-Qattan 5923/1847 read. al-Nasa'i and Abu Zur'ah call it fabricated and baseless. Searched 7351, 882, 1432, 2671 and 6068 as well: nothing more. No sound report of the choosing of the four was found."
+  },
+  "SAH-N723": {
+   "result": "confirmed",
+   "checked": "al-Albani 12762/4367-4369, al-Tabarani 1733/6893, al-Haythami 61/2800 ('in it are several people I do not know') and al-'Uqayli 13041/3669 read; 7351, 882, 1432, 2671 and 6068 searched. Fabricated. The forgiveness of Badr and al-Hudaybiyah is known from other hadiths, but the book's sentence says Uhud and is part of this sermon."
+  },
+  "SAH-N724": {
+   "result": "confirmed",
+   "checked": "al-Albani 12762/2912-2913, al-'Iraqi 21550/2992 and al-Haythami 61/3078 ('very weak people'), also on the version of Ibn 'Umar, read. In 7351, 882, 1432, 2671 and 6068 there is only a longer version from Mu'adh, listed among the forgeries (1432/445). Only 'have regard for me in my Companions', from 'Umar, is sound."
+  },
+  "SAH-N725": {
+   "result": "corrected",
+   "checked": "Fada'il al-Sahabah 13136/8 and 13136/1721 read; searched the wording and found al-Albani's verdict on this very report in al-Da'ifah 2103 (12762/2911-2912): weak. The page used before (12762/4673) is about another report, from Jabir.",
+   "change": "From very weak to weak, still removed: the grading is now the one on this report of 'Ata'. The report of Jabir is only in the note."
+  },
+  "SAH-N726": {
+   "result": "confirmed",
+   "checked": "al-Mu'jam al-Kabir 1733/15301, al-Awsat 28171/1035 and al-Haythami 61/3079 and 61/2202 read: the same narrator, a liar, in both. No other chain found, also not in 7351, 882, 1432, 2671 and 6068."
+  },
+  "SAH-N727": {
+   "result": "corrected",
+   "checked": "Ibn Kathir 8376/2839 read; searched all books, including the Hilyah (10495) and the Siyar (10906), for the saying: no grading. Read al-Qadi 'Iyad's al-Shifa 2/54, from which the book takes it: no chain.",
+   "change": "Verdict unchanged. Note corrected: the ending is in al-Shifa, also without a chain. Added that a version told as the Prophet's ﷺ words is rejected by Ibn al-Jawzi (7351/254)."
+  }
+ },
+ "blocks": [
+  {
+   "id": "SAH-0734",
+   "change": "Removed.",
+   "why": "It joins to the sound words 'he gave no reply until Jibril came down with the verse' the claim that the Prophet ﷺ 'did not know what to say', which no source has."
+  },
+  {
+   "id": "SAH-0736",
+   "change": "A project note is added to the verse.",
+   "why": "Without SAH-0734 the reader would not know that the verse is the answer to the man's words."
+  },
+  {
+   "id": "SAH-0737",
+   "change": "Sentence 3 removed; sentence 2 stays.",
+   "why": "It says that the Prophet ﷺ recited the verses to several people. The established report has one man and does not mention a recitation."
+  },
+  {
+   "id": "SAH-0767",
+   "change": "None. Checked because Story 9 before it is removed.",
+   "why": "'What else can be expected of those who really love Nabi?' now follows Story 6 (Abu Bakr and 'Umar put the joy of the Prophet ﷺ before their own fathers) and still makes sense there, and the answer from al-Qadi 'Iyad follows in SAH-0768."
+  },
+  {
+   "id": "SAH-0772",
+   "change": "Sentence 8 is now removed.",
+   "why": "It quotes SAH-N714, which is disputed. Sentences 1-7 are explanation and stay."
+  },
+  {
+   "id": "SAH-0796",
+   "change": "Removed.",
+   "why": "A saying of the later ascetic Sahl al-Tustari, without a chain in al-Shifa (2/55) and without a grading. Such sayings were removed in the other batches as well (SAH-0251, ZIK-0053). It also passes a verdict on a person's faith."
+  }
+ ]
+}
