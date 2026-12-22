@@ -11,8 +11,9 @@
    "change": "Note rewritten: the closing words are sound from Abu Hurayrah and now have their own entry (RAM-N332), so sentences 3-4 of RAM-0218 are no longer lost with this hadith."
   },
   "RAM-N303": {
-   "result": "confirmed",
-   "checked": "Read al-Albani (171/1389 and Irwa' 22592/2334), al-Arna'ut on Abu Dawud and in the Musnad (25794/7233), al-'Iraqi and Zubair Ali Zai. The scan leads are other hadiths. Shu'bah's doubt about raising it does not affect the narrators who raise it."
+   "result": "corrected",
+   "checked": "Read al-Albani (171/1389 and Irwa' 22592/2334-2335), al-Arna'ut on Abu Dawud (117359/4163) and in the Musnad (25794/7233, 7731, 12731), al-'Iraqi, Zubair Ali Zai and both scans. In the Musnad al-Arna'ut rejects the words about the Fire. His later edition calls the chain sahih, and he grades the same warning from Hisham ibn 'Amir sahih, so the verdict stands.",
+   "change": "The first agent did not mention al-Arna'ut's earlier rejection of the ending. He is now quoted from his later book, the earlier remark is in the note, and the second route (Hisham ibn 'Amir) is given."
   },
   "RAM-N304": {
    "result": "confirmed",

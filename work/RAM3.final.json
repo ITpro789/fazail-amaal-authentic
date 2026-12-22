@@ -85,12 +85,13 @@
     },
     {
      "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih",
+     "grade": "Its chain is sahih, but Muslim has it without the words about the Fire",
      "norm": "sahih",
      "ref": {
-      "coll": "abudawud",
-      "num": "4914"
-     }
+      "book": 117359,
+      "pid": 4163
+     },
+     "quote": "إسناد صحيح، لكن رواه مسلم (٢٥٦٢) دون قوله"
     },
     {
      "who": "Zubair Ali Zai",
@@ -115,7 +116,10 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The book says 'will go straight to Jahannam'. The source says 'enters the Fire'.",
-   "note": "al-Shathri (Ibn Abi Shaybah, book 333, page id 30915) calls a similar report from Fadalah ibn 'Ubayd broken in its chain. That is a different Companion's report, not this one."
+   "note": "Earlier, in his edition of the Musnad, al-Arna'ut had said that only 'no forsaking beyond three days' is authentic as the Prophet's ﷺ words and that the ending about the Fire is not, because Mansur at times doubted whether it goes back to the Prophet ﷺ (book 25794, page id 7233). His later edition of Abu Dawud, which refers to that place, calls the chain sahih. The same warning comes by another route: of two Muslims who die while cut off from each other, Hisham ibn 'Amir reports from the Prophet ﷺ that 'they will never enter Paradise together'. al-Arna'ut (book 25794, page id 12731) and al-Albani (book 22592, page id 2335) both call that chain sahih on the conditions of al-Bukhari and Muslim. al-Shathri calls a similar report from Fadalah ibn 'Ubayd broken in its chain (book 333, page id 30915). That is a different Companion's report.",
+   "also": [
+    "Musnad Ahmad 16258 (from Hisham ibn 'Amir)"
+   ]
   },
   "RAM-N304": {
    "title": "Three people whose prayer does not rise a span above their heads (Ibn 'Abbas)",
