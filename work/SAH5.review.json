@@ -1,0 +1,309 @@
+{
+ "batch": "SAH5",
+ "narrations": {
+  "SAH-N501": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 4782 read: Zayd was called Zayd b. Muhammad until the verse came down."
+  },
+  "SAH-N502": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 7420 read: Zayd's complaint, and Zaynab's words that Allah gave her in marriage from above the seven heavens."
+  },
+  "SAH-N503": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 5088 read: the custom of the time of ignorance about adopted sons."
+  },
+  "SAH-N504": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim (dataset no. 3503, printed no. 1428b) read: the proposal, 'until I consult my Lord', her prayer and the verse."
+  },
+  "SAH-N505": {
+   "result": "confirmed",
+   "checked": "al-Barzanji (145435/2561) with its footnotes, Ibn Sa'd (9351/3480) read; phrase searches in all books and in 7351 and 882. Nothing outside al-Waqidi."
+  },
+  "SAH-N506": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3662 read: 'A'ishah is the dearest of people to him."
+  },
+  "SAH-N507": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim (dataset no. 6290, printed no. 2442a) read: Zaynab as the one who rivalled 'A'ishah, her piety and charity."
+  },
+  "SAH-N508": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 2661 read to Zaynab's answer: 'I protect my hearing and my sight; by Allah, I know nothing but good of her.'"
+  },
+  "SAH-N509": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1420 read, with the difficulty over Sawdah, which the fidelity note states."
+  },
+  "SAH-N510": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim (dataset no. 6316, printed no. 2452) read: Zaynab had the longest hand because she worked with her hand and gave charity."
+  },
+  "SAH-N511": {
+   "result": "confirmed",
+   "checked": "Barzah's report looked up in all books (9351/3487, 1183; 9767/3968, 4068; 10906/2192; 1729/4863; 10495/436; 7478/2837; 38171/1498; 333). Quoted everywhere, graded nowhere."
+  },
+  "SAH-N512": {
+   "result": "confirmed",
+   "checked": "Sunan Abi Dawud 4071 and its three gradings read: weak according to all three, no other route."
+  },
+  "SAH-N513": {
+   "result": "confirmed",
+   "checked": "al-Isabah (9767/4024-4025) read to the end; phrase search in all books, 7351 and 882 included. Only Ibn Zabalah."
+  },
+  "SAH-N514": {
+   "result": "confirmed",
+   "checked": "al-Silsilah al-Da'ifah 6242 (12762/9320-9321 and 7407), 179/594 and Shu'ab al-Iman (10660/5663) read: al-Albani weakens the text through this one chain; no accepted route found."
+  },
+  "SAH-N515": {
+   "result": "corrected",
+   "checked": "Sunan Ibn Majah 1853; Ibn Abi Hatim 2051 and 3336-3337 (1350); al-Daraqutni (9082/1747-1749); 16953/10920-10923; Musnad 19403 (25794/15921); Ibn Hibban (1729/6173); Irwa' 1998 (22592/2294-2298) read.",
+   "change": "Still accepted, because none of the critics rejects the text and Abu Zur'ah prefers this route. The note is rewritten, and the two sayings of the Prophet now also have routes without al-Qasim b. 'Awf (SAH-N563 and SAH-N564)."
+  },
+  "SAH-N516": {
+   "result": "corrected",
+   "checked": "Musnad 12614 (25794/9785-9787), al-Mukhtarah (10480/2802), al-Bazzar (12981/6427), 171/1043-1044, 8376/2193 read; five critics' books searched.",
+   "change": "The quoted text now contains the camel's prostration itself, which the book describes and the earlier extract left out."
+  },
+  "SAH-N517": {
+   "result": "corrected",
+   "checked": "Sunan Ibn Majah 1854, Jami' al-Tirmidhi 1161, 12762/2099, 2266/8159, 13131/924, 1663/2225, 10660/5663 read.",
+   "change": "The gradings of al-Tirmidhi (hasan gharib) and al-Dhahabi (sahih) are added. It stays out as disputed, because al-Albani calls it weak and munkar and no other route was found."
+  },
+  "SAH-N518": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 5194 and 3237 read: the angels curse the wife who spends the night away from her husband's bed."
+  },
+  "SAH-N519": {
+   "result": "corrected",
+   "checked": "al-Daraqutni (9082/4815), 171/1020 and 325, 1363/604 and 606, 333/20554 and 4743, 1446/2466, 9442/1192, 98138/686, 641/3632, 21550/485 and RAM-N304 read.",
+   "change": "Still disputed. The first agent wrote that nothing undisputed says this of a wife. That was not right: Anas's hadith in Ibn Khuzaymah 1519 says it of a wife who refuses her husband's call. The note now sets out all the routes and why this one does not carry the book's sentence."
+  },
+  "SAH-N520": {
+   "result": "confirmed",
+   "checked": "al-Albani's Sahih al-Sirah (23659/102), al-Dhahabi (2266/6114) and SAH-N118 read; same decision there."
+  },
+  "SAH-N521": {
+   "result": "confirmed",
+   "checked": "333/43949 and 44916, 9767/4103, 8376/898, 10906/1835, 145435, 592, 13606, 23659 read or searched to the end of each footnote. All call it mursal; nobody accepts the text. Agrees with SAH-N119."
+  },
+  "SAH-N522": {
+   "result": "confirmed",
+   "checked": "333/44923 (al-Shathri), 13606/70 with its footnote and SAH-N108 read; same dispute there."
+  },
+  "SAH-N523": {
+   "result": "confirmed",
+   "checked": "Musnad (25794/22614), al-Hakim (2266/4536), Ibrahim al-'Ali (13606/123) and 16953/37435 read. No critic faults it."
+  },
+  "SAH-N524": {
+   "result": "confirmed",
+   "checked": "Compared with SAH-N307 in SAH3.final.json: same source and same decision."
+  },
+  "SAH-N525": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 2070 read: Abu Bakr's trade supported his family."
+  },
+  "SAH-N526": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3654 read: 'the one who has done most for me with his company and his wealth is Abu Bakr'."
+  },
+  "SAH-N527": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 467 read: the same praise in the sermon of the last illness."
+  },
+  "SAH-N528": {
+   "result": "corrected",
+   "checked": "Jami' al-Tirmidhi 3661, 21659/10598, 1363/3293, 13131/913 and 16953/35015 read; no second route for this sentence was found.",
+   "change": "Still disputed, and more clearly so: al-Arna'ut's verdict is added. He calls the hadith sahih except for this very sentence."
+  },
+  "SAH-N529": {
+   "result": "confirmed",
+   "checked": "al-Adab al-Mufrad with al-Albani's grade (1341/89) read; five critics' books searched, nothing against it."
+  },
+  "SAH-N530": {
+   "result": "confirmed",
+   "checked": "Musnad (25794/22626) with its footnote and 16953/37379-37383 read; five critics' books searched, nothing against it."
+  },
+  "SAH-N531": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 2591 read: 'spend and do not count'."
+  },
+  "SAH-N532": {
+   "result": "confirmed",
+   "checked": "9351/3630 and 22804/1271 read; searched again in all books. Two transmitters with the same chain, but no grade."
+  },
+  "SAH-N533": {
+   "result": "confirmed",
+   "checked": "Compared with SAH-N246 and searched in the five critics' books (16953/35467): same source and decision, no objection."
+  },
+  "SAH-N534": {
+   "result": "confirmed",
+   "checked": "Only al-Bukhari's chapter remark without a chain; searched in all books and once on the web. No scholar who grades it was found."
+  },
+  "SAH-N535": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1960 read: the children's fast on 'Ashura' and the toys of wool."
+  },
+  "SAH-N536": {
+   "result": "corrected",
+   "checked": "12520/7233, 12762/10511-10512 and 1446/3441 read, al-Albani's note to its end.",
+   "change": "Verdict weak -> disputed. Al-Albani calls it weak, but he quotes Ibn Hajar's words 'there is no harm in its chain'. It stays out."
+  },
+  "SAH-N537": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3141 and 3988 and Sahih Muslim 1752 read sentence by sentence. The horse is not there; the fidelity note says so."
+  },
+  "SAH-N538": {
+   "result": "corrected",
+   "checked": "al-Barzanji (145435/502) read to the end of the footnote, Ibn Hisham (23833/657), 13606/174-175, 9767/3077, 10906/1677, Sahih al-Bukhari 3962-3963 and 4020 read.",
+   "change": "Still hasan. The footnote belongs to this same report and not to another story. The note now says so, and gives Ibn Hajar's way of joining the two accounts."
+  },
+  "SAH-N539": {
+   "result": "corrected",
+   "checked": "As for SAH-N538, and Ibn Hisham (23833/658) read closely for who is speaking.",
+   "change": "Still hasan. The sentence on Mu'awwidh is Ibn Ishaq's continuation and not Mu'adh's own words, so the citation now says this, and Sahih al-Bukhari 3962 is added for its substance. Fidelity minor -> differs (dragging the arm, not throwing it over the shoulder)."
+  },
+  "SAH-N540": {
+   "result": "corrected",
+   "checked": "1733/10512, 16953/19199, 7861/20667, 333/45046, Sunan Abi Dawud 2709 and 2722, 13606/175 (whole footnote), 12981/1818, 145435/502, Ibn Majah 1391 read.",
+   "change": "Still disputed, and more clearly so: al-Nasa'i's verdict is added. He says that the connected chain is a mistake and that the correct one is broken."
+  },
+  "SAH-N541": {
+   "result": "confirmed",
+   "checked": "al-Mustadrak (1424/4642-4643) and al-Isabah (9767/1181-1182) read; compared with SAH-N610 and SAH-N611. Only al-Waqidi has the story of the flag."
+  },
+  "SAH-N542": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1347 read: the one who knew more Qur'an is put first in the grave."
+  },
+  "SAH-N543": {
+   "result": "confirmed",
+   "checked": "1424/4979, 1424/2002-2003 and 2266/2443 read. The accepted list only says that he was sent back at Uhud; nothing graded has the father's plea."
+  },
+  "SAH-N544": {
+   "result": "confirmed",
+   "checked": "7861/15180 and 9767/1297 read. This wording has no grade; the graded hadith (SAH-N545) does not have it."
+  },
+  "SAH-N545": {
+   "result": "confirmed",
+   "checked": "Sunan al-Nasa'i 2595, Musnad 11060 (25794/8432), Sahih al-Bukhari 1469 and al-Shathri's remark (333/12483) on another chain read."
+  },
+  "SAH-N546": {
+   "result": "confirmed",
+   "checked": "al-Daraqutni (9082/1373), Musnad (25794/2568), 12762/849 and 23177/544 read; same as SAH-N247. The critics only list routes that all go back to Ibn Mas'ud."
+  },
+  "SAH-N547": {
+   "result": "corrected",
+   "checked": "12762/9055-9058 read to the end, 10906/6663 and SAH-N722 compared; searched in 7351 and 882.",
+   "change": "Verdict weak -> fabricated, as in SAH-N722. Abu Zur'ah calls it false and al-Nasa'i calls it fabricated; the first agent had this only in the note."
+  },
+  "SAH-N548": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim (dataset no. 4588, printed no. 1763) read: the numbers at Badr and the du'a until the cloak fell."
+  },
+  "SAH-N549": {
+   "result": "corrected",
+   "checked": "Sunan Abi Dawud 2747, 117359/2265-2266, 25800/6240 and 16953/18000 read.",
+   "change": "Still hasan. The note now mentions al-Bukhari's general remark on the narrator Huyayy."
+  },
+  "SAH-N550": {
+   "result": "corrected",
+   "checked": "Sahih al-Bukhari 3955 and 3956, 333/41283, 2266/2443 and 1424/2002-2003 read.",
+   "change": "Still sahih. The note now gives both reports on whether al-Bara' was at Uhud."
+  },
+  "SAH-N551": {
+   "result": "confirmed",
+   "checked": "13606/235 read to the end of the footnote, 145435/542-543 and 23659/263 read. Sahih al-Bukhari 4077 does not have the talk among the Quraysh and cannot replace it."
+  },
+  "SAH-N552": {
+   "result": "confirmed",
+   "checked": "145435/2542 read to the end; searched in 13606, 23659, 592, 123671, 333 and 9767. No accepted route; Sahih Muslim 1813 only has his absence from Badr and Uhud."
+  },
+  "SAH-N553": {
+   "result": "corrected",
+   "checked": "al-Hakim with al-Dhahabi (2266/3294) and the al-Risalah edition (1424/2609) read; five critics' books searched.",
+   "change": "The grading of the al-Risalah editors is added as supporting."
+  },
+  "SAH-N554": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 5035 and 5036 read. The fidelity note already says that he meant the shorter surahs and not the whole Qur'an."
+  },
+  "SAH-N555": {
+   "result": "confirmed",
+   "checked": "8473/59, 333/39480 and 10906/2945 read: all three gradings are of these very words of Ibn Mas'ud."
+  },
+  "SAH-N556": {
+   "result": "corrected",
+   "checked": "8473/59, 25794/19513-19514, 333/36682, 9351/2620 and 10660/1502 read. Al-Arna'ut's 'its chain is sahih' is about this text; al-Shathri's 'weak' is about the other chain, through 'Ata'.",
+   "change": "Fidelity minor -> differs: the words cited are Ibn Mas'ud's, while the book quotes Abu 'Abd al-Rahman al-Sulami."
+  },
+  "SAH-N557": {
+   "result": "confirmed",
+   "checked": "10906/2944 read to the end of the footnote: the words are Ibn Hajar's, quoted from Fath al-Bari 11/76, and they are about this very question."
+  },
+  "SAH-N558": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 4970 read: 'Umar brings Ibn 'Abbas in with the elders of Badr and asks him."
+  },
+  "SAH-N559": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 6830 read: Ibn 'Abbas taught men of the Muhajirun, among them 'Abd al-Rahman b. 'Awf."
+  },
+  "SAH-N560": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 143 read: the water put out while the Prophet was relieving himself, and the du'a."
+  },
+  "SAH-N561": {
+   "result": "confirmed",
+   "checked": "25794/2222, 9442/3701 and 333/39483 read; five critics' books searched, no objection."
+  },
+  "SAH-N562": {
+   "result": "confirmed",
+   "checked": "25794/2185, 9442/1102, 2266/6867, 333/39481 and 16953/11991 read; the whole exchange is there, no objection."
+  },
+  "SAH-N563": {
+   "result": "added",
+   "checked": "Jami' al-Tirmidhi 1159, 1729/6158, 1363/1306, 171/1045, 641/8411 and Irwa' 1998 read; five critics' books and al-Shathri searched, no objection.",
+   "change": "New. It gives the saying in SAH-0536 a route that does not depend on al-Qasim b. 'Awf."
+  },
+  "SAH-N564": {
+   "result": "added",
+   "checked": "1733/6170 and 9442/5907 read, with 61/1277 and 16953/10920-10921; five critics' books and al-Shathri searched, no objection.",
+   "change": "New. It gives the saying in SAH-0537 a route that does not depend on al-Qasim b. 'Awf."
+  }
+ },
+ "blocks": [
+  {
+   "id": "SAH-0511",
+   "change": "Sentence 2: the reason is completed. It stays out.",
+   "why": "The report that she fasted often was traced to al-Waqidi."
+  },
+  {
+   "id": "SAH-0536",
+   "change": "Sentence 2 now also needs SAH-N563.",
+   "why": "Second route without the disputed narrator."
+  },
+  {
+   "id": "SAH-0537",
+   "change": "Now also needs SAH-N564.",
+   "why": "Second route without the disputed narrator."
+  },
+  {
+   "id": "SAH-0584",
+   "change": "Sentence 3 stays out, but as disputed and no longer as a factual error, with a new reason.",
+   "why": "The first agent said that only Ibn 'Umar was authentically sent back at Uhud. A report that al-Dhahabi calls sahih says it of al-Bara' too, against al-Bara''s own words."
+  },
+  {
+   "id": "SAH-0594",
+   "change": "Sentence 4 is tied to SAH-N555.",
+   "why": "It is the author's assessment of Ibn 'Abbas in tafsir and had no support attached."
+  },
+  {
+   "id": "SAH-0505",
+   "change": "Sentence 1 restored by the project lead as commentary.",
+   "why": "That Zaynab was the Prophet's cousin is plain genealogy that al-Bayhaqi calls well known (book 7861, page id 15854), not a narration that needs a grading. Without it the passage does not say who is meant."
+  }
+ ]
+}

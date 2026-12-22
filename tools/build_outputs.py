@@ -227,11 +227,11 @@ def main():
                 if not dead:
                     path[lvl] = b['text']
                 up = [path[k] for k in sorted(path)]
-                cur = dict(id=b['id'], title=up.pop() if up else ch['title'], path=up, p=b['pages'][0], blocks=[], raw=[])
+                cur = dict(id=b['id'], title=up.pop() if up else ch['title'], path=up, p=b['pages'][0], blocks=[], raw=[], dead=dead)
                 secs.append(cur)
             else:
                 if cur is None:
-                    cur = dict(id=ch['id'] + '-0', title=ch['title'], path=[], p=b['pages'][0], blocks=[], raw=[]); secs.append(cur)
+                    cur = dict(id=ch['id'] + '-0', title=ch['title'], path=[], p=b['pages'][0], blocks=[], raw=[], dead=False); secs.append(cur)
                 cur['blocks'] += out
                 if not arabic:                           # one entry per printed block: kept if any of its narration text stayed
                     k = next((x for x in state if x[0] == 'kept'), None) or next((x for x in state if x[0] == 'gone'), None)
@@ -260,13 +260,14 @@ def main():
             s['blocks'] = m
             s['label'] = printed_label(s['title'], s.pop('raw'), full, m)
         secs = [s for s in secs if s['blocks']]
-        # the book repeats some running titles; tell those pages apart by what they quote
+        # a page whose own heading was removed stands under the title above it, and the book repeats some titles: say what the page quotes
         for s in secs:
-            if not s['label'] and sum(o['title'] == s['title'] and o['path'] == s['path'] and not o['label'] for o in secs) > 1:
+            if not s['label'] and s['dead'] or not s['label'] and sum(o['title'] == s['title'] and o['path'] == s['path'] and not o['label'] for o in secs) > 1:
                 first = next((k for x in s['blocks'] for k in x['n']), None)
                 s['same'] = full[first]['title'] if first else f"Commentary, book page {s['p']}"
         for s in secs:
             s['label'] = s.pop('same', s['label'])
+            del s['dead']
         chapters.append(dict(id=ch['id'], title=ch['title'], sections=secs))
     here = {k for c in chapters for s in c['sections'] for x in s['blocks'] for k in x['n'] + x['b']}
     kept = {k: full[k] for k in full if k in here}
