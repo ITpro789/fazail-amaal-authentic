@@ -7,8 +7,8 @@
   },
   "QUR-N102": {
    "result": "corrected",
-   "checked": "Ibn Majah 1350 with al-Arna'ut (98138/942 and 25794/17640), al-Shathri (333/9748), al-'Iraqi (21550/923), al-Dhahabi (2266/888), Mustadrak editors (1424/719), Mishkat 1205 and al-Da'ifah 6037 (12762/8853 to 8861) read. Verse 5:118 compared.",
-   "change": "Still accepted. The first agent missed al-Albani's criticism in al-Da'ifah 6037. It is of the longer story, and he accepts the short text, so it is not a dissent. The note now says so."
+   "checked": "Ibn Majah 1350 with al-Arna'ut (98138/942 and 25794/17640), al-Shathri (333/9748), al-'Iraqi (21550/923), al-Dhahabi (2266/888), Mustadrak editors (1424/719), Mishkat 1205 and al-Da'ifah 6037 (12762/8853 to 8861) read. Verse 5:118 compared. Early critics: al-Bazzar as quoted in 16953/27177 (he knows no other route) and Ibn al-Qattan (5923/2147 to 2148, 2169, 2505) read.",
+   "change": "Still accepted. The first agent missed al-Albani's criticism in al-Da'ifah 6037. It is of the longer story, and he accepts the short text, so it is not a dissent. The note now says so. The note also covers 'Abd al-Haqq's objection and Ibn al-Qattan's answer."
   },
   "QUR-N103": {
    "result": "confirmed",
@@ -86,8 +86,8 @@
   },
   "QUR-N121": {
    "result": "corrected",
-   "checked": "Tirmidhi 2910, al-Sahihah 3327 (9442/5779 to 5781), al-Arna'ut (1363/2675) and al-Shathri (333/36686 to 36689) read. The only criticism is of other routes, plus a doubt of al-Bukhari.",
-   "change": "Added al-Arna'ut's grading (hasan). The note now records al-Bukhari's doubt. Still accepted."
+   "checked": "Tirmidhi 2910, al-Sahihah 3327 (9442/5779 to 5781), al-Arna'ut (1363/2675) and al-Shathri (333/36686 to 36689) read. The only criticism is of other routes, plus a doubt of al-Bukhari. Early critics: al-Daraqutni's 'Ilal no. 919 (9082/1684 to 1685) and al-Bukhari as quoted in 16953/19014 read. al-Daraqutni speaks of another route.",
+   "change": "Added al-Arna'ut's grading (hasan). The note now records al-Bukhari's doubt. Still accepted. The note also covers al-Daraqutni's remark."
   },
   "QUR-N122": {
    "result": "corrected",
@@ -113,7 +113,7 @@
   },
   "QUR-N127": {
    "result": "corrected",
-   "checked": "al-Darimi 3362 (21795/4624 and 4625), al-Shathri (333/36860 and 42841) and al-Da'ifah 2865 (12762/3883) read.",
+   "checked": "al-Darimi 3362 (21795/4624 and 4625), al-Shathri (333/36860 and 42841) and al-Da'ifah 2865 (12762/3883) read. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041).",
    "change": "The note now covers the two criticised chains and the book's unclear attribution. The saying is sound, but its sentence still goes with QUR-N125."
   },
   "QUR-N128": {
@@ -129,8 +129,9 @@
    "checked": "Tirmidhi 2913, al-Arna'ut (25794/1421), Husayn Salim Asad (21795/4611) and Da'if al-Targhib 871 read. The similar words of Ibn Mas'ud (21795/4612) are his own."
   },
   "QUR-N131": {
-   "result": "confirmed",
-   "checked": "al-Darimi 3352 (21795/4614) read. al-Shathri (333/36798) speaks of another chain, and al-Albani (12762/6233) of the version attributed to the Prophet. The book names Abu Hurayrah as the speaker. One grader is enough under the rules."
+   "result": "corrected",
+   "checked": "al-Darimi 3352 (21795/4614) read. al-Shathri (333/36798) speaks of another chain, and al-Albani (12762/6233) of the version attributed to the Prophet. The book names Abu Hurayrah as the speaker. One grader is enough under the rules. Early critics: Abu Hatim's 'Ilal no. 1660 (1350/2546) read. It is about a report of Anas attributed to the Prophet.",
+   "change": "Note added on Abu Hatim's remark. Verdict unchanged."
   },
   "QUR-N132": {
    "result": "confirmed",

@@ -37,7 +37,7 @@
   },
   "SAH-N109": {
    "result": "overturned",
-   "checked": "Searched the whole library for Umayyah with the hot ground, the rock and 'Ahad'. Read Ibn Hisham 1/631-632 (book 23833 pid 654-655), al-Tabari (145435:500), al-Hakim 2548 with al-Dhahabi's note (2266:2638), the footnote of the newer edition of the Mustadrak (1424:2149, which sends the reader to Ibn Hisham 1/632), al-Haythami (61:1732), Ibn Kathir (8376:1172) and Bukhari 2301.",
+   "checked": "Searched the whole library for Umayyah with the hot ground, the rock and 'Ahad'. Read Ibn Hisham 1/631-632 (book 23833 pid 654-655), al-Tabari (145435:500), al-Hakim 2548 with al-Dhahabi's note (2266:2638), the footnote of the newer edition of the Mustadrak (1424:2149, which sends the reader to Ibn Hisham 1/632), al-Haythami (61:1732), Ibn Kathir (8376:1172) and Bukhari 2301. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041).",
    "change": "not_found -> sahih. The first agent had only seen Ibn Ishaq's version without a chain (1/318). The same facts stand in a connected report of 'Abd al-Rahman b. 'Awf whose chain al-Hakim and al-Dhahabi call sahih on the condition of Muslim. New source, grading and notes; the note says openly that their copy is shorter. Settled afterwards: al-Barzanji (Sahih wa Da'if Tarikh al-Tabari 2/106) grades the full report, including the part about Bilal, so the grade no longer rests on the shorter copy alone."
   },
   "SAH-N110": {
@@ -50,7 +50,7 @@
   },
   "SAH-N112": {
    "result": "confirmed",
-   "checked": "Abu Dawud 3055 read in full: 'the mu'adhdhin of the Messenger of Allah', 'O Abyssinian', 'tend the sheep as you did before', and Bilal managing the Prophet's affairs until he died. al-Albani, al-Arna'ut and Zubair Ali Zai all accept it; no dissent found in book 333, 61 or 117359."
+   "checked": "Abu Dawud 3055 read in full: 'the mu'adhdhin of the Messenger of Allah', 'O Abyssinian', 'tend the sheep as you did before', and Bilal managing the Prophet's affairs until he died. al-Albani, al-Arna'ut and Zubair Ali Zai all accept it; no dissent found in book 333, 61 or 117359. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041)."
   },
   "SAH-N113": {
    "result": "confirmed",
@@ -66,7 +66,7 @@
   },
   "SAH-N116": {
    "result": "corrected",
-   "checked": "Ibn Majah 151 and its gradings, and al-Shathri's footnote on the same hadith (book 333 pid 38925), read.",
+   "checked": "Ibn Majah 151 and its gradings, and al-Shathri's footnote on the same hadith (book 333 pid 38925), read. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041).",
    "change": "Added al-Shathri's grading (sahih). Verdict unchanged."
   },
   "SAH-N117": {
@@ -74,8 +74,9 @@
    "checked": "Siyar, book 10906 pid 1784, read in full: al-Dhahabi says 'its chain is soft and it is munkar'. Also Tanzih al-Shari'ah, book 1432 pid 536. No recognised scholar accepting it was found."
   },
   "SAH-N118": {
-   "result": "confirmed",
-   "checked": "al-Hakim 5666 with al-Dhahabi's note (2266:6114), al-Albani in Fiqh al-Sirah (23659:102, 'hasan sahih') and al-Arna'ut on Ahmad 439 (25794:468) read. Not in al-Shathri's book. The newer Mustadrak edition (1424:4560) notes a mursal version of the same chain but still calls the hadith hasan. No dissent found."
+   "result": "corrected",
+   "checked": "al-Hakim 5666 with al-Dhahabi's note (2266:6114), al-Albani in Fiqh al-Sirah (23659:102, 'hasan sahih') and al-Arna'ut on Ahmad 439 (25794:468) read. Not in al-Shathri's book. The newer Mustadrak edition (1424:4560) notes a mursal version of the same chain but still calls the hadith hasan. No dissent found. Early critics: al-Daraqutni's 'Ilal no. 272 (9082:591) read. It is about the route from 'Uthman and only corrects the Companion's name.",
+   "change": "Note added on al-Daraqutni's remark. Verdict unchanged."
   },
   "SAH-N119": {
    "result": "corrected",
@@ -92,17 +93,17 @@
   },
   "SAH-N122": {
    "result": "corrected",
-   "checked": "Musnad 18880 with al-Arna'ut's full footnote (25794:15379-15380), al-Shathri (333:46301), al-Silsilah al-Sahihah 3217 (9442:5471-5472) and al-Hakim 5668 (2266:6116) read.",
+   "checked": "Musnad 18880 with al-Arna'ut's full footnote (25794:15379-15380), al-Shathri (333:46301), al-Silsilah al-Sahihah 3217 (9442:5471-5472) and al-Hakim 5668 (2266:6116) read. Early critics: al-Bukhari, Abu Hatim, al-Daraqutni and Ibn 'Adi were searched and nothing was found against this chain. The remark in al-Musnad al-Musannaf al-Mu'allal (16953:21931) is by its editors and is about the broken chain of Musnad 18880.",
    "change": "Source changed from Musnad 18880, whose chain is broken and is rejected by al-Shathri, to the connected chain that al-Arna'ut, al-Albani and al-Dhahabi call sahih. Under the ruling on dissents the old citation would have counted as disputed."
   },
   "SAH-N123": {
    "result": "corrected",
-   "checked": "al-Tabarani's text (28171:6780), al-Hakim 5668 (2266:6116) and al-Silsilah al-Sahihah 3217 (9442:5471-5472) read.",
+   "checked": "al-Tabarani's text (28171:6780), al-Hakim 5668 (2266:6116) and al-Silsilah al-Sahihah 3217 (9442:5471-5472) read. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041).",
    "change": "The note now says that 'he' is 'Ammar, because the removed sentences leave the pronoun unclear."
   },
   "SAH-N124": {
    "result": "corrected",
-   "checked": "al-Haythami (61:2941, 'its chain is hasan'), al-Albani (9442:5471) and Abu Nu'aym's text (10495:139-140) read.",
+   "checked": "al-Haythami (61:2941, 'its chain is hasan'), al-Albani (9442:5471) and Abu Nu'aym's text (10495:139-140) read. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041).",
    "change": "Verdict unchanged. The note now explains why al-Albani's remark is not a dissent and mentions the parallel report in the Musnad."
   },
   "SAH-N125": {
@@ -115,7 +116,7 @@
   },
   "SAH-N127": {
    "result": "corrected",
-   "checked": "Ibn Sa'd (9351:1152), al-Hakim 4487 with al-Dhahabi's note (2266:4767) and al-Albani in Sahih al-Sirah (592:186-187) read; searched book 333 for a dissent, none.",
+   "checked": "Ibn Sa'd (9351:1152), al-Hakim 4487 with al-Dhahabi's note (2266:4767) and al-Albani in Sahih al-Sirah (592:186-187) read; searched book 333 for a dissent, none. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041). Al-Haythami's remark that al-Qasim did not meet Ibn Mas'ud (61:2706) is about al-Tabarani's chain, not that of Ibn Sa'd.",
    "change": "Source changed from al-Hakim to Ibn Sa'd: it is the chain al-Albani actually calls sound, and its words are closer to the book."
   },
   "SAH-N128": {
@@ -123,13 +124,14 @@
    "checked": "al-Albani (592:186), al-Shathri on a similar wording (333:39232), al-Haythami (61:2706 and 61:2721), Ibn Sa'd (9351:1152) and al-Tabarani (1733:10844, 10859) read. Every chain is broken or through 'Asim from Zirr, and no recognised scholar was found who accepts the sentence."
   },
   "SAH-N129": {
-   "result": "confirmed",
-   "checked": "al-Tirmidhi 3681 and its gradings, and Ibn Majah 105, read. The du'a is sound; Khabbab's sentence about Thursday night is only in the rejected story, so it rightly goes with it."
+   "result": "corrected",
+   "checked": "al-Tirmidhi 3681 and its gradings, and Ibn Majah 105, read. The du'a is sound; Khabbab's sentence about Thursday night is only in the rejected story, so it rightly goes with it. Early critics: Ibn 'Adi (12579:1491-1492), al-Tirmidhi's questions to al-Bukhari (13131:919) and al-Daraqutni as quoted in 16953:16771 read. None of them rejects Ibn 'Umar's report.",
+   "change": "Gradings of al-Tirmidhi (hasan sahih gharib) and al-Arna'ut (hasan) added, and a note on the critics' remarks. Verdict unchanged."
   },
   "SAH-N130": {
    "result": "corrected",
-   "checked": "Ibn Majah 1350, al-Hakim 879 with al-Dhahabi (2266:888), al-'Iraqi (21550:923), al-Arna'ut (25794:17640), al-Shathri (333:9748, 38990) Ibn Khuzaymah (1446:892) and al-Albani's discussion in al-Da'ifah 6037 (12762:8854-8861) read. Searched for a version that mentions weeping: none.",
-   "change": "Verdict unchanged. Added a note on Ibn Khuzaymah's doubt, al-Shathri's agreement, and al-Albani's rejection of a longer version, which the first agent had not mentioned and which does not reject this short text. The 'differs' note is right: weeping all night while repeating this verse is not in any single report."
+   "checked": "Ibn Majah 1350, al-Hakim 879 with al-Dhahabi (2266:888), al-'Iraqi (21550:923), al-Arna'ut (25794:17640), al-Shathri (333:9748, 38990) Ibn Khuzaymah (1446:892) and al-Albani's discussion in al-Da'ifah 6037 (12762:8854-8861) read. Searched for a version that mentions weeping: none. Early critics: al-Bazzar as quoted in 16953:27177 (he knows no other route) and Ibn al-Qattan (5923:2147-2148, 2169, 2505) read.",
+   "change": "Verdict unchanged. Added a note on Ibn Khuzaymah's doubt, al-Shathri's agreement, and al-Albani's rejection of a longer version, which the first agent had not mentioned and which does not reject this short text. The 'differs' note is right: weeping all night while repeating this verse is not in any single report. Note added on 'Abd al-Haqq's objection and Ibn al-Qattan's answer."
   },
   "SAH-N131": {
    "result": "confirmed",
@@ -137,7 +139,7 @@
   },
   "SAH-N132": {
    "result": "confirmed",
-   "checked": "Ibn Hibban 620 with al-Arna'ut's note (1729:992) and Sahih al-Targhib 1468 (171:814) read: he prayed and wept until Bilal came for the dawn prayer. The verse is 3:190."
+   "checked": "Ibn Hibban 620 with al-Arna'ut's note (1729:992) and Sahih al-Targhib 1468 (171:814) read: he prayed and wept until Bilal came for the dawn prayer. The verse is 3:190. Early critics: nothing against this chain was found. Ibn 'Adi (12579:3219) has the story through another narrator, 'Abd al-A'la b. Abi al-Musawir, whose route is not cited here."
   },
   "SAH-N133": {
    "result": "confirmed",
@@ -145,7 +147,7 @@
   },
   "SAH-N134": {
    "result": "confirmed",
-   "checked": "al-Shathri's footnote (333:43692, 'sahih') read, and the same report in Fada'il al-Sahabah 1843 and 1930, the Hilyah and the Siyar. No other grading found."
+   "checked": "al-Shathri's footnote (333:43692, 'sahih') read, and the same report in Fada'il al-Sahabah 1843 and 1930, the Hilyah and the Siyar. No other grading found. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041)."
   },
   "SAH-N135": {
    "result": "corrected",
@@ -157,8 +159,9 @@
    "checked": "Bukhari 4677 read: 'nothing worried me more than that I might die and the Prophet would not pray over me, or that he would die and I would stay in that position among the people.'"
   },
   "SAH-N137": {
-   "result": "confirmed",
-   "checked": "Ibn Abi Shaybah in both editions (9944:41808; 333:45383 with al-Shathri's footnotes) read: 'hasan', and the variant 'and to Him we return' is in the other edition. Ibn Hajar quotes the same addition from Ibn Abi Shaybah in Fath al-Bari 8/121."
+   "result": "corrected",
+   "checked": "Ibn Abi Shaybah in both editions (9944:41808; 333:45383 with al-Shathri's footnotes) read: 'hasan', and the variant 'and to Him we return' is in the other edition. Ibn Hajar quotes the same addition from Ibn Abi Shaybah in Fath al-Bari 8/121. Early critics: Abu Hatim's 'Ilal no. 1038 and Ibn 'Adi on the narrator 'Abd al-Rahman b. 'Abd al-'Aziz (16953:23761, 12579:2585) read. Both speak of his hadith about Hamzah, not of this one. Al-Daraqutni's remarks on Ka'b's hadith (16953:23757-23758) are about other chains.",
+   "change": "Note added on Abu Hatim's remark about the narrator. Verdict unchanged."
   },
   "SAH-N138": {
    "result": "corrected",

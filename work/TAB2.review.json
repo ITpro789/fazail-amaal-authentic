@@ -3,8 +3,8 @@
  "narrations": {
   "TAB-N201": {
    "result": "corrected",
-   "checked": "Ibn Hibban 53 with al-Arna'ut (1729:168-169), Ahmad 12211 (25794:9468), Abu Ya'la 4013, 4017 and 4193 with Husayn Salim Asad (book 12520), al-Shathri on Ibn Abi Shaybah 39336 (333:44904), al-Albani (171:1213, 641:243) and Zubair Ali Zai on al-Mishkat 4801 and 5149 read. The dissenting remark is about 'Ali ibn Zayd's chain, not Malik ibn Dinar's, which is cited.",
-   "change": "Added Zubair Ali Zai's grading (hasan). Verdict unchanged."
+   "checked": "Ibn Hibban 53 with al-Arna'ut (1729:168-169), Ahmad 12211 (25794:9468), Abu Ya'la 4013, 4017 and 4193 with Husayn Salim Asad (book 12520), al-Shathri on Ibn Abi Shaybah 39336 (333:44904), al-Albani (171:1213, 641:243) and Zubair Ali Zai on al-Mishkat 4801 and 5149 read. The dissenting remark is about 'Ali ibn Zayd's chain, not Malik ibn Dinar's, which is cited. Early critics: al-Daraqutni's 'Ilal no. 3192 (9082:5212-5213), Ibn Hibban's own remark (1729:169) and al-Mu'jam al-Awsat 8223 (28171:8587) read. al-Daraqutni prefers one connected route to another.",
+   "change": "Added Zubair Ali Zai's grading (hasan). Verdict unchanged. Note added on al-Daraqutni's preference, and the route he prefers is now listed too."
   },
   "TAB-N202": {
    "result": "confirmed",
@@ -17,7 +17,7 @@
   },
   "TAB-N204": {
    "result": "corrected",
-   "checked": "The Marwazi text (13087:947), Sahih al-Targhib (171:160), al-Shathri on Ibn Abi Shaybah 37321 and 38790 (333:42689 and 44224), al-Dhahabi (10906:2327) and al-Silsilah al-Da'ifah 4157 read. Each critical remark is about another route, and none rejects the saying.",
+   "checked": "The Marwazi text (13087:947), Sahih al-Targhib (171:160), al-Shathri on Ibn Abi Shaybah 37321 and 38790 (333:42689 and 44224), al-Dhahabi (10906:2327) and al-Silsilah al-Da'ifah 4157 read. Each critical remark is about another route, and none rejects the saying. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041).",
    "change": "Verdict unchanged. The note now covers al-Dhahabi's remark, and it points to Sahih Muslim 1905 instead of TAB-N203, which is no longer accepted."
   },
   "TAB-N205": {
@@ -55,7 +55,7 @@
   },
   "TAB-N213": {
    "result": "corrected",
-   "checked": "al-Mukhtarah (10480:4163), Sahih al-Targhib with its footnote (171:102-103), al-Sahihah 2764 (9442:4152), al-Shathri (333:42906), al-Haythami (61:3283), al-Bayhaqi (10660:4508), al-Tabarani's two versions of Abu Umamah's report (1733:9412, 28171:1122) and Zubair Ali Zai's note on Abu Umamah's report read.",
+   "checked": "al-Mukhtarah (10480:4163), Sahih al-Targhib with its footnote (171:102-103), al-Sahihah 2764 (9442:4152), al-Shathri (333:42906), al-Haythami (61:3283), al-Bayhaqi (10660:4508), al-Tabarani's two versions of Abu Umamah's report (1733:9412, 28171:1122) and Zubair Ali Zai's note on Abu Umamah's report read. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041).",
    "change": "Verdict unchanged. Shaykh al-Shathri's number corrected from 37528, which is a report of Hudhayfah, to 37519. The statement that Zubair Ali Zai's grades conflict is replaced: his own book calls Abu Umamah's report weak, and the note explains why that does not touch al-Dahhak's."
   },
   "TAB-N214": {
@@ -64,7 +64,7 @@
   },
   "TAB-N215": {
    "result": "corrected",
-   "checked": "al-Tirmidhi 3154, al-Arna'ut on Ibn Hibban, al-Tirmidhi and Ibn Majah (1729:722, 1363:2876, 98138:2925), al-Albani (171:117) and Zubair Ali Zai on al-Mishkat 5318 read.",
+   "checked": "al-Tirmidhi 3154, al-Arna'ut on Ibn Hibban, al-Tirmidhi and Ibn Majah (1729:722, 1363:2876, 98138:2925), al-Albani (171:117) and Zubair Ali Zai on al-Mishkat 5318 read. Early critics: al-Bukhari (16953:27586) only lists the two forms of the Companion's name. Nothing against the hadith was found.",
    "change": "al-Arna'ut's later grade (sahih li-ghayrihi) replaces his earlier one (hasan chain). Added a note that copies of al-Tirmidhi differ between 'hasan gharib' and 'gharib'. By the mechanical rule the verdict is now sahih; it stays accepted."
   },
   "TAB-N216": {
@@ -128,12 +128,12 @@
   },
   "TAB-N230": {
    "result": "confirmed",
-   "checked": "Ibn Abi Shaybah's version with al-Shathri (333:36078 and 43888), al-Albani (21659:10547 and Sahih al-Targhib 1504), al-'Iraqi (21550:958), al-Haythami (61:3139) and al-Arna'ut on Ahmad 12453 (25794:9661-9662) read. al-'Iraqi's 'weak chain' is about Anas's report; the report cited is Suhayl's. ZIK-N129 agrees."
+   "checked": "Ibn Abi Shaybah's version with al-Shathri (333:36078 and 43888), al-Albani (21659:10547 and Sahih al-Targhib 1504), al-'Iraqi (21550:958), al-Haythami (61:3139) and al-Arna'ut on Ahmad 12453 (25794:9661-9662) read. al-'Iraqi's 'weak chain' is about Anas's report; the report cited is Suhayl's. ZIK-N129 agrees. Early critics: nothing against Suhayl's report was found. Ibn 'Adi (12579:3936) speaks of Anas's report."
   },
   "TAB-N231": {
    "result": "corrected",
-   "checked": "Ahmad 9965 with al-Arna'ut (25794:7781-7782), al-Sahihah 76 (9442:158), Sahih al-Targhib (171:844), al-'Iraqi (21550:959) and Zubair Ali Zai's note on al-Tirmidhi 3380 read.",
-   "change": "Added Zubair Ali Zai's grading (sahih). The note said his grades conflict; they do not: he calls al-Tirmidhi's chain weak and this one sahih."
+   "checked": "Ahmad 9965 with al-Arna'ut (25794:7781-7782), al-Sahihah 76 (9442:158), Sahih al-Targhib (171:844), al-'Iraqi (21550:959) and Zubair Ali Zai's note on al-Tirmidhi 3380 read. Early critics: Abu Hatim's 'Ilal nos. 2053 and 2078 (1350:3039, 3072-3073), al-'Uqayli (13041:1525), al-Nasa'i's two versions from Abu Sa'id (16953:28573) and Ibn al-Qayyim in Jala' al-Afham (18124:85-87) read. None rejects the chain of al-A'mash from Abu Salih from Abu Hurayrah.",
+   "change": "Added Zubair Ali Zai's grading (sahih). The note said his grades conflict; they do not: he calls al-Tirmidhi's chain weak and this one sahih. Note added on the other chains and versions."
   },
   "TAB-N232": {
    "result": "confirmed",

@@ -322,7 +322,7 @@
    ],
    "fidelity": "minor",
    "fidelity_note": "The source says \"the people of heaven\"; the book says \"the angels of the Heaven\". In the source it is the last part of a longer hadith.",
-   "note": "Al-Albani had graded al-Bayhaqi's wording weak in Da'if al-Jami' (2382); he says in al-Silsilah al-Da'ifah (vol. 7, p. 397) that he did not know one of al-Bayhaqi's narrators. He later accepted the hadith through the chain cited here, in al-Silsilah al-Sahihah 3112, and the later verdict is the one listed."
+   "note": "Al-Albani had graded al-Bayhaqi's wording weak in Da'if al-Jami' (2382); he says in al-Silsilah al-Da'ifah (vol. 7, p. 397) that he did not know one of al-Bayhaqi's narrators. He later accepted the hadith through the chain cited here, in al-Silsilah al-Sahihah 3112, and the later verdict is the one listed. Al-Daraqutni ('Ilal no. 3561, book 9082, pid 5742) judges the chains of Hisham ibn 'Urwah for the first part of this hadith and prefers the mursal one. He also names the chain cited here, Abu al-Aswad from 'Urwah from 'A'ishah, and does not fault it."
   },
   "QUR-N214": {
    "title": "Too much laughter kills the heart and takes the light from the face (Abu Dharr)",
@@ -396,7 +396,7 @@
    ],
    "fidelity": "minor",
    "fidelity_note": "The advice itself is sound. The setting, in which Abu Dharr keeps asking for more advice, comes from a long version whose chain al-Arna'ut called very weak (Sahih Ibn Hibban 361); al-Albani accepted that part of it (Sahih al-Targhib 2233).",
-   "note": "Al-Shathri calls the chain in Musannaf Ibn Abi Shaybah broken, because al-Sha'bi's companions did not meet Abu Dharr. The chain cited here is a different one, through 'Abd Allah ibn al-Samit."
+   "note": "Al-Shathri calls the chain in Musannaf Ibn Abi Shaybah broken, because al-Sha'bi's companions did not meet Abu Dharr. The chain cited here is a different one, through 'Abd Allah ibn al-Samit. Al-Daraqutni ('Ilal no. 1117, book 9082, pids 2006 and 2007) says that the version of Isma'il ibn Abi Khalid is correct only as mursal. He names the chain cited here (Sallam Abu al-Mundhir from Muhammad ibn Wasi') separately, with five others who relate it in the same way, and does not fault it."
   },
   "QUR-N216": {
    "title": "Look at those below you, not those above you (Abu Hurayrah)",
@@ -774,7 +774,8 @@
     }
    ],
    "verdict": "sahih",
-   "fidelity": "matches"
+   "fidelity": "matches",
+   "note": "Al-Daraqutni ('Ilal no. 1939, book 9082, pid 3419) says that the version from Abu Hurayrah is an error and that the hadith is correct from al-Bara', as cited here."
   },
   "QUR-N227": {
    "title": "A beautiful voice increases the Qur'an in beauty (al-Bara')",
@@ -1299,15 +1300,24 @@
       "pid": 261
      },
      "quote": "إسناده جيد، رجاله رجال الشيخين غير عبد الله بن الأجلح"
+    },
+    {
+     "who": "al-Daraqutni",
+     "grade": "Correct only as the words of Ibn Mas'ud, not of the Prophet",
+     "norm": "weak",
+     "ref": {
+      "book": 9082,
+      "pid": 1418
+     },
+     "quote": "وَالصَّحِيحُ، عَنِ ابْنِ مَسْعُودٍ، مَوْقُوفٌ"
     }
    ],
-   "verdict": "sahih",
+   "verdict": "disputed",
    "also": [
     "al-Silsilah al-Sahihah 2019"
    ],
-   "fidelity": "matches",
    "fidelity_note": "Another reading of the same Arabic word is \"makes it his leader\", in place of \"puts it in front of him\".",
-   "note": "The text is quoted from Sahih al-Targhib because the library's prints of Sahih Ibn Hibban are defective here: one leaves out the word \"intercessor\" and runs two words together. The version from Ibn Mas'ud as a saying of the Prophet (peace be upon him) comes through an abandoned narrator, as al-Arna'ut says, and al-Shathri calls the chain of Ibn Mas'ud's own words broken. Neither is relied on here."
+   "note": "Al-Daraqutni ('Ilal no. 748) names the chain cited here, Ibn al-Ajlah from al-A'mash from Abu Sufyan from Jabir, and says that the hadith is correct only as the words of Ibn Mas'ud. Al-Albani and al-Arna'ut accept the chain. Abu Hatim ('Ilal no. 1681, book 1350, pid 2574) likewise says that a version from al-A'mash attributed to the Prophet is an error, and gives Ibn Mas'ud's own words in its place. No other route could be cited: the version from Ibn Mas'ud attributed to the Prophet comes through an abandoned narrator (al-Rabi' ibn Badr), the one from Anas has a gap in its chain and no grading, and al-Shathri calls the chain of Ibn Mas'ud's own words broken. The book says that the Prophet (peace be upon him) said it. The sound part of the meaning is in Sahih Muslim 804 (\"Recite the Qur'an, for it will come on the Day of Resurrection as an intercessor for those who recite it\") and Sahih Muslim 223 (\"the Qur'an is a proof for you or against you\"). The text is quoted from Sahih al-Targhib because the library's prints of Sahih Ibn Hibban are defective here."
   },
   "QUR-N242": {
    "title": "The dream of the man whose head was crushed (Samurah)",

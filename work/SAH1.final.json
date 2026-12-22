@@ -416,7 +416,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "This report has 'Rejoice'; the wording 'Be patient, family of Yasir' is in the other routes that al-Albani counts together with it.",
-   "note": "The route from 'Uthman (Musnad Ahmad 439) has a break in its chain according to al-Arna'ut, who then cites this report of Jabir as its witness (book 25794, page id 468)."
+   "note": "The route from 'Uthman (Musnad Ahmad 439) has a break in its chain according to al-Arna'ut, who then cites this report of Jabir as its witness (book 25794, page id 468). Al-Daraqutni ('Ilal no. 272, book 9082, page id 591) says that the version given from 'Uthman is correct from 'Abdullah b. 'Amr b. al-'As. He corrects the Companion's name in that route and does not speak of Jabir's report."
   },
   "SAH-N119": {
    "title": "Sumayyah is killed by Abu Jahl, the first martyr (Mujahid)",
@@ -794,12 +794,32 @@
       "coll": "tirmidhi",
       "num": "3681"
      }
+    },
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih gharib",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3681"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ مِنْ حَدِيثِ ابْنِ عُمَرَ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 1729,
+      "pid": 10050
+     },
+     "quote": "حديث حسن، عبد الرحمن بن معرف"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The sound hadith does not have Khabbab's words or 'Thursday night'.",
-   "note": "The du'a itself is authentic, but in this book it appears only inside a sentence spoken by Khabbab in the rejected story SAH-N126, so it is removed with that story."
+   "note": "The du'a itself is authentic, but in this book it appears only inside a sentence spoken by Khabbab in the rejected story SAH-N126, so it is removed with that story. Ahmad called its narrator Kharijah weak and Ibn Ma'in saw no harm in him (Ibn 'Adi, book 12579, page id 1491), and al-Daraqutni says that only Kharijah relates it from Nafi' (book 16953, page id 16771). These are remarks on a narrator and a chain, not a rejection of the hadith. Al-Bukhari's words 'weak, his hadith is gone' (book 13131, page id 919) are about a narrator of Ibn 'Abbas's version."
   },
   "SAH-N130": {
    "title": "Repeating one verse until dawn: Qur'an 5:118 (Abu Dharr)",
@@ -854,7 +874,7 @@
     "Sunan al-Nasa'i 1010",
     "Musnad Ahmad 21388"
    ],
-   "note": "Ibn Khuzaymah heads his chapter with 'if the report is sound' (book 1446, page id 892); that is a doubt, not a grading. Al-Shathri also calls it hasan (book 333, page id 9748). In al-Da'ifah 6037 (book 12762, page ids 8854-8861) al-Albani rejects a longer version by the same narrator, Jasrah, but says there that this short one can be sound through the support of Abu Sa'id's report that the Prophet ﷺ repeated a verse until morning (Musnad Ahmad 11593, 'a good chain')."
+   "note": "Ibn Khuzaymah heads his chapter with 'if the report is sound' (book 1446, page id 892); that is a doubt, not a grading. Al-Shathri also calls it hasan (book 333, page id 9748). In al-Da'ifah 6037 (book 12762, page ids 8854-8861) al-Albani rejects a longer version by the same narrator, Jasrah, but says there that this short one can be sound through the support of Abu Sa'id's report that the Prophet ﷺ repeated a verse until morning (Musnad Ahmad 11593, 'a good chain'). 'Abd al-Haqq al-Ishbili weakened it because Jasrah 'is not well known'. This is known here only from Ibn al-Qattan, who answers him and calls the hadith hasan (book 5923, page ids 2147, 2148 and 2505), so it does not count as a dissent."
   },
   "SAH-N131": {
    "title": "The Prophet recited 5:118, said 'My ummah, my ummah' and wept ('Abdullah b. 'Amr)",
@@ -994,7 +1014,7 @@
    "verdict": "hasan",
    "fidelity": "minor",
    "fidelity_note": "The words are given more briefly in the source: 'The people of disbelief now hope to win me.'",
-   "note": "Same hadith as SAH-N135 through another chain. Only one of the two printed editions has the full phrase 'and to Him we return' in its main text; the other notes it as a variant."
+   "note": "Same hadith as SAH-N135 through another chain. Only one of the two printed editions has the full phrase 'and to Him we return' in its main text; the other notes it as a variant. When asked about another hadith, Abu Hatim called its narrator 'Abd al-Rahman b. 'Abd al-'Aziz inconsistent in hadith (book 16953, page id 23761). He does not speak of this report."
   },
   "SAH-N138": {
    "title": "Why Murarah and Hilal stayed behind: the orchard and the family (al-Hasan al-Basri)",

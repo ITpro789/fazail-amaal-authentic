@@ -11,7 +11,7 @@
   },
   "TAB-N103": {
    "result": "confirmed",
-   "checked": "al-Tirmidhi 3001 and Ibn Majah 4288 read in full; al-Tirmidhi, al-Albani, Zubair Ali Zai and al-Arna'ut all accept it. It says exactly what the book claims."
+   "checked": "al-Tirmidhi 3001 and Ibn Majah 4288 read in full; al-Tirmidhi, al-Albani, Zubair Ali Zai and al-Arna'ut all accept it. It says exactly what the book claims. Early critics: 16953:24549-24551 read; it has only al-Tirmidhi's own gradings. Nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041)."
   },
   "TAB-N104": {
    "result": "confirmed",
@@ -28,7 +28,7 @@
   },
   "TAB-N107": {
    "result": "confirmed",
-   "checked": "al-Nasa'i 5009 read in full. It has 'whoever cannot change it with his tongue and changes it with his heart has done his duty', the point the book reports. al-Albani and Zubair Ali Zai accept it; no weak grading found."
+   "checked": "al-Nasa'i 5009 read in full. It has 'whoever cannot change it with his tongue and changes it with his heart has done his duty', the point the book reports. al-Albani and Zubair Ali Zai accept it; no weak grading found. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041)."
   },
   "TAB-N108": {
    "result": "confirmed",
@@ -67,8 +67,9 @@
    "checked": "Da'if al-Targhib 1391 read with the question and answer on the next page (book 179 pid 687-688). Searched for another route: only a different wording about preferring worldly gain (Abu Ya'la 4034), which al-'Iraqi calls weak (book 21550 pid 1656). Nobody found accepts the book's text."
   },
   "TAB-N116": {
-   "result": "confirmed",
-   "checked": "Sahih Ibn Hibban 7314 read in both editions with 'A'ishah's question, plus al-Silsilah al-Sahihah 1622 and 2693, Sahih al-Bukhari 2118 and 7108. al-Albani calls this chain weak because of 'Amr al-Raqqi but the text sahih, and al-Bukhari 7108 says the same thing. Translation is faithful."
+   "result": "corrected",
+   "checked": "Sahih Ibn Hibban 7314 read in both editions with 'A'ishah's question, plus al-Silsilah al-Sahihah 1622 and 2693, Sahih al-Bukhari 2118 and 7108. al-Albani calls this chain weak because of 'Amr al-Raqqi but the text sahih, and al-Bukhari 7108 says the same thing. Translation is faithful. Early critics: Ibn 'Adi's entry on 'Amr al-Raqqi (12579:2912-2913) read. The remarks are about the narrator and the chain, and the text has its support in al-Bukhari and Muslim.",
+   "change": "Note added on the critics' remarks about the narrator. Verdict unchanged."
   },
   "TAB-N117": {
    "result": "corrected",
@@ -82,7 +83,7 @@
   },
   "TAB-N119": {
    "result": "confirmed",
-   "checked": "al-Tirmidhi 2169 in Arabic and Ahmad 23301 with al-Arna'ut's footnote (book 25794 pid 19379), Sahih al-Targhib 2313, Sahih al-Jami' 7070. al-Arna'ut calls the chain weak but the text hasan li-ghayrihi, so nobody rejects it. 'Severe' is the book's word, as noted."
+   "checked": "al-Tirmidhi 2169 in Arabic and Ahmad 23301 with al-Arna'ut's footnote (book 25794 pid 19379), Sahih al-Targhib 2313, Sahih al-Jami' 7070. al-Arna'ut calls the chain weak but the text hasan li-ghayrihi, so nobody rejects it. 'Severe' is the book's word, as noted. Early critics: nothing against it was found in their books (searched in 16953, 9082, 1350, 13131, 12579 and 13041)."
   },
   "TAB-N120": {
    "result": "confirmed",
@@ -93,8 +94,9 @@
    "checked": "al-Nawawi's Forty 41, Mishkat 167 with al-Albani's 'its chain is weak', and Ibn Rajab's objection as quoted in Siyar vol. 20 p. 137. Searched for another chain: none found."
   },
   "TAB-N122": {
-   "result": "confirmed",
-   "checked": "Ibn Majah 4107 and al-Tirmidhi 2466 read in Arabic. All four scholars accept it. Ibn Majah has 'I will fill your heart with preoccupation', closest to the book. 'A thousand' is not in the source, as noted."
+   "result": "corrected",
+   "checked": "Ibn Majah 4107 and al-Tirmidhi 2466 read in Arabic. All four scholars accept it. Ibn Majah has 'I will fill your heart with preoccupation', closest to the book. 'A thousand' is not in the source, as noted. Early critics: al-Daraqutni's 'Ilal no. 1596 (9082:2772), Ibn al-Qattan (5923:1812, with the introduction to his chapter at 5923:1221), Ibn al-Jawzi (7351:800), al-Shathri (333:42804) and the two editions of al-Hakim's version from Ma'qil (2266:8786, 1424:6074) read. Nobody rejects Abu Hurayrah's report.",
+   "change": "Note added on these four remarks. Verdict unchanged."
   },
   "TAB-N123": {
    "result": "confirmed",

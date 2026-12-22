@@ -55,16 +55,18 @@
    "change": "Note completed with what the parallel report is worth. Disputed stands: both al-Arna'ut and Asad reject the only support."
   },
   "QUR-N213": {
-   "result": "confirmed",
-   "checked": "Siyar 8/29 (al-Dhahabi: clean isnad, hasan text) and al-Sahihah 3112 (jayyid) read; al-Albani's earlier weak grading of al-Bayhaqi's chain (Da'if al-Jami' 2382, al-Da'ifah vol. 7) concerns a narrator who is not in this chain, and the later verdict counts. al-Shathri leaves Ibn Sabit's own saying (Ibn Abi Shaybah 32020) ungraded."
+   "result": "corrected",
+   "checked": "Siyar 8/29 (al-Dhahabi: clean isnad, hasan text) and al-Sahihah 3112 (jayyid) read; al-Albani's earlier weak grading of al-Bayhaqi's chain (Da'if al-Jami' 2382, al-Da'ifah vol. 7) concerns a narrator who is not in this chain, and the later verdict counts. al-Shathri leaves Ibn Sabit's own saying (Ibn Abi Shaybah 32020) ungraded. Early critics: al-Daraqutni's 'Ilal no. 3561 (9082 pid 5742) read. His preference for a mursal version is about Hisham's chain, not the one cited.",
+   "change": "Note added on al-Daraqutni's remark. Verdict unchanged."
   },
   "QUR-N214": {
    "result": "confirmed",
    "checked": "Ibn Hibban 361 footnote, Sahih al-Targhib 2233, Da'if al-Jami' (al-Tabarani's version, very weak) and Ibn Majah 4193 read. Only the first half is sound elsewhere, and the book joins the two in one sentence. Disputed stands."
   },
   "QUR-N215": {
-   "result": "confirmed",
-   "checked": "Musnad Ahmad 21415 with al-Arna'ut's footnote, al-Albani in Sahih al-Targhib and al-Ta'liqat al-Hisan, and al-Shathri's remark in Ibn Abi Shaybah, which is about a different, broken chain."
+   "result": "corrected",
+   "checked": "Musnad Ahmad 21415 with al-Arna'ut's footnote, al-Albani in Sahih al-Targhib and al-Ta'liqat al-Hisan, and al-Shathri's remark in Ibn Abi Shaybah, which is about a different, broken chain. Early critics: al-Daraqutni's 'Ilal no. 1117 (9082 pid 2006-2007) read in full. His verdict is about those who took it from Isma'il ibn Abi Khalid.",
+   "change": "Note added on al-Daraqutni's remark. Verdict unchanged."
   },
   "QUR-N216": {
    "result": "corrected",
@@ -95,7 +97,7 @@
   },
   "QUR-N222": {
    "result": "confirmed",
-   "checked": "Ibn Majah 215 with al-Arna'ut's footnote, Sahih al-Jami' 2165, al-Mundhiri in Sahih al-Targhib 1432, Zubair Ali Zai's own note (hasan). al-Da'ifah 1582 rejects a different wording only."
+   "checked": "Ibn Majah 215 with al-Arna'ut's footnote, Sahih al-Jami' 2165, al-Mundhiri in Sahih al-Targhib 1432, Zubair Ali Zai's own note (hasan). al-Da'ifah 1582 rejects a different wording only. Early critics: nothing against this chain was found (16953 pid 2792 has no remark). Ibn 'Adi (12579 pid 3759) speaks of another route, through Ibn Qurad."
   },
   "QUR-N223": {
    "result": "confirmed",
@@ -111,12 +113,13 @@
    "change": "accepted -> disputed. The first agent missed Ibn al-Jawzi, a recognised grader, who says \"this is a hadith that is not sound\" and also objects to its content. His point about the narrator does not touch the chain cited here, but he rejects the text itself, so under the rule it is a dissent. QUR-0159 goes."
   },
   "QUR-N226": {
-   "result": "confirmed",
-   "checked": "Abu Dawud 1468, Zubair Ali Zai's own note (sahih) and al-Shathri's footnote in Ibn Abi Shaybah (sahih), which is now listed too."
+   "result": "corrected",
+   "checked": "Abu Dawud 1468, Zubair Ali Zai's own note (sahih) and al-Shathri's footnote in Ibn Abi Shaybah (sahih), which is now listed too. Early critics: al-Daraqutni's 'Ilal no. 1939 (9082 pid 3419) and al-'Uqayli (13041 pid 3505) read. Both support the chain cited here.",
+   "change": "Note added: al-Daraqutni prefers the route cited here."
   },
   "QUR-N227": {
    "result": "corrected",
-   "checked": "al-Darimi 3544 with Asad's note, Sahih al-Jami' 3145, al-Sahihah 771 and Sahih Abi Dawud (\"its isnad is sahih by Muslim's standard\"), al-Mustadrak in both prints.",
+   "checked": "al-Darimi 3544 with Asad's note, Sahih al-Jami' 3145, al-Sahihah 771 and Sahih Abi Dawud (\"its isnad is sahih by Muslim's standard\"), al-Mustadrak in both prints. Early critics: nothing against this chain was found (16953 pid 4175 has no remark).",
    "change": "The grading given under al-Arna'ut's name is by his students: renamed and made supporting. Fidelity minor -> differs. Still sahih by Asad and al-Albani."
   },
   "QUR-N228": {
@@ -139,7 +142,7 @@
   },
   "QUR-N232": {
    "result": "confirmed",
-   "checked": "Musnad Ahmad 16982 with al-Arna'ut's footnote (hasan), Sahih al-Targhib 1457 (hasan), al-Sahihah 1480. al-Da'ifah 7081 is a different wording, from Anas. No dissent found."
+   "checked": "Musnad Ahmad 16982 with al-Arna'ut's footnote (hasan), Sahih al-Targhib 1457 (hasan), al-Sahihah 1480. al-Da'ifah 7081 is a different wording, from Anas. No dissent found. Early critics: nothing against it was found in their books. The weak grading in al-Musnad al-Musannaf al-Mu'allal (16953 pid 25382) is by its editors, because of 'Imran al-Qattan, and is only supporting."
   },
   "QUR-N233": {
    "result": "corrected",
@@ -169,17 +172,17 @@
   },
   "QUR-N239": {
    "result": "corrected",
-   "checked": "al-Arna'ut's footnotes in Tirmidhi (1363 pid 2681) and Abu Dawud (117359 pid 1115), al-Albani in Sahih Abi Dawud, Zubair Ali Zai's note.",
+   "checked": "al-Arna'ut's footnotes in Tirmidhi (1363 pid 2681) and Abu Dawud (117359 pid 1115), al-Albani in Sahih Abi Dawud, Zubair Ali Zai's note. Early critics: nothing against it was found. Ibn al-Qattan calls it hasan (5923 pid 2505).",
    "change": "al-Arna'ut's grading corrected from Hasan to Sahih: in both editions he calls the hadith sahih, and only one chain hasan. Accepted as before."
   },
   "QUR-N240": {
    "result": "confirmed",
-   "checked": "Abu Dawud 1332 with al-Arna'ut's footnote, Zubair Ali Zai's note, the supporting report in the Muwatta'. No report from Jabir with \"mixed up\" found. al-Shathri's weak grading is on Ibn 'Umar's report, another route."
+   "checked": "Abu Dawud 1332 with al-Arna'ut's footnote, Zubair Ali Zai's note, the supporting report in the Muwatta'. No report from Jabir with \"mixed up\" found. al-Shathri's weak grading is on Ibn 'Umar's report, another route. Early critics: nothing against it was found (16953 pid 27846 has no remark)."
   },
   "QUR-N241": {
-   "result": "corrected",
-   "checked": "Ibn Hibban 124 in al-Arna'ut's edition (1729 pid 261), Sahih al-Targhib 1423, al-Sahihah 2019, al-Shathri on Ibn Abi Shaybah 32049.",
-   "change": "Note now explains the choice of source and mentions al-Shathri's remark, which is about another route. Accepted unchanged."
+   "result": "overturned",
+   "checked": "Ibn Hibban 124 in al-Arna'ut's edition (1729 pid 261), Sahih al-Targhib 1423, al-Sahihah 2019, al-Shathri on Ibn Abi Shaybah 32049. Early critics: al-Daraqutni's 'Ilal no. 748 (9082 pid 1418), Abu Hatim's 'Ilal no. 1681 (1350 pid 2574-2575), Ibn 'Adi (12579 pid 1610) and al-Albani's discussion (9442 pid 2891-2892) read. All other routes in the library were looked at: Ibn Mas'ud (attributed to the Prophet, and his own words), Anas and Ma'qil ibn Yasar. None has an unopposed grading.",
+   "change": "accepted -> disputed. al-Daraqutni names the very chain that is cited and says that the correct version is Ibn Mas'ud's own words. There is no other graded route that he does not fault. QUR-0192 and QUR-0193 go. (Before this check it was accepted, with al-Shathri's remark on another route in the note.)"
   },
   "QUR-N242": {
    "result": "confirmed",
@@ -206,6 +209,16 @@
    "id": "QUR-0189",
    "change": "Sentence 2 carries a note pointing to Qur'an 7:204.",
    "why": "It speaks of reward for those who listen; the verse is the evidence for that."
+  },
+  {
+   "id": "QUR-0192",
+   "change": "No longer shown, because QUR-N241 is now disputed.",
+   "why": "al-Daraqutni says that this saying is correct only as the words of Ibn Mas'ud, and the book gives it as the Prophet's."
+  },
+  {
+   "id": "QUR-0193",
+   "change": "No longer shown, because QUR-N241 is now disputed.",
+   "why": "It only explains the removed hadith. QUR-0194 and QUR-0195 rest on Sahih al-Bukhari 1386 and stay under the heading \"Hadith No -32\"."
   }
  ]
 }

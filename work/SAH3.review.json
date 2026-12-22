@@ -1,0 +1,258 @@
+{
+ "batch": "SAH3",
+ "narrations": {
+  "SAH-N301": {
+   "result": "confirmed",
+   "checked": "Ibn Kathir's Tafsir (book 8473 pid 2974) read: he gives Ibn 'Umar's words with no grade. Searched the library for a graded copy and found none."
+  },
+  "SAH-N302": {
+   "result": "confirmed",
+   "checked": "Searched the library for Ibn 'Abbas saying this about traders and the adhan: no source with a chain and no grading found."
+  },
+  "SAH-N303": {
+   "result": "confirmed",
+   "checked": "al-Tabarani (book 1733 pid 11112), al-Haythami (61:2062, an unnamed narrator) and the same report in Shu'ab al-Iman (10660:2076) read: every route has an unnamed man, and no scholar accepted it."
+  },
+  "SAH-N304": {
+   "result": "confirmed",
+   "checked": "al-Matalib al-'Aliyah (22804:6127) and both gradings of al-Albani (179:181, 12762:8810) read: weak. The sound saying in al-Hakim 3506 (2266:3644) has different content and does not carry the block."
+  },
+  "SAH-N305": {
+   "result": "corrected",
+   "checked": "Sahih Muslim 489, Jami' al-Tirmidhi 3416 (al-Albani and Zubair Ali Zai: sahih) and Musnad Ahmad 16579 read and compared with all six sentences.",
+   "change": "Sentence 2 of SAH-0273 restored: the water is in Muslim, 'what he needed' covers the rest, and the night prayer is in al-Tirmidhi 3416, which the first agent had missed. Fidelity 'minor' changed to 'differs', and the note says which words are the book's."
+  },
+  "SAH-N306": {
+   "result": "confirmed",
+   "checked": "Bukhari 3798 and 4889 and Muslim 2054 read and compared with every sentence of the story."
+  },
+  "SAH-N307": {
+   "result": "overturned",
+   "checked": "All five gradings, al-Hakim (2266:1526), al-Bazzar and Ibn al-Mulaqqin (5922:4415-4416) read. Both scans read: the leads are about other hadiths. The only objection is Ibn Hazm's, and Ibn Hajar and Ibn al-Mulaqqin both answer it.",
+   "change": "disputed -> sahih, under the ruling on objections that are known only because someone reports and answers them. Ibn Hazm's entry is now 'supporting'. The story in SAH-0289 to SAH-0300 comes back. The note says that Ibn al-Mulaqqin quotes Ibn Hazm's own words, so the owner can see it."
+  },
+  "SAH-N308": {
+   "result": "corrected",
+   "checked": "al-Zuhd (13028:542), Shu'ab al-Iman (10660:2411, 'its men are trustworthy' only), Nasb al-Rayah (11428:802), al-Isabah and the note of the al-Risalah editors (1424:4105) read, and the web searched twice: no recognised scholar grades it.",
+   "change": "Verdict not_found kept. The note now lists every place where a grading was looked for."
+  },
+  "SAH-N309": {
+   "result": "confirmed",
+   "checked": "al-Hakim with al-Dhahabi's remark (2266:3972) read: al-Dhahabi rejects the chain. No other route found."
+  },
+  "SAH-N310": {
+   "result": "confirmed",
+   "checked": "Bukhari 3039 read in full: the archers' place, the order, the spoils, the rout and the seventy killed."
+  },
+  "SAH-N311": {
+   "result": "corrected",
+   "checked": "al-Hakim 4316 with al-Dhahabi (2266:4585), al-'Ali (13606:205) and al-Matalib (22804:5760) read.",
+   "change": "A second grader added: Ibrahim al-'Ali calls Ibn Ishaq's chain sahih. Verdict unchanged."
+  },
+  "SAH-N312": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 1789 read in full: seven Ansar and two of Quraysh with the Prophet when the enemy closed in."
+  },
+  "SAH-N313": {
+   "result": "corrected",
+   "checked": "Abu Ya'la 546 (12520:526), al-'Ali with al-Busiri's grade (13606:223) and al-Haythami (61:1763) read. The scan's lead in al-Haythami is about the hadith before it.",
+   "change": "al-'Ali's own hasan added; he knew of the difference over Muhammad b. Marwan. The two sentences about the angels and about standing by the Prophet's side stay removed."
+  },
+  "SAH-N314": {
+   "result": "confirmed",
+   "checked": "al-Tabarani (1733:1121), Ibn al-Jawzi (882:379) and al-Haythami (61:1765) read: weak. No sound route found for the two groups and Jibril's words."
+  },
+  "SAH-N315": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 22553 (25794:18752), al-Albani (23659:255) and Fath al-Bari read. The leads of both scans (Ibn Abi Hatim, al-Haythami) are about other hadiths."
+  },
+  "SAH-N316": {
+   "result": "confirmed",
+   "checked": "Sahih Ibn Hibban 7024 with al-Arna'ut (1729:10293) and al-Albani (641:14141) read: both hasan."
+  },
+  "SAH-N317": {
+   "result": "corrected",
+   "checked": "Ibn Ishaq's report (23833:827), al-Albani (23659:255), al-Arna'ut (10906:1680) and al-'Ali (13606:215) read: all three call it hasan only if the elders were Companions.",
+   "change": "Verdict not_found kept. al-'Ali's conditional grade added, so the entry shows that nobody accepts it without the condition."
+  },
+  "SAH-N318": {
+   "result": "confirmed",
+   "checked": "The Siyar (10906:1681) and al-Suhayli read: the camel is mentioned without a grade. No grading found."
+  },
+  "SAH-N319": {
+   "result": "corrected",
+   "checked": "al-Barzanji's review of al-Tabari (145435:2880-2881) read: the choice of Sa'd and the advice given to him.",
+   "change": "not_found -> weak. The first agent said that nobody had graded it; al-Barzanji calls the chain weak and found no sound report of the consultation. It stays out."
+  },
+  "SAH-N320": {
+   "result": "corrected",
+   "checked": "al-Barzanji (145435:955 and 974-976) read: Rustam and Yazdgerd, and the sound reports of al-Qadisiyyah, which do not have this conversation.",
+   "change": "not_found -> weak. The first agent said that nobody had graded it; al-Barzanji calls the chain weak. It stays out."
+  },
+  "SAH-N321": {
+   "result": "corrected",
+   "checked": "Searched for the words from Sa'd in the library and in al-Barzanji: not found. Khalid's letter (333:41325, sahih per al-Shathri) read.",
+   "change": "Verdict kept. The note now also says that al-Barzanji's work was searched."
+  },
+  "SAH-N322": {
+   "result": "confirmed",
+   "checked": "Ibn Sa'd (9351:625) read: from al-Waqidi, without a grade. No other source found for the flag and the farewell."
+  },
+  "SAH-N323": {
+   "result": "confirmed",
+   "checked": "Bukhari 4261 read in full and compared with the sentences on the three commanders and Ja'far's wounds."
+  },
+  "SAH-N324": {
+   "result": "confirmed",
+   "checked": "Bukhari 4260 read in full: fifty wounds, none of them in his back."
+  },
+  "SAH-N325": {
+   "result": "corrected",
+   "checked": "Ibn Hisham (23833:1110-1112), al-Barzanji (145435:659 and 2613-2614), al-'Ali (13606:387) and al-Haythami (61:1810) read.",
+   "change": "Split in two. This entry now holds the 3,000 men, the farewell and the couplets, which the Sirah scholars include without a grade (not_found). The Roman army and Ibn Rawahah's speech, which al-Barzanji calls weak, are SAH-N344. All of it stays out."
+  },
+  "SAH-N326": {
+   "result": "confirmed",
+   "checked": "al-Bidayah (8376:1515) read: from al-Waqidi, no grade found."
+  },
+  "SAH-N327": {
+   "result": "confirmed",
+   "checked": "Ibn Sa'd (9351:626) read: from al-Waqidi, no grade found."
+  },
+  "SAH-N328": {
+   "result": "corrected",
+   "checked": "Bukhari 4262 read in full and compared with SAH-0356 and the sentences about the flag.",
+   "change": "Fidelity 'matches' changed to 'minor': 'directed the field operations' is the book's wording."
+  },
+  "SAH-N329": {
+   "result": "corrected",
+   "checked": "Abu Dawud 2573 with al-Albani, al-Arna'ut (117359:2109), al-'Ali (13606:388) and al-Barzanji (145435:660) read.",
+   "change": "Still disputed. Two more acceptances added (al-'Ali, Ahmad Shakir) and the note now explains what the two dissents rest on."
+  },
+  "SAH-N330": {
+   "result": "corrected",
+   "checked": "al-Hakim (2266:5263), al-Haythami (61:2915), the al-Risalah editors (1424:4001), al-Albani on the unknown narrator, and al-'Ali (13606:393) read.",
+   "change": "Verdict not_found kept. The note now separates what is accepted (two wings in place of his hands) from the right-hand-then-left detail, which nobody accepted."
+  },
+  "SAH-N331": {
+   "result": "confirmed",
+   "checked": "The source (38171:2550) read. No grading found for the finger and the freeing of the slaves."
+  },
+  "SAH-N332": {
+   "result": "corrected",
+   "checked": "Ibn Hisham (23833:1115-1116), al-'Ali (13606:388-389), al-Barzanji (145435:660) and Abu Dawud 2573 read: one chain, one report.",
+   "change": "not_found -> disputed. al-'Ali calls this part hasan expressly, and the dissent of Abu Dawud and Zubair Ali Zai on the same chain applies to it as well. It stays out."
+  },
+  "SAH-N333": {
+   "result": "corrected",
+   "checked": "Bukhari 3925 read in full and compared with SAH-0369 sentence 3.",
+   "change": "Fidelity note changed: teaching them Islam is in SAH-N334, so it is no longer called the book's own words."
+  },
+  "SAH-N334": {
+   "result": "overturned",
+   "checked": "Ibn Hisham (23833:457-460), al-Barzanji (145435:441-443, on al-Tabari no. 43) and al-'Ali (13606:105-107) read, with al-Haythami (61:1692-1693). No dissent found.",
+   "change": "not_found -> hasan. The first agent had not seen al-Barzanji, who says that its meaning is established through al-Bukhari's report, and al-'Ali, who accepts the report of Mus'ab's stay in As'ad's house. SAH-0369 sentences 2 and 4 come back."
+  },
+  "SAH-N335": {
+   "result": "overturned",
+   "checked": "Ibn Hisham (23833:458-460) compared with every sentence of SAH-0370 to SAH-0380; the whole of al-'Ali's footnote (13606:107), al-Barzanji (145435:441) and al-Haythami (61:1692-1693) read. No dissent found.",
+   "change": "not_found -> hasan. The first agent stopped in the middle of al-'Ali's footnote, which goes on to say that the hadith is hasan through its routes together; al-Barzanji says the same. The story comes back, with the differences from the report listed."
+  },
+  "SAH-N336": {
+   "result": "corrected",
+   "checked": "Ibn Hajar, al-Talkhis (21601:1229), al-Sakhawi (23177:78) and al-Albani (9442:1911-1912) read, with the four acceptances.",
+   "change": "Verdict disputed kept. The note now says that al-Albani rejects the objection, and why there is still no second sound route."
+  },
+  "SAH-N337": {
+   "result": "confirmed",
+   "checked": "Bukhari 4481 read in full: 'Umar's words 'our best reciter is Ubayy'."
+  },
+  "SAH-N338": {
+   "result": "confirmed",
+   "checked": "Bukhari 4960 and 4961 read in full and compared with the sentences of SAH-0383."
+  },
+  "SAH-N339": {
+   "result": "confirmed",
+   "checked": "Bukhari 3810 read in full: the four of the Ansar and Ubayy among them."
+  },
+  "SAH-N340": {
+   "result": "confirmed",
+   "checked": "al-Hakim 2892 with al-Dhahabi (2266:3003), Ibn Sa'd (9351:1383) and the al-Risalah editors (1424:4305) read and compared with SAH-0390 sentence by sentence."
+  },
+  "SAH-N341": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 810 read in full: the question, the answer and 'may knowledge be easy for you'."
+  },
+  "SAH-N342": {
+   "result": "corrected",
+   "checked": "Musnad Ahmad with al-Arna'ut (25794:17534), al-Albani (25881:1392 and 9442:3687) and al-Haythami (61:399) read: broken chain.",
+   "change": "Verdict weak kept. The note now cites al-Albani's page for the sound report, which has other words."
+  },
+  "SAH-N343": {
+   "result": "confirmed",
+   "checked": "Ibn Sa'd (9351:1380) read: no chain. No scholar found who graded it."
+  },
+  "SAH-N344": {
+   "result": "added",
+   "checked": "al-Barzanji (145435:2613-2614), Ibn Hisham (23833:1112) and al-Haythami (61:1810) read.",
+   "change": "New entry split off from SAH-N325. al-Barzanji calls these details weak, so SAH-0354 sentences 3-4, SAH-0355 and SAH-0356 sentence 1 stay out on that ground."
+  },
+  "SAH-N345": {
+   "result": "added",
+   "checked": "Ibn Sa'd (9351:1382, three routes), 'Abd al-Razzaq 6123 (84:1731), al-Arna'ut (10906:1824) and al-Shathri (333:9986) read. The scan's leads are about other reports.",
+   "change": "New entry, sahih. SAH-0385 comes back; the note says that the reports do not mention Tahajjud."
+  },
+  "SAH-N346": {
+   "result": "added",
+   "checked": "al-Matalib al-'Aliyah with Ibn Hajar's grade (22804:5760) and al-'Ali (13606:205) read. No dissent found.",
+   "change": "New entry, sahih. SAH-0315 sentence 5 comes back: the first agent had found no support for the confusion that the cry caused."
+  }
+ },
+ "blocks": [
+  {
+   "id": "SAH-0273",
+   "change": "Sentence 2 restored",
+   "why": "The water is in Sahih Muslim and the night prayer in Jami' al-Tirmidhi 3416. The rest is the book's wording and is named in the note."
+  },
+  {
+   "id": "SAH-0289 to SAH-0300",
+   "change": "The story of 'Umar and Abu Bakr comes back; SAH-0291 s5 and SAH-0300 s2-3 stay removed",
+   "why": "SAH-N307 is no longer disputed. No source was found for the removed sentences."
+  },
+  {
+   "id": "SAH-0315",
+   "change": "Sentence 5 restored through SAH-N346",
+   "why": "al-Zubayr's report, with a chain that Ibn Hajar calls sahih, says that the people were overwhelmed by the cry."
+  },
+  {
+   "id": "SAH-0354",
+   "change": "Sentences 3-4 now need SAH-N344",
+   "why": "The news of the Roman army is weak according to al-Barzanji."
+  },
+  {
+   "id": "SAH-0355",
+   "change": "Now needs SAH-N344",
+   "why": "Ibn Rawahah's speech is in the same weak passage."
+  },
+  {
+   "id": "SAH-0356",
+   "change": "Sentence 1 now needs SAH-N344",
+   "why": "It depends on the speech."
+  },
+  {
+   "id": "SAH-0369",
+   "change": "Sentences 2 and 4 come back through SAH-N334",
+   "why": "Two recognised Sirah scholars accept the report."
+  },
+  {
+   "id": "SAH-0370 to SAH-0381",
+   "change": "The story of Usayd and Sa'd comes back through SAH-N335, with the commentary that depends on it",
+   "why": "Two recognised Sirah scholars grade it hasan."
+  },
+  {
+   "id": "SAH-0385",
+   "change": "Restored through SAH-N345",
+   "why": "al-Arna'ut grades its chain sahih."
+  }
+ ]
+}
