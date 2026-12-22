@@ -1,0 +1,8 @@
+<!-- An open book with a tick: "the book, checked". -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#F4EFE2" android:pathData="M30,38c8,-3 17,-2 24,3v33c-7,-5 -16,-6 -24,-3z" />
+    <path android:fillColor="#E3DAC2" android:pathData="M78,38c-8,-3 -17,-2 -24,3v33c7,-5 16,-6 24,-3z" />
+    <path android:strokeColor="#12423A" android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M44,55l7.5,8l14,-17" />
+</vector>

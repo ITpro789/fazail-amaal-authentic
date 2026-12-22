@@ -1,0 +1,10 @@
+__pycache__/
+*.db
+local.properties
+.gradle/
+build/
+android/keystore.properties
+*.jks
+android/app/src/main/assets/app_book.json
+.kotlin/
+work/*.tmp
