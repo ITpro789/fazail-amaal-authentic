@@ -1,0 +1,204 @@
+{
+ "batch": "RAM2",
+ "narrations": {
+  "RAM-N201": {
+   "result": "corrected",
+   "checked": "Musnad Ahmad 11086 and Ibn Hibban 3467 with al-Arna'ut's notes, Sahih al-Targhib (171/617-618), al-Silsilah al-Sahihah (9442/2406 and 6015) and Abu Hatim's own words in al-'Ilal 712 (1350/1332) read.",
+   "change": "Note rewritten: Abu Hatim's objection is read in his own book, not only through al-Albani, and it concerns Ibn 'Umar's route, not the one cited. al-Mundhiri's grade added. Verdict unchanged."
+  },
+  "RAM-N202": {
+   "result": "confirmed",
+   "checked": "Muslim 2550 (1096a) read in Arabic and English; it is a full connected report and says what the book says."
+  },
+  "RAM-N203": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 1923 read; the wording 'blessing' against 'great blessings' is already noted."
+  },
+  "RAM-N204": {
+   "result": "confirmed",
+   "checked": "Al-Silsilah al-Sahihah 1045 (9442/1724), Sahih al-Targhib (171/616), Sahih al-Jami' 2882 and al-Haythami re-read. The weak texts in al-Da'ifah 2673 and Da'if al-Jami' 2648 are other reports. No critic was found who rejects this text."
+  },
+  "RAM-N205": {
+   "result": "corrected",
+   "checked": "Nasa'i 2163-2165 and Abu Dawud 2344 read; al-Silsilah al-Sahihah 2983 and 3408 (9442/4732, 6012), al-Arna'ut on Ahmad (25794/13671, 13727), Zubair Ali Zai's own notes on al-Nasa'i, and al-Shathri's footnote (333/10411).",
+   "change": "Source changed from al-Nasa'i 2164, which has no invitation in it, to al-Nasa'i 2165, which has the words the book quotes. Gradings, fidelity note and note rewritten to match. Verdict unchanged."
+  },
+  "RAM-N206": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 1693 read with its three weak grades, and al-Silsilah al-Da'ifah 2758; no route was found that any scholar accepts."
+  },
+  "RAM-N207": {
+   "result": "confirmed",
+   "checked": "Nasa'i 2162 read with its grades, Zubair Ali Zai's own note (isnad sahih), Sahih al-Targhib 1069 and al-Arna'ut on Ahmad; the book splits one saying over two sentences and both are covered."
+  },
+  "RAM-N208": {
+   "result": "corrected",
+   "checked": "Ibn Hibban 3476 with al-Arna'ut's note (1729/5085), al-Albani on Ibn Hibban (641/7042), Sahih al-Targhib 1071 and al-'Uqayli (13041/2215) read.",
+   "change": "al-'Uqayli's remark on Anas's route added to the note, with the reason why it does not touch the route cited. Verdict unchanged."
+  },
+  "RAM-N209": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 2345 with its three grades, Ibn Hibban (1729/5083), Sahih al-Targhib 1072 and al-Silsilah al-Sahihah 562 (9442/1048) re-read; 'at least a date' is noted as the book's wording."
+  },
+  "RAM-N210": {
+   "result": "corrected",
+   "checked": "Ibn Majah 1690 read with its grades; Sahih al-Targhib 1083, al-Arna'ut (98138/1160, 1729/5093) and Abu Hatim's words in al-'Ilal 345 and 692 (1350/866, 1309) with al-'Iraqi's answer.",
+   "change": "Note added on Abu Hatim's objection, which concerns Ibn 'Umar's route and not the one cited. Verdict unchanged."
+  },
+  "RAM-N211": {
+   "result": "corrected",
+   "checked": "Nasa'i 2233 and 2235 read; al-Silsilah al-Da'ifah 6438 in full (12762/9787-9791), Abu Hatim's answer in al-'Ilal (1350/1305), al-Shathri (333/10385) and al-Arna'ut on Ahmad.",
+   "change": "Note now gives al-Albani's reasons and says that he accepts the words as Abu 'Ubaydah's own, and records Abu Hatim's view. Verdict unchanged (disputed): the book gives them as words of the Prophet ﷺ."
+  },
+  "RAM-N212": {
+   "result": "confirmed",
+   "checked": "Al-Silsilah al-Da'ifah 1440 (12762/2117), Da'if al-Jami' (1663/3566) and Da'if al-Targhib 658 read: very weak each time, and no other route was found."
+  },
+  "RAM-N213": {
+   "result": "confirmed",
+   "checked": "Da'if al-Targhib 659 (179/328), al-Arna'ut on Ahmad 23653 and Husayn Salim Asad on Abu Ya'la read: all call it weak. The report from Anas is weaker still."
+  },
+  "RAM-N214": {
+   "result": "corrected",
+   "checked": "Ahmad 20373 with al-Arna'ut's note, al-Daraqutni's al-'Ilal 1267 (9082/2227), al-'Uqayli (13041/470), al-Shathri (333/1566), Ibn Majah 349 and Jabir's report (1341/240, 12520/2106) read.",
+   "change": "al-Daraqutni's preference for the connected chain and Jabir's supporting report added. Verdict unchanged."
+  },
+  "RAM-N215": {
+   "result": "confirmed",
+   "checked": "Al-'Iraqi (21550/763, 2336, 3113), al-Sakhawi (23177/575) and the collected takhrij of the Ihya' (38171/607, 1727) read; none gives a chain for these words."
+  },
+  "RAM-N216": {
+   "result": "confirmed",
+   "checked": "Ibn Majah 1639 read with its three grades; al-Arna'ut on Ahmad (25794/12747), al-Shathri (333/10377, hasan) and Sahih al-Targhib 982 agree. No objection was found."
+  },
+  "RAM-N217": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 1904 read in full; it carries both the shield and 'I am fasting'."
+  },
+  "RAM-N218": {
+   "result": "corrected",
+   "checked": "Al-'Iraqi (21550/753), al-'Ajluni 671 (9576/265), the collected takhrij of the Ihya' (38171/601, 1528) and al-Albani's footnote in Sahih al-Jami' (10757/279) read.",
+   "change": "al-Albani's verdict on the addition (no basis) added as a second grader. Verdict unchanged."
+  },
+  "RAM-N219": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 2380 and Ibn Majah 3349 with their grades; al-Arna'ut (1363/2277) answers the question whether Yahya ibn Jabir heard it, and Irwa' al-Ghalil 1983 grades it sahih."
+  },
+  "RAM-N220": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 1962, 1922 and 1965 read. The Prophet ﷺ did fast for days without a break and forbade others to do so; the fidelity note says this, so the sentence is safe to keep."
+  },
+  "RAM-N221": {
+   "result": "confirmed",
+   "checked": "Abu Dawud 2396 with its three weak grades and al-Shathri (333/14787) read; al-Daraqutni lists the routes and every one he lists goes through Abu al-Mutawwis. Ibn Mas'ud's own words are sound (333/11402)."
+  },
+  "RAM-N222": {
+   "result": "confirmed",
+   "checked": "Both places in Ibn Abi Shaybah (333/11403 and 14789) read: the same weak narrator in each. No other route from 'Ali was found."
+  },
+  "RAM-N223": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 8 read; the five pillars are as in the book."
+  },
+  "RAM-N224": {
+   "result": "confirmed",
+   "checked": "Abu Ya'la 2349, al-Silsilah al-Da'ifah 94 in full (12762/228), Da'if al-Jami' 3696 and Da'if al-Targhib (179/160) read. Two scholars accept it and two reject it, so it is disputed."
+  },
+  "RAM-N225": {
+   "result": "confirmed",
+   "checked": "Al-Silsilah al-Da'ifah 3106 (12762/4208) and Da'if al-Jami' 1669 read: fabricated, through a narrator accused of forging."
+  },
+  "RAM-N226": {
+   "result": "confirmed",
+   "checked": "Muwatta' 703, Da'if al-Targhib 604 (179/305) and the entry in al-Musnad al-Musannaf al-Mu'allal (16953/36906) read; no connected chain is known."
+  },
+  "RAM-N227": {
+   "result": "confirmed",
+   "checked": "Al-Bayhaqi 8522 (7861/9852), Shu'ab al-Iman (10660/2526) and Ibn Kathir (8473/4489) read; all rest on Mujahid without a Companion."
+  },
+  "RAM-N228": {
+   "result": "corrected",
+   "checked": "Ibn Kathir's page (8473/4489) re-read and the text searched in the whole library; al-Albani on Maslamah ibn 'Ali (12762/4249).",
+   "change": "Note now names the abandoned narrator in the chain. Verdict unchanged."
+  },
+  "RAM-N229": {
+   "result": "corrected",
+   "checked": "Ibn Majah 1644 and Nasa'i 2106 with Zubair Ali Zai's own notes on both and on Mishkat 1962 and 1964 (en.tohed.com), al-Arna'ut (98138/1129, 25794/7175), al-Shathri (333/10350), Sahih al-Targhib 1000 and the routes in al-Bazzar and al-Tabarani read.",
+   "change": "al-Mundhiri's grade added. Note corrected: Zubair Ali Zai is not consistent about Abu Hurayrah's shorter report (weak on al-Nasa'i, sahih on Mishkat 1962). He rejects the book's own wording in both works, so the verdict stays disputed."
+  },
+  "RAM-N230": {
+   "result": "corrected",
+   "checked": "Shu'ab al-Iman (10660/2560), Ibn 'Arraq (1432/564), al-'Ilal al-Mutanahiyah 878-879, al-Mawdu'at (882/609, a longer sermon with the same passage), Ibn 'Adi on Asram (12579/573) and Zubair Ali Zai on Mishkat 2096 read.",
+   "change": "Zubair Ali Zai's verdict (fabricated) and the Mishkat number added. Verdict unchanged."
+  },
+  "RAM-N231": {
+   "result": "corrected",
+   "checked": "Da'if al-Targhib 594 (179/298-299), al-'Ilal al-Mutanahiyah 880 (7351/527-528), Shu'ab al-Iman (10660/2546) and Ibn Kathir (8473/4498) read. The library, with books 882 and 7351, was searched for the ships, the pigs and the bath.",
+   "change": "The nearest parallel for the avoided houses, a story from Ka'b al-Ahbar that Ibn Kathir calls strange, added to the note. Verdict unchanged."
+  },
+  "RAM-N232": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 1901 read; it says 'his past sins', as the fidelity note records."
+  },
+  "RAM-N233": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 4836 and 1130 read; the swollen feet and the forgiveness are in the hadith itself."
+  },
+  "RAM-N234": {
+   "result": "confirmed",
+   "checked": "Ibn Kathir's al-Bidayah (8376/2583) read: no chain. The library was searched for another source without result."
+  },
+  "RAM-N235": {
+   "result": "confirmed",
+   "checked": "Ibn Abi Shaybah in both places (333/7724 and 11133) read: al-Shathri calls the narrator unknown. No other route was found."
+  },
+  "RAM-N236": {
+   "result": "corrected",
+   "checked": "Ibn Abi Shaybah 8589 with al-Shathri's grade (333/10001), al-Dhahabi (10906/1299), Na'ilah's report in Ibn Kathir (8473/134), al-Haythami (61/2737) and al-Shathri (333/4267, 7964) read.",
+   "change": "Note corrected: a report about a habit does exist, and scholars differ over it. The sentence stays out because 'him' would mean the Prophet ﷺ."
+  },
+  "RAM-N237": {
+   "result": "confirmed",
+   "checked": "Tirmidhi 2466 and Ibn Majah 4107 with their grades; al-Daraqutni's al-'Ilal 1596 only lists the difference, al-Shathri (333/42804) says the raised version is correct, and al-Silsilah al-Sahihah 1359 grades it sahih."
+  },
+  "RAM-N238": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 2017 read: 'the odd nights of the last ten' is its own wording."
+  },
+  "RAM-N239": {
+   "result": "corrected",
+   "checked": "Al-Bukhari 2027, 2018 and 2033 and Tirmidhi 791 with al-Tirmidhi's remarks on the scholars read against the book's sentence.",
+   "change": "The narration is sound, but the only sentence that rests on it (RAM-0213) now goes, because its claim that all scholars agree is false. Fidelity note and note say why."
+  },
+  "RAM-N240": {
+   "result": "corrected",
+   "checked": "Al-Hakim 2879, 2881 and 4216 with al-Dhahabi's verdicts (2266/2991, 2993, 4478) and al-Shathri (333/36994) read.",
+   "change": "Ibn 'Abbas's other report added, which supports the book's words about the Preserved Tablet; fidelity note corrected. Verdict unchanged."
+  },
+  "RAM-N241": {
+   "result": "confirmed",
+   "checked": "Al-Bukhari 1145 read: the last third of every night, and the answer to those who ask."
+  },
+  "RAM-N242": {
+   "result": "confirmed",
+   "checked": "Muslim 6593 and Abu Dawud 4874 read; the question and the answer match apart from who asks first."
+  }
+ },
+ "blocks": [
+  {
+   "id": "RAM-0154",
+   "change": "Sentence 1 stays out; the reason is rewritten.",
+   "why": "It is not a stray saying but a changed form of the sound hadith whose next lines are kept. The change adds a claim about what Allah hates, so it cannot stand as a small wrong detail."
+  },
+  {
+   "id": "RAM-0196",
+   "change": "Sentence 3 stays out; the reason now rests on the Qur'an, al-Bukhari 18 and al-Nawawi.",
+   "why": "The common view that good deeds wipe out only minor sins remains in sentence 2. The words 'only' and 'according to the Qur'an' in sentence 3 go beyond it."
+  },
+  {
+   "id": "RAM-0213",
+   "change": "Now dropped (factual_error); it was kept as a narration before.",
+   "why": "The whole block is one sentence claiming an agreement of all scholars that does not exist. RAM-0212 and RAM-0214 still read on from each other without it."
+  }
+ ]
+}

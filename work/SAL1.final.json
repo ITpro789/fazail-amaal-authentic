@@ -234,7 +234,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source says the siwak \"purifies the mouth and pleases the Lord\". The book spells out \"purifies\" as cleansing, sweetening and stopping bad smell.",
-   "note": "al-Shathri calls one chain of this hadith weak (333/2109, through Ibrahim b. Isma'il); the chain of al-Nasa'i 5 is a different one."
+   "note": "al-Shathri calls one chain of this hadith weak (333/2109, through Ibrahim b. Isma'il); the chain of al-Nasa'i 5 is a different one. Abu Hatim, Abu Zur'ah and al-Daraqutni call only the version from Abu Bakr a mistake and name this one, from 'A'ishah, as the correct one (1350/383, 9082/6055)."
   },
   "SAL-N109": {
    "title": "The list of ten benefits of the siwak (angels, gums, eyesight, phlegm)",
@@ -378,7 +378,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "This source, from 'A'ishah, speaks of a person who has a habit of praying at night and is overcome by sleep: the reward of his prayer is written for him, and his sleep is a charity to him. The words about going to bed with the intention are in Abu al-Darda's report (Sunan al-Nasa'i 1787, Sunan Ibn Majah 1344): what he intended is written for him.",
-   "note": "Abu al-Darda's report is sahih according to al-Albani and Zubair Ali Zai and hasan according to al-Arna'ut (98138/938). al-Daraqutni, quoted by Ibn al-Jawzi (7351/462), held that it is preserved only as Abu al-Darda's own words; al-Arna'ut answers that such a thing is not said from opinion and so has the force of a hadith (117359/1103). 'A'ishah's report has the same meaning without that objection and is cited instead."
+   "note": "Abu al-Darda's report is sahih according to al-Albani and Zubair Ali Zai and hasan according to al-Arna'ut (98138/938). al-Daraqutni, quoted by Ibn al-Jawzi (7351/462), held that it is preserved only as Abu al-Darda's own words; al-Arna'ut answers that such a thing is not said from opinion and so has the force of a hadith (117359/1103). 'A'ishah's report has the same meaning without that objection and is cited instead. al-Daraqutni compared the versions of 'A'ishah's report and said that Malik's, the one cited here, is the correct one (9082/5916)."
   },
   "SAL-N115": {
    "title": "Whenever a matter distressed him he prayed (Hudhayfah)",
@@ -727,71 +727,102 @@
   "SAL-N127": {
    "title": "Two men accepted Islam; the one who died later entered Paradise first",
    "source": {
-    "book": 25794,
-    "pid": 6761,
-    "ar": "قَالَ طَلْحَةُ بْنُ عُبَيْدِ اللهِ: فَأُرِيتُ الْجَنَّةَ، فَرَأَيْتُ الْمُؤَخَّرَ مِنْهُمَا أُدْخِلَ قَبْلَ الشَّهِيدِ، فَتَعَجَّبْتُ لِذَلِكَ، فَأَصْبَحْتُ، فَذَكَرْتُ ذَلِكَ لِلنَّبِيِّ ﷺ، أَوْ ذُكِرَ (١) ذَلِكَ لِرَسُولِ اللهِ ﷺ، فَقَالَ رَسُولُ اللهِ ﷺ: \" أَلَيْسَ قَدْ صَامَ بَعْدَهُ رَمَضَانَ وَصَلَّى سِتَّةَ آلَافِ رَكْعَةٍ - أَوْ كَذَا وَكَذَا رَكْعَةً - صَلَاةَ السَّنَةِ",
-    "en": "[Two men of Bali, a clan of Quda'ah, accepted Islam with the Prophet, peace be upon him. One was martyred and the other lived a year longer.] Talhah b. 'Ubaydullah said: I was shown Paradise and I saw that the one who died later was admitted before the martyr. I was amazed at that. In the morning I mentioned it to the Prophet, or it was mentioned to him, and he said: \"Did he not fast Ramadan after him, and pray six thousand rak'ahs, or so many rak'ahs, the prayer of the year?\"",
-    "cite": "Musnad Ahmad 8399"
+    "book": 12520,
+    "pid": 627,
+    "ar": "أَنَّ رَجُلَيْنِ مِنْ بُلِيٍّ أَسْلَمَا، فَقُتِلَ أَحَدُهُمَا فِي سَبِيلِ اللَّهِ، وَأُخِّرَ الْآخَرُ بَعْدَ الْمَقْتُولِ سَنَةً ثُمَّ مَاتَ، قَالَ طَلْحَةُ: رَأَيْتُ الْجَنَّةَ فِي الْمَنَامِ، فَرَأَيْتُ الْآخِرَ مِنَ الرِّجْلَيْنِ أُدْخِلَ الْجَنَّةَ قَبْلَ الْأَوَّلِ، فَأَصْبَحْتُ فَحَدَّثْتُ النَّاسَ بِذَلِكَ، فَبَلَغَتِ النَّبِيَّ ﷺ فَقَالَ: «أَلَيْسَ قَدْ صَامَ بَعْدَهُ رَمَضَانَ، وَصَلَّى بَعْدَهُ سِتَّةَ آلَافِ رَكْعَةٍ، وَكَذَا وَكَذَا رَكْعَةً؟»",
+    "en": "Two men of Bali accepted Islam. One of them was killed in the path of Allah, and the other lived a year longer than the one who was killed and then died. Talhah said: I saw Paradise in a dream, and I saw that the later of the two men was admitted to Paradise before the first. In the morning I told the people about it, and it reached the Prophet, peace be upon him. He said: \"Did he not fast Ramadan after him, and pray after him six thousand rak'ahs, and so many rak'ahs?\"",
+    "cite": "Musnad Abi Ya'la 648 (Talhah b. 'Ubaydullah)"
    },
    "also": [
-    "al-Haythami, Majma' al-Zawa'id 17553 (isnad hasan)"
+    "Sunan Ibn Majah 3925 (Talhah, a longer version)",
+    "Sahih Ibn Hibban 2982",
+    "Musnad Ahmad 1403",
+    "Musnad Ahmad 8399 (Abu Hurayrah)"
    ],
    "gradings": [
     {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Isnad hasan",
-     "norm": "hasan",
+     "who": "al-Albani",
+     "grade": "The hadith is sahih through its supports",
+     "norm": "sahih",
      "ref": {
-      "book": 25794,
-      "pid": 6761
+      "book": 9442,
+      "pid": 3704
      },
-     "quote": "إسناده حسن. وانظر ما بعده"
+     "quote": "لكن الحديث صحيح لما له من الشواهد"
     },
     {
      "who": "al-Albani",
-     "grade": "Hasan sahih",
+     "grade": "Sahih (the longer version)",
      "norm": "sahih",
      "ref": {
-      "book": 171,
-      "pid": 270
+      "coll": "ibnmajah",
+      "num": "3925"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi (this chain has a break)",
+     "norm": "hasan",
+     "ref": {
+      "book": 98138,
+      "pid": 2713
      },
-     "quote": "٣٧٢ - (٢٣) [حسن صحيح] وعن أبي هريرة"
+     "quote": "حسن لغيره، وهذا إسناد ضعيف لانقطاعه"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Its narrators are those of the Sahih",
+     "norm": "supporting",
+     "ref": {
+      "book": 12520,
+      "pid": 627
+     },
+     "quote": "رجاله رجال الصحيح"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The source says \"six thousand rak'ahs, or so many\"; the book says \"more than six thousand ... or more\".",
-   "note": "The report begins at the foot of the previous page, 25794/6760. Zubair Ali Zai graded only Talhah's own chain weak (Sunan Ibn Majah 3925, where the Darussalam edition has sahih); this source is the separate chain of Abu Hurayrah."
+   "fidelity_note": "This source is the report of Talhah himself. The book names Abu Hurayrah, whose version (Musnad Ahmad 8399) also has the words \"I mentioned it to the Prophet, or it was mentioned to him\". The source says \"six thousand rak'ahs, and so many\"; the book says \"more than six thousand ... or more\".",
+   "note": "CLOSE CASE. Two versions exist, and each has been criticised. al-Daraqutni compared them and said that the soundest is the one from Talhah and that \"the mention of Abu Hurayrah in it is a mistake\" (book 9082 page id 1059), so Talhah's is cited. Asked about Talhah's, Ibn Ma'in said \"mursal, he did not hear from Talhah\", meaning Abu Salamah (quoted by al-Arna'ut, 25794/1017). al-Albani and al-Arna'ut know of this break and accept the hadith through its supports. Zubair Ali Zai calls Talhah's chain weak for the same reason and adds that Abu Hurayrah's, whose chain he calls hasan, makes up for it (note on Ibn Majah 3925). al-Arna'ut (25794/6761) and al-Haythami (61/3266) also call Abu Hurayrah's chain hasan. No critic was found who rejects the hadith as a whole."
   },
   "SAL-N128": {
    "title": "The comfort of my eyes was placed in prayer",
    "source": {
-    "coll": "nasai",
-    "num": "3939"
+    "book": 1733,
+    "pid": 21861,
+    "ar": "جُعِلَتْ قُرَّةُ عَيْنِي فِي الصَّلَاةِ",
+    "en": "The comfort of my eyes was placed in prayer.",
+    "cite": "al-Tabarani, al-Mu'jam al-Kabir 20/420, no. 1012 (al-Mughirah b. Shu'bah)"
    },
    "gradings": [
     {
      "who": "al-Albani",
-     "grade": "Hasan Sahih",
+     "grade": "Sahih",
      "norm": "sahih",
      "ref": {
-      "coll": "nasai",
-      "num": "3939"
-     }
+      "book": 21659,
+      "pid": 5409
+     },
+     "quote": "(طب) عَن المغيرة.\n\n[حكم الألباني]\n(صحيح)"
     },
     {
-     "who": "Zubair Ali Zai",
-     "grade": "Isnaad Hasan",
+     "who": "al-Albani",
+     "grade": "Good (jayyid) chain",
      "norm": "hasan",
      "ref": {
-      "coll": "nasai",
-      "num": "3939"
-     }
+      "book": 9442,
+      "pid": 5668
+     },
+     "quote": "قلت: وهذا إسناد جيد"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The source says \"the comfort of my eyes was placed in prayer\". The book says he was \"often heard\" saying it, which the source does not state."
+   "fidelity_note": "The source says \"the comfort of my eyes was placed in prayer\". The book says he was \"often heard\" saying it, which the source does not state.",
+   "also": [
+    "Sunan al-Nasa'i 3939 and 3940 (Anas)"
+   ],
+   "note": "This is al-Mughirah b. Shu'bah's report. The better known one, from Anas (Sunan al-Nasa'i 3939), is not cited, because al-Daraqutni says that Thabit's version without the Companion \"is closer to being correct\" (book 9082 page id 4153). Others accept Anas's report: al-Albani (hasan sahih), Zubair Ali Zai and Ibn Hajar (isnad hasan, 21601/1305), Husayn Salim Asad (isnad hasan, 12520/3549) and al-Dhahabi (on the conditions of Muslim, 2266/2769)."
   },
   "SAL-N129": {
    "title": "\"Put out the fire you have lit\" (Ibn Mas'ud)",
@@ -899,12 +930,17 @@
   "SAL-N132": {
    "title": "Allah's covenant for those who keep the five prayers ('Ubadah)",
    "source": {
-    "coll": "abudawud",
-    "num": "425"
+    "book": 1729,
+    "pid": 2640,
+    "ar": "خَمْسُ صَلَوَاتٍ افْتَرَضَهُنَّ اللَّهُ عَلَى عِبَادِهِ فَمَنْ جَاءَ بِهِنَّ وَقَدْ أَكْمَلَهُنَّ وَلَمْ يَنْتَقِصْهُنَّ اسْتِخْفَافًا بِحَقِّهِنَّ كَانَ لَهُ عِنْدَ اللَّهِ عَهْدٌ أَنْ يُدْخِلَهُ الْجَنَّةَ وَمَنْ جَاءَ بِهِنَّ وَقَدِ انْتَقَصَهُنَّ اسْتِخْفَافًا بِحَقِّهِنَّ لَمْ يَكُنْ لَهُ عِنْدَ اللَّهِ عَهْدٌ إِنْ شَاءَ عَذَّبَهُ وَإِنْ شَاءَ رَحِمَهُ",
+    "en": "Allah has made five prayers obligatory for His servants. Whoever brings them complete, without leaving anything out of them through making light of their right, has a covenant with Allah that He will admit him to Paradise. Whoever brings them having left something out through making light of their right has no covenant with Allah: if He wills He punishes him, and if He wills He has mercy on him.",
+    "cite": "Sahih Ibn Hibban 1732"
    },
    "also": [
+    "Sunan Ibn Majah 1401",
     "Sunan Abi Dawud 1420",
-    "Sunan al-Nasa'i 461"
+    "Sunan al-Nasa'i 461",
+    "Sunan Abi Dawud 425"
    ],
    "gradings": [
     {
@@ -912,33 +948,35 @@
      "grade": "Sahih",
      "norm": "sahih",
      "ref": {
-      "coll": "abudawud",
-      "num": "425"
-     }
+      "book": 641,
+      "pid": 3582
+     },
+     "quote": "صحيح ((صحيح أبي داود)) (٤٥٢)"
     },
     {
      "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih",
+     "grade": "The hadith is sahih (on Ibn Hibban 2417, the same hadith)",
      "norm": "sahih",
      "ref": {
-      "coll": "abudawud",
-      "num": "425"
-     }
+      "book": 1729,
+      "pid": 3671
+     },
+     "quote": "حديث صحيح، المخدجي: هو أبو رفيع"
     },
     {
      "who": "Zubair Ali Zai",
-     "grade": "Isnaad Hasan",
+     "grade": "Hasan",
      "norm": "hasan",
      "ref": {
-      "coll": "abudawud",
-      "num": "425"
+      "coll": "ibnmajah",
+      "num": "1401"
      }
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "This source promises forgiveness to whoever does the wudu well, prays on time and completes the bowing and humility. The promise of entry into Paradise, which the book has, is in the other version of the same hadith (Abu Dawud 1420, al-Nasa'i 461).",
-   "note": "al-Shathri calls al-Mukhdaji, a narrator of the version with \"entry into Paradise\", unknown (333/8005, 333/44642). The version cited here, through al-Sunabihi, does not depend on him. Paradise for guarding the prayers is also in SAL-N167."
+   "fidelity_note": "The source says \"complete, without leaving anything out\"; it does not name wudu and the right times. Those are in another version of the same hadith (Sunan Abi Dawud 425) and in SAL-N167.",
+   "note": "Abu Hatim said that the version through al-Sunabihi (Sunan Abi Dawud 425) is a slip of the narrator Muhammad b. Mutarrif and that the correct chain is Ibn Muhayriz from 'Ubadah (book 1350 page ids 724-725). That is the chain cited here. In other collections (Sunan Abi Dawud 1420, Ibn Abi Shaybah) a man called al-Mukhdaji stands between the two, and al-Shathri calls him unknown (333/8005, 333/44642). In the chain cited here Ibn Muhayriz tells of 'Ubadah's answer himself. Paradise for guarding the prayers is also in SAL-N167."
   },
   "SAL-N133": {
    "title": "The trader at Khaybar and two rak'ahs after prayer",
@@ -1030,7 +1068,7 @@
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "This source is the report of 'Ali. The book names Umm Salamah: her report (Sunan Ibn Majah 1625) says the same and adds that he kept saying it until his tongue could hardly utter it. al-Albani and al-Arna'ut accept her report as well; Zubair Ali Zai graded her chain weak.",
-   "note": "Zubair Ali Zai graded the chains of Umm Salamah (Ibn Majah 1625) and Anas (Ibn Majah 2697) weak. For 'Ali's report he gives sahih at Ibn Majah 2698 (this replaces the Da'if of the older Darussalam printing) and isnad hasan at Abu Dawud 5156 (read at islamicurdubooks.com/hadith/ad.php?bsc_id=7289). He therefore accepts the text by another chain and is not a dissent."
+   "note": "Zubair Ali Zai graded the chains of Umm Salamah (Ibn Majah 1625) and Anas (Ibn Majah 2697) weak. For 'Ali's report he gives sahih at Ibn Majah 2698 (this replaces the Da'if of the older Darussalam printing) and isnad hasan at Abu Dawud 5156 (read at islamicurdubooks.com/hadith/ad.php?bsc_id=7289). He therefore accepts the text by another chain and is not a dissent. Abu Hatim and al-Daraqutni fault only Anas's chain (1350/808, 9082/6374), not 'Ali's."
   },
   "SAL-N135": {
    "title": "The expedition to Najd and those who sit until sunrise ('Umar)",
@@ -1105,7 +1143,7 @@
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "In the source he says this during his last illness and keeps repeating it. Where the book says that he \"would often say\" it and that \"many ahaadith\" report it, the source does not go that far.",
-   "note": "The same report as SAL-N134 with the wording the book quotes. The original book, Tarikh Baghdad, is not in the library."
+   "note": "The same report as SAL-N134 with the wording the book quotes. The original book, Tarikh Baghdad, is not in the library. Umm Salamah's report is the one that al-Daraqutni calls more correct than Anas's (9082/4303)."
   },
   "SAL-N141": {
    "title": "Forty, no. 1: the first thing made obligatory and the first asked about",
@@ -1271,7 +1309,10 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source says \"the head of the matter is Islam, its pillar is the prayer, and its peak is jihad\".",
-   "note": "The short wording الصلاة عماد الدين is weak as a separate report (al-Albani, 21659/8005); the meaning is sound through this hadith. al-Shathri calls a narrator of another route unknown ('Urwah b. al-Nazzal, 333/37162); that is not the route cited here."
+   "note": "The short wording الصلاة عماد الدين is weak as a separate report (al-Albani, 21659/8005); the meaning is sound through this hadith. al-Shathri calls a narrator of another route unknown ('Urwah b. al-Nazzal, 333/37162); that is not the route cited here. al-Daraqutni compared the chains of Mu'adh's hadith and called the one through Shahr b. Hawshab and Ibn Ghanm the best of them (9082/1797). That version (Musnad Ahmad 22122) says \"what upholds this matter is establishing the prayer and giving zakat\"; al-Arna'ut calls it sahih through its routes (25794/18284). He does not reject the hadith, so al-Tirmidhi's wording, which is the book's, is kept.",
+   "also": [
+    "Musnad Ahmad 22122 (Mu'adh, another chain and wording)"
+   ]
   },
   "SAL-N147": {
    "title": "Forty, no. 7: prayer blackens the devil's face",
@@ -1798,7 +1839,7 @@
    ],
    "verdict": "sahih",
    "fidelity": "matches",
-   "note": "Ibn Mas'ud's report, with the words \"at the start of its time\", which one narrator ('Uthman b. 'Umar) alone gives; most narrators have \"at its time\" (Sahih al-Bukhari 527, SAL-N102, no. 14 of the same list). Ibn Khuzaymah and Ibn Hibban put it in their Sahih works. al-Nawawi's objection is known here only from Ibn Hajar, who reports it to answer it, so it is not counted; in al-Majmu' 3/51 (shamela.ws/book/2186/1181) al-Nawawi himself calls only Umm Farwah's report weak. al-Tirmidhi and al-Shathri (333/3738) also weaken only Umm Farwah's chain, which is why the source was moved away from it.",
+   "note": "Ibn Mas'ud's report, with the words \"at the start of its time\", which one narrator ('Uthman b. 'Umar) alone gives; most narrators have \"at its time\" (Sahih al-Bukhari 527, SAL-N102, no. 14 of the same list). Ibn Khuzaymah and Ibn Hibban put it in their Sahih works. al-Nawawi's objection is known here only from Ibn Hajar, who reports it to answer it, so it is not counted; in al-Majmu' 3/51 (shamela.ws/book/2186/1181) al-Nawawi himself calls only Umm Farwah's report weak. al-Tirmidhi and al-Shathri (333/3738) also weaken only Umm Farwah's chain, which is why the source was moved away from it. al-Daraqutni reports the wording from 'Uthman b. 'Umar without judging it (9082/1699-1700); his doubts, quoted by Ibn Hajar (1363/411), are about two other narrators who give the same words.",
    "also": [
     "Sahih Ibn Khuzaymah 327",
     "al-Hakim, al-Mustadrak 674, 675",

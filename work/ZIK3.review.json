@@ -33,8 +33,8 @@
   },
   "ZIK-N308": {
    "result": "corrected",
-   "checked": "Read the report in Abu Ya'la 655 (12520/632), Musnad Ahmad 1386 (25794/1014), al-Mustadrak 1313 (1424/1084) and Ibn Majah 3795 (98138/2619) and compared each with the book's sentences.",
-   "change": "Stays accepted. The source is now Musnad Abu Ya'la 655, whose words are the closest to the book ('I know words ...') and are graded sahih on the same page. The old note wrongly said that no source mentions happiness: this one says he sees what gives him joy."
+   "checked": "Musnad Ahmad 1386 with al-Arna'ut's note (25794/1013-1014), Abu Ya'la 655 (12520/632), al-Mustadrak 1313 (1424/1084) and Ibn Majah 3795 (98138/2619) read and compared with the book. Early critics read: al-Bukhari and Abu Zur'ah (16953/10406) and al-Daraqutni (9082/1057).",
+   "change": "Stays accepted. Source changed from Abu Ya'la 655 to Musnad Ahmad 1386, because the chain in Abu Ya'la lacks the words 'from his father' and Abu Zur'ah calls Yahya ibn Talhah from 'Umar broken. al-Daraqutni calls the connected chain the best. Fidelity note adjusted to the new wording."
   },
   "ZIK-N309": {
    "result": "confirmed",
@@ -132,7 +132,7 @@
   },
   "ZIK-N331": {
    "result": "confirmed",
-   "checked": "Read al-Nasa'i 10600 (8361/14473), al-Albani (171/858) and al-Arna'ut (25794/5041-5042, who also quotes Ibn Kathir calling the chain sahih). The weaknesses that al-Haythami and al-Shathri mention are on other Companions' reports."
+   "checked": "Read al-Nasa'i 10600 (8361/14473), al-Albani (171/858) and al-Arna'ut (25794/5041-5042, who also quotes Ibn Kathir calling the chain sahih). The weaknesses that al-Haythami and al-Shathri mention are on other Companions' reports. Abu Hatim's answer on 'Abdullah ibn 'Amr's version (1350/3227-3228) read; it is about another route."
   },
   "ZIK-N332": {
    "result": "corrected",
@@ -144,12 +144,13 @@
    "checked": "Read Sahih al-Bukhari 6408 in Arabic beside all twenty-three sentences of the book; what it lacks is in Muslim 2689 (ZIK-N339)."
   },
   "ZIK-N334": {
-   "result": "confirmed",
-   "checked": "Read all four gradings, Zubair Ali Zai's own note, al-Darimi 2700 (21795/3709), al-Shathri (333/35900 and 35902) and al-Arna'ut (25794/16319). Abu Hatim, Abu Zur'ah and al-Daraqutni are known only through scholars who answer them. The same words are also sound from Abu Hurayrah, Jubayr and 'Aishah."
+   "result": "corrected",
+   "checked": "al-Nasa'i, al-Kubra 10067 (8361/13837), al-Albani (9442/5303-5304), al-Arna'ut (25794/20685) and al-Nasa'i 1344 read. Early critics read in their own books on Abu Barzah's report (1350/2969-2970, 1350/3047, 9082/2060-2061), on Abu Hurayrah's (9082/2634, 13041/1423) and on Jubayr's (13041/979); none was found on 'A'ishah's (16953/40691 records no remark).",
+   "change": "Stays accepted. Source changed from Abu Dawud 4859 (Abu Barzah) to al-Nasa'i, al-Kubra 10067 ('A'ishah), because Abu Hatim, Abu Zur'ah and al-Daraqutni prefer Abu Barzah's report without a Companion. Abu Barzah's report is now a separate narration, ZIK-N343, and is disputed."
   },
   "ZIK-N335": {
    "result": "corrected",
-   "checked": "Read al-Matalib 3383 with Ibn Hajar's verdict (22804/4575), al-Albani's reason for 'munkar' on Rafi's version (179/456), al-Shathri on Abu al-'Aliyah's version (333/35902) and al-'Iraqi (21550/1145).",
+   "checked": "Read al-Matalib 3383 with Ibn Hajar's verdict (22804/4575), al-Albani's reason for 'munkar' on Rafi's version (179/456), al-Shathri on Abu al-'Aliyah's version (333/35902) and al-'Iraqi (21550/1145). Early critics searched (books 16953, 1350, 9082, 13131, 12579, 13041): they speak only of Abu al-'Aliyah's and Rafi's versions, not of Abu Ma'shar's, which is the one cited.",
    "change": "Stays accepted on Ibn Hajar's verdict. al-'Iraqi's grade is now supporting only, because it is on Rafi' ibn Khadij's version and not on the one cited."
   },
   "ZIK-N336": {
@@ -179,7 +180,23 @@
   "ZIK-N342": {
    "result": "confirmed",
    "checked": "Read Ibn Majah 3878 in Arabic beside the book's Arabic line, with al-Arna'ut (98138/2678), al-Albani and Zubair Ali Zai. al-Bukhari 1154 lacks the last two names; no scholar was found who objects to them."
+  },
+  "ZIK-N343": {
+   "result": "added",
+   "checked": "Abu Dawud 4859 and the four gradings read; Abu Hatim (1350/2969), Abu Zur'ah (1350/2970, 1350/3047) and al-Daraqutni (9082/2061) read in their own books.",
+   "change": "New entry for Abu Barzah's report, taken out of ZIK-N334. Disputed: three early critics hold it to be right only without a Companion."
   }
  },
- "blocks": []
+ "blocks": [
+  {
+   "id": "ZIK-0282",
+   "change": "Now rests on N334 and N335.",
+   "why": "The supplication is in both; the words 'I bear witness' are only in N335."
+  },
+  {
+   "id": "ZIK-0283",
+   "change": "Split into three. Sentence 2 (the remark that the words were a new habit) now rests on N343 and falls away; sentences 1 and 3 stay on N334 and N335.",
+   "why": "The remark is known only from Abu Barzah's report and its variants, which Abu Hatim, Abu Zur'ah and al-Daraqutni hold to be right only without a Companion."
+  }
+ ]
 }

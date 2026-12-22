@@ -106,7 +106,7 @@
   },
   "SAH-N224": {
    "result": "confirmed",
-   "checked": "al-Tirmidhi 2398 read in full; gradings checked. The scan leads are about other chains (al-Haythami and others), not this one."
+   "checked": "al-Tirmidhi 2398 read in full; gradings checked. The scan leads are about other chains (al-Haythami and others), not this one. al-Daraqutni's 'Ilal (9082/1163-1164) read: he upholds the cited chain."
   },
   "SAH-N225": {
    "result": "confirmed",
@@ -125,8 +125,9 @@
    "checked": "Sahih Muslim 1015 read in full, with both verses."
   },
   "SAH-N229": {
-   "result": "confirmed",
-   "checked": "Ibn Majah 1426 (Tamim al-Dari) read in full; al-Shathri's and Zubair Ali Zai's weak marks from the scan are for Abu Hurayrah's chain, not this one."
+   "result": "corrected",
+   "checked": "Nasa'i 467 with its chain, al-Albani on it (25881/1349), al-Arna'ut (25794/13099), al-Shathri (333/44191) and Ibn al-Qattan (5923/2052) read. Early critics read: Ahmad on Tamim's chain (16953/4628), Abu Zur'ah (16953/30679) and al-Daraqutni (9082/2683).",
+   "change": "Stays accepted. Source changed from Ibn Majah 1426 (Tamim al-Dari) to al-Nasa'i 467 (Abu Hurayrah), because Ahmad said of Zurarah: 'I do not think he met Tamim'. Gradings replaced to match."
   },
   "SAH-N230": {
    "result": "corrected",

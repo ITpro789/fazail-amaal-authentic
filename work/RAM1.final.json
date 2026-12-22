@@ -886,7 +886,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The narration says every rebellious (marid) devil is chained, which fits the author's opinion that it is the worst ones.",
-   "note": "al-Shathri calls the chain in Musannaf Ibn Abi Shaybah 9112 weak, because Ibn Fudayl heard it from 'Ata' ibn al-Sa'ib after 'Ata's memory failed. The chain cited here is through Shu'bah, so the objection is about a different route."
+   "note": "al-Shathri calls the chain in Musannaf Ibn Abi Shaybah 9112 weak, because Ibn Fudayl heard it from 'Ata' ibn al-Sa'ib after 'Ata's memory failed. The chain cited here is through Shu'bah, so the objection is about a different route. Sufyan ibn 'Uyaynah reports it from 'Utbah ibn Farqad; Ahmad and al-Nasa'i call that a mistake, and al-Nasa'i and Abu Hatim uphold the version from a Companion who is not named, which is the one cited here (book 16953, page ids 36702 and 36703)."
   },
   "RAM-N129": {
    "title": "Three times Ameen on the steps of the pulpit (Ka'b ibn 'Ujrah)",
@@ -1139,7 +1139,7 @@
    ],
    "verdict": "hasan",
    "fidelity": "matches",
-   "note": "The book joins this and the next sentence as one hadith. The single report that puts the two together (all sins may be delayed except disobedience to parents) is graded weak by al-Albani (Da'if al-Targhib, book 179, page id 727), so each sentence is supported here by its own sound report."
+   "note": "The book joins this and the next sentence as one hadith. The single report that puts the two together (all sins may be delayed except disobedience to parents) is graded weak by al-Albani (Da'if al-Targhib, book 179, page id 727), so each sentence is supported here by its own sound report. Ibn 'Adi mentions this report among those of Harb ibn Surayj and says only that nobody else reports it from Ayyub (book 12579, page id 1338); that is not a rejection."
   },
   "RAM-N137": {
    "title": "Two sins are punished early, in this world: oppression and disobedience to parents (Anas)",
@@ -1175,7 +1175,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source also names oppression. The book's words \"before death\" are its own explanation of \"in this world\".",
-   "note": "The version with \"before death\" (al-Hakim, from Abu Bakrah) is graded weak by al-Albani; see the note under RAM-N136."
+   "note": "The version with \"before death\" (al-Hakim, from Abu Bakrah) is graded weak by al-Albani; see the note under RAM-N136. al-Tirmidhi only corrects the name of a narrator in this chain to 'Ubaydullah ibn Abi Bakr ibn Anas (book 16953, page id 2380)."
   },
   "RAM-N138": {
    "title": "Stay with your mother, for Paradise is under her feet (Jahimah)",
@@ -1239,42 +1239,18 @@
   "RAM-N139": {
    "title": "The Lord's pleasure is in the father's pleasure ('Abdullah ibn 'Amr)",
    "source": {
-    "coll": "tirmidhi",
-    "num": "1899"
+    "book": 2266,
+    "pid": 8074,
+    "ar": "رِضَا الرَّبِّ فِي رِضَا الْوَالِدِ وَسَخِطُ الرَّبِّ فِي سَخَطِ الْوَالِدِ",
+    "en": "The Lord's pleasure is in the father's pleasure, and the Lord's displeasure is in the father's displeasure.",
+    "cite": "al-Hakim, al-Mustadrak 7249"
    },
    "also": [
+    "Jami' al-Tirmidhi 1899",
     "Sahih Ibn Hibban 429",
-    "al-Hakim, al-Mustadrak 7249"
+    "al-Bukhari, al-Adab al-Mufrad 2 (as the Companion's own words)"
    ],
    "gradings": [
-    {
-     "who": "al-Albani",
-     "grade": "Sahih",
-     "norm": "sahih",
-     "ref": {
-      "coll": "tirmidhi",
-      "num": "1899"
-     }
-    },
-    {
-     "who": "Zubair Ali Zai",
-     "grade": "Hasan",
-     "norm": "hasan",
-     "ref": {
-      "coll": "tirmidhi",
-      "num": "1899"
-     }
-    },
-    {
-     "who": "Shu'ayb al-Arna'ut",
-     "grade": "Hadith hasan",
-     "norm": "hasan",
-     "ref": {
-      "book": 1363,
-      "pid": 1923
-     },
-     "quote": "حديث حسن، وأخرجه ابن عساكر"
-    },
     {
      "who": "al-Dhahabi",
      "grade": "Meets the conditions of Muslim",
@@ -1284,11 +1260,50 @@
       "pid": 8074
      },
      "quote": "٧٢٤٩ - على شرط مسلم"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih (from al-Tirmidhi and al-Hakim)",
+     "norm": "sahih",
+     "ref": {
+      "book": 21659,
+      "pid": 5819
+     },
+     "quote": "(صحيح) انظر حديث رقم: ٣٥٠٦ في صحيح الجامع"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hadith hasan (on Jami' al-Tirmidhi)",
+     "norm": "hasan",
+     "ref": {
+      "book": 1363,
+      "pid": 1923
+     },
+     "quote": "حديث حسن، وأخرجه ابن عساكر"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan (Jami' al-Tirmidhi 1899)",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "1899"
+     }
+    },
+    {
+     "who": "The al-Risalah editors of al-Mustadrak",
+     "grade": "Its chain may be counted hasan",
+     "norm": "supporting",
+     "ref": {
+      "book": 1424,
+      "pid": 5596
+     },
+     "quote": "إسناده محتمل للتحسين، عطاء والد يعلى"
     }
    ],
    "verdict": "sahih",
    "fidelity": "matches",
-   "note": "al-Tirmidhi thought it more correct as the words of the Companion 'Abdullah ibn 'Amr than as a saying of the Prophet ﷺ, because he knew only Khalid ibn al-Harith to report it from the Prophet ﷺ. al-Arna'ut answers that two other trustworthy narrators, Ibn Mahdi and al-Fazari, report it the same way (book 1729, page id 773), and al-Sakhawi says the same of Ibn Mahdi (book 23177, page id 340). al-Haythami's remark that a narrator is abandoned is about the separate report of Ibn 'Umar. al-Albani's grade is sahih in al-Silsilah al-Sahihah 516 and hasan because of other reports in Sahih al-Targhib 2501."
+   "note": "al-Tirmidhi held that this is more correct as the words of the Companion 'Abdullah ibn 'Amr than as a saying of the Prophet ﷺ. He says that he knew only Khalid ibn al-Harith to report it from the Prophet ﷺ through Shu'bah (Jami' 1899), and al-Bazzar says the same (book 12981, page id 2892). The report cited here is therefore not Khalid's but the one of 'Abd al-Rahman ibn Mahdi from Shu'bah, which they did not mention. al-Arna'ut answers al-Tirmidhi with it (book 1729, page id 773), and al-Sakhawi and the al-Risalah editors of al-Mustadrak list others who also report it from the Prophet ﷺ (book 23177, page ids 340 and 341; book 1424, page id 5596). All these reports come through Shu'bah. As the words of the Companion it is not disputed, and the book itself says only \"another Hadeeth says\" without naming the Prophet ﷺ. al-Haythami's remark that a narrator is abandoned is about the separate report of Ibn 'Umar."
   },
   "RAM-N140": {
    "title": "Three deeds that continue after death, one being a righteous child who prays for him (Abu Hurayrah)",
@@ -1354,7 +1369,7 @@
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "The narration speaks of a child asking forgiveness for a parent in general. It does not mention a child who had failed to respect the parents; that link is the author's.",
-   "note": "The dataset shows al-Albani's grade for Ibn Majah 3660 as da'if. That grade is for the whole number, whose first half is about the weight of a qintar; he graded this second half hasan in al-Silsilah al-Sahihah 1598."
+   "note": "The dataset shows al-Albani's grade for Ibn Majah 3660 as da'if. That grade is for the whole number, whose first half is about the weight of a qintar; he graded this second half hasan in al-Silsilah al-Sahihah 1598. al-'Uqayli, after a report of the same meaning from Abu Sa'id, says that there is another one with some weakness in it too, and does not say which he means (book 13041, page id 1866); that is not a rejection of this chain."
   },
   "RAM-N142": {
    "title": "An undutiful child who keeps praying for his dead parents is recorded as dutiful (Anas)",
@@ -1484,7 +1499,7 @@
    "verdict": "sahih",
    "fidelity": "differs",
    "fidelity_note": "Ahmad's wording does not name Ramadan and says \"every servant of them\". Ibn Hajar, quoted by al-Arna'ut on the same page, says that Ramadan is meant. The book's words \"every Muslim\" are in the wording from Abu Sa'id, which al-Albani accepts because of this one. The source says \"an answered supplication\" where the book says \"at least one dua\", and \"from Jahannam\" is understood in the word \"frees\".",
-   "note": "The wording of Abu Sa'id through al-Bazzar, which is nearest to the book, comes through Aban ibn Abi 'Ayyash; al-Arna'ut calls that chain weak (book 25794, page id 5997) and al-Haythami calls Aban weak and abandoned (book 61, page ids 803 and 3211). That is why the chain in Musnad Ahmad, which does not have him, is the one cited. The words \"every Muslim has in every day an answered supplication\" are also reported from the same al-A'mash, from Abu Salih, without Aban (al-Daraqutni, al-'Ilal, book 9082, page ids 2641 and 5335)."
+   "note": "The wording of Abu Sa'id through al-Bazzar, which is nearest to the book, comes through Aban ibn Abi 'Ayyash; al-Arna'ut calls that chain weak (book 25794, page id 5997) and al-Haythami calls Aban weak and abandoned (book 61, page ids 803 and 3211). That is why the chain in Musnad Ahmad, which does not have him, is the one cited. The words \"every Muslim has in every day an answered supplication\" are also reported from the same al-A'mash, from Abu Salih, without Aban (al-Daraqutni, al-'Ilal, book 9082, page ids 2641 and 5335). al-Daraqutni says that the version from Abu Hurayrah is closer to being right than the one from Jabir (page id 5335)."
   },
   "RAM-N146": {
    "title": "The fasting person's supplication is answered (Abu Hurayrah)",
@@ -1543,7 +1558,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The book speaks of \"many\" such hadith; this one, the wording of Anas (al-Bayhaqi, al-Sunan al-Kubra 6392) and \"The fasting person's supplication is not turned back\" are the ones graded sound. The words \"until he breaks the fast\" in the book's hadith of the three persons are not in this report; they are in the wording of Jami' al-Tirmidhi 3598 (see RAM-N150).",
-   "note": "al-Dhahabi remarked on the chain of Anas that it has something strange in it and that he does not know one narrator; al-Albani quotes this and answers it with the chain of Abu Hurayrah, which is the one cited here (book 9442, page id 2600). The narrator Abu Ja'far is identified differently by al-Albani and al-Arna'ut, who therefore accepts the text through its supports and not through this chain alone."
+   "note": "al-Dhahabi remarked on the chain of Anas that it has something strange in it and that he does not know one narrator; al-Albani quotes this and answers it with the chain of Abu Hurayrah, which is the one cited here (book 9442, page id 2600). The narrator Abu Ja'far is identified differently by al-Albani and al-Arna'ut, who therefore accepts the text through its supports and not through this chain alone. al-'Uqayli points out that only Hajjaj al-Sawwaf names the fasting person here, while al-Awza'i, Hisham and Aban name the parent (book 13041, page id 206), and Ibn al-Qattan says that the state of Abu Ja'far is not known (book 5923, page id 1797). These are doubts; neither of them calls the hadith weak."
   },
   "RAM-N147": {
    "title": "The supplication at the time of breaking the fast is not turned back, and the du'a of 'Abdullah ibn 'Amr",

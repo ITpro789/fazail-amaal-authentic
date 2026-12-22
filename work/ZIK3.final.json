@@ -182,37 +182,37 @@
   "ZIK-N308": {
    "title": "Talhah's grief over the word he had not asked about ('Umar and Talhah)",
    "source": {
-    "book": 12520,
-    "pid": 632,
-    "ar": "رَأَى عُمَرُ، طَلْحَةَ بْنَ عُبَيْدِ اللَّهِ حَزِينًا فَقَالَ: مَا لِكَ؟ قَالَ: إِنِّي سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ: «إِنِّي لَأَعْلَمُ كَلِمَاتٍ لَا يَقُولُهُنَّ عَبْدٌ عِنْدَ الْمَوْتِ إِلَّا نُفِّسَ عَنْهُ، وَأَشْرَقَ لَوْنُهُ، وَرَأَى مَا يَسُرُّهُ» فَمَا مَنَعَنِي أَنْ أَسْأَلَهُ عَنْهَا إِلَّا الْقُدْرَةُ عَلَيْهَا، فَقَالَ عُمَرُ: إِنِّي لَأَعْلَمُ مَا هِيَ، قَالَ طَلْحَةُ: «مَا هِيَ؟» قَالَ: هَلْ تَعْلَمُ كَلِمَةً هِيَ أَفْضَلُ مِنْ كَلِمَةٍ دَعَا إِلَيْهَا رَسُولُ اللَّهِ ﷺ عَمَّهُ عِنْدَ الْمَوْتِ؟ قَالَ طَلْحَةُ: هِيَ وَاللَّهِ هِيَ، قَالَ عُمَرُ: «لَا إِلَهَ إِلَّا اللَّهُ»",
-    "en": "'Umar saw Talhah ibn 'Ubaydullah sad and said: What is the matter? He said: I heard the Messenger of Allah ﷺ say: \"I know words which no servant says at death but he is relieved, his colour brightens and he sees what gives him joy.\" Nothing kept me from asking him about them except that I was able to. 'Umar said: I know what they are. Talhah said: What are they? He said: Do you know a word better than the word to which the Messenger of Allah ﷺ called his uncle at death? Talhah said: That is it, by Allah, that is it. 'Umar said: There is no god but Allah.",
-    "cite": "Musnad Abu Ya'la 655"
+    "book": 25794,
+    "pid": 1013,
+    "ar": "أَنَّ عُمَرَ رَآهُ كَئِيبًا، فَقَالَ: مَا لَكَ يَا أَبَا مُحَمَّدٍ كَئِيبًا؟ لَعَلَّهُ سَاءَتْكَ إِمْرَةُ ابْنِ عَمِّكَ؟ يَعْنِي أَبَا بَكْرٍ، قَالَ: لَا، وَأَثْنَى عَلَى أَبِي بَكْرٍ، وَلَكِنِّي سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ: \" كَلِمَةٌ لَا يَقُولُهَا عَبْدٌ عِنْدَ مَوْتِهِ إِلا فَرَّجَ اللهُ عَنْهُ كُرْبَتَهُ، وَأَشْرَقَ لَوْنُهُ \" فَمَا مَنَعَنِي أَنْ أَسْأَلَهُ عَنْهَا إِلا الْقُدْرَةُ عَلَيْهَا حَتَّى مَاتَ. فَقَالَ لَهُ عُمَرُ: إِنِّي لَأَعْلَمُهَا. فَقَالَ لَهُ طَلْحَةُ: وَمَا هِيَ؟ فَقَالَ لَهُ عُمَرُ: هَلْ تَعْلَمُ كَلِمَةً هِيَ أَعْظَمَ مِنْ كَلِمَةٍ أَمَرَ بِهَا عَمَّهُ: لَا إِلَهَ إِلا اللهُ؟",
+    "en": "'Umar saw him downcast and said: What is the matter with you, Abu Muhammad, that you are downcast? Perhaps the rule of your cousin, meaning Abu Bakr, has displeased you? He said: No, and he praised Abu Bakr. But I heard the Prophet ﷺ say: \"There is a word which no servant says at his death but Allah relieves him of his distress, and his colour brightens.\" Nothing kept me from asking him about it except that I was able to, until he died. 'Umar said to him: I know it. Talhah said to him: What is it? 'Umar said to him: Do you know a word that is greater than the word he told his uncle to say: There is no god but Allah?",
+    "cite": "Musnad Ahmad 1386"
    },
    "also": [
-    "Musnad Ahmad 1386",
     "al-Hakim, al-Mustadrak (al-Risalah ed.) 1313",
+    "Musnad Abu Ya'la 655",
     "Sunan Ibn Majah 3795 (different wording; graded sahih by al-Albani, al-Arna'ut and Zubair Ali Zai)"
    ],
    "gradings": [
     {
-     "who": "Husayn Salim Asad",
-     "grade": "Sahih chain",
-     "norm": "sahih",
-     "ref": {
-      "book": 12520,
-      "pid": 632
-     },
-     "quote": "[حكم حسين سليم أسد] : إسناده صحيح"
-    },
-    {
      "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih chain (Musnad Ahmad 1386, the same report)",
+     "grade": "Sahih chain",
      "norm": "sahih",
      "ref": {
       "book": 25794,
       "pid": 1014
      },
      "quote": "إسنادُه صحيح، إبراهيمُ بن مهدي"
+    },
+    {
+     "who": "Husayn Salim Asad",
+     "grade": "Sahih chain (Musnad Abu Ya'la 655, the same report)",
+     "norm": "sahih",
+     "ref": {
+      "book": 12520,
+      "pid": 632
+     },
+     "quote": "[حكم حسين سليم أسد] : إسناده صحيح"
     },
     {
      "who": "The al-Risalah editors of al-Mustadrak",
@@ -223,12 +223,22 @@
       "pid": 1084
      },
      "quote": "حديث صحيح، محمد بن الخليل الأصبهاني"
+    },
+    {
+     "who": "al-Daraqutni",
+     "grade": "The best of its chains (Yahya ibn Talhah from his father, the chain cited here)",
+     "norm": "supporting",
+     "ref": {
+      "book": 9082,
+      "pid": 1057
+     },
+     "quote": "وَأَحْسَنُهَا إِسْنَادًا حديث علي بن مسهر، ومن تَابَعَهُ"
     }
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The source says that the dying person is relieved, that his colour brightens and that he sees what gives him joy. The one who asked Talhah was 'Umar himself.",
-   "note": "Husayn Salim Asad calls two other chains of the same event weak (Abu Ya'la, book 12520, page ids 619 and 620). They are different routes, and he grades this one sahih."
+   "fidelity_note": "The source says that the dying person is relieved of his distress and that his colour brightens. \"He will die in happiness\" is not in this wording; the wording of Musnad Abu Ya'la 655 has \"he sees what gives him joy\". The one who asked Talhah was 'Umar himself. Talhah's answer, \"That is it, by Allah, that is it\", follows on the next page of the source (page id 1014).",
+   "note": "In Musnad Abu Ya'la 655 Yahya ibn Talhah tells the story without saying that he had it from his father, and Abu Zur'ah says that what Yahya reports from 'Umar is broken (book 16953, page id 10406). That is why the report in Musnad Ahmad, where he names his father, is the one cited; al-Daraqutni calls that chain the best one (al-'Ilal, book 9082, page id 1057). al-Bukhari's remarks that Jabir and Sa'id are not right in it are about two other chains (book 16953, page id 10406). Husayn Salim Asad calls two other chains of the same event weak (book 12520, page ids 619 and 620); they are different routes as well."
   },
   "ZIK-N309": {
    "title": "Adam asks forgiveness through Muhammad ﷺ ('Umar)",
@@ -958,7 +968,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source speaks of one son. It says that if the heavens and the earth were a ring, la ilaha illallah would break through them. It does not mention a mighty sky.",
-   "note": "al-Haythami mentions a weakness in Ibn 'Umar's version (book 61, page id 3146), and al-Shathri calls Jabir's version weak because of Musa ibn 'Ubaydah (book 333, page id 36023). Those are other Companions' reports, not this one."
+   "note": "al-Haythami mentions a weakness in Ibn 'Umar's version (book 61, page id 3146), and al-Shathri calls Jabir's version weak because of Musa ibn 'Ubaydah (book 333, page id 36023). Those are other Companions' reports, not this one. Abu Hatim was asked about 'Abdullah ibn 'Amr's version and pointed to support for the form that names no Companion (al-'Ilal 2183, book 1350, page ids 3227 and 3228); he does not speak of the report cited here."
   },
   "ZIK-N332": {
    "title": "What Umm Hani was told to say while sitting",
@@ -1043,71 +1053,73 @@
    "fidelity_note": "In this version the angels call one another and surround the people up to the lowest heaven. That Allah asks the angels where they have come from, and that He says the passer-by is forgiven too, are in Sahih Muslim 2689."
   },
   "ZIK-N334": {
-   "title": "The words the Prophet ﷺ said when leaving a gathering (Abu Barzah)",
+   "title": "The words the Prophet ﷺ said at the end of every gathering ('A'ishah)",
    "source": {
-    "coll": "abudawud",
-    "num": "4859"
+    "book": 8361,
+    "pid": 13837,
+    "ar": "مَا جَلَسَ رَسُولُ اللهِ ﷺ مَجْلِسًا قَطُّ، وَلَا تَلَا قُرْآنًا، وَلَا صَلَّى صَلَاةً إِلَّا خَتَمَ ذَلِكَ بِكَلِمَاتٍ قَالَتْ: فَقُلْتُ: يَا رَسُولَ اللهِ، أَرَاكَ مَا تَجْلِسُ مَجْلِسًا، وَلَا تَتْلُو قُرْآنًا، وَلَا تُصَلِّي صَلَاةً إِلَّا خَتَمْتَ بِهَؤُلَاءِ الْكَلِمَاتِ؟ قَالَ: \" نَعَمْ، مَنْ قَالَ خَيْرًا خُتِمَ لَهُ طَابَعٌ عَلَى ذَلِكَ الْخَيْرِ، وَمَنْ قَالَ شَرًّا كُنَّ لَهُ كَفَّارَةً: سُبْحَانَكَ وَبِحَمْدِكَ، لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ \"",
+    "en": "The Messenger of Allah ﷺ never sat in a gathering, recited Qur'an or prayed a prayer but he ended it with some words. I said: O Messenger of Allah, I see that you do not sit in a gathering, recite Qur'an or pray a prayer but you end it with these words? He said: \"Yes. Whoever has said something good, a seal is set for him on that good, and whoever has said something bad, they are an expiation for him: Glory be to You, and praise be to You. There is no god but You. I ask Your forgiveness and I repent to You.\"",
+    "cite": "al-Nasa'i, al-Sunan al-Kubra 10067"
    },
    "also": [
-    "Musnad Ahmad 19812",
-    "al-Nasa'i, al-Sunan al-Kubra 10187",
-    "Sunan al-Darimi 2700 (Husayn Salim Asad: sahih chain)",
-    "Jami' al-Tirmidhi 3433, from Abu Hurayrah"
+    "Sunan al-Nasa'i 1344 (a shorter wording of the same report)",
+    "Musnad Ahmad 24486",
+    "Musnad Ahmad 15729, from al-Sa'ib ibn Yazid (al-Arna'ut: sahih chain)"
    ],
    "gradings": [
     {
      "who": "al-Albani",
-     "grade": "Hasan sahih",
+     "grade": "Sahih chain on the condition of Muslim (this same chain and wording)",
      "norm": "sahih",
      "ref": {
-      "coll": "abudawud",
-      "num": "4859"
+      "book": 9442,
+      "pid": 5304
+     },
+     "quote": "قلت: هذا إسناد صحيح أيضاً على شرط مسلم"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "1344"
      }
     },
     {
      "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih chain",
+     "grade": "Sahih chain (Musnad Ahmad 24486)",
      "norm": "sahih",
      "ref": {
-      "book": 117359,
-      "pid": 4113
+      "book": 25794,
+      "pid": 20685
      },
-     "quote": "إسناده صحيح. أبو هاشم: هو يحيى بن دينار"
+     "quote": "إسناده صحيح، رجاله ثقات رجال الصحيح غير خلاد بن سليمان الحضرمي"
     },
     {
      "who": "Zubair Ali Zai",
-     "grade": "Hasan chain",
+     "grade": "Isnad hasan",
      "norm": "hasan",
      "ref": {
-      "coll": "abudawud",
-      "num": "4859"
+      "coll": "nasai",
+      "num": "1344"
      }
     },
     {
-     "who": "Sa'd al-Shathri",
-     "grade": "Sahih",
-     "norm": "sahih",
-     "ref": {
-      "book": 333,
-      "pid": 35900
-     },
-     "quote": "صحيح؛ والرفع زيادة ثقة مقبولة"
-    },
-    {
-     "who": "Abu Hatim al-Razi, Abu Zur'ah al-Razi and al-Daraqutni (reported and answered by al-Shathri)",
-     "grade": "They prefer the version without the Companion's name; al-Shathri answers that a trustworthy narrator's connected chain is accepted",
+     "who": "Ibn Hajar (reported by al-Albani)",
+     "grade": "Sahih chain",
      "norm": "supporting",
      "ref": {
-      "book": 333,
-      "pid": 35902
+      "book": 9442,
+      "pid": 5303
      },
-     "quote": "والاتصال زيادة ثقة فتقبل"
+     "quote": "وهذا إسناد صحيح كما قال الحافظ في"
     }
    ],
    "verdict": "sahih",
-   "fidelity": "minor",
-   "fidelity_note": "The Arabic printed in the book begins with the extra words subhanallahi wabihamdihi. They are not in this hadith, but they are in Jubayr ibn Mut'im's report of the same supplication (al-Tabarani, al-Mu'jam al-Kabir 1586, graded sahih by al-Albani).",
-   "note": "For the reviewer: al-Shathri reports that Abu Hatim, Abu Zur'ah and al-Daraqutni preferred the version in which Abu al-'Aliyah does not name a Companion, and he answers them (book 333, page id 35902). The al-Risalah editors of al-Mustadrak answer the same objection (book 1424, page id 1663). The original remarks are not in the library, so under the rulebook this is recorded as supporting and not as a dissent. al-Arna'ut also mentions the preference (book 25794, page id 16319) and still calls the hadith sahih. The same supplication as an expiation for a gathering is sound by separate routes: Jubayr ibn Mut'im (al-Albani: sahih, book 9442, page id 163) and 'Aishah (Sunan al-Nasa'i 1344, al-Albani: sahih)."
+   "fidelity": "differs",
+   "fidelity_note": "The source says that the Prophet ﷺ always ended a gathering with these words. That he did so in the last part of his life is only in the report of Abu Barzah, which is not accepted here (ZIK-N343). The words \"I bear witness\" are in the report of ZIK-N335. The opening words subhanallahi wabihamdihi in the book's Arabic are in Jubayr ibn Mut'im's report of the same supplication (al-Tabarani, al-Mu'jam al-Kabir 1586, graded sahih by al-Albani, book 9442, page id 163).",
+   "note": "The book follows the report of Abu Barzah (Sunan Abi Dawud 4859). Abu Hatim, Abu Zur'ah and al-Daraqutni hold that report to be right only without a Companion's name, so the supplication and its reward are cited here from 'A'ishah, by a chain that none of the early critics in the library faults. Two other reports of it are not used as the source because early critics fault them: the one from Abu Hurayrah (Jami' al-Tirmidhi 3433), which Ahmad and al-Daraqutni hold to be the words of a later narrator (book 9082, page id 2634), and the one from Jubayr, a chain of which al-'Uqayli prefers without the Companion (book 13041, page id 979)."
   },
   "ZIK-N335": {
    "title": "The words for leaving a gathering were taught by Jibril (a Companion who is not named)",
@@ -1156,7 +1168,7 @@
    ],
    "verdict": "sahih",
    "fidelity": "matches",
-   "note": "For the reviewer: al-Albani calls Rafi' ibn Khadij's version munkar (book 179, page id 456). His objection is to a narrator in that chain and to an added sentence in the supplication (I did evil and wronged myself), which is not in the text cited here. al-Shathri notes that Abu al-'Aliyah's version is mursal (book 333, page id 35902). Both remarks are on other routes."
+   "note": "al-Albani calls Rafi' ibn Khadij's version munkar (book 179, page id 456). His objection is to a narrator in that chain and to an added sentence in the supplication (I did evil and wronged myself), which is not in the text cited here. al-Shathri notes that Abu al-'Aliyah's version is mursal (book 333, page id 35902), and Abu Hatim, Abu Zur'ah and al-Daraqutni hold that it is right only in that form (book 1350, page ids 2969 and 2970; book 9082, page id 2061). All these remarks are on other routes. The one cited here is from Abu Ma'shar, from a Companion, and no critic in the library was found to speak of it."
   },
   "ZIK-N336": {
    "title": "The words of remembrance hum around the Throne (al-Nu'man ibn Bashir)",
@@ -1354,6 +1366,90 @@
    "fidelity": "minor",
    "fidelity_note": "The book prints only the words of the third kalimah. In the hadith they follow la ilaha illallahu wahdahu la sharika lah and are said by someone who wakes at night.",
    "note": "Cited because it holds the Arabic exactly as the book prints it. The hadith does not call these words the third kalimah."
+  },
+  "ZIK-N343": {
+   "title": "The words for leaving a gathering, said in the last part of his life, and the man who remarked that they were new (Abu Barzah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "4859"
+   },
+   "also": [
+    "Musnad Ahmad 19812",
+    "al-Nasa'i, al-Sunan al-Kubra 10187",
+    "Sunan al-Darimi 2700 (Husayn Salim Asad: sahih chain)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4859"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih chain",
+     "norm": "sahih",
+     "ref": {
+      "book": 117359,
+      "pid": 4113
+     },
+     "quote": "إسناده صحيح. أبو هاشم: هو يحيى بن دينار"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Hasan chain",
+     "norm": "hasan",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4859"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 35900
+     },
+     "quote": "صحيح؛ والرفع زيادة ثقة مقبولة"
+    },
+    {
+     "who": "Abu Hatim al-Razi",
+     "grade": "The version of Mansur, which names no Companion, is closer to being right; Hajjaj, who names Abu Barzah, is not strong",
+     "norm": "weak",
+     "ref": {
+      "book": 1350,
+      "pid": 2969
+     },
+     "quote": "قَالَ أَبِي: حديثُ مَنصورٍ أشبهُ"
+    },
+    {
+     "who": "Abu Zur'ah al-Razi",
+     "grade": "The version of Mansur, which names no Companion, is closer to being right",
+     "norm": "weak",
+     "ref": {
+      "book": 1350,
+      "pid": 2970
+     },
+     "quote": "قَالَ أَبُو زُرْعَةَ: حَدِيث مَنصورٍ أشبهُ"
+    },
+    {
+     "who": "al-Daraqutni",
+     "grade": "The mursal version (without a Companion) is more correct",
+     "norm": "weak",
+     "ref": {
+      "book": 9082,
+      "pid": 2061
+     },
+     "quote": "وَالْمُرْسَلُ أَصَحُّ"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Later scholars accept this chain, and al-Shathri answers the early critics that a trustworthy narrator's connected chain is to be accepted (book 333, page ids 35900 and 35902). But Abu Hatim, Abu Zur'ah and al-Daraqutni all say in their own books that the hadith is right only from Abu al-'Aliyah without a Companion, and they say the same of the version from Rafi' ibn Khadij. The supplication itself is accepted through 'A'ishah (ZIK-N334). What depends on this report alone, the man's remark that the words were new, is removed."
   }
  },
  "blocks": {
@@ -2042,13 +2138,29 @@
     "s": "all",
     "role": "narration",
     "needs": [
-     "ZIK-N334"
+     "ZIK-N334",
+     "ZIK-N335"
     ]
    }
   ],
   "ZIK-0283": [
    {
-    "s": "all",
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "ZIK-N334",
+     "ZIK-N335"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "ZIK-N343"
+    ]
+   },
+   {
+    "s": "3",
     "role": "narration",
     "needs": [
      "ZIK-N334"

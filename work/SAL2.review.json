@@ -7,7 +7,7 @@
   },
   "SAL-N202": {
    "result": "confirmed",
-   "checked": "Al-Mustadrak 3263 (2266/3384) read in full; al-Bayhaqi, Ibn Sa'd and Ibn Kathir compared. The details of the horse, Abu Sufyan and Lat and 'Uzza have no connected chain, and the passage only explains the removed Hadith 6."
+   "checked": "Al-Mustadrak 3263 (2266/3384) read in full; al-Bayhaqi, Ibn Sa'd and Ibn Kathir compared. The details of the horse, Abu Sufyan and Lat and 'Uzza have no connected chain, and the passage only explains the removed Hadith 6. Early critics searched: no remark against it found."
   },
   "SAL-N203": {
    "result": "confirmed",
@@ -32,7 +32,7 @@
   },
   "SAL-N208": {
    "result": "overturned",
-   "checked": "Read 'Abd al-Razzaq (84/5084), Sahih al-Targhib 330 (171/250), al-Sahihah 716 (9442/1275-1276), Da'if al-Targhib 207 (179/113), al-Da'ifah (12762/10449-10451), al-Shathri's footnote (333/42702), al-Daraqutni as quoted by Ibn al-Jawzi (7351/414) and al-Albani (12762/10450), Da'if al-Jami' 1779, Majma' (61/352) and al-Maqasid (23177/567).",
+   "checked": "Read 'Abd al-Razzaq (84/5084), Sahih al-Targhib 330 (171/250), al-Sahihah 716 (9442/1275-1276), Da'if al-Targhib 207 (179/113), al-Da'ifah (12762/10449-10451), al-Shathri's footnote (333/42702), al-Daraqutni as quoted by Ibn al-Jawzi (7351/414) and al-Albani (12762/10450), Da'if al-Jami' 1779, Majma' (61/352) and al-Maqasid (23177/567). al-Daraqutni's remark now read in his own book (9082/1974).",
    "change": "disputed -> hasan. Al-Shathri graded only Ibn Abi Shaybah's chain (Abu al-Darda' to his son, through an unnamed man), not the text, so under the ruling on chains it is not a dissent. Al-Daraqutni's remark is about one route, and al-Albani knew it when he accepted this sentence through a second one. Sentences 1-2 of SAL-0203 stay; the promise in 3-5 (SAL-N209) is still removed."
   },
   "SAL-N209": {
@@ -41,8 +41,8 @@
   },
   "SAL-N210": {
    "result": "corrected",
-   "checked": "Ibn Hibban 405 (641/942), Sahih al-Targhib (171/114), al-Mustadrak 7862 (2266/8717), Ahmad 21220-21224 (25794/17475 on). No dissent.",
-   "change": "Added al-Dhahabi's grading (sahih)."
+   "checked": "Ibn Hibban 405 (641/942), Sahih al-Targhib (171/114), al-Mustadrak 7862 (2266/8717), Ahmad 21220-21224 (25794/17475 on). No dissent. Early critics: Abu Hatim (16953/304).",
+   "change": "Added al-Dhahabi's grading (sahih). Note added: Abu Hatim corrects a name in another version, and the chain cited agrees with him."
   },
   "SAL-N211": {
    "result": "confirmed",
@@ -55,7 +55,7 @@
   },
   "SAL-N243": {
    "result": "corrected",
-   "checked": "Tirmidhi 3689 read in full; al-Arna'ut on Tirmidhi (1363/3312-3313) and on Ahmad 22996 (25794/19148-19149); Sahih al-Targhib (171/196).",
+   "checked": "Tirmidhi 3689 read in full; al-Arna'ut on Tirmidhi (1363/3312-3313) and on Ahmad 22996 (25794/19148-19149); Sahih al-Targhib (171/196). Early critics searched: no remark against it found.",
    "change": "Added al-Arna'ut's grading, and noted that the source says Bilal went ahead of him, not followed him."
   },
   "SAL-N213": {
@@ -101,7 +101,7 @@
   },
   "SAL-N223": {
    "result": "confirmed",
-   "checked": "Ibn Abi Shaybah with al-Shathri's footnote (333/45456: sahih), Muwatta' 82, al-Irwa' (22592/218)."
+   "checked": "Ibn Abi Shaybah with al-Shathri's footnote (333/45456: sahih), Muwatta' 82, al-Irwa' (22592/218). Early critics: al-Daraqutni (9082/514-515) only corrects the chain by adding Sulayman b. Yasar."
   },
   "SAL-N224": {
    "result": "confirmed",
@@ -109,7 +109,7 @@
   },
   "SAL-N225": {
    "result": "overturned",
-   "checked": "Read al-Bayhaqi's text (10660/2002), al-Sahihah 1428 (9442/2102), Sahih al-Jami' 860 (21659/862), al-Arna'ut on Ahmad 22154 and 22227 (25794/18325-18326, 18410) and on Abu Dawud 4928 (117359/4178), Majma' (61/1207) and Abu Ya'la 3383 (12520/3402).",
+   "checked": "Read al-Bayhaqi's text (10660/2002), al-Sahihah 1428 (9442/2102), Sahih al-Jami' 860 (21659/862), al-Arna'ut on Ahmad 22154 and 22227 (25794/18325-18326, 18410) and on Abu Dawud 4928 (117359/4178), Majma' (61/1207) and Abu Ya'la 3383 (12520/3402). Early critics searched: al-Daraqutni (9082/4406) speaks of another report.",
    "change": "disputed -> hasan. Al-Arna'ut's later edition of Abu Dawud calls this same hadith's chain hasan with support, and his Musnad note lists sound support. The rule is to take his verdict on the text as a whole and his later one. Al-Albani graded this exact wording hasan. SAL-0215 stays."
   },
   "SAL-N226": {
@@ -132,7 +132,7 @@
   },
   "SAL-N230": {
    "result": "confirmed",
-   "checked": "Abu Dawud 558 with al-Arna'ut's note (117359/547) and Ahmad 22304 ('sahih hadith'). No dissent."
+   "checked": "Abu Dawud 558 with al-Arna'ut's note (117359/547) and Ahmad 22304 ('sahih hadith'). No dissent. Early critics searched: no remark against it found."
   },
   "SAL-N231": {
    "result": "corrected",
@@ -155,7 +155,7 @@
   },
   "SAL-N235": {
    "result": "corrected",
-   "checked": "Read Sahih al-Targhib 418 (171/294), al-Sahihah 1474 (9442/2149-2150), Sahih al-Jami' 1038 (21659/1918), Majma' (61/370), al-Shathri (333/3885), al-Arna'ut (25794/3738) and Ibn Hajar's al-Matalib (22804/4221). No scholar found rejects the text.",
+   "checked": "Read Sahih al-Targhib 418 (171/294), al-Sahihah 1474 (9442/2149-2150), Sahih al-Jami' 1038 (21659/1918), Majma' (61/370), al-Shathri (333/3885), al-Arna'ut (25794/3738) and Ibn Hajar's al-Matalib (22804/4221). No scholar found rejects the text. Early critics searched: no remark against it found.",
    "change": "Stays hasan although one grader accepted the whole. Ibn Hajar's remark added, support for each clause listed, and the fidelity note now says that Abu al-Darda' heard it rather than being addressed."
   },
   "SAL-N236": {
@@ -168,25 +168,27 @@
    "change": "Added al-Arna'ut's grading (weak). Still disputed."
   },
   "SAL-N238": {
-   "result": "confirmed",
-   "checked": "Abu Dawud 564 and al-Arna'ut on Ahmad 8947 ('chain hasan'). No dissent."
+   "result": "overturned",
+   "checked": "Abu Dawud 564 and al-Arna'ut on Ahmad 8947 ('chain hasan'). Early critics: Ibn al-Qattan (5923/1346, 5923/2482), al-Bazzar (12981/8042). Abu Dawud 563 and its gradings, al-Albani (171/289, 25881/986-988).",
+   "change": "sahih -> disputed. Ibn al-Qattan's book was not in the library at the first review. He says of this hadith \"it is not authentic\" (وهو لا يصح) and of its narrator \"he is unknown\" (وهو مجهول), and he rejects the only supporting report as well. SAL-0236 and SAL-0237 go with it."
   },
   "SAL-N239": {
    "result": "confirmed",
    "checked": "Al-Tabarani, Sahih al-Targhib 412 (171/290), al-Sahihah 1912 (9442/2736), al-Mustadrak (2266/7306) and al-Arna'ut (25794/17521). Al-Arna'ut calls the only chain weak while listing it beside Ubayy's hadith, and accepts it nowhere. Ibn Hajar also doubted its chain. The numbers differ between versions, so Ubayy's hadith cannot support them."
   },
   "SAL-N240": {
-   "result": "confirmed",
-   "checked": "Abu Dawud 554 with al-Arna'ut (117359/545: hasan sahih). No dissent."
+   "result": "corrected",
+   "checked": "Abu Dawud 554 with al-Arna'ut (117359/545: hasan sahih). No dissent. Early critics: Abu Hatim and Abu Zur'ah (1350/774-778), Ibn Ma'in (16953/93); all prefer Shu'bah's version, the one cited. al-'Uqayli calls it sahih (13041/1286).",
+   "change": "Note added: the early critics support the version cited."
   },
   "SAL-N241": {
    "result": "confirmed",
    "checked": "Ibn Majah 200, al-Da'ifah 3453 (12762/4644), Abu Ya'la (12520/1011) and al-Shathri (333/23406): all weak, through Mujalid."
   },
   "SAL-N242": {
-   "result": "corrected",
-   "checked": "Read Abu Dawud 561, Ibn Majah 780-781, al-Mustadrak 768 with al-Dhahabi (2266/763), Ibn Khuzaymah 1498 (1446/2429) and Ibn al-Jawzi's criticism of every chain (7351/410-413).",
-   "change": "The first agent did not mention Ibn al-Jawzi, who criticised the chain cited (Buraydah). Source moved to al-Mustadrak 768 (Sahl b. Sa'd), where Abu Ghassan supports Zuhayr, a route he did not address. Gradings added. Still sahih."
+   "result": "overturned",
+   "checked": "Read Abu Dawud 561, Ibn Majah 780-781, al-Mustadrak 768 with al-Dhahabi (2266/763), Ibn Khuzaymah 1498 (1446/2429) and Ibn al-Jawzi's criticism of every chain (7351/410-413). Early critics: al-'Uqayli (13041/664, 13041/1368, 13041/2357), Ibn al-Qattan (5923/1345, 5923/2482), Ibn Khuzaymah's remark \"a very strange report\" (1446/2429).",
+   "change": "sahih -> disputed. al-'Uqayli's book was not in the library at the first review. He says of the text in general \"on this text there are hadiths close to one another in laxity and weakness\" (وفى هذا المتن أحاديث متقاربة في اللين والضعف), and METHODOLOGY counts it as a dissent when a scholar weakens a route together with its supports. SAL-0242 and sentence 1 of SAL-0243 go with it. Before that the source had been moved from Buraydah's version to al-Mustadrak 768 (Sahl b. Sa'd), a chain Ibn al-Jawzi did not address; it stays as the source on record."
   },
   "SAL-N244": {
    "result": "confirmed",
@@ -194,7 +196,7 @@
   },
   "SAL-N245": {
    "result": "corrected",
-   "checked": "Al-Albani's discussion of Anas's chain read in full (9442/4040-4041), Ibn Hajar (22804/541) and al-'Iraqi (21550/424). No objection to Anas's chain found.",
+   "checked": "Al-Albani's discussion of Anas's chain read in full (9442/4040-4041), Ibn Hajar (22804/541) and al-'Iraqi (21550/424). No objection to Anas's chain found. Early critics searched: no remark against it found.",
    "change": "Al-'Iraqi's remark moved from the gradings to the note, because it is about another chain. Still hasan."
   },
   "SAL-N246": {
@@ -215,8 +217,8 @@
   },
   "SAL-N250": {
    "result": "corrected",
-   "checked": "Ibn Abi Shaybah (9944/8249), al-Shathri (333/8654), and al-Albani's discussion (12762/10685-10686).",
-   "change": "Added al-Albani, who calls the chain of the Companion report sahih while rejecting the version about the Prophet himself."
+   "checked": "Ibn Abi Shaybah (9944/8249), al-Shathri (333/8654), and al-Albani's discussion (12762/10685-10686). Early critics: Abu Hatim (1350/1123).",
+   "change": "Added al-Albani, who calls the chain of the Companion report sahih while rejecting the version about the Prophet himself. Note added: Abu Hatim agrees that this is the practice of Companions, which is how the book gives it."
   },
   "SAL-N251": {
    "result": "confirmed",
@@ -237,8 +239,8 @@
   },
   "SAL-N255": {
    "result": "corrected",
-   "checked": "Ibn Majah 793; al-Arna'ut in Ibn Hibban 2064 (1729/3184-3185), Ibn Majah (98138/564) and Abu Dawud 1056 (117359/909: 'with a sound chain'); al-Albani (25881/953, 171/298); 'Abd al-Qadir al-Arna'ut (25800/4029); al-Shathri (333/4014).",
-   "change": "Added 'Abd al-Qadir al-Arna'ut's grading and explained why the view that these are Ibn 'Abbas's own words does not overturn it. Still sahih."
+   "checked": "Ibn Majah 793; al-Arna'ut in Ibn Hibban 2064 (1729/3184-3185), Ibn Majah (98138/564) and Abu Dawud 1056 (117359/909: 'with a sound chain'); al-Albani (25881/953, 171/298); 'Abd al-Qadir al-Arna'ut (25800/4029); al-Shathri (333/4014). Early critics: 'Abd al-Haqq and Ibn al-Qattan (5923/275-278, 5923/2482).",
+   "change": "Added 'Abd al-Qadir al-Arna'ut's grading and explained why the view that these are Ibn 'Abbas's own words does not overturn it. Still sahih. Note rewritten: 'Abd al-Haqq's words, known before only at second hand, were read in Ibn al-Qattan's book. Neither of them rejects the hadith."
   },
   "SAL-N256": {
    "result": "confirmed",
@@ -254,7 +256,7 @@
   },
   "SAL-N259": {
    "result": "corrected",
-   "checked": "Read Ibn Abi Shaybah (9944/3846) and al-Shathri's footnote (333/4015: sahih). Searched for other gradings: none found.",
+   "checked": "Read Ibn Abi Shaybah (9944/3846) and al-Shathri's footnote (333/4015: sahih). Searched for other gradings: none found. Early critics searched: no remark against it found.",
    "change": "The grading stays (sahih), but the sentence in the book is now removed: the wording changes what Abu Hurayrah said."
   },
   "SAL-N260": {
@@ -267,12 +269,12 @@
   },
   "SAL-N262": {
    "result": "corrected",
-   "checked": "Muwatta' 293, Sahih al-Targhib 423 (171/296), 'Abd al-Qadir al-Arna'ut (25800/7302), al-Shathri (333/3891), and al-Isabah (9767/1431) for the post in the market.",
+   "checked": "Muwatta' 293, Sahih al-Targhib 423 (171/296), 'Abd al-Qadir al-Arna'ut (25800/7302), al-Shathri (333/3891), and al-Isabah (9767/1431) for the post in the market. Early critics searched: no remark against it found.",
    "change": "Added 'Abd al-Qadir al-Arna'ut (sahih) and recorded al-Shathri's remark on another chain."
   },
   "SAL-N263": {
    "result": "corrected",
-   "checked": "Read Abu Dawud 548-549, Muslim 651 and al-Bukhari 644 and 657, al-Arna'ut (117359/541), al-Albani's long discussion (25881/948), Da'if al-Jami' 4706 (1663/4670) and Sahih al-Targhib 428 (171/298).",
+   "checked": "Read Abu Dawud 548-549, Muslim 651 and al-Bukhari 644 and 657, al-Arna'ut (117359/541), al-Albani's long discussion (25881/948), Da'if al-Jami' 4706 (1663/4670) and Sahih al-Targhib 428 (171/298). Early critics searched: no remark against it found.",
    "change": "Source changed from Muslim 1483 (dataset number) to Abu Dawud 549, which has the book's own wording (\"who pray in their houses without an excuse\"). Gradings, al-Albani's differing remarks and a clearer fidelity note added. Still sahih."
   },
   "SAL-N264": {
@@ -286,12 +288,12 @@
   },
   "SAL-N266": {
    "result": "corrected",
-   "checked": "Abu Dawud 560, al-Albani (25881/973-974), al-Arna'ut (117359/549, 1729/3170), al-Dhahabi (2266/748), Abu Ya'la 1011 (12520/1018), al-Shathri (333/9775), and the objection in book 1424 page id 749.",
+   "checked": "Abu Dawud 560, al-Albani (25881/973-974), al-Arna'ut (117359/549, 1729/3170), al-Dhahabi (2266/748), Abu Ya'la 1011 (12520/1018), al-Shathri (333/9775), and the objection in book 1424 page id 749. Early critics searched: no remark against it found.",
    "change": "Added Husayn Salim Asad and al-Shathri. The one objection found comes from editors who are not recognised graders; it is recorded in the note."
   },
   "SAL-N267": {
    "result": "corrected",
-   "checked": "Abu Dawud 1203 read in full; also 171/215, 171/292, 1147/151, 21659/14062 and al-Arna'ut (117359/1023). No dissent.",
+   "checked": "Abu Dawud 1203 read in full; also 171/215, 171/292, 1147/151, 21659/14062 and al-Arna'ut (117359/1023). No dissent. Early critics searched: no remark against it found.",
    "change": "Fidelity note made more exact: the command to look is plural in the source, which is where the angels come from."
   },
   "SAL-N268": {

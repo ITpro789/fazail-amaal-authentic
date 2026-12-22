@@ -340,7 +340,8 @@
    ],
    "verdict": "sahih",
    "fidelity": "minor",
-   "fidelity_note": "The book says \"those who use Islam for the dunya\". The source says \"whoever does a deed of the Hereafter for the sake of this world\"."
+   "fidelity_note": "The book says \"those who use Islam for the dunya\". The source says \"whoever does a deed of the Hereafter for the sake of this world\".",
+   "note": "Abu Hatim corrects one narrator's slip in the chain (\"Ayyub\" for al-Rabi' b. Anas, 16953/304); the chain cited here has the name he calls correct."
   },
   "SAL-N211": {
    "title": "Long list: prayer is Allah's pleasure, the love of the angels, a light, a weapon and a key to Paradise",
@@ -1010,11 +1011,25 @@
       "coll": "abudawud",
       "num": "564"
      }
+    },
+    {
+     "who": "Ibn al-Qattan al-Fasi",
+     "grade": "\"It is not authentic\"; its narrator Muhsin b. 'Ali is unknown",
+     "norm": "weak",
+     "ref": {
+      "book": 5923,
+      "pid": 2482
+     },
+     "quote": "[من راح فوجد الناس] قد صلوا.\nوسكت عنه، وهو لا يصح"
     }
    ],
-   "verdict": "sahih",
+   "verdict": "disputed",
    "fidelity": "minor",
-   "fidelity_note": "The source says that this takes nothing away from the reward of those who prayed. The book says he does not receive less than they do."
+   "fidelity_note": "The source says that this takes nothing away from the reward of those who prayed. The book says he does not receive less than they do.",
+   "also": [
+    "Sunan Abi Dawud 563 (a man of the Ansar)"
+   ],
+   "note": "REMOVED ONLY BECAUSE OF THE ONE-DISSENT RULE. al-Albani, al-Arna'ut and Zubair Ali Zai accept this hadith. Ibn al-Qattan (died 628) rejects it: Muhsin b. 'Ali \"is known only through it, and he is unknown\" (book 5923 page id 1346), and in his closing list, \"it is not authentic\" (page id 2482). Every version from Abu Hurayrah goes through Muhsin (al-Bazzar 12981/8042). The one support, the report of a man of the Ansar (Sunan Abi Dawud 563), he rejects in the same words, and Zubair Ali Zai calls it weak too."
   },
   "SAL-N239": {
    "title": "Two praying together are better than four praying separately (Qubath b. Ashyam)",
@@ -1096,7 +1111,8 @@
     }
    ],
    "verdict": "sahih",
-   "fidelity": "matches"
+   "fidelity": "matches",
+   "note": "Abu Zur'ah says that Abu al-Ahwas made a mistake in the chain and that \"the hadith is Shu'bah's\" (book 1350 page id 777). Sunan Abi Dawud 554 is Shu'bah's version."
   },
   "SAL-N241": {
    "title": "Allah is pleased with three: a row in prayer, a man praying at night and a man fighting",
@@ -1198,11 +1214,21 @@
       "coll": "ibnmajah",
       "num": "780"
      }
+    },
+    {
+     "who": "al-'Uqayli",
+     "grade": "\"On this text there are hadiths close to one another in laxity and weakness\"",
+     "norm": "weak",
+     "ref": {
+      "book": 13041,
+      "pid": 664
+     },
+     "quote": "وَفَى هَذَا الْمَتْنِ أَحَادِيثُ مُتَقَارِبَةٌ فِي اللِّينِ وَالضَّعْفِ"
     }
    ],
-   "verdict": "sahih",
+   "verdict": "disputed",
    "fidelity": "matches",
-   "note": "Ibn al-Jawzi (book 7351 page ids 410-413) collected the versions from several Companions and criticised each chain. In Buraydah's he found unknown narrators. For Sahl b. Sa'd's he mentioned only the narrator Zuhayr b. Muhammad. In the chain cited here Abu Ghassan al-Madani reports it together with Zuhayr, and Ibn al-Jawzi did not discuss that. Al-Dhahabi and al-A'zami call the chain sahih, and al-Albani and Zubair Ali Zai also graded Buraydah's version sahih (Abu Dawud 561)."
+   "note": "REMOVED ONLY BECAUSE OF THE ONE-DISSENT RULE; A CLOSE CASE. al-Dhahabi, al-A'zami, al-Albani, al-Arna'ut and Zubair Ali Zai all accept this hadith. al-'Uqayli weakens the text in general and not one chain only: \"on this text there are hadiths close to one another in laxity and weakness\" (book 13041 page id 664, on 'A'ishah's version), \"lax hadiths close to one another have been transmitted on this subject\" (page id 1368, on Anas's), and on Abu Sa'id's he contrasts it with a hadith that is \"established by another route\": \"as for the second, there is laxity in its transmission\" (page id 2357). He does not name Sahl b. Sa'd's version, the one cited here; his words were taken in the same way in SAL-N191. Ibn al-Qattan says of Buraydah's version \"it is not authentic\" (5923/1345, 5923/2482). Ibn al-Jawzi (book 7351 page ids 410-413) collected the versions from several Companions and criticised each chain. In Buraydah's he found unknown narrators. For Sahl b. Sa'd's he mentioned only the narrator Zuhayr b. Muhammad. In the chain cited here Abu Ghassan al-Madani reports it together with Zuhayr, and Ibn al-Jawzi did not discuss that. Al-Dhahabi and al-A'zami call the chain sahih, and al-Albani and Zubair Ali Zai also graded Buraydah's version sahih (Abu Dawud 561)."
   },
   "SAL-N244": {
    "title": "Thrones of light for those who go to the mosque in darkness",
@@ -1364,7 +1390,7 @@
    ],
    "verdict": "sahih",
    "fidelity": "matches",
-   "note": "Al-Albani graded weak the version in which the Prophet himself does this (book 12762 page id 10685). The book speaks only of Companions."
+   "note": "Al-Albani graded weak the version in which the Prophet himself does this (book 12762 page id 10685). The book speaks only of Companions. Abu Hatim likewise says that the correct version is the one that stops at the Companion (1350/1123)."
   },
   "SAL-N251": {
    "title": "If people knew the reward of the adhan, the first row and going early to Zuhr",
@@ -1484,7 +1510,7 @@
    "verdict": "sahih",
    "fidelity": "minor",
    "fidelity_note": "The source says \"there is no prayer for him, except with an excuse\". \"And he prefers to say his salaah at home\" is the book's explanation.",
-   "note": "Many of Shu'bah's students give this as the words of Ibn 'Abbas, and 'Abd al-Haqq al-Ishbili called that form the sounder one for this chain (known here only through al-Arna'ut, book 98138 page id 564). Al-Arna'ut gives another chain to the Prophet, from Qasim b. Asbagh, which he calls sahih, and concludes that the hadith is sound (book 1729 page id 3185). Al-Albani also calls the chain sound and says that al-Nawawi, Ibn Hajar and al-Dhahabi authenticated the hadith (book 12762 page id 364). Al-Shathri graded Ibn 'Abbas's own words sahih (book 333 page id 4014)."
+   "note": "Many of Shu'bah's students give this as the words of Ibn 'Abbas. 'Abd al-Haqq al-Ishbili said of another chain, through Maghra' al-'Abdi, that \"the correct version stops at the Companion\", but he accepted the hadith of the Prophet from Qasim b. Asbagh's chain: \"this chain is sound enough for you\" (book 5923 page id 275). Ibn al-Qattan answers that in Qasim's chain the words \"except with an excuse\" belong only to Ibn 'Abbas, and that they are in the Prophet's hadith by Hushaym's chain, which is the one cited here (page ids 275-277); he does not reject it. Al-Arna'ut gives another chain to the Prophet, from Qasim b. Asbagh, which he calls sahih, and concludes that the hadith is sound (book 1729 page id 3185). Al-Albani also calls the chain sound and says that al-Nawawi, Ibn Hajar and al-Dhahabi authenticated the hadith (book 12762 page id 364). Al-Shathri graded Ibn 'Abbas's own words sahih (book 333 page id 4014)."
   },
   "SAL-N256": {
    "title": "The question about the excuse: \"Illness or fear\"",
@@ -2673,7 +2699,7 @@
    {
     "s": "2",
     "drop": "unsourced",
-    "why": "The authentic hadith promises perfect light. No source was found for a light more brilliant than the sun."
+    "why": "No source was found for a light more brilliant than the sun."
    },
    {
     "s": "3",

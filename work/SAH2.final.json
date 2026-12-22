@@ -583,7 +583,8 @@
     }
    ],
    "verdict": "sahih",
-   "fidelity": "matches"
+   "fidelity": "matches",
+   "note": "al-Daraqutni compares the chains of this hadith and says that the one through 'Asim from Mus'ab, which is cited here, is the one correctly preserved (al-'Ilal, book 9082, page ids 1163 and 1164)."
   },
   "SAH-N225": {
    "title": "'I was sent in the best of the generations'",
@@ -699,14 +700,15 @@
    "fidelity_note": "The words are: 'Allah is good (tayyib) and accepts only what is good', and the hadith ends with the question, 'How then can he be answered?' The last clause, about his outward condition, is the book's explanation."
   },
   "SAH-N229": {
-   "title": "Salah is the first thing a person is asked about",
+   "title": "Salah is the first thing a person is asked about (Abu Hurayrah)",
    "source": {
-    "coll": "ibnmajah",
-    "num": "1426"
+    "coll": "nasai",
+    "num": "467"
    },
    "also": [
-    "Sunan Abi Dawud 866",
-    "Sunan al-Nasa'i 3991"
+    "Sunan al-Nasa'i 3991, from Ibn Mas'ud",
+    "Musnad Ahmad 16614, from a Companion who is not named",
+    "Sunan Ibn Majah 1426 and Sunan Abi Dawud 866, from Tamim al-Dari"
    ],
    "gradings": [
     {
@@ -714,32 +716,63 @@
      "grade": "Sahih",
      "norm": "sahih",
      "ref": {
-      "coll": "ibnmajah",
-      "num": "1426"
+      "coll": "nasai",
+      "num": "467"
      }
     },
     {
-     "who": "Zubair Ali Zai",
-     "grade": "Sahih chain",
+     "who": "al-Albani",
+     "grade": "Sahih chain on the condition of Muslim (this same chain)",
      "norm": "sahih",
      "ref": {
-      "coll": "ibnmajah",
-      "num": "1426"
+      "book": 25881,
+      "pid": 1349
+     },
+     "quote": "قلت: وهذا إسناد صحيح على شرط مسلم"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Isnad sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "nasai",
+      "num": "467"
      }
     },
     {
      "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih chain on the condition of Muslim",
+     "grade": "Sahih chain (Musnad Ahmad 16614, the same chain with the Companion unnamed)",
      "norm": "sahih",
      "ref": {
-      "book": 1363,
-      "pid": 661
+      "book": 25794,
+      "pid": 13099
      },
-     "quote": "وهذا إسناد صحيح على شرط مسلم، وهو عند أبي داود (٨٦٦)، وابن ماجه (١٤٢٦)"
+     "quote": "إسناده صحيح، رجاله ثقات رجال الصحيح، حسن بن موسى"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih (Musannaf Ibn Abi Shaybah 38757, the same chain with the Companion unnamed)",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 44191
+     },
+     "quote": "صحيح؛ أخرجه أحمد (١٦٦١٤)"
+    },
+    {
+     "who": "Ibn al-Qattan",
+     "grade": "Reported with a sahih chain; he then quotes this chain of al-Nasa'i",
+     "norm": "supporting",
+     "ref": {
+      "book": 5923,
+      "pid": 2052
+     },
+     "quote": "إنه قد روي بسند صحيح قال النسائي"
     }
    ],
    "verdict": "sahih",
-   "fidelity": "matches"
+   "fidelity": "matches",
+   "note": "The report of Tamim al-Dari (Ibn Majah 1426) is not the one cited, because Ahmad ibn Hanbal did not think that its narrator Zurarah had met Tamim (book 16953, page id 4628). Abu Zur'ah and al-Daraqutni hold the hadith to be right from Abu Hurayrah (book 16953, page id 30679; al-Daraqutni, al-'Ilal, book 9082, page id 2683), and the report cited here comes from him by a separate chain, which neither of them faults."
   },
   "SAH-N230": {
    "title": "Between a person and disbelief is leaving the prayer",

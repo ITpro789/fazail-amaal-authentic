@@ -118,7 +118,7 @@
   },
   "RAM-N128": {
    "result": "confirmed",
-   "checked": "Nasa'i 2107 and 2108 and al-Arna'ut's note (25794/15299) read; al-Shathri's remark was checked and is on Ibn Fudayl's route only, not the one cited."
+   "checked": "Nasa'i 2107 and 2108 and al-Arna'ut's note (25794/15299) read; al-Shathri's remark was checked and is on Ibn Fudayl's route only, not the one cited. Ahmad, al-Nasa'i and Abu Hatim (16953/36702-36703) read: they uphold the cited version."
   },
   "RAM-N129": {
    "result": "confirmed",
@@ -151,11 +151,11 @@
   },
   "RAM-N136": {
    "result": "confirmed",
-   "checked": "Husayn Salim Asad (12520/5830) read; al-Haythami's two remarks on the narrator Harb (61/1984, 61/3440) and al-Bazzar's read, and none rejects the text."
+   "checked": "Husayn Salim Asad (12520/5830) read; al-Haythami's two remarks on the narrator Harb (61/1984, 61/3440) and al-Bazzar's read, and none rejects the text. Ibn 'Adi on Harb (12579/1338) read; he does not reject this report."
   },
   "RAM-N137": {
    "result": "confirmed",
-   "checked": "al-Dhahabi (2266/8181), al-Albani (21659/5121, 9442/1800) and the al-Risalah note on al-Mustadrak read."
+   "checked": "al-Dhahabi (2266/8181), al-Albani (21659/5121, 9442/1800) and the al-Risalah note on al-Mustadrak read. al-Tirmidhi's remark on the narrator's name (16953/2380) read; it is a correction of a name only."
   },
   "RAM-N138": {
    "result": "corrected",
@@ -164,8 +164,8 @@
   },
   "RAM-N139": {
    "result": "corrected",
-   "checked": "Tirmidhi 1899, al-Arna'ut (1363/1923, 1729/773), al-Dhahabi (2266/8074) and al-Sakhawi (23177/340-341) read on whether the words are the Prophet's or the Companion's.",
-   "change": "Added the grades of al-Arna'ut and al-Dhahabi, and a note answering al-Tirmidhi's view that the words are the Companion's."
+   "checked": "al-Mustadrak 7249 with its chain and al-Dhahabi's grade (2266/8074), al-Albani (21659/5819), al-Arna'ut (1363/1923, 1729/773), the al-Risalah editors (1424/5596) and al-Sakhawi (23177/340-341) read. Early critics read: al-Tirmidhi (Jami' 1899; 13131/728; 16953/17673) and al-Bazzar (12981/2892).",
+   "change": "Stays accepted. Source changed from Tirmidhi 1899 (Khalid ibn al-Harith) to al-Mustadrak 7249 ('Abd al-Rahman ibn Mahdi), because al-Tirmidhi calls Khalid's version less correct than the Companion's own words. This is a close case; the note says why."
   },
   "RAM-N140": {
    "result": "confirmed",
@@ -173,7 +173,7 @@
   },
   "RAM-N141": {
    "result": "confirmed",
-   "checked": "al-Arna'ut (98138/2541), al-Albani (9442/2323), al-Shathri (333/36414) read; the scan lead 25794/8095 is about another wording."
+   "checked": "al-Arna'ut (98138/2541), al-Albani (9442/2323), al-Shathri (333/36414) read; the scan lead 25794/8095 is about another wording. al-'Uqayli's remark (13041/1866) read; it is made under Abu Sa'id's version and does not name this one."
   },
   "RAM-N142": {
    "result": "confirmed",
@@ -190,12 +190,12 @@
   },
   "RAM-N145": {
    "result": "corrected",
-   "checked": "Musnad 7450 with al-Arna'ut's note (25794/5996), the note after it (5997), al-Albani (21659/3932, 171/583), al-Haythami (61/3278, 61/803, 61/3211) and al-Daraqutni's 'Ilal (9082/2641, 5335) read.",
+   "checked": "Musnad 7450 with al-Arna'ut's note (25794/5996), the note after it (5997), al-Albani (21659/3932, 171/583), al-Haythami (61/3278, 61/803, 61/3211) and al-Daraqutni's 'Ilal (9082/2641, 5335) read. al-Daraqutni prefers Abu Hurayrah's version (9082/5335), which agrees with the source cited.",
    "change": "Source changed to Musnad Ahmad 7450, because the al-Bazzar chain cited first has an abandoned narrator; grades and fidelity note rewritten."
   },
   "RAM-N146": {
    "result": "corrected",
-   "checked": "al-Sahihah 1797 (9442/2600-2601), al-Arna'ut (25794/6057) and al-Shathri (333/10388) read in full.",
+   "checked": "al-Sahihah 1797 (9442/2600-2601), al-Arna'ut (25794/6057) and al-Shathri (333/10388) read in full. Early critics read: al-'Uqayli (13041/206), Ibn al-Qattan (5923/1797) and al-Daraqutni on who Abu Ja'far is (9082/3093, 16953/34150). They raise doubts but give no verdict against the hadith. This is a close case.",
    "change": "Fidelity note only: 'without dispute' removed, and it now says where the words 'until he breaks the fast' come from."
   },
   "RAM-N147": {

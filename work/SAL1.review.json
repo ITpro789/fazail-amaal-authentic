@@ -15,7 +15,7 @@
   },
   "SAL-N104": {
    "result": "confirmed",
-   "checked": "Musnad Ahmad 21556 with al-Arna'ut (25794/17771), Sahih al-Targhib (171/274), Mishkat (8360/669). Searched al-Shathri: no entry. No dissent."
+   "checked": "Musnad Ahmad 21556 with al-Arna'ut (25794/17771), Sahih al-Targhib (171/274), Mishkat (8360/669). Searched al-Shathri: no entry. No dissent. Early critics searched: no remark against it found."
   },
   "SAL-N105": {
    "result": "overturned",
@@ -32,8 +32,8 @@
   },
   "SAL-N108": {
    "result": "corrected",
-   "checked": "al-Nasa'i 5 and al-Shathri's footnote on Ibn Abi Shaybah (333/2109).",
-   "change": "Verdict kept; note added that al-Shathri's weak grading is about another chain."
+   "checked": "al-Nasa'i 5 and al-Shathri's footnote on Ibn Abi Shaybah (333/2109). Early critics: Abu Hatim and Abu Zur'ah (1350/383), al-Daraqutni (9082/6055).",
+   "change": "Verdict kept; note added that al-Shathri's weak grading is about another chain. Note added: the early critics support the chain cited."
   },
   "SAL-N109": {
    "result": "confirmed",
@@ -53,12 +53,12 @@
   },
   "SAL-N113": {
    "result": "confirmed",
-   "checked": "al-Tabarani's text (28171/201), Sahih al-Targhib 355 (171/261, 'sahih li-ghayrihi'), al-Haythami (61/293). Searched al-Shathri: no entry. English compared with the Arabic."
+   "checked": "al-Tabarani's text (28171/201), Sahih al-Targhib 355 (171/261, 'sahih li-ghayrihi'), al-Haythami (61/293). Searched al-Shathri: no entry. English compared with the Arabic. Early critics searched: no remark against it found."
   },
   "SAL-N114": {
    "result": "corrected",
-   "checked": "al-Nasa'i 1784 and 1787, Abu Dawud 1314 with al-Arna'ut (117359/1103), Ibn Majah 1344 with al-Arna'ut (98138/938), Musnad Ahmad (25794/20641), 171/383-384, 22592/526-527, al-'Iraqi (21550/1256, 21550/1310), Ibn al-Jawzi's al-'Ilal (7351/462).",
-   "change": "Verdict kept, source changed from Abu al-Darda's report to 'A'ishah's, because al-Daraqutni rejected the first as a hadith of the Prophet (quoted in Ibn al-Jawzi's book of weak hadiths)."
+   "checked": "al-Nasa'i 1784 and 1787, Abu Dawud 1314 with al-Arna'ut (117359/1103), Ibn Majah 1344 with al-Arna'ut (98138/938), Musnad Ahmad (25794/20641), 171/383-384, 22592/526-527, al-'Iraqi (21550/1256, 21550/1310), Ibn al-Jawzi's al-'Ilal (7351/462). Early critics: al-Daraqutni (9082/5916).",
+   "change": "Verdict kept, source changed from Abu al-Darda's report to 'A'ishah's, because al-Daraqutni rejected the first as a hadith of the Prophet (quoted in Ibn al-Jawzi's book of weak hadiths). Note added: al-Daraqutni names the version cited as the correct one."
   },
   "SAL-N115": {
    "result": "corrected",
@@ -76,12 +76,12 @@
   },
   "SAL-N118": {
    "result": "corrected",
-   "checked": "al-Silsilah al-Sahihah 3466 (9442/6181), Musnad Ahmad 18937 with al-Arna'ut's footnote (25794/15475), Ibn Abi Shaybah with al-Shathri's footnote (333/36113).",
+   "checked": "al-Silsilah al-Sahihah 3466 (9442/6181), Musnad Ahmad 18937 with al-Arna'ut's footnote (25794/15475), Ibn Abi Shaybah with al-Shathri's footnote (333/36113). Early critics searched: no remark against it found.",
    "change": "Source changed to the short version of the same hadith, which names the prophets as the book does; al-Shathri's sahih added; fidelity note rewritten."
   },
   "SAL-N119": {
    "result": "corrected",
-   "checked": "Ta'zim Qadr al-Salah 201 (13087/230), al-Hakim 3104 with al-Dhahabi (2266/3180) and the al-Risalah editors (1424/2539); English compared with the Arabic. Looked at on its merits as asked: sound by two routes.",
+   "checked": "Ta'zim Qadr al-Salah 201 (13087/230), al-Hakim 3104 with al-Dhahabi (2266/3180) and the al-Risalah editors (1424/2539); English compared with the Arabic. Looked at on its merits as asked: sound by two routes. Early critics searched: no remark against it found.",
    "change": "Verdict kept. The grading from the al-Risalah Mustadrak was under al-Arna'ut's name and is now under its editors, as supporting; the verdict rests on al-Dhahabi. The second route was moved out of the note into SAL-N198, and SAL-0035 now rests on both."
   },
   "SAL-N120": {
@@ -113,20 +113,22 @@
    "checked": "Bukhari's hadith of 'Uthman ('do not be deluded') read in full in the library (Arabic and published English) against the book's sentence; matches the warning."
   },
   "SAL-N127": {
-   "result": "confirmed",
-   "checked": "Looked at on its merits as asked. Musnad Ahmad (25794/6761, isnad hasan), 171/270, 9442/3704 and Ibn Majah 3925. Zubair Ali Zai's weak grading is on Talhah's own chain, not on Abu Hurayrah's report cited here."
+   "result": "corrected",
+   "checked": "Looked at on its merits as asked. Musnad Ahmad (25794/6761, isnad hasan), 171/270, 9442/3704 and Ibn Majah 3925. Zubair Ali Zai's weak grading is on Talhah's own chain, not on Abu Hurayrah's report cited here. Early critics: al-Daraqutni (9082/1059), Ibn Ma'in (16953/10462, 25794/1017). Musnad Abi Ya'la 648 (12520/627), al-Arna'ut on Ibn Majah 3925 (98138/2713), Zubair Ali Zai's published note on it.",
+   "change": "Verdict kept, source changed from Abu Hurayrah's report (Musnad Ahmad 8399) to Talhah's (Musnad Abi Ya'la 648): al-Daraqutni says \"the mention of Abu Hurayrah in it is a mistake\" (وذكر أبي هريرة فيه وهم). The break in Talhah's chain is stated in the note."
   },
   "SAL-N128": {
-   "result": "confirmed",
-   "checked": "al-Nasa'i 3939, 21659/5435 (sahih), Husayn Salim Asad (12520/3549, isnad hasan), al-Dhahabi (2266/2769). No dissent."
+   "result": "corrected",
+   "checked": "al-Nasa'i 3939, 21659/5435 (sahih), Husayn Salim Asad (12520/3549, isnad hasan), al-Dhahabi (2266/2769). No dissent. Early critics: al-Daraqutni on Anas's report (9082/4153), al-'Uqayli on another chain from Anas (13041/4355); neither mentions al-Mughirah's report. Source page 1733/21861 with al-Albani (21659/5409, 9442/5668).",
+   "change": "Verdict kept, source changed from Anas's report (al-Nasa'i 3939) to al-Mughirah's (al-Tabarani): al-Daraqutni says of Anas's \"the mursal is closer to being correct\" (والمرسل أشبه بالصواب)."
   },
   "SAL-N129": {
    "result": "confirmed",
-   "checked": "Looked at on its merits as asked. al-Tabarani 10252 (1733/12257: the chain itself says 'Aban, meaning al-'Attar'), 171/263, 9442/3588, al-Haythami (61/294: he lists opinions on another Aban and gives no verdict). No dissent; the acceptance rests on al-Albani alone. The angel is in Anas's version, on which al-Albani's own books differ (171/262 against 12762/4150), so it is not cited."
+   "checked": "Looked at on its merits as asked. al-Tabarani 10252 (1733/12257: the chain itself says 'Aban, meaning al-'Attar'), 171/263, 9442/3588, al-Haythami (61/294: he lists opinions on another Aban and gives no verdict). No dissent; the acceptance rests on al-Albani alone. The angel is in Anas's version, on which al-Albani's own books differ (171/262 against 12762/4150), so it is not cited. Early critics searched: no remark against it found."
   },
   "SAL-N130": {
    "result": "confirmed",
-   "checked": "al-Tabarani 6051 (1733/7421), Sahih al-Targhib 633 (171/400-401), al-Haythami (61/295, 'its narrators have been declared reliable'). English compared with the Arabic."
+   "checked": "al-Tabarani 6051 (1733/7421), Sahih al-Targhib 633 (171/400-401), al-Haythami (61/295, 'its narrators have been declared reliable'). English compared with the Arabic. Early critics searched: no remark against it found."
   },
   "SAL-N131": {
    "result": "confirmed",
@@ -134,8 +136,8 @@
   },
   "SAL-N132": {
    "result": "corrected",
-   "checked": "Abu Dawud 425 and 1420, al-Nasa'i 461 with their gradings; al-Shathri (333/8005, 333/44642).",
-   "change": "Verdict kept; note added on al-Shathri's remark about the other route, which is the one with \"entry into Paradise\"."
+   "checked": "Abu Dawud 425 and 1420, al-Nasa'i 461 with their gradings; al-Shathri (333/8005, 333/44642). Early critics: Abu Hatim (1350/724-725). Ibn Hibban 1732 (1729/2640, 641/3582) and 2417 (1729/3671), Ibn Majah 1401, al-Albani's al-Sahihah 842 (9442/1439-1441).",
+   "change": "Verdict kept; note added on al-Shathri's remark about the other route, which is the one with \"entry into Paradise\". Source changed from Abu Dawud 425 to Ibn Hibban 1732: Abu Hatim says of the first \"Muhammad b. Mutarrif did not get this hadith right\" and names the second chain as the correct one (فعلمت أن الصحيح هذا). The new source also has the promise of Paradise that the book mentions. Still sahih."
   },
   "SAL-N133": {
    "result": "confirmed",
@@ -143,16 +145,17 @@
   },
   "SAL-N134": {
    "result": "corrected",
-   "checked": "Looked at on its merits as asked. Abu Dawud 5156, Ibn Majah 1625, 2697 and 2698; al-Arna'ut (98138/1923, 117359/4354), Husayn Salim Asad on Abu Ya'la 596, 2977 and 3026, al-Albani (641/13308, 22592/2477). The web page with Zubair Ali Zai's grading of Abu Dawud 5156 was opened and does say \"isnad hasan\".",
-   "change": "Accepted verdict kept and made firmer: Husayn Salim Asad's grading added, Zubair Ali Zai's now cited from the library instead of a web page, note rewritten."
+   "checked": "Looked at on its merits as asked. Abu Dawud 5156, Ibn Majah 1625, 2697 and 2698; al-Arna'ut (98138/1923, 117359/4354), Husayn Salim Asad on Abu Ya'la 596, 2977 and 3026, al-Albani (641/13308, 22592/2477). The web page with Zubair Ali Zai's grading of Abu Dawud 5156 was opened and does say \"isnad hasan\". Early critics: Abu Hatim (1350/808) and al-Daraqutni (9082/6374), both on Anas's chain only.",
+   "change": "Accepted verdict kept and made firmer: Husayn Salim Asad's grading added, Zubair Ali Zai's now cited from the library instead of a web page, note rewritten. Note added on the early critics."
   },
   "SAL-N135": {
    "result": "confirmed",
    "checked": "Tirmidhi 3561 (weak by all) and the sound Abu Hurayrah version (12520/6584, 641/5156), which lacks what the book quotes."
   },
   "SAL-N137": {
-   "result": "confirmed",
-   "checked": "9442/1467, 21659/105, 171/1192, and Umm Salamah's and 'Ali's versions. No scholar found rejecting it. Splitting it from the threefold version is right."
+   "result": "corrected",
+   "checked": "9442/1467, 21659/105, 171/1192, and Umm Salamah's and 'Ali's versions. No scholar found rejecting it. Splitting it from the threefold version is right. Early critics: Abu Hatim (1350/808) and al-Daraqutni (9082/4303).",
+   "change": "Note added: the critics prefer Umm Salamah's report, the one cited, to Anas's."
   },
   "SAL-N141": {
    "result": "confirmed",
@@ -173,8 +176,8 @@
   },
   "SAL-N146": {
    "result": "corrected",
-   "checked": "Tirmidhi 2616 in full, al-Arna'ut's footnotes (1363/2452, 25794/18194), al-Albani (22592/460), the weak variants (21659/6822, 12762/7592) and al-Shathri (333/37162).",
-   "change": "Verdict kept; al-Arna'ut's and Zubair Ali Zai's gradings added, and a note on al-Shathri's remark about another route."
+   "checked": "Tirmidhi 2616 in full, al-Arna'ut's footnotes (1363/2452, 25794/18194), al-Albani (22592/460), the weak variants (21659/6822, 12762/7592) and al-Shathri (333/37162). Early critics: al-Daraqutni (9082/1794-1797) and Abu Hatim on Maymun's chain (16953/24289). Musnad Ahmad 22122 (25794/18283-18284).",
+   "change": "Verdict kept; al-Arna'ut's and Zubair Ali Zai's gradings added, and a note on al-Shathri's remark about another route. Note added: al-Daraqutni prefers another chain of Mu'adh's hadith, whose wording is slightly different; he does not reject the hadith."
   },
   "SAL-N147": {
    "result": "confirmed",
@@ -230,7 +233,7 @@
   },
   "SAL-N162": {
    "result": "confirmed",
-   "checked": "Musnad Ahmad 27546 with al-Arna'ut (25794/23256, isnad hasan), 171/208, 171/279, 9442/5986. Searched al-Shathri: no entry. No dissent."
+   "checked": "Musnad Ahmad 27546 with al-Arna'ut (25794/23256, isnad hasan), 171/208, 171/279, 9442/5986. Searched al-Shathri: no entry. No dissent. Early critics searched: 'Abd Allah b. Ahmad only corrects a name (16953/26841)."
   },
   "SAL-N163": {
    "result": "confirmed",
@@ -250,7 +253,7 @@
   },
   "SAL-N167": {
    "result": "confirmed",
-   "checked": "Musnad Ahmad 18345 and 18346 with al-Arna'ut (25794/14861-14862) and Sahih al-Targhib 381 (171/273), which has Paradise and the Fire together. No dissent. English compared with the Arabic."
+   "checked": "Musnad Ahmad 18345 and 18346 with al-Arna'ut (25794/14861-14862) and Sahih al-Targhib 381 (171/273), which has Paradise and the Fire together. No dissent. English compared with the Arabic. Early critics searched: only Ahmad's general remark that Qatadah heard from no Companion but Anas (16953/7930), the break already known."
   },
   "SAL-N168": {
    "result": "confirmed",
@@ -258,8 +261,8 @@
   },
   "SAL-N169": {
    "result": "corrected",
-   "checked": "Tirmidhi 170, Abu Dawud 426, Ibn Hibban 1479 (1729/2196, 641/3091), Ibn Khuzaymah 327 (1446/589), al-Hakim 674-675 (2266/668-669), al-Arna'ut (1363/407, 1363/411-412), the al-Risalah editors (1424/651), Ibn Hajar's al-Talkhis (21601/247), al-Nawawi's al-Majmu' 3/46-56 on the web, and al-Shathri on Ibn Abi Shaybah 3252 (333/3738).",
-   "change": "Verdict kept, source changed: Umm Farwah's chain is called weak by al-Tirmidhi and al-Shathri, so the hadith is now cited from Ibn Mas'ud's route, which al-Albani and al-Dhahabi grade sahih. The two remarks against the wording are recorded."
+   "checked": "Tirmidhi 170, Abu Dawud 426, Ibn Hibban 1479 (1729/2196, 641/3091), Ibn Khuzaymah 327 (1446/589), al-Hakim 674-675 (2266/668-669), al-Arna'ut (1363/407, 1363/411-412), the al-Risalah editors (1424/651), Ibn Hajar's al-Talkhis (21601/247), al-Nawawi's al-Majmu' 3/46-56 on the web, and al-Shathri on Ibn Abi Shaybah 3252 (333/3738). Early critics: al-Daraqutni (9082/1699-1700, 1363/411), Ibn Hibban's remark (16953/18294).",
+   "change": "Verdict kept, source changed: Umm Farwah's chain is called weak by al-Tirmidhi and al-Shathri, so the hadith is now cited from Ibn Mas'ud's route, which al-Albani and al-Dhahabi grade sahih. The two remarks against the wording are recorded. Note added on al-Daraqutni."
   },
   "SAL-N170": {
    "result": "confirmed",
@@ -300,7 +303,7 @@
   },
   "SAL-N180": {
    "result": "corrected",
-   "checked": "Abu Dawud 1289, Tirmidhi 475 and Musnad Ahmad 22469-22475 with al-Arna'ut's footnotes (25794/18642-18648), Ibn Hibban (1729/3771), al-Albani (171/419, 21659/7791). No dissent found, and nothing in al-Shathri.",
+   "checked": "Abu Dawud 1289, Tirmidhi 475 and Musnad Ahmad 22469-22475 with al-Arna'ut's footnotes (25794/18642-18648), Ibn Hibban (1729/3771), al-Albani (171/419, 21659/7791). No dissent found, and nothing in al-Shathri. Early critics searched: Ibn al-Qattan (5923/1739-1740) speaks of another chain.",
    "change": "Verdict kept; al-Arna'ut's grading added."
   },
   "SAL-N181": {
@@ -329,7 +332,7 @@
   },
   "SAL-N187": {
    "result": "confirmed",
-   "checked": "Tirmidhi 2618 and al-Shathri on the same hadith (333/37253, sahih). No dissent."
+   "checked": "Tirmidhi 2618 and al-Shathri on the same hadith (333/37253, sahih). No dissent. Early critics searched: al-Daraqutni (9082/5283) speaks only of another chain."
   },
   "SAL-N188": {
    "result": "confirmed",
@@ -350,7 +353,7 @@
   },
   "SAL-N192": {
    "result": "overturned",
-   "checked": "Ibn Abi Shaybah 3534 and 37291 with al-Shathri's footnotes (333/4050, 333/42658), al-Tabarani 8755, 9155 and 9156, al-Bayhaqi (7861/5765-5766), al-Haythami (61/290 and 61/431).",
+   "checked": "Ibn Abi Shaybah 3534 and 37291 with al-Shathri's footnotes (333/4050, 333/42658), al-Tabarani 8755, 9155 and 9156, al-Bayhaqi (7861/5765-5766), al-Haythami (61/290 and 61/431). Early critics searched: no remark against it found.",
    "change": "disputed -> sahih, now cited from Ibn Abi Shaybah. The first agent wrote that no grading was found for the second half; al-Shathri grades it sahih in the book of asceticism (SAL-N199). al-Haythami's remark is about a different chain."
   },
   "SAL-N193": {
@@ -363,7 +366,7 @@
   },
   "SAL-N195": {
    "result": "confirmed",
-   "checked": "Musnad Ahmad 23642 with al-Arna'ut (25794/19658, hadith sahih), Ibn Hibban (1729/2175), 171/368, al-Shathri (333/3992, sahih for the wording 'among the prayers there is a prayer'). The note on 'one salaah' is right."
+   "checked": "Musnad Ahmad 23642 with al-Arna'ut (25794/19658, hadith sahih), Ibn Hibban (1729/2175), 171/368, al-Shathri (333/3992, sahih for the wording 'among the prayers there is a prayer'). The note on 'one salaah' is right. Early critics searched: no remark against it found."
   },
   "SAL-N196": {
    "result": "corrected",
@@ -376,12 +379,12 @@
   },
   "SAL-N198": {
    "result": "added",
-   "checked": "Tafsir Ibn Kathir (8473/302), Shu'ab al-Iman (10660/6170), Ibn Hajar's Fath al-Bari 3/172 (web page opened) and the footnote on al-Hakim 3104 (1424/2539), all read.",
+   "checked": "Tafsir Ibn Kathir (8473/302), Shu'ab al-Iman (10660/6170), Ibn Hajar's Fath al-Bari 3/172 (web page opened) and the footnote on al-Hakim 3104 (1424/2539), all read. Early critics searched: no remark against it found.",
    "change": "New entry: the second sound route of the story in SAL-0035. The first agent described it only in a note, although it is the only source for two details the book gives."
   },
   "SAL-N199": {
    "result": "added",
-   "checked": "Ibn Abi Shaybah 37291 with al-Shathri's footnote (333/42658), and the parallels in 'Abd al-Razzaq, al-Tabarani and al-Bayhaqi.",
+   "checked": "Ibn Abi Shaybah 37291 with al-Shathri's footnote (333/42658), and the parallels in 'Abd al-Razzaq, al-Tabarani and al-Bayhaqi. Early critics searched: no remark against it found.",
    "change": "New entry for the second half of Ibn Mas'ud's saying (\"and bring good habits in them\"), needed by SAL-0182 sentence 2 together with SAL-N192."
   }
  },
