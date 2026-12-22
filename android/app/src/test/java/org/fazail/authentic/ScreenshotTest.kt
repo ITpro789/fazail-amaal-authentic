@@ -141,4 +141,13 @@ class ScreenshotTest {
 
     @Test @Config(qualifiers = "ar-ldrtl-w400dp-h860dp-xhdpi")
     fun englishReadsLeftToRightOnAnArabicPhone() { prefs.rememberPlace(first.section.id); show(); rule.onNodeWithText("Continue reading").performClick(); shot("reader-arabic-phone") }
+
+    /** A small phone on its side, with the largest text: the controls must still be reachable. */
+    @Test @Config(qualifiers = "w640dp-h340dp-land-xhdpi")
+    fun landscapeWithLargeText() {
+        prefs.changeTextScale(1.6f); prefs.rememberPlace(first.section.id); show(); shot("home-landscape")
+        rule.onNodeWithText("Continue reading").performScrollTo().performClick(); shot("reader-landscape")
+        rule.onNodeWithContentDescription("Text size and display").performClick(); rule.waitForIdle()
+        rule.onNodeWithText("Theme").performScrollTo().assertExists()
+    }
 }

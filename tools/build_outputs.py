@@ -259,7 +259,15 @@ def main():
                 x.pop('open', None)
             s['blocks'] = m
             s['label'] = printed_label(s['title'], s.pop('raw'), full, m)
-        chapters.append(dict(id=ch['id'], title=ch['title'], sections=[s for s in secs if s['blocks']]))
+        secs = [s for s in secs if s['blocks']]
+        # the book repeats some running titles; tell those pages apart by what they quote
+        for s in secs:
+            if not s['label'] and sum(o['title'] == s['title'] and o['path'] == s['path'] and not o['label'] for o in secs) > 1:
+                first = next((k for x in s['blocks'] for k in x['n']), None)
+                s['same'] = full[first]['title'] if first else f"Commentary, book page {s['p']}"
+        for s in secs:
+            s['label'] = s.pop('same', s['label'])
+        chapters.append(dict(id=ch['id'], title=ch['title'], sections=secs))
     here = {k for c in chapters for s in c['sections'] for x in s['blocks'] for k in x['n'] + x['b']}
     kept = {k: full[k] for k in full if k in here}
     good = [k for k in N if ok(k)]
