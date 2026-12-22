@@ -29,8 +29,8 @@
   },
   "SAL-N307": {
    "result": "corrected",
-   "checked": "Abu Dawud 425 and 1420 with their gradings, al-Shathri (333/8005, 333/44642), the 'A'ishah version (28171/4261) and al-Albani on it (12762/7216).",
-   "change": "Note only: explains that al-Shathri's 'unknown' is about the chain of al-Mukhdaji and not the one cited. Verdict unchanged."
+   "checked": "Abu Dawud 425 and 1420 with their gradings, al-Shathri (333/8005, 333/44642), the 'A'ishah version (28171/4261) and al-Albani on it (12762/7216). Abu Hatim (1350/724-725); al-Arna'ut and al-Albani on Ibn Hibban 1732 and 2417.",
+   "change": "Source changed from Sunan Abi Dawud 425 to Sahih Ibn Hibban 1732, as in SAL-N132, because Abu Hatim called the chain of 425 a slip. Notes rewritten. Verdict unchanged."
   },
   "SAL-N308": {
    "result": "confirmed",

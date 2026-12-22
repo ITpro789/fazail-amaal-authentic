@@ -294,12 +294,17 @@
   "SAL-N307": {
    "title": "Allah's covenant for those who keep the five prayers ('Ubadah b. al-Samit)",
    "source": {
-    "coll": "abudawud",
-    "num": "425"
+    "book": 1729,
+    "pid": 2640,
+    "ar": "خَمْسُ صَلَوَاتٍ افْتَرَضَهُنَّ اللَّهُ عَلَى عِبَادِهِ فَمَنْ جَاءَ بِهِنَّ وَقَدْ أَكْمَلَهُنَّ وَلَمْ يَنْتَقِصْهُنَّ اسْتِخْفَافًا بِحَقِّهِنَّ كَانَ لَهُ عِنْدَ اللَّهِ عَهْدٌ أَنْ يُدْخِلَهُ الْجَنَّةَ وَمَنْ جَاءَ بِهِنَّ وَقَدِ انْتَقَصَهُنَّ اسْتِخْفَافًا بِحَقِّهِنَّ لَمْ يَكُنْ لَهُ عِنْدَ اللَّهِ عَهْدٌ إِنْ شَاءَ عَذَّبَهُ وَإِنْ شَاءَ رَحِمَهُ",
+    "en": "Allah has made five prayers obligatory for His servants. Whoever brings them complete, without leaving anything out of them through making light of their right, has a covenant with Allah that He will admit him to Paradise. Whoever brings them having left something out through making light of their right has no covenant with Allah: if He wills He punishes him, and if He wills He has mercy on him.",
+    "cite": "Sahih Ibn Hibban 1732"
    },
    "also": [
+    "Sunan Ibn Majah 1401",
     "Sunan Abi Dawud 1420",
-    "Sunan al-Nasa'i 461"
+    "Sunan al-Nasa'i 461",
+    "Sunan Abi Dawud 425"
    ],
    "gradings": [
     {
@@ -307,33 +312,35 @@
      "grade": "Sahih",
      "norm": "sahih",
      "ref": {
-      "coll": "abudawud",
-      "num": "425"
-     }
+      "book": 641,
+      "pid": 3582
+     },
+     "quote": "صحيح ((صحيح أبي داود)) (٤٥٢)"
     },
     {
      "who": "Shu'ayb al-Arna'ut",
-     "grade": "Sahih",
+     "grade": "The hadith is sahih (on Ibn Hibban 2417, the same hadith)",
      "norm": "sahih",
      "ref": {
-      "coll": "abudawud",
-      "num": "425"
-     }
+      "book": 1729,
+      "pid": 3671
+     },
+     "quote": "حديث صحيح، المخدجي: هو أبو رفيع"
     },
     {
      "who": "Zubair Ali Zai",
-     "grade": "Isnaad Hasan",
+     "grade": "Hasan",
      "norm": "hasan",
      "ref": {
-      "coll": "abudawud",
-      "num": "425"
+      "coll": "ibnmajah",
+      "num": "1401"
      }
     }
    ],
    "verdict": "sahih",
    "fidelity": "differs",
-   "fidelity_note": "The book names 'A'ishah. The sound report is from 'Ubadah b. al-Samit: Allah has made five prayers obligatory; whoever does their wudu well, prays them on time and completes their bowing and humility has a covenant from Allah that He will forgive him; whoever does not has no covenant, and if Allah wills He forgives him and if He wills He punishes him.",
-   "note": "The version that names 'A'ishah is in al-Tabarani, al-Mu'jam al-Awsat (library book 28171 page 4261). al-Albani rejects it in al-Silsilah al-Da'ifah 5224 (book 12762 page 7216), so the same meaning is cited from 'Ubadah instead. This is the hadith recorded as SAL-N132 in batch SAL1. al-Shathri's remark 'unknown' (Ibn Abi Shaybah, library book 333 pages 8005 and 44642) is about another chain of 'Ubadah's hadith, the one through al-Mukhdaji (Sunan Abi Dawud 1420). The chain cited here, in Sunan Abi Dawud 425, does not pass through him."
+   "fidelity_note": "The book names 'A'ishah. The sound report is from 'Ubadah b. al-Samit: Allah has made five prayers obligatory; whoever brings them complete, without making light of them, has a covenant from Allah; whoever does not has no covenant, and if Allah wills He punishes him and if He wills He has mercy on him. Good wudu, the right times and humility are named in another version of the same hadith (Sunan Abi Dawud 425).",
+   "note": "The version that names 'A'ishah is in al-Tabarani, al-Mu'jam al-Awsat (library book 28171 page 4261). al-Albani rejects it in al-Silsilah al-Da'ifah 5224 (book 12762 page 7216), so the same meaning is cited from 'Ubadah instead, as in SAL-N132. Abu Hatim said that the version through al-Sunabihi (Sunan Abi Dawud 425) is a slip of a narrator and that the correct chain is Ibn Muhayriz from 'Ubadah (book 1350 pages 724-725), which is the chain cited here. al-Shathri's remark 'unknown' (Ibn Abi Shaybah, library book 333 pages 8005 and 44642) is about another chain, through al-Mukhdaji."
   },
   "SAL-N308": {
    "title": "\"By My might and My majesty\": Paradise for prayer on time (Ibn Mas'ud, hadith qudsi)",
