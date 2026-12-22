@@ -1,0 +1,297 @@
+{
+ "batch": "SAH4",
+ "narrations": {
+  "SAH-N401": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 2827 and 3591 read. The four years are not in them; the note says so and names Abu Dawud 81."
+  },
+  "SAH-N402": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 2350, 2047 and 118 and Sahih Muslim 2492a-c read against sentences 1-6."
+  },
+  "SAH-N403": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3648 and 119 read: the cloak, the scooping with both hands, and that he forgot nothing after it."
+  },
+  "SAH-N404": {
+   "result": "corrected",
+   "checked": "Sahih al-Bukhari 6452 and 442 read. Neither says that the Suffah was in the mosque; Ibn Hajar's description of it read in book 117359 page 1207.",
+   "change": "Note now says where the Suffah was and on whose word."
+  },
+  "SAH-N405": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 47 read, and 'greater than Uhud' in Musnad Ahmad 4453."
+  },
+  "SAH-N406": {
+   "result": "corrected",
+   "checked": "Musnad Ahmad 4453 with al-Arna'ut's grading read, al-Bukhari 1323 and Muslim 945 read, and the objection in book 1424 page 4860 read (Ibn Hibban on al-Walid al-Jurashi).",
+   "change": "Note now says that 'got upset' is the book's wording, and states the objection to the chain and why the hadith stands."
+  },
+  "SAH-N407": {
+   "result": "confirmed",
+   "checked": "Jami' al-Tirmidhi 3836 and its three gradings read."
+  },
+  "SAH-N408": {
+   "result": "confirmed",
+   "checked": "al-Matalib al-'Aliyah (22804:5390) and Hilyah (10495:381) read: no grading of the istighfar wording. The gradings by al-Shathri (333:32583) and Ibn Hajar (9767:3892) are for the tasbih wording."
+  },
+  "SAH-N409": {
+   "result": "confirmed",
+   "checked": "Siyar (10906:2603), Hilyah (10495:381) and al-Bidayah (8376:2947) read: no grading in any of them."
+  },
+  "SAH-N410": {
+   "result": "confirmed",
+   "checked": "Sahih Ibn Hibban 7062 (1729:10356) read with its grading, and the gradings of al-Albani, al-Shathri and al-Dhahabi."
+  },
+  "SAH-N411": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3875 and 1199 read: 'when we came back from the Negus'."
+  },
+  "SAH-N412": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3742 and 3761 read."
+  },
+  "SAH-N413": {
+   "result": "confirmed",
+   "checked": "al-Albani's 'very weak' (12762:3192) and Jami' al-Tirmidhi's page (1363:3398) read; the other route has al-Harith al-A'war."
+  },
+  "SAH-N414": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 2169a read: a standing permission with a sign, not 'at all times', as the note says."
+  },
+  "SAH-N415": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 175 (25794:284) read. al-Daraqutni (9082:507) and al-Bukhari (13131:850) prefer one chain over another and do not reject the hadith; al-Shathri (333:36933) and Husayn Asad (12520:6123) weaken other routes."
+  },
+  "SAH-N416": {
+   "result": "confirmed",
+   "checked": "al-Shathri (333:45436-45437), al-Arna'ut (25794:19357), al-Tirmidhi (1363:3391) and 'Abd al-Qadir al-Arna'ut (25800:6607) read. Searched for a route without the two chains al-Shathri rejects: none found."
+  },
+  "SAH-N417": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 2460a read."
+  },
+  "SAH-N418": {
+   "result": "confirmed",
+   "checked": "al-Tabarani (1733:10659), al-Daraqutni (9082:5140) and the al-Risalah editors (1424:472) read: only those editors grade it, and they are supporting evidence."
+  },
+  "SAH-N419": {
+   "result": "confirmed",
+   "checked": "Sunan Ibn Majah 23 read with its gradings; al-Daraqutni (9082:5134) only lists the differences between chains. 'Insha-Allah' is not in it, as the note says."
+  },
+  "SAH-N420": {
+   "result": "confirmed",
+   "checked": "al-Mustadrak 5374 (2266:5785) read with al-Dhahabi's grading."
+  },
+  "SAH-N421": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad 4015 (25794:3028) read with al-Arna'ut's grading."
+  },
+  "SAH-N422": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 109 read."
+  },
+  "SAH-N423": {
+   "result": "confirmed",
+   "checked": "Zubair Ali Zai's words read on Abu Dawud 3641 and 3642, al-Tirmidhi 2682 (he calls the supporting narrations weak too) and Ibn Majah 223; al-Arna'ut (25794:17895) and al-Albani (171:135) read. A real objection, so the story stays out."
+  },
+  "SAH-N424": {
+   "result": "confirmed",
+   "checked": "al-Shathri's 'broken chain' read at both places in Ibn Abi Shaybah (333:26906 and 42700)."
+  },
+  "SAH-N425": {
+   "result": "confirmed",
+   "checked": "Hilyat al-Awliya' (10495:207) read; searched for another source and a grading: none found."
+  },
+  "SAH-N426": {
+   "result": "confirmed",
+   "checked": "Siyar (10906:2329) read with al-Arna'ut's 'its chain is weak'."
+  },
+  "SAH-N427": {
+   "result": "confirmed",
+   "checked": "Abu Dawud's page (117359:3409) and Musnad Ahmad (25794:5329) read. al-Shathri's weakening is of another chain."
+  },
+  "SAH-N428": {
+   "result": "confirmed",
+   "checked": "Musnad Ahmad (25794:10209), Sahih al-Targhib (171:1013), Abu Ya'la (12520:4381) and book 21550 page 4172 read. al-Albani first had it as weak and says in al-Sahihah 2830 (9442:4322-4323) that he changed his view: 'a good chain, as al-'Iraqi said'."
+  },
+  "SAH-N429": {
+   "result": "confirmed",
+   "checked": "al-Adab al-Mufrad 778 and its grading (1341:258) read."
+  },
+  "SAH-N430": {
+   "result": "confirmed",
+   "checked": "al-Albani's grading read (179:577). No acceptance found."
+  },
+  "SAH-N431": {
+   "result": "confirmed",
+   "checked": "Sunan Abi Dawud 5235 and al-Shathri's grading (333:42386) read."
+  },
+  "SAH-N432": {
+   "result": "confirmed",
+   "checked": "Sunan Abi Dawud 4070 and al-Shathri (333:30759) read."
+  },
+  "SAH-N433": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 2731 read against the story of 'Urwah at al-Hudaybiyah."
+  },
+  "SAH-N434": {
+   "result": "confirmed",
+   "checked": "Sunan Abi Dawud 4190 (117359:3497) and al-Shathri (333:30591) read."
+  },
+  "SAH-N435": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1200 read."
+  },
+  "SAH-N436": {
+   "result": "corrected",
+   "checked": "Abu Dawud 924, al-Nasa'i 1221, al-Bukhari 1199, 1216 and 3875, al-Shathri (333:5576) and al-Badr al-Munir (5922:1997) read. al-Sindi (25794:2531) and al-Khattabi (117359:808) explain 'old and new things came over me' as worry over what had caused the silence, which is what sentence 5 says at length.",
+   "change": "Note now gives Ibn Mas'ud's words, al-Sindi's explanation and what is the book's own. Sentence 5 stays because it explains words that he really said."
+  },
+  "SAH-N437": {
+   "result": "confirmed",
+   "checked": "al-Albani's 'weak' (1663:5903), al-Arna'ut's and Zubair Ali Zai's milder verdicts, and Khuraym's own route in al-Mustadrak 6608, which al-Dhahabi rejects (2266:7281), read. No sound route found."
+  },
+  "SAH-N438": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1472 read against 0459 and 0460. Sentences 6-7 of 0459 loosely render 'green and sweet'; the note says so."
+  },
+  "SAH-N439": {
+   "result": "corrected",
+   "checked": "Sahih Muslim 1788 read sentence by sentence against 0462.",
+   "change": "Note now names the Prophet ﷺ as the speaker of 'Huzaifah, stand up and go', whose name went with the removed sentences, and tells what Muslim says of that night. Sentence 5 is restored and sentence 48 now also rests on Muslim."
+  },
+  "SAH-N440": {
+   "result": "corrected",
+   "checked": "Musnad Ahmad 23334 (25794:19405-19406) and Sahih al-Sirah (13606:275-277) read, and the same report in Ibn Hisham (23833:970).",
+   "change": "Note: 'near his feet' has a basis in Ibn Hisham's wording of the same report, 'to his feet'."
+  },
+  "SAH-N441": {
+   "result": "confirmed",
+   "checked": "al-Mustadrak 4325 (2266:4594) read with al-Dhahabi's 'sahih'."
+  },
+  "SAH-N442": {
+   "result": "corrected",
+   "checked": "al-Arna'ut (25794:19377-19378) and al-Albani (23659:298) read, and the decision on the same hadith in batch SAL1 (SAL-N115). al-Arna'ut says the long story comes by the chain he weakens, so it stays disputed.",
+   "change": "Note now says so, and says which parts are authentic in Muslim."
+  },
+  "SAH-N443": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 3113, 3705, 5361, 5362 and 6318 and Sahih Muslim 2727a-c and 2728a read. All have the dhikr at bedtime."
+  },
+  "SAH-N444": {
+   "result": "corrected",
+   "checked": "Musnad Ahmad 1250 (25794:941-942) read. al-Daraqutni (9082:984) says that the versions through Hubayrah are all preserved. His and al-Bukhari's remarks (9082:857, 13131:884) are about the Tirmidhi route. Abu Hatim's remark is about the narrator. No rejection of the hadith found.",
+   "change": "Note now opens by telling the reader that 'I' is 'Ali and 'her' is Fatimah, because the sentence that named him is gone; the evidence on the chain is stated in full."
+  },
+  "SAH-N445": {
+   "result": "confirmed",
+   "checked": "Sunan Abi Dawud 2988 read with its three gradings, and al-Silsilah al-Da'ifah 1787 (12762:2525)."
+  },
+  "SAH-N446": {
+   "result": "confirmed",
+   "checked": "Sunan Ibn Majah 4154, al-Shathri (333:42588) and Husayn Asad (12520:453) read."
+  },
+  "SAH-N447": {
+   "result": "confirmed",
+   "checked": "Searched the library for Musa's cloak as bedding: only an unrelated report about his hajj was found."
+  },
+  "SAH-N448": {
+   "result": "corrected",
+   "checked": "Abu Dawud 2987, al-Albani's last verdict (5914:829-831), his earlier one (9442:2698), al-Arna'ut (117359:2492) and Musnad Ahmad 838 (25794:737-738; 179:486-487) read. That it was told to Fatimah is found only in disputed reports, and Sahih Muslim 597a does not mention her.",
+   "change": "Note now explains why Sahih Muslim 597a cannot carry this sentence, and names the second disputed report. Still removed."
+  },
+  "SAH-N449": {
+   "result": "confirmed",
+   "checked": "Sunan Abi Dawud 2729 read with its gradings, and al-Shathri (333:45251), who calls Hashraj b. Ziyad unknown."
+  },
+  "SAH-N450": {
+   "result": "confirmed",
+   "checked": "al-Barzanji (145435:696) read: 'this chain is weak'. Sahih Muslim 1809a and Sahih al-Sirah (13606:444) read: no pregnancy in either."
+  },
+  "SAH-N451": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 1809a read against 0477 s2-4."
+  },
+  "SAH-N452": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 2880 read."
+  },
+  "SAH-N453": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 1810 read."
+  },
+  "SAH-N454": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 6203 read."
+  },
+  "SAH-N455": {
+   "result": "confirmed",
+   "checked": "Sahih Muslim 2144d read against 0480-0489."
+  },
+  "SAH-N456": {
+   "result": "confirmed",
+   "checked": "Sahih Ibn Hibban (1729:10619-10620) read with al-Arna'ut's 'its chain is hasan', and al-Albani (641:14462) and Husayn Asad (12520:3417)."
+  },
+  "SAH-N457": {
+   "result": "confirmed",
+   "checked": "Sahih al-Bukhari 1301 and 5470 read."
+  },
+  "SAH-N458": {
+   "result": "corrected",
+   "checked": "'A'ishah's report in Ibn Hibban (1729:8856) and al-Albani's grading (641:12168) read. Zubair Ali Zai's words read on Abu Dawud 2086 and 2107 and al-Nasa'i 3352, and al-Daraqutni's (9082:6478): both are about Umm Habibah's own route. al-Arna'ut's answer read (117359:1715; 25794:23123-23124).",
+   "change": "al-Dhahabi's and Zubair Ali Zai's words were listed as gradings of the cited report but belong to the other route; moved to the note, with al-Daraqutni's remark, which had been missed. Still sahih."
+  },
+  "SAH-N459": {
+   "result": "confirmed",
+   "checked": "al-Albani on Fiqh al-Sirah (23659:362) and al-Barzanji (145435:2617-2618) read. No acceptance found."
+  },
+  "SAH-N460": {
+   "result": "corrected",
+   "checked": "Sahih al-Bukhari 5334, 1280 and 5345 read. None has the words of sentence 5.",
+   "change": "0499 s5, words put in her mouth, is dropped, so the fidelity is now 'minor'; the note is corrected on the third day and on 'nor like'."
+  },
+  "SAH-N461": {
+   "result": "corrected",
+   "checked": "al-Mustadrak (1424:5235) and Siyar (10906:2203; 22669:1561) read. It comes only through al-Waqidi from Ibn Abi Sabrah.",
+   "change": "Note now gives the editors' reasons for rejecting the chain. Still not_found."
+  },
+  "SAH-N462": {
+   "result": "added",
+   "checked": "Musnad Ahmad 8301 (25794:6688-6689) and Sahih al-Targhib 3307 (171:1630) read. No objection found.",
+   "change": "Same narration as SAH-N246, for 0396 s5."
+  },
+  "SAH-N463": {
+   "result": "added",
+   "checked": "Sahih al-Bukhari 7324 read.",
+   "change": "Same narration as SAH-N209, for 0396 s5."
+  },
+  "SAH-N464": {
+   "result": "added",
+   "checked": "Sahih al-Bukhari 4280 and Sunan Abi Dawud 3021 (accepted by its three graders) read.",
+   "change": "Source for 0499 s1, which was kept on a hadith that does not mention his Islam."
+  }
+ },
+ "blocks": [
+  {
+   "id": "SAH-0396",
+   "change": "Sentence 5 restored (SAH-N462 and SAH-N463)",
+   "why": "The days without food are in Musnad Ahmad 8301 and falling senseless and being taken for mad in Sahih al-Bukhari 7324. The weak three-day report is not needed. SAH2 was right to keep the same passage (SAH-0151)."
+  },
+  {
+   "id": "SAH-0424",
+   "change": "Sentence 2 dropped as incoherent_remainder instead of weak",
+   "why": "The sentence only says that he is called this; it goes because nothing is left for it to stand on."
+  },
+  {
+   "id": "SAH-0462",
+   "change": "Sentence 5 restored through SAH-N439; sentence 48 also needs SAH-N439; reason for dropping sentence 47 corrected",
+   "why": "The strong wind and cold are in Sahih Muslim 1788, and the darkness is named in the note. The laugh does occur in one ungraded report."
+  },
+  {
+   "id": "SAH-0499",
+   "change": "Sentence 1 now rests on SAH-N464; sentence 5 dropped",
+   "why": "Sentence 1 was kept on a hadith that says nothing of his Islam. Sentence 5 gives Umm Habibah words that no report has."
+  }
+ ]
+}

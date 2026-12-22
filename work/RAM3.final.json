@@ -1,0 +1,1821 @@
+{
+ "batch": "RAM3",
+ "narrations": {
+  "RAM-N301": {
+   "title": "Knowledge of the night was taken away because of a quarrel ('Ubadah ibn al-Samit)",
+   "source": {
+    "coll": "bukhari",
+    "num": "2023"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says 'it was taken away'. 'The knowledge of the correct date' is the book's explanation."
+  },
+  "RAM-N302": {
+   "title": "Making peace is better than prayer, fasting and charity (Abu al-Darda')",
+   "source": {
+    "coll": "abudawud",
+    "num": "4919"
+   },
+   "also": [
+    "Jami' al-Tirmidhi 2509"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2509"
+     },
+     "quote": "هَذَا حَدِيثٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4919"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 23225
+     },
+     "quote": "إسناده صحيح، رجاله ثقات رجال الشيخين. عمرو بن مُرَّة"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4919"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "fidelity": "differs",
+   "fidelity_note": "The book has 'quarrelling destroys (shaves off) faith'. The source says only that bad relations are 'the shaver'.",
+   "note": "The same hadith as TAB-N105. Zubair Ali Zai (Anwar al-Sahifah p. 172, quoted at en.tohed.com/hadith/abu-dawud/4919) says that al-A'mash did not state that he heard it, and that the correct form is the Tabi'i Sa'id ibn al-Musayyab's own saying in Muwatta' Malik. Every connected report found in which the Prophet ﷺ says this goes through al-A'mash. Versions that are Abu al-Darda's own words exist as well (al-Adab al-Mufrad 412, chain sahih according to al-Albani), but the book gives it as the Prophet's ﷺ words. The warning at the end, that bad relations are 'the shaver', is sound from Abu Hurayrah (RAM-N332), so the book's last two sentences are kept on that evidence. That hadith does not say that making peace is better than prayer, fasting and charity."
+  },
+  "RAM-N303": {
+   "title": "Whoever forsakes his brother for more than three days and dies enters the Fire (Abu Hurayrah)",
+   "source": {
+    "coll": "abudawud",
+    "num": "4914"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 1389
+     },
+     "quote": "٢٧٥٧ - (٣) [صحيح] وعن أبي هريرة"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4914"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "abudawud",
+      "num": "4914"
+     }
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 21550,
+      "pid": 2144
+     },
+     "quote": "أخرجه أَبُو دَاوُد من حَدِيث أبي هُرَيْرَة بِإِسْنَاد صَحِيح"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book says 'will go straight to Jahannam'. The source says 'enters the Fire'.",
+   "note": "al-Shathri (Ibn Abi Shaybah, book 333, page id 30915) calls a similar report from Fadalah ibn 'Ubayd broken in its chain. That is a different Companion's report, not this one."
+  },
+  "RAM-N304": {
+   "title": "Three people whose prayer does not rise a span above their heads (Ibn 'Abbas)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "971"
+   },
+   "also": [
+    "Sahih Ibn Hibban 1757"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 98138,
+      "pid": 686
+     },
+     "quote": "(١) إسناده حسن من أجل يحيى الأرحبي وعبيدة بن الأسود"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "book": 641,
+      "pid": 3632
+     },
+     "quote": "ضعيف ـ ((المشكاة)) (١١٢٨)، ((غاية المرام)) (٢٤٨)"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "971"
+     }
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The third pair is 'two brothers who have cut each other off'. al-Albani objects that 'Ubaydah ibn al-Aswad concealed his sources and did not say that he heard this one, and that the supporting reports do not mention the two brothers (book 641, page ids 3632-3633). Zubair Ali Zai gives the same reason (en.tohed.com/hadith/ibn-majah/971). al-Busiri called the chain sahih and al-Nawawi hasan, as al-Albani himself quotes (book 25881, page id 1032). The sound version names a runaway slave in place of the two brothers (Jami' al-Tirmidhi 360, hasan), so it does not support the use made of it here. The English dataset lists al-Arna'ut's grade for Ibn Majah 971 as 'Very Daif'; his own edition says hasan."
+  },
+  "RAM-N305": {
+   "title": "'Which night is it?' 'The twenty-second.' 'It is tonight, or the coming night' ('Abdullah ibn Unays)",
+   "source": {
+    "coll": "abudawud",
+    "num": "1379"
+   },
+   "also": [
+    "al-Nasa'i, al-Sunan al-Kubra 3387 and 3388",
+    "Musnad Ahmad 7423 (Abu Hurayrah)",
+    "Musnad Ahmad 16046 ('Abdullah ibn Unays)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Its chain is hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25881,
+      "pid": 1887
+     },
+     "quote": "(قلت: إسناد حسن صحيح)"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih hadith, this chain is hasan",
+     "norm": "sahih",
+     "ref": {
+      "book": 117359,
+      "pid": 1150
+     },
+     "quote": "(^١) حديث صحيح، وهذا إسناد حسن. ضمرة بن عبد الله بن أُنيس"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Weak chain here, but the version of al-Nasa'i has a hasan chain and suffices",
+     "norm": "hasan",
+     "ref": {
+      "url": "https://en.tohed.com/hadith/abu-dawud/1379/"
+     },
+     "quote": "و حديث النسائي في الكبري (3402 وسنده حسن) يغني عنه و فيه : بل القابلة ثلاث و عشرين"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The book gives this as Abu Hurayrah's report, in a conversation among the Companions. The source cited is 'Abdullah ibn Unays's report. It has the same question, the same answer and the same night (the 23rd), but there he had been sent to ask, and he stood at the Prophet's ﷺ door. In it the Prophet ﷺ first says 'It is tonight' and then 'or the coming night'.",
+   "note": "Abu Hurayrah's own report is Musnad Ahmad 7423: 'How much of the month has passed?' 'Twenty-two, and eight remain.' 'No, twenty-two have passed and seven remain. Seek it tonight.' It is graded sahih by al-Arna'ut (book 25794, page id 5964), al-Albani (book 641, page id 6993) and al-Shathri (book 333, page id 11178). It is not the source cited because Zubair Ali Zai called its chain weak in Sunan Ibn Majah 1656 (al-A'mash did not state that he heard it). He accepts the same meaning from 'Abdullah ibn Unays."
+  },
+  "RAM-N306": {
+   "title": "Laylat al-Qadr remains until the Day of Judgement; the Prophet ﷺ became angry at the question (Abu Dharr)",
+   "source": {
+    "book": 25794,
+    "pid": 17724,
+    "ar": "أَقْسَمْتُ عَلَيْكَ بِحَقِّي عَلَيْكَ لَمَا أَخْبَرْتَنِي فِي أَيِّ الْعَشْرِ هِيَ؟ قَالَ: فَغَضِبَ عَلَيَّ غَضَبًا لَمْ يَغْضَبْ مِثْلَهُ مُنْذُ صَحِبْتُهُ - أَوْ صَاحَبْتُهُ - كَلِمَةً نَحْوَهَا، قَالَ: \" الْتَمِسُوهَا فِي السَّبْعِ الْأَوَاخِرِ، لَا تَسْأَلْنِي عَنْ شَيْءٍ بَعْدَهَا",
+    "en": "'I adjure you by my right over you, tell me in which ten it is.' He became angry with me as he had never been since I accompanied him, or he used a similar word, and said: 'Seek it in the last seven. Do not ask me about anything after this.'",
+    "cite": "Musnad Ahmad 21499"
+   },
+   "also": [
+    "al-Hakim, al-Mustadrak 3960"
+   ],
+   "gradings": [
+    {
+     "who": "al-Dhahabi",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 2266,
+      "pid": 4170
+     },
+     "quote": "٣٩٦٠ - صحيح"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 17724
+     },
+     "quote": "(٣) إسناده ضعيف، مرثد بن عبد الله الزِّمّاني لم يرو عنه سوى ابنه مالك"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif, and munkar",
+     "norm": "weak",
+     "ref": {
+      "book": 12762,
+      "pid": 4200
+     },
+     "quote": "٣١٠٠ - (إن الله لو شاء لأطلعكم عليها، التمسوها في السبع الأواخر) . ضعيف"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "The objection is to this text and not only to one route: every version found goes through Marthad, and al-Albani says that he is unknown and that nobody else reports it with this wording. What is sound without dispute is that it should be sought in the last seven nights (Sahih al-Bukhari 2015) and in the last ten (Sahih al-Bukhari 2020)."
+  },
+  "RAM-N307": {
+   "title": "The Prophet ﷺ told them that it was the twenty-third night ('Abdullah ibn Unays)",
+   "source": {
+    "book": 25794,
+    "pid": 12487,
+    "ar": "أَنَّ النَّبِيَّ ﷺ قَالَ لَهُمْ - وَسَأَلُوهُ عَنْ لَيْلَةٍ يَتَرَاءَوْنَهَا فِي رَمَضَانَ - قَالَ: \" لَيْلَةُ ثَلَاثٍ وَعِشْرِينَ",
+    "en": "The Prophet ﷺ said to them, when they asked him about a night they were trying to sight in Ramadan: 'The night of the twenty-third.'",
+    "cite": "Musnad Ahmad 16044"
+   },
+   "also": [
+    "Sunan Abi Dawud 1380",
+    "Sahih Muslim 1168"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Its chain is sahih on Muslim's conditions",
+     "norm": "sahih",
+     "ref": {
+      "book": 25881,
+      "pid": 1888
+     },
+     "quote": "أخرجه أحمد (٣/ ٤٩٥)؛ وإسناده صحيح على شرط مسلم"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan hadith (this chain is broken)",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 12487
+     },
+     "quote": "حديث حسن، وهذا إسناد ضعيف لانقطاعه، أبو بكر بن حزم"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "In the source cited the question came from a group. In Sunan Abi Dawud 1380 it is one Companion, 'Abdullah ibn Unays himself, who asks which night he should come to the mosque and is told: 'Come on the night of the twenty-third.'",
+   "note": "Sunan Abi Dawud 1380 is graded hasan sahih by al-Albani and hasan by al-Arna'ut and Zubair Ali Zai. It does not name Laylat al-Qadr; the source cited is a report about it. The reports place it on different nights. In Sahih Muslim 1168 'Abdullah ibn Unays says that the sign the Prophet ﷺ had described, rain and mud, came on the twenty-third night. Abu Sa'id al-Khudri saw the same sign on the twenty-first (Sahih al-Bukhari 2027)."
+  },
+  "RAM-N308": {
+   "title": "Ibn 'Abbas is told in a dream that it is Laylat al-Qadr, the twenty-third",
+   "source": {
+    "book": 25794,
+    "pid": 1659,
+    "ar": "أُتِيتُ، وَأَنَا نَائِمٌ فِي رَمَضَانَ، فَقِيلَ لِي: إِنَّ اللَّيْلَةَ لَيْلَةُ الْقَدْرِ، قَالَ: فَقُمْتُ، وَأَنَا نَاعِسٌ، فَتَعَلَّقْتُ بِبَعْضِ أَطْنَابِ فُسْطَاطِ رَسُولِ اللهِ ﷺ، فَأَتَيْتُ رَسُولَ اللهِ ﷺ، فَإِذَا هُوَ يُصَلِّي، قَالَ: فَنَظَرْتُ فِي تِلْكَ اللَّيْلَةِ، فَإِذَا هِيَ لَيْلَةُ ثَلَاثٍ وَعِشْرِينَ",
+    "en": "I was visited while asleep in Ramadan and told: 'Tonight is Laylat al-Qadr.' I got up, drowsy, and caught hold of one of the ropes of the tent of the Messenger of Allah ﷺ. I came to the Messenger of Allah ﷺ and he was praying. I looked into which night it was, and it was the twenty-third.",
+    "cite": "Musnad Ahmad 2302"
+   },
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Hasan li-ghayrihi",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 1659
+     },
+     "quote": "(١) حسن لغيره، وهذا إسناد رجاله ثقات رجال الصحيح"
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Mudtarib (inconsistently transmitted)",
+     "norm": "weak",
+     "ref": {
+      "book": 333,
+      "pid": 10095
+     },
+     "quote": "مضطرب؛ رواية سماك عن عكرمة مضطربة"
+    },
+    {
+     "who": "al-Haythami",
+     "grade": "Its narrators are those of the Sahih",
+     "norm": "supporting",
+     "ref": {
+      "book": 61,
+      "pid": 836
+     },
+     "quote": "وَرِجَالُ أَحْمَدَ رِجَالُ الصَّحِيحِ"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Every version found (Ibn Abi Shaybah, Ahmad, al-Tabarani, al-Bayhaqi, al-Diya') goes through Simak ibn Harb from 'Ikrimah, and that is the chain al-Shathri rejects, in two places (book 333, page ids 10095 and 11090). That the night was the twenty-third in one Ramadan is sound from 'Abdullah ibn Unays (see RAM-N307)."
+  },
+  "RAM-N309": {
+   "title": "Laylat al-Qadr is the twenty-fourth night (Bilal)",
+   "source": {
+    "book": 25794,
+    "pid": 19932,
+    "ar": "لَيْلَةُ الْقَدْرِ لَيْلَةُ أَرْبَعٍ وَعِشْرِينَ",
+    "en": "Laylat al-Qadr is the night of the twenty-fourth.",
+    "cite": "Musnad Ahmad 23890"
+   },
+   "also": [
+    "al-Tayalisi 2167, as numbered by al-Arna'ut (Abu Sa'id)"
+   ],
+   "gradings": [
+    {
+     "who": "al-Haythami",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 61,
+      "pid": 836
+     },
+     "quote": "قُلْتُ: لِبِلَالٍ فِي الصَّحِيحِ: أَنَّهَا فِي الْعَشْرِ الْأَوَاخِرِ. رَوَاهُ أَحْمَدُ، وَإِسْنَادُهُ حَسَنٌ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak, and it contradicts the sound version",
+     "norm": "weak",
+     "ref": {
+      "book": 25794,
+      "pid": 19932
+     },
+     "quote": "(٢) إسناده ضعيف لسوء حفظ عبد الله بن لهيعة، وقد خولف فيه"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Daif (from Bilal and from Abu Sa'id)",
+     "norm": "weak",
+     "ref": {
+      "book": 1663,
+      "pid": 4915
+     },
+     "quote": "٤٩٥٧ - ليلة القدر ليلة أربع وعشرين (حم) عن بلال (الطيالسي) عن أبي سعيد. _________ (ضعيف)"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "What Bilal really reported is that it is in the last seven or the last ten nights, without a fixed date (Sahih al-Bukhari 4470). Ibn Kathir says that the narrators of the Abu Sa'id version are trustworthy (book 8473, page id 4493), which is not a grading; al-Albani calls that version munkar or shadh. At the end of Sahih al-Bukhari 2022 there is also 'seek it on the twenty-fourth' as Ibn 'Abbas's own words, in a remark that al-Mizzi counts as having no full chain. al-Albani calls that wording shadh, because better narrators report the odd nights from him (book 25881, page id 1890), and he grades it weak as the Prophet's ﷺ words (Da'if al-Jami' 1151). No sound version was found, whether of the Prophet ﷺ or of a Companion."
+  },
+  "RAM-N310": {
+   "title": "Ibn Mas'ud: whoever prays at night all year finds it. Ubayy ibn Ka'b swears that it is the twenty-seventh",
+   "source": {
+    "coll": "muslim",
+    "num": "2777"
+   },
+   "also": [
+    "Sahih Muslim 762a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source has 'so that people should not rely on it'. The book expands this to 'may not stay awake just on this night and become contented'.",
+   "note": "In the same report Ubayy says that Ibn Mas'ud knew well that the night is in Ramadan, in the last ten, and on the twenty-seventh."
+  },
+  "RAM-N311": {
+   "title": "Seek it when nine, seven, five or three nights remain, or on the last night (Abu Bakrah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "794"
+   },
+   "also": [
+    "Musnad Ahmad 20404",
+    "Sahih Ibn Hibban 3686"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "794"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 641,
+      "pid": 7466
+     },
+     "quote": "صحيح - ((المشكاة)) (١٠٩٢/التحقيق الثاني)"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 1729,
+      "pid": 5399
+     },
+     "quote": "(١) إسناده صحيح. عيينة بن"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "794"
+     }
+    },
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 333,
+      "pid": 11099
+     },
+     "quote": "(^٤) صحيح، أخرجه أحمد (٢٠٣٧٦) والترمذي (٧٩٤)"
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The book gives this as an answer to 'Ubadah ibn al-Samit. The sound report cited is Abu Bakrah's, and it counts the nights that remain instead of naming the 21st, 23rd, 25th and 27th. The book also leaves out the 29th.",
+   "note": "'Ubadah's own version is Musnad Ahmad 22741. al-Arna'ut grades it hasan without the words 'or the last night' (book 25794, page id 18911) and al-Albani weakens it (Da'if al-Jami' 1152). The 'last night' is sound from Abu Bakrah."
+  },
+  "RAM-N312": {
+   "title": "Seek Laylat al-Qadr in the odd nights of the last ten ('A'ishah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "2017"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "matches"
+  },
+  "RAM-N313": {
+   "title": "Whoever stands in prayer on Laylat al-Qadr with faith and hope of reward has his past sins forgiven (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "1901"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The book gives these words as part of a hadith of 'Ubadah ibn al-Samit. The sound report is Abu Hurayrah's. The meaning is the same."
+  },
+  "RAM-N314": {
+   "title": "The signs: a calm bright night, no shooting stars, Satan does not rise with the sun ('Ubadah ibn al-Samit)",
+   "source": {
+    "book": 25794,
+    "pid": 18930,
+    "ar": "إِنَّ أَمَارَةَ لَيْلَةِ الْقَدْرِ أَنَّهَا صَافِيَةٌ بَلْجَةٌ كَأَنَّ فِيهَا قَمَرًا سَاطِعًا سَاكِنَةٌ سَاجِيَةٌ، لَا بَرْدَ فِيهَا ولَا حَرَّ، وَلَا يَحِلُّ لِكَوْكَبٍ أَنْ يُرْمَى بِهِ فِيهَا حَتَّى يُصْبِحَ، وَإِنَّ أَمَارَتَهَا أَنَّ الشَّمْسَ صَبِيحَتَهَا تَخْرُجُ مُسْتَوِيَةً لَيْسَ لَهَا شُعَاعٌ مِثْلَ الْقَمَرِ لَيْلَةَ الْبَدْرِ، لَا يَحِلُّ لِلشَّيْطَانِ أَنْ يَخْرُجَ مَعَهَا يَوْمَئِذٍ",
+    "en": "The sign of Laylat al-Qadr is that it is clear and bright, as if there were a shining moon in it, calm and still, with neither cold nor heat in it. No star may be shot in it until morning. Its sign is that the sun comes out the next morning even, without rays, like the moon on the night when it is full. Satan is not allowed to come out with it on that day.",
+    "cite": "Musnad Ahmad 22765"
+   },
+   "also": [
+    "al-Haythami, Majma' al-Zawa'id (Wathilah's version, two weak narrators)"
+   ],
+   "gradings": [
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Open to being graded hasan because of its supports",
+     "norm": "hasan",
+     "ref": {
+      "book": 25794,
+      "pid": 18930
+     },
+     "quote": "وأما الشطر الثاني فمحتمل للتحسين لشواهده"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan for the bright, mild night, the stars and the sun without rays (from Wathilah). He leaves out the clouds, rain and wind, and does not grade the part about Satan",
+     "norm": "hasan",
+     "ref": {
+      "book": 10757,
+      "pid": 895
+     },
+     "quote": "ليلة القدر ليلة بلجة لا حارة ولا باردة,.......... ولا يرمى فيها بنجم ومن علامة يومها تطلع الشمس لا شعاع لها» . (حسن) [طب] عن واثلة"
+    },
+    {
+     "who": "Ibn Kathir",
+     "grade": "Its chain is hasan, but the text is strange and some of its wording is munkar (rejected)",
+     "norm": "weak",
+     "ref": {
+      "book": 8473,
+      "pid": 4491
+     },
+     "quote": "وهذا إسناد حسن، وفي المتن غرابة، وفي بعض ألفاظه نكارة"
+    }
+   ],
+   "verdict": "disputed",
+   "note": "Ibn Kathir does not say which words he rejects. The bright, mild night and the sun without rays are supported by other sound reports. The shooting stars, Satan not rising with the sun and the comparison with the full moon are not, so his objection cannot be shown to spare them. al-Albani's own verdicts differ: Sahih al-Jami' 5472 accepts 'no star is shot in it', while al-Da'ifah 4404 calls Wathilah's complete version weak, finds 'Ubadah's chain broken, and carries a note in his hand that the outcome is that Jabir's version is sound (book 12762, page ids 5842-5845). What is sound: the night is bright, neither hot nor cold, as if there were a moon in it, from Jabir (Sahih Ibn Hibban 3688; al-Albani sahih li-ghayrihi, book 641, page id 7470; al-Arna'ut sahih because of its supports, book 1729, page id 5402); the sun rises without rays (Sahih Muslim 762); and the night is peace until dawn (Qur'an 97:5). The book's sentence about the night joins these to the shooting stars, so it goes as a whole."
+  },
+  "RAM-N315": {
+   "title": "The sun rises without rays on the following morning (Ubayy ibn Ka'b)",
+   "source": {
+    "coll": "muslim",
+    "num": "1785"
+   },
+   "also": [
+    "Sahih Muslim 762d",
+    "Sunan Abi Dawud 1378"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The book gives this as part of a hadith of 'Ubadah ibn al-Samit. The sound report is Ubayy ibn Ka'b's. It says 'white, without rays'. The comparison with the full moon is only in 'Ubadah's version, which scholars disagree about. The sound comparison is 'like a basin, without rays until it has risen high' (Sunan Abi Dawud 1378: al-Albani hasan sahih, al-Arna'ut hasan)."
+  },
+  "RAM-N316": {
+   "title": "The du'a 'O Allah, You are pardoning and love to pardon, so pardon me' ('A'ishah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "3513"
+   },
+   "also": [
+    "Sunan Ibn Majah 3850",
+    "Musnad Ahmad 25384"
+   ],
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Hasan sahih",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3513"
+     },
+     "quote": "هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 171,
+      "pid": 1664
+     },
+     "quote": "(٥) [صحيح] وعن عائشة"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is sahih",
+     "norm": "sahih",
+     "ref": {
+      "book": 25794,
+      "pid": 21406
+     },
+     "quote": "(٢) إسناده صحيح، رجاله ثقات رجال الشيخين، ابنُ بُريدة: هو عبد الله"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "3513"
+     }
+    },
+    {
+     "who": "Muqbil al-Wadi'i",
+     "grade": "Has a hidden defect (listed in his book of hadiths that only look authentic)",
+     "norm": "weak",
+     "ref": {
+      "url": "https://shamela.ws/book/12756/455"
+     },
+     "quote": "ويكفي للحديث أنه لا يعلم سماع سليمان من عائشة وقد جاء الحديث موقوفاً على عائشة"
+    }
+   ],
+   "verdict": "disputed",
+   "fidelity": "matches",
+   "note": "Most scholars accept it: al-Tirmidhi, al-Hakim with al-Dhahabi, al-Nawawi, al-Albani and al-Arna'ut. It is removed only because of the one-dissent rule. Zubair Ali Zai (Anwar al-Sahifah pp. 297-298, quoted at en.tohed.com/hadith/tirmidhi/3513) says that 'Abdullah ibn Buraydah did not hear from 'A'ishah, as al-Daraqutni and al-Bayhaqi said, and that the supporting reports in al-Nasa'i are weak too. Muqbil al-Wadi'i (Ahadith Mu'allah no. 493) quotes the same break in the chain, says that Sulayman ibn Buraydah in the second route is not known to have heard from her either, and found no biography for the narrator of the version that is her own words. No other route was found. al-Albani answers this at length: he once held the same view and withdrew it, because the two were alive at the same time and 'Abdullah ibn Buraydah did not conceal his sources (al-Sahihah 3337; book 9442, page ids 5818-5820). al-Arna'ut answers it too. What is sound without dispute is 'A'ishah's own saying: 'If I knew which night is Laylat al-Qadr, I would ask Allah in it only for well-being (al-'afiyah)' (Musannaf Ibn Abi Shaybah: al-Shathri sahih, book 333, page id 35731; al-Arna'ut, chain sahih, book 25794, page id 21406). It comes by another route, through Shurayh ibn Hani'."
+  },
+  "RAM-N317": {
+   "title": "I'tikaf in the first, the middle and then the last ten days, in a Turkish tent (Abu Sa'id al-Khudri)",
+   "source": {
+    "coll": "muslim",
+    "num": "2771"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "In the source the Prophet ﷺ says 'I was visited and told that it is in the last ten'. 'Whoever made i'tikaf with me should continue' are his own words to the people, not the angel's. The book's 'which is how it shall be' is not in the source.",
+   "note": "The book quotes Mishkat al-Masabih, which joins this report to the one in Sahih al-Bukhari 2027 (see RAM-N318)."
+  },
+  "RAM-N318": {
+   "title": "'I was shown it and then made to forget it': the rain and the mud on the twenty-first (Abu Sa'id al-Khudri)",
+   "source": {
+    "coll": "bukhari",
+    "num": "2027"
+   },
+   "also": [
+    "Sahih Muslim 1167a"
+   ],
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book has 'I looked at his eyes and forehead'. In the source Abu Sa'id says that his own eyes saw the mark of water and mud on the forehead of the Prophet ﷺ."
+  },
+  "RAM-N319": {
+   "title": "I'tikaf for ten days every Ramadan, and for twenty in the year he died (Abu Hurayrah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "2044"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The book adds that 'at times' he stayed for the whole month. The report known is of one Ramadan, when he stayed for the first, the middle and then the last ten days (Sahih Muslim 1167)."
+  },
+  "RAM-N320": {
+   "title": "I'tikaf in the last ten days of Ramadan until he died ('A'ishah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "2026"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book says 'always'. In one year he left the i'tikaf in Ramadan and kept ten days of Shawwal instead (Sahih al-Bukhari 2033)."
+  },
+  "RAM-N321": {
+   "title": "He strove in the last ten nights as he did at no other time ('A'ishah)",
+   "source": {
+    "coll": "muslim",
+    "num": "2788"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "'He had no limit in pushing himself' is the book's way of putting it.",
+   "note": "His greater effort through the whole of Ramadan is in Sahih al-Bukhari 1902 (see RAM-N331)."
+  },
+  "RAM-N322": {
+   "title": "In the last ten he tightened his waist-wrapper, stayed up at night and woke his family ('A'ishah)",
+   "source": {
+    "coll": "bukhari",
+    "num": "2024"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The book says 'During Ramadhaan'. The source says 'when the last ten began'."
+  },
+  "RAM-N323": {
+   "title": "The person in i'tikaf is kept from sins and is rewarded for all good deeds (Ibn 'Abbas)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "1781"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1781"
+     }
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 98138,
+      "pid": 1227
+     },
+     "quote": "(١) إسناده ضعيف لضعف فَرقد -وهو ابن يعقوب السَّبَخي- وجهالة حال عَبيدة العمي"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1781"
+     }
+    },
+    {
+     "who": "al-Bayhaqi",
+     "grade": "There is weakness in its chain, and one narrator is alone in reporting it",
+     "norm": "weak",
+     "ref": {
+      "book": 10660,
+      "pid": 2704
+     },
+     "quote": "وهو يتفرد بإسناده هذا، وفيه ضعف والله أعلم"
+    }
+   ],
+   "verdict": "weak"
+  },
+  "RAM-N324": {
+   "title": "The long hadith of the last night: Paradise adorned, the wind Muthirah, Jibril's green flag, the night of prizes (Ibn 'Abbas)",
+   "source": {
+    "book": 10660,
+    "pid": 2546,
+    "ar": "إنّ الجنه لتنجد وتُزيّن من الحول إلى الحول لدخول شهر رمضان، فإذا كانت أولُ ليلة من شهر رمضان هبت ريحٌ من تحت العرش يقال لها \"المثيرة\"",
+    "en": "Paradise is furnished and adorned from one year to the next for the coming of the month of Ramadan. When it is the first night of the month of Ramadan, a wind called al-Muthirah blows from beneath the Throne.",
+    "cite": "al-Bayhaqi, Shu'ab al-Iman 3421"
+   },
+   "also": [
+    "Ibn al-Jawzi, al-'Ilal al-Mutanahiyah 880"
+   ],
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu' (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 298
+     },
+     "quote": "٥٩٤ - (١١) [موضوع] وروي عن ابن عباس"
+    },
+    {
+     "who": "Ibn al-Jawzi",
+     "grade": "Not authentic",
+     "norm": "weak",
+     "ref": {
+      "book": 7351,
+      "pid": 528
+     },
+     "quote": "وَهَذَا حَدِيثٌ لا يَصِحُّ قَالَ يَحْيَى بْنُ سَعِيدٍ الضحاك عندنا ضعيف"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "The book copies it from al-Mundhiri's al-Targhib. al-Mundhiri said only that no narrator in the chain is agreed to be weak (quoted in book 10660, page id 2546). al-Albani writes that the chain is broken and that the marks of forgery on it are plain (book 179, page id 300). Sound reports with part of the meaning: when Ramadan comes the gates are opened, the gates of Hell are closed and the devils are chained (Sahih al-Bukhari 1899). In the last part of every night, not only in Ramadan, Allah says: 'Who asks Me, so that I may give to him? Who asks My forgiveness, so that I may forgive him?' and 'Who will lend to One who is neither poor nor unjust?' (Sahih Muslim 758). Two people who bear a grudge against each other are left out of the forgiveness of Mondays and Thursdays until they make peace (Sahih Muslim 2565)."
+  },
+  "RAM-N325": {
+   "title": "The bankrupt person of my ummah (Abu Hurayrah)",
+   "source": {
+    "coll": "muslim",
+    "num": "6579"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The source opens with the question 'Do you know who the bankrupt person is?' and also lists consuming people's wealth and shedding blood. The book's words that the wronged people come forward, complain and give witness are not in this hadith. That people will dispute before their Lord on that Day is in the Qur'an (39:31)."
+  },
+  "RAM-N326": {
+   "title": "Allah will hide the believer's sins on the Day of Resurrection and forgive them (Ibn 'Umar)",
+   "source": {
+    "coll": "bukhari",
+    "num": "2441"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The source says that Allah will shelter him under His cover. The book calls this a curtain."
+  },
+  "RAM-N327": {
+   "title": "Whoever stays up in worship on the two nights of Eid, his heart will not die (Abu Umamah)",
+   "source": {
+    "coll": "ibnmajah",
+    "num": "1782"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu' (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 332
+     },
+     "quote": "٦٦٦ - (١) [موضوع] عن أبي أمامة"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 98138,
+      "pid": 1227
+     },
+     "quote": "(٢) إسناده ضعيف لضعف بقية بن الوليد، وقد اختُلف فيه على ثور بن يزيد"
+    },
+    {
+     "who": "al-'Iraqi",
+     "grade": "Its chain is weak",
+     "norm": "weak",
+     "ref": {
+      "book": 21550,
+      "pid": 1329
+     },
+     "quote": "أخرجه بِإِسْنَاد ضَعِيف من حَدِيث أبي أُمَامَة"
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Daif",
+     "norm": "weak",
+     "ref": {
+      "coll": "ibnmajah",
+      "num": "1782"
+     }
+    },
+    {
+     "who": "al-Nawawi",
+     "grade": "Weak, both as the Prophet's ﷺ words and as a Companion's",
+     "norm": "weak",
+     "ref": {
+      "book": 1956,
+      "pid": 169
+     },
+     "quote": "وهو حديث ضعيف رويناه من رواية أبي أمامة مرفوعاً وموقوفاً، وكلاهما ضعيف"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "al-Albani first graded it very weak (al-Da'ifah 521) and later fabricated, after finding that the narrator left out by Baqiyyah was probably a known liar (al-Da'ifah 5163). He quotes Ibn al-Qayyim: nothing authentic is reported from the Prophet ﷺ about spending the two Eid nights in worship (book 179, page id 332). Ibn Rajab says the same of the hadiths about these nights (book 1151, page id 580), and Ibn al-Jawzi calls a version that adds the middle of Sha'ban not authentic (book 7351, page id 555)."
+  },
+  "RAM-N328": {
+   "title": "Five nights of worship make Paradise certain (Mu'adh ibn Jabal)",
+   "source": {
+    "book": 179,
+    "pid": 332,
+    "ar": "من أحيا الليالي الخمسَ؛ وجبت له الجنة: ليلةَ التروية، وليلةَ عرفة، وليلةَ النحر، وليلةَ الفطر، وليلةَ النصف من شعبان",
+    "en": "Whoever spends the five nights in worship, Paradise becomes certain for him: the night of al-Tarwiyah, the night of 'Arafah, the night of al-Nahr, the night of al-Fitr and the night of the middle of Sha'ban.",
+    "cite": "al-Asbahani, al-Targhib 367, in al-Albani, Da'if al-Targhib 667"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu' (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 332
+     },
+     "quote": "٦٦٧ - (٢) [موضوع] وروي عن معاذ بن جبل"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "The version with four nights, without the middle of Sha'ban, has the same chain. al-Albani graded it fabricated too (al-Da'ifah 522), and Ibn al-Jawzi said that it is not authentic and that its narrator 'Abd al-Rahim ibn Zayd was called a liar (book 7351, page id 561)."
+  },
+  "RAM-N329": {
+   "title": "Five nights in which du'a is answered (al-Shafi'i)",
+   "source": {
+    "book": 7861,
+    "pid": 7233,
+    "ar": "وَبَلَغَنَا أَنَّهُ كَانَ يُقَالُ: إِنَّ الدُّعَاءَ يُسْتَجَابُ فِي خَمْسِ لَيَالٍ، فِي لَيْلَةِ الْجُمُعَةِ، وَلَيْلَةِ الْأَضْحَى، وَلَيْلَةِ الْفِطْرِ، وَأَوَّلِ لَيْلَةٍ مِنْ رَجَبٍ، وَلَيْلَةِ النِّصْفِ مِنْ شَعْبَانَ",
+    "en": "(al-Shafi'i said:) It has reached us that it used to be said: Du'a is answered on five nights: the night of Friday, the night of al-Adha, the night of al-Fitr, the first night of Rajab and the night of the middle of Sha'ban.",
+    "cite": "al-Shafi'i, in al-Bayhaqi, al-Sunan al-Kubra, vol. 3 p. 445"
+   },
+   "gradings": [],
+   "verdict": "not_found",
+   "note": "al-Shafi'i did write this, but only as 'it has reached us that it used to be said', without a chain. The same claim given as a hadith of the Prophet ﷺ from Abu Umamah is fabricated according to al-Albani (al-Da'ifah 1452; book 12762, page id 2136). As words of Ibn 'Umar it comes through an unnamed man and Ibn al-Baylamani, who is weak ('Abd al-Razzaq, book 84, page id 2245; Shu'ab al-Iman 3440). No scholar was found who authenticated any version."
+  },
+  "RAM-N330": {
+   "title": "Allah boasts of the worshippers in Ramadan to His angels ('Ubadah ibn al-Samit)",
+   "source": {
+    "book": 61,
+    "pid": 802,
+    "ar": "يَنْظُرُ اللَّهُ إِلَى تَنَافُسِكُمْ، وَيُبَاهِي بِكُمْ مَلَائِكَتَهُ",
+    "en": "Allah looks at your competing and boasts of you to His angels.",
+    "cite": "al-Tabarani, in al-Haythami, Majma' al-Zawa'id 4783"
+   },
+   "gradings": [
+    {
+     "who": "al-Albani",
+     "grade": "Mawdu' (fabricated)",
+     "norm": "fabricated",
+     "ref": {
+      "book": 179,
+      "pid": 297
+     },
+     "quote": "٥٩٢ - (٩) [موضوع] وعن عبادة بن الصامت"
+    }
+   ],
+   "verdict": "fabricated",
+   "note": "The same hadith as RAM-N144, which the book quoted in full earlier. What is sound is that Allah boasts to the angels of those who sit together to remember Him (Sahih Muslim 2701) and of the pilgrims on the day of 'Arafah (Sahih Muslim 1348). Neither is about Ramadan."
+  },
+  "RAM-N331": {
+   "title": "His generosity and nightly study of the Qur'an in Ramadan (Ibn 'Abbas)",
+   "source": {
+    "coll": "bukhari",
+    "num": "1902"
+   },
+   "gradings": [],
+   "verdict": "sahih",
+   "fidelity": "minor",
+   "fidelity_note": "The book says in general terms that he exerted himself in worship throughout Ramadan. The source says that he was at his most generous in Ramadan and went through the Qur'an with Jibril every night of it."
+  },
+  "RAM-N332": {
+   "title": "\"Beware of bad relations between you, for that is the shaver\" (Abu Hurayrah)",
+   "source": {
+    "coll": "tirmidhi",
+    "num": "2508"
+   },
+   "gradings": [
+    {
+     "who": "al-Tirmidhi",
+     "grade": "Sahih gharib",
+     "norm": "sahih",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2508"
+     },
+     "quote": "هَذَا حَدِيثٌ صَحِيحٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ"
+    },
+    {
+     "who": "Shu'ayb al-Arna'ut",
+     "grade": "Sahih li-ghayrihi, this chain is hasan",
+     "norm": "sahih",
+     "ref": {
+      "book": 1363,
+      "pid": 2370
+     },
+     "quote": "(^١) صحيح لغيره، وهذا إسناد حسن. وشهد له ما بعده"
+    },
+    {
+     "who": "al-Albani",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2508"
+     }
+    },
+    {
+     "who": "Zubair Ali Zai",
+     "grade": "Its chain is hasan",
+     "norm": "hasan",
+     "ref": {
+      "coll": "tirmidhi",
+      "num": "2508"
+     }
+    }
+   ],
+   "verdict": "sahih",
+   "fidelity": "differs",
+   "fidelity_note": "The source is a warning: 'Beware of bad relations between you, for that is the shaver.' The book turns it into a command to keep good relations, which is the same teaching. That it shaves away faith is not in the words of the hadith; al-Tirmidhi explains there: 'It shaves away religion.'",
+   "note": "In the book these words close another hadith, from Abu al-Darda', which scholars disagree about (RAM-N302). They are kept on the evidence of this one."
+  },
+  "RAM-N333": {
+   "title": "'Umar, Hudhayfah and other Companions had no doubt that it is the twenty-seventh (Zirr ibn Hubaysh)",
+   "source": {
+    "book": 9944,
+    "pid": 10573,
+    "ar": "كَانَ عُمَرُ، وَحُذَيْفَةُ وَنَاسٌ مِنْ أَصْحَابِ النَّبِيِّ ﷺ لَا يَشُكُّونَ فِيهَا إِنَّهَا لَيْلَةُ سَبْعٍ وَعِشْرِينَ",
+    "en": "'Umar, Hudhayfah and some of the Companions of the Prophet ﷺ had no doubt about it, that it is the night of the twenty-seventh.",
+    "cite": "Musannaf Ibn Abi Shaybah 9514"
+   },
+   "gradings": [
+    {
+     "who": "Sa'd al-Shathri",
+     "grade": "Hasan",
+     "norm": "hasan",
+     "ref": {
+      "book": 333,
+      "pid": 10096
+     },
+     "quote": "حسن؛ قنان صدوق"
+    }
+   ],
+   "verdict": "hasan",
+   "fidelity": "minor",
+   "fidelity_note": "The book says 'numerous Companions and Tabi'in'. The source names two Companions and adds 'some of the Companions'.",
+   "note": "Ibn Rajab lists others who held this view, among them the Tabi'in Zirr ibn Hubaysh and 'Abdah ibn Abi Lubabah, and Ahmad and Ishaq (book 1151, page id 448)."
+  }
+ },
+ "blocks": {
+  "RAM-0215": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0216": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N301"
+    ]
+   }
+  ],
+  "RAM-0217": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N301"
+    ]
+   }
+  ],
+  "RAM-0218": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "RAM-N302"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N332"
+    ],
+    "note": "The question and answer that lead up to this sentence in the book are removed. The sentence itself rests on another hadith."
+   },
+   {
+    "s": "4",
+    "role": "commentary",
+    "needs": [
+     "RAM-N332"
+    ]
+   }
+  ],
+  "RAM-0219": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N303"
+    ]
+   }
+  ],
+  "RAM-0220": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N304"
+    ]
+   }
+  ],
+  "RAM-0221": [
+   {
+    "s": "1-4",
+    "role": "commentary",
+    "needs": [
+     "RAM-N301"
+    ],
+    "note": "The words of the hadith are: 'Perhaps that is better for you.'"
+   },
+   {
+    "s": "5-7",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0222": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0223": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0224": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0225": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0226": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0227": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N330"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "commentary",
+    "needs": [
+     "RAM-N330"
+    ]
+   }
+  ],
+  "RAM-0228": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N305"
+    ]
+   }
+  ],
+  "RAM-0229": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N306"
+    ]
+   }
+  ],
+  "RAM-0230": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N307"
+    ]
+   },
+   {
+    "s": "2-3",
+    "role": "narration",
+    "needs": [
+     "RAM-N308"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "narration",
+    "needs": [
+     "RAM-N309"
+    ]
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "RAM-N310"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "commentary",
+    "needs": [
+     "RAM-N310"
+    ],
+    "note": "The words in brackets are the author's explanation. Ibn Kathir mentions this view from Ibn Mas'ud and the scholars of Kufah who followed him. But in the same authentic report (Sahih Muslim 762) Ubayy ibn Ka'b says that Ibn Mas'ud knew that the night is in Ramadan, in the last ten nights. The Prophet ﷺ told people to seek it in the last ten nights of Ramadan (Sahih al-Bukhari 2020)."
+   }
+  ],
+  "RAM-0231": [
+   {
+    "s": "1-2",
+    "role": "narration",
+    "needs": [
+     "RAM-N310"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "RAM-N310",
+     "RAM-N333"
+    ]
+   }
+  ],
+  "RAM-0232": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0233": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0234": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0235": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0236": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N311",
+     "RAM-N312"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N313"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N314"
+    ]
+   },
+   {
+    "s": "4",
+    "role": "verse",
+    "quran": "97:5",
+    "note": "The book gives these words as part of the hadith. They are the meaning of this verse: 'Peace it is until the emergence of dawn.'"
+   },
+   {
+    "s": "5",
+    "role": "narration",
+    "needs": [
+     "RAM-N315"
+    ]
+   },
+   {
+    "s": "6",
+    "role": "narration",
+    "needs": [
+     "RAM-N314"
+    ]
+   }
+  ],
+  "RAM-0237": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2-4",
+    "role": "commentary",
+    "needs": [
+     "RAM-N314"
+    ]
+   }
+  ],
+  "RAM-0238": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N315"
+    ]
+   }
+  ],
+  "RAM-0239": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0240": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N316"
+    ]
+   }
+  ],
+  "RAM-0241": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N316"
+    ]
+   }
+  ],
+  "RAM-0242": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N316"
+    ]
+   }
+  ],
+  "RAM-0243": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N316"
+    ]
+   }
+  ],
+  "RAM-0244": [
+   {
+    "s": "1-2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N316"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "note": "Sufyan al-Thawri's words, as Ibn Rajab quotes them, are: 'Du'a on that night is dearer to me than prayer.' The du'a that the book gives here, from 'A'ishah, is left out because two of the scholars followed in this project found its chain broken; most scholars accept it, and it is in the list of disputed narrations. What is sound without dispute is 'A'ishah's own saying that if she knew the night, she would ask Allah in it only for well-being (al-'afiyah)."
+   }
+  ],
+  "RAM-0245": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0246": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0247": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0248": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N317",
+     "RAM-N318"
+    ]
+   }
+  ],
+  "RAM-0249": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N317",
+     "RAM-N318"
+    ]
+   }
+  ],
+  "RAM-0250": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N317",
+     "RAM-N318"
+    ]
+   }
+  ],
+  "RAM-0251": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ],
+  "RAM-0252": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N319"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N317",
+     "RAM-N319"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "RAM-N320"
+    ]
+   }
+  ],
+  "RAM-0253": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N317"
+    ]
+   }
+  ],
+  "RAM-0254": [
+   {
+    "s": "1",
+    "role": "commentary"
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N321",
+     "RAM-N331"
+    ]
+   },
+   {
+    "s": "3",
+    "role": "narration",
+    "needs": [
+     "RAM-N322"
+    ]
+   }
+  ],
+  "RAM-0255": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N322"
+    ]
+   },
+   {
+    "s": "2",
+    "role": "commentary",
+    "needs": [
+     "RAM-N322"
+    ]
+   }
+  ],
+  "RAM-0256": [
+   {
+    "s": "all",
+    "role": "heading",
+    "needs": [
+     "RAM-N323"
+    ],
+    "note": "The hadith under this heading is removed. Only a ruling remains, so a 'Hadith' heading would mislead."
+   }
+  ],
+  "RAM-0257": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N323"
+    ]
+   }
+  ],
+  "RAM-0258": [
+   {
+    "s": "all",
+    "drop": "layout",
+    "why": "A leftover label for the commentary on the removed hadith."
+   }
+  ],
+  "RAM-0259": [
+   {
+    "s": "1-2",
+    "role": "commentary"
+   },
+   {
+    "s": "3",
+    "role": "commentary",
+    "needs": [
+     "RAM-N323"
+    ]
+   }
+  ],
+  "RAM-0260": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N323"
+    ]
+   },
+   {
+    "s": "2-5",
+    "role": "commentary"
+   },
+   {
+    "s": "6-16",
+    "role": "commentary",
+    "needs": [
+     "RAM-N323"
+    ]
+   }
+  ],
+  "RAM-0261": [
+   {
+    "s": "all",
+    "role": "heading"
+   }
+  ],
+  "RAM-0262": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0263": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0264": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0265": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0266": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0267": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0268": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0269": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0270": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0271": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0272": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0273": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0274": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0275": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0276": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0277": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0278": [
+   {
+    "s": "all",
+    "drop": "layout",
+    "why": "A leftover label for the commentary on the removed hadith."
+   }
+  ],
+  "RAM-0279": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0280": [
+   {
+    "s": "1-4",
+    "role": "commentary",
+    "needs": [
+     "RAM-N324"
+    ]
+   },
+   {
+    "s": "5-8",
+    "role": "commentary",
+    "note": "The long hadith about the last night of Ramadan, on which the book builds this chapter, is left out because it is fabricated. What remains is the author's closing advice and two authentic hadiths about the Day of Judgement."
+   },
+   {
+    "s": "9",
+    "role": "commentary",
+    "needs": [
+     "RAM-N325"
+    ]
+   }
+  ],
+  "RAM-0281": [
+   {
+    "s": "1-4",
+    "role": "narration",
+    "needs": [
+     "RAM-N325"
+    ]
+   },
+   {
+    "s": "5-6",
+    "role": "commentary",
+    "needs": [
+     "RAM-N325"
+    ]
+   }
+  ],
+  "RAM-0282": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0283": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N326"
+    ]
+   }
+  ],
+  "RAM-0284": [
+   {
+    "s": "all",
+    "role": "commentary",
+    "needs": [
+     "RAM-N324"
+    ]
+   }
+  ],
+  "RAM-0285": [
+   {
+    "s": "1",
+    "role": "narration",
+    "needs": [
+     "RAM-N327"
+    ]
+   },
+   {
+    "s": "2-4",
+    "role": "commentary",
+    "needs": [
+     "RAM-N327"
+    ]
+   }
+  ],
+  "RAM-0286": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N328"
+    ]
+   }
+  ],
+  "RAM-0287": [
+   {
+    "s": "1",
+    "role": "commentary",
+    "needs": [
+     "RAM-N327"
+    ],
+    "note": "al-Shafi'i, al-Nawawi and others did recommend this. But al-Nawawi gives the hadith above as the reason, and calls it weak himself (al-Adhkar; book 1956, page id 169). Ibn al-Qayyim says that nothing authentic is reported from the Prophet ﷺ about it."
+   },
+   {
+    "s": "2",
+    "role": "narration",
+    "needs": [
+     "RAM-N329"
+    ]
+   }
+  ],
+  "RAM-0288": [
+   {
+    "s": "all",
+    "role": "narration",
+    "needs": [
+     "RAM-N329"
+    ]
+   }
+  ],
+  "RAM-0289": [
+   {
+    "s": "all",
+    "role": "commentary"
+   }
+  ]
+ }
+}

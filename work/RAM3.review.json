@@ -1,0 +1,205 @@
+{
+ "batch": "RAM3",
+ "narrations": {
+  "RAM-N301": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 2023 in Arabic. The quarrel, 'it was taken away', 'perhaps that is better for you' and the ninth, seventh and fifth are all there."
+  },
+  "RAM-N302": {
+   "result": "corrected",
+   "checked": "Read Zubair Ali Zai's own words on Abu Dawud 4919 and Tirmidhi 2509, and the other versions. All connected ones go through al-A'mash. The objection is to this text, so it stays disputed.",
+   "change": "Note rewritten: the closing words are sound from Abu Hurayrah and now have their own entry (RAM-N332), so sentences 3-4 of RAM-0218 are no longer lost with this hadith."
+  },
+  "RAM-N303": {
+   "result": "confirmed",
+   "checked": "Read al-Albani (171/1389 and Irwa' 22592/2334), al-Arna'ut on Abu Dawud and in the Musnad (25794/7233), al-'Iraqi and Zubair Ali Zai. The scan leads are other hadiths. Shu'bah's doubt about raising it does not affect the narrators who raise it."
+  },
+  "RAM-N304": {
+   "result": "confirmed",
+   "checked": "Read Zubair Ali Zai on Ibn Majah 971, al-Albani in 641/3632-3633 and 25881/1032, and Tirmidhi 360. The objection is exactly to the two brothers, which is the part the book uses. The sound version names a runaway slave."
+  },
+  "RAM-N305": {
+   "result": "corrected",
+   "checked": "Read Zubair Ali Zai on Abu Dawud 1379 and Ibn Majah 1656, al-Nasa'i in al-Kubra (8361/4803), al-Albani 25881/1887, al-Arna'ut 117359/1150, Musnad 7423 and 16046, Ibn Khuzaymah 2179 and Muslim 1168. All three modern graders accept this text. The choice of the Abu Dawud route is right.",
+   "change": "Fidelity note now says that in the source 'Abdullah ibn Unays had been sent to ask, while the book describes a conversation among the Companions (that is Abu Hurayrah's version)."
+  },
+  "RAM-N306": {
+   "result": "corrected",
+   "checked": "Read Musnad 21499 with al-Arna'ut's note, al-Da'ifah 3100 to its end, al-Hakim with al-Dhahabi, Ibn Khuzaymah 2169-2170. Every route goes through Marthad, so the objection is to the text. No sound route found.",
+   "change": "Note now says why the objection reaches the text."
+  },
+  "RAM-N307": {
+   "result": "corrected",
+   "checked": "Read Musnad 16044 with its note, al-Albani 25881/1888 and Abu Dawud 1380 with its three gradings. All accept.",
+   "change": "Note and fidelity note now give Abu Dawud 1380, where one Companion asks, as the book says."
+  },
+  "RAM-N308": {
+   "result": "corrected",
+   "checked": "Followed the report through Ibn Abi Shaybah, Ahmad, al-Tabarani, al-Bayhaqi's Dala'il and al-Diya'. All go through Simak from 'Ikrimah. al-Shathri calls it mudtarib in two places. No sound route found.",
+   "change": "Note names the collections searched and al-Shathri's second remark."
+  },
+  "RAM-N309": {
+   "result": "corrected",
+   "checked": "Read al-Arna'ut on Musnad 23890, al-Albani 1663/4915, 1663/1152 and 25881/1890, Bukhari 2022, and searched both editions of Ibn Abi Shaybah and 'Abd al-Razzaq for a Companion's report of the 24th. None is graded sound.",
+   "change": "The first agent wrote that no scholar's grading of Ibn 'Abbas's wording was found. al-Albani does grade it: shadh as his words, weak as the Prophet's. Note corrected."
+  },
+  "RAM-N310": {
+   "result": "confirmed",
+   "checked": "Read Muslim 762d and 762a in Arabic. Ibn Mas'ud's saying, Ubayy's explanation, his oath and the twenty-seventh are all there."
+  },
+  "RAM-N311": {
+   "result": "confirmed",
+   "checked": "Read Tirmidhi 794 and the gradings of al-Albani (641/7466), al-Arna'ut (1729/5399) and al-Shathri (333/11099). All accept. 'Ubadah's own version checked at 25794/18911. The difference in counting is stated."
+  },
+  "RAM-N312": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 2017 in Arabic: seek it in the odd nights of the last ten of Ramadan."
+  },
+  "RAM-N313": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 1901 in Arabic. The wording matches; the book only names the wrong Companion, which is stated."
+  },
+  "RAM-N314": {
+   "result": "corrected",
+   "checked": "Read al-Arna'ut (25794/18930 and 1729/5402), the whole study in al-Da'ifah 4404 (12762/5842-5845), Sahih al-Jami' 5472, Ibn Kathir (8473/4491) and Ibn Rajab with his editor (1151/418). al-Albani does not simply reject this text; the real objection to it is Ibn Kathir's.",
+   "change": "al-Albani's 'weak in this complete form' was about the version with clouds, rain and wind. He is now quoted with his grade for the wording the book has (hasan, without the part about Satan), and Ibn Kathir's 'some of its wording is munkar' is counted as the dissent. Still disputed. Sentence 4 of RAM-0236 no longer depends on it."
+  },
+  "RAM-N315": {
+   "result": "corrected",
+   "checked": "Read Muslim 762a and 762d and Abu Dawud 1378 in Arabic.",
+   "change": "Fidelity note now gives the sound comparison, 'like a basin' (Abu Dawud 1378)."
+  },
+  "RAM-N316": {
+   "result": "corrected",
+   "checked": "Read Zubair Ali Zai on Tirmidhi 3513 and Ibn Majah 3850, Muqbil al-Wadi'i's Ahadith Mu'allah no. 493, al-Daraqutni's 'Ilal 3860, al-Albani 9442/5817-5821 and al-Arna'ut 25794/21406. Looked for a route that neither objector weighed. There is none, and al-Albani himself calls the 'Sulayman' in the second route a mistake.",
+   "change": "Second dissent added (Muqbil al-Wadi'i), so the verdict no longer hangs on one scholar. Note now gives 'A'ishah's own saying about asking for well-being, which is sound by another route."
+  },
+  "RAM-N317": {
+   "result": "confirmed",
+   "checked": "Read Muslim 1167c in Arabic: the first ten, the middle ten in a Turkish tent, 'I was visited and told', and the morning of the twenty-first. The differences listed are right."
+  },
+  "RAM-N318": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 2027 in Arabic: shown and made to forget, water and mud, the odd nights, the leaking roof, the mark on his forehead on the twenty-first."
+  },
+  "RAM-N319": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 2044 in Arabic. 'At times the whole month' has support for one Ramadan only (Muslim 1167); that is a wrong detail about how often, and the note says so."
+  },
+  "RAM-N320": {
+   "result": "corrected",
+   "checked": "Read Sahih al-Bukhari 2026, 2033 and 2041 in Arabic.",
+   "change": "Fidelity changed from matches to minor: the book says 'always', but one year he left it and kept ten days of Shawwal instead."
+  },
+  "RAM-N321": {
+   "result": "confirmed",
+   "checked": "Read Sahih Muslim 1175 in Arabic: he strove in the last ten as he did at no other time."
+  },
+  "RAM-N322": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 2024 in Arabic: when the ten began he tightened his waist-wrapper, stayed up at night and woke his family."
+  },
+  "RAM-N323": {
+   "result": "corrected",
+   "checked": "Read al-Arna'ut (98138/1227), Zubair Ali Zai on Ibn Majah 1781, al-Bayhaqi in Shu'ab al-Iman (10660/2704) and Da'if al-Jami' 5940. No other route found.",
+   "change": "al-Bayhaqi's remark added. Verdict unchanged."
+  },
+  "RAM-N324": {
+   "result": "corrected",
+   "checked": "Compared the whole text with al-Targhib in 179/298-300 and with Ibn al-Jawzi 7351/526-528; searched 882, 2671 and 6068. Nobody was found who accepts it.",
+   "change": "Note now lists sound reports with part of the meaning: the call in the last part of every night (Muslim 758) and those who bear a grudge (Muslim 2565)."
+  },
+  "RAM-N325": {
+   "result": "corrected",
+   "checked": "Read Sahih Muslim 2581 in Arabic against the book sentence by sentence.",
+   "change": "Fidelity note now says that coming forward, complaining and giving witness are not in this hadith, and gives Qur'an 39:31 for the dispute itself."
+  },
+  "RAM-N326": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 2441 in Arabic: brought near, sheltered, made to admit his sins, forgiven, and given the book of his good deeds."
+  },
+  "RAM-N327": {
+   "result": "corrected",
+   "checked": "Read 179/332, al-Da'ifah 521 (12762/837), al-Nawawi's al-Adhkar (1956/169), Ibn Rajab (1151/580) and Ibn al-Jawzi (7351/555), and Zubair Ali Zai on Ibn Majah 1782. No one accepts it.",
+   "change": "al-Nawawi's grading added. Verdict unchanged."
+  },
+  "RAM-N328": {
+   "result": "confirmed",
+   "checked": "Read 179/332 with its footnote and Ibn al-Jawzi 7351/561 on the version with four nights; searched 882, 2671 and 6068. No one accepts it."
+  },
+  "RAM-N329": {
+   "result": "confirmed",
+   "checked": "Read al-Shafi'i's words in al-Bayhaqi (7861/7233), al-Da'ifah 1452 (12762/2136) and 'Abd al-Razzaq (84/2245). He gives it only as something he heard was said. No grading in its favour found."
+  },
+  "RAM-N330": {
+   "result": "confirmed",
+   "checked": "Same hadith as RAM-N144 in the reviewed batch RAM1. Read 179/297-298: al-Albani identifies the unknown narrator as a known liar."
+  },
+  "RAM-N331": {
+   "result": "confirmed",
+   "checked": "Read Sahih al-Bukhari 1902 in Arabic: most generous in Ramadan, and the Qur'an with Jibril every night of it."
+  },
+  "RAM-N332": {
+   "result": "added",
+   "checked": "Read Tirmidhi 2508 with al-Tirmidhi's explanation, al-Arna'ut (1363/2370), Sahih al-Jami' 2683 and Zubair Ali Zai. al-Daraqutni ('Ilal, 9082/3714) treats the same chain as the reliable one in another hadith. No objection found.",
+   "change": "New entry. It carries sentences 3-4 of RAM-0218, which the first agent removed with the disputed hadith of Abu al-Darda'."
+  },
+  "RAM-N333": {
+   "result": "added",
+   "checked": "Read the report in both editions of Ibn Abi Shaybah (9944/10573, 333/10096 and 11077) and Ibn Rajab's list (1151/448). al-Shathri grades it hasan twice. No objection found.",
+   "change": "New entry for the book's claim that many Companions held the twenty-seventh, which had no source of its own."
+  }
+ },
+ "blocks": [
+  {
+   "id": "RAM-0218",
+   "change": "Sentences 3-4 restored on the evidence of RAM-N332, with a note. Sentences 1-2 stay removed.",
+   "why": "The warning that bad relations are 'the shaver' is sound from Abu Hurayrah. Only the comparison with prayer, fasting and charity is disputed."
+  },
+  {
+   "id": "RAM-0221",
+   "change": "Note added.",
+   "why": "The commentary quotes 'It is better for us that way'. The hadith says 'perhaps'."
+  },
+  {
+   "id": "RAM-0230",
+   "change": "Sentence 6 restored as commentary with a correcting note.",
+   "why": "It is a view that Ibn Kathir reports from Ibn Mas'ud and the scholars of Kufah, not an invented fact, and the book itself gives Ubayy's correction in the next sentence. The note tells the reader what the authentic report says."
+  },
+  {
+   "id": "RAM-0231",
+   "change": "Sentence 3 now also rests on RAM-N333.",
+   "why": "It reports what many Companions held, and that needs a source."
+  },
+  {
+   "id": "RAM-0236",
+   "change": "Sentence 4 restored as the meaning of Qur'an 97:5. Sentence 3 stays removed because it joins sound signs to the shooting stars.",
+   "why": "'It lasts until the break of the dawn' is the verse. It does not depend on the disputed hadith."
+  },
+  {
+   "id": "RAM-0244",
+   "change": "Note on sentence 3 extended.",
+   "why": "The heading promises a du'a that is no longer there. The reader is told why, and what is sound."
+  },
+  {
+   "id": "RAM-0260",
+   "change": "Sentences 2-5 restored.",
+   "why": "They are the author's own advice about temptation and staying in the mosque and do not depend on the removed hadith. Sentence 1 repeats what that hadith says, and 6-16 explain it."
+  },
+  {
+   "id": "RAM-0261",
+   "change": "Heading kept. The explanation stands as a note at RAM-0280, because notes on headings are not shown.",
+   "why": "Without the heading the closing advice would fall under the chapter on i'tikaf."
+  },
+  {
+   "id": "RAM-0280",
+   "change": "Note added to sentences 5-8.",
+   "why": "It tells the reader that the hadith this chapter is built on was removed."
+  },
+  {
+   "id": "RAM-0287",
+   "change": "Sentence 1 now needs RAM-N327 and is removed.",
+   "why": "al-Nawawi gives the removed hadith as the reason for this ruling, so by the project's rule it goes with it. The first agent kept it without a word about its basis."
+  }
+ ]
+}
