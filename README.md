@@ -24,7 +24,7 @@ An offline Android app, and the same content in Markdown, made from the abridged
 4. A script confirmed that every quoted grading is on the cited page, and two more searched the later scholars' books and the early critics' books for objections that both agents could have missed. A further agent read what the second search found.
 5. The app and the Markdown are generated from the reviewed decisions, so they always agree. `tools/check_app.py` compares the app's text with the book and the decisions separately: every kept sentence is there, in order, and no removed sentence is.
 
-If scholars disagree about a narration, it is left out and listed in [`markdown/92-disputed.md`](markdown/92-disputed.md) with both sides.
+If scholars disagree about a narration, it is left out and listed in the `markdown/92-disputed` files with both sides. The first table there shows what was removed because of a single scholar.
 
 ## Build the app
 

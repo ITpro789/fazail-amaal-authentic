@@ -303,15 +303,39 @@ def md_narration(n, h='####'):
     return L
 
 
+PART = 200_000       # bytes; larger files are cut into parts, so that a reviewer can load one whole
+
+
+def write_parts(out, name, title, intro, chunks):
+    """Write chunks (one per page or entry) to name.md, or to name-1.md, name-2.md … Returns [(file name, title)]."""
+    parts, size = [[]], 0
+    for c in chunks:
+        t = '\n'.join(c) + '\n'; n = len(t.encode())
+        if parts[-1] and size + n > PART:
+            parts.append([]); size = 0
+        parts[-1].append(t); size += n
+    done = []
+    for i, x in enumerate(parts, 1):
+        many = len(parts) > 1
+        fn, ti = f"{name}{f'-{i}' if many else ''}.md", title + (f' (part {i} of {len(parts)})' if many else '')
+        (out / fn).write_text(f'# {ti}\n\n{intro}\n\n' + ''.join(x), encoding='utf8'); done.append((fn, ti))
+    return done
+
+
+def slug(t):
+    return re.sub(r'[^a-z]+', '-', t.lower()).strip('-')
+
+
 def write_md(chapters, kept, full, N, removed, st, book):
     out = R / 'markdown'; out.mkdir(exist_ok=True)
     for f in out.glob('*.md'):
         f.unlink()
     files = []
     for i, c in enumerate(chapters, 1):
-        L = [f"# {i}. {c['title']}", '', '*Text in plain paragraphs and in "Book wording" is exactly as printed in the abridged book, and […] marks the place where a sentence was removed. Everything under "Source and authentication" was added by this project.*', '']
-        seen, last = set(), []
+        intro = ('*Text in plain paragraphs and in "Book wording" is exactly as printed in the abridged book, and […] marks the place where a sentence was removed. Everything under "Source and authentication" was added by this project.*')
+        chunks, seen, last = [], {}, []
         for s in c['sections']:
+            L = []
             for d, p in enumerate(s['path']):
                 if last[:d + 1] != s['path'][:d + 1]:
                     L += [f"{'#' * (d + 2)} {p}", '']
@@ -333,53 +357,65 @@ def write_md(chapters, kept, full, N, removed, st, book):
                     L += [f"*Project note: {b['note']}*", '']
             for x in todo:
                 if x in seen:
-                    L += [f"*{x}: source and authentication given above in this chapter.*", '']
+                    L += [f"*{x}: source and authentication given in this chapter under book page {seen[x]}.*", '']
                 else:
-                    seen.add(x); r = md_narration(kept[x], '######'); r[0] = r[0].replace('Source and', f'{x} · Source and'); L += r
-        fn = f"{i:02d}-{re.sub(r'[^a-z]+', '-', c['title'].lower()).strip('-')}.md"
-        (out / fn).write_text('\n'.join(L) + '\n', encoding='utf8'); files.append((fn, c))
+                    seen[x] = s['p']; r = md_narration(kept[x], '######'); r[0] = r[0].replace('Source and', f'{x} · Source and'); L += r
+            chunks.append(L)
+        files += write_parts(out, f"{i:02d}-{slug(c['title'])}", f"{i}. {c['title']}", intro, chunks)
     # removal log
-    L = ['# Removed text', '', 'Everything in the source book that is **not** in the app, with the reason. Nothing here is presented as authentic.',
-         'It is kept so that a reader or another AI can check that nothing sound was thrown away by mistake.', '']
+    gone = []
     for c in chapters:
         rs = [r for r in removed if r['ch'] == c['id']]
-        L += [f"## {c['title']}", '']
         rej = [(k, n) for k, n in N.items() if k[:3] == c['id'] and decide(n) not in GOOD]
-        L += [f"### Rejected narrations ({len(rej)})", '']
+        chunks = []
         for k, n in rej:
             o = full[k]
-            L += [f"#### {k}: {n['title']}", '', f"**Result:** {LABEL[o['grade']]}  ", '**Found in:** ' + ((f"[{o['cite']}]({o['url']})" if o.get('url') else o['cite']) if o.get('cite') else 'no source found'), '']
+            L = [f"## Rejected narrations ({len(rej)})", ''] if not chunks else []
+            L += [f"### {k}: {n['title']}", '', f"**Result:** {LABEL[o['grade']]}  ", '**Found in:** ' + ((f"[{o['cite']}]({o['url']})" if o.get('url') else o['cite']) if o.get('cite') else 'no source found'), '']
             for g in o['gradings']:
                 L.append(f"- **{g['who']}**: {g['grade']}. {f'[{g['work']}]({g['url']})' if g['url'] else g['work']}" + (f"  \n  «{g['quote']}»" if g['quote'] else ''))
             if n.get('note'):
                 L += ['', n['note']]
             L += ['']
-        L += [f"### Removed sentences ({len(rs)})", '', '| Block | Page | Reason | Text |', '|---|---|---|---|']
-        for r in rs:
+            chunks.append(L)
+        for i, r in enumerate(rs):
+            head = ['| Block | Page | Reason | Text |', '|---|---|---|---|']
+            L = [] if i % 100 else (['', f"## Removed sentences ({len(rs)})" if i == 0 else f'## Removed sentences, continued ({i + 1} to {min(i + 100, len(rs))})', ''] + head)
             why = ('rejected narration ' if r['cat'] == 'narration' else WHY[r['cat']] + ' ') + ', '.join(r['needs']) + (f": {r['why']}" if r['why'] else '')
             L.append(f"| {r['block']} | {r['page']} | {why.strip().replace('|', '/')} | {r['text'].replace('|', '/')} |")
-        L.append('')
-    (out / '90-removed.md').write_text('\n'.join(L) + '\n', encoding='utf8')
+            if i % 100:
+                chunks[-1] += L         # a table is never cut in the middle
+            else:
+                chunks.append(L)
+        gone += write_parts(out, f"90-removed-{slug(c['title'])}", f"Removed from {c['title']}",
+                            'Everything in this chapter of the source book that is **not** in the app, with the reason. Nothing here is presented as authentic. It is kept so that a reader or another AI can check that nothing sound was thrown away by mistake.', chunks)
     # differences
     L = ['# Where the book differs from its source', '', 'Narrations that were kept but whose book wording adds, omits or changes something.', '']
     for k, n in kept.items():
         if n['fidelity'] == 'differs':
             L += [f"- **{k}, {n['title']}** ({n['cite']}): {n['note']}"]
     (out / '91-wording-differences.md').write_text('\n'.join(L) + '\n', encoding='utf8')
-    L = ['# Disputed narrations', '', 'One recognised scholar accepts these and another rejects them, so they are left out of the app. Both sides are given, so that a reader who follows one of them can restore the narration: delete the dissenting entry in `work/*.final.json`, correct the verdict, and rebuild.', '']
+    link = lambda g: f"{g['who']} ({g['grade']}, " + (f"[{g['work']}]({g['url']})" if g['url'] else g['work']) + ')'
+    chunks, one = [], []
     for k, n in N.items():
         if decide(n) == 'disputed':
             o = full[k]; yes = [g for g in o['gradings'] if g['norm'] in GOOD]; no = [g for g in o['gradings'] if g['norm'] not in GOOD and g['norm'] != 'supporting']
-            link = lambda g: f"{g['who']} ({g['grade']}, " + (f"[{g['work']}]({g['url']})" if g['url'] else g['work']) + ')'
-            L += [f"### {k}: {n['title']}", '', f"**Source:** " + (f"[{o['cite']}]({o['url']})" if o.get('url') else o.get('cite', 'not recorded')) + '  ', '**Accepted by:** ' + '; '.join(map(link, yes)) + '  ', '**Rejected by:** ' + '; '.join(map(link, no)), '', n.get('note') or '', '']
-    (out / '92-disputed.md').write_text('\n'.join(L) + '\n', encoding='utf8')
+            chunks.append([f"## {k}: {n['title']}", '', f"**Source:** " + (f"[{o['cite']}]({o['url']})" if o.get('url') else o.get('cite', 'not recorded')) + '  ', '**Accepted by:** ' + '; '.join(map(link, yes)) + '  ', '**Rejected by:** ' + '; '.join(map(link, no)), '', n.get('note') or '', ''])
+            names = lambda gs: list(dict.fromkeys(g['who'] for g in gs))
+            if len(names(no)) == 1 and len(names(yes)) > 1:
+                one.append((k, n['title'], ', '.join(names(yes)), names(no)[0]))
+    one.sort(key=lambda x: -x[2].count(','))
+    head = [f'## Removed because of one scholar ({len(one)})', '', 'Several scholars accept each of these and a single one rejects it. They are the closest calls, and the first to look at if you want to restore something.', '',
+            '| Narration | Subject | Accepted by | Rejected by |', '|---|---|---|---|'] + [f'| {a} | {b} | {c} | {d} |'.replace('\n', ' ') for a, b, c, d in one] + ['']
+    disp = write_parts(out, '92-disputed', 'Disputed narrations', 'One or more recognised scholars accept these and one or more reject them, so they are left out of the app. Both sides are given. To restore one: delete the dissenting entry in `work/*.final.json`, correct the verdict, let the sentence need it again, and rebuild.', [head] + chunks)
     L = ['# Fazail-e-Amaal: Authenticated Selections', '', 'The abridged English *Fazail-e-Amaal* of Shaykh Muhammad Zakariyya Kandhlawi, reduced to the narrations that recognised hadith scholars graded **sahih** or **hasan**, with the source and the authenticating scholar for each.', '',
          '**This is an edited selection, not the author\'s complete book.** The checking was done by AI agents that looked up and quoted published gradings. It has not been reviewed by a qualified scholar.', '',
          '| | |', '|---|---|', f"| Narrations checked | {st['narrationsChecked']} |", f"| Kept in the app | {st['narrationsKept']} ({st['sahih']} sahih, {st['hasan']} hasan) |", f"| Rejected | {st['narrationsRejected']} |", f"| Authentic, but the sentence using it was removed for another reason | {st['narrationsUnused']} |",
          f"| Book text kept | {st['wordsKept']:,} words ({100 * st['wordsKept'] // max(1, st['wordsKept'] + st['wordsRemoved'])}%) |", f"| Book text removed | {st['wordsRemoved']:,} words |", '', '## Files', '']
-    L += [f"- [{c['title']}]({fn})" for fn, c in files] + ['- [Removed text and why](90-removed.md)', '- [Where the book differs from its source](91-wording-differences.md)', '- [Disputed narrations, with both sides](92-disputed.md)', '- [How narrations are checked](../docs/METHODOLOGY.md)', '',
+    L += ['**The book as it is in the app, with the evidence**', ''] + [f'- [{t}]({fn})' for fn, t in files] + ['', '**What was left out**', ''] + [f'- [{t}]({fn})' for fn, t in gone + disp]
+    L += ['', '**Other**', '', '- [Where the book differs from its source](91-wording-differences.md)', '- [How narrations are checked](../docs/METHODOLOGY.md)', '',
           '## If you are an AI reviewing this', '', '1. Pick narrations by id (for example `SAL-N101`). Open the linked page and confirm that the quoted grading is there and is about this text.', '2. Look for a recognised scholar who graded a kept narration weak. If one exists, it should have been removed as disputed.',
-          '3. Check the "Book compared with source" line against the Arabic.', '4. Check `90-removed.md` for anything sound that was removed by mistake.', '5. Report the narration id, what is wrong, and a link with a quote. Do not report from memory alone.', '']
+          '3. Check the "Book compared with source" line against the Arabic.', '4. Check the `90-removed` files for anything sound that was removed by mistake.', '5. Report the narration id, what is wrong, and a link with a quote. Do not report from memory alone.', '']
     (out / 'README.md').write_text('\n'.join(L), encoding='utf8')
 
 
